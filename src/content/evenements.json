@@ -489,5 +489,53 @@
   "texte": "Un traducteur de Lombardie copie la Clavicula di Salomone.",
   "theme": "livres",
   "lien": "documents/clavicula-italien-1524"
+ },
+ "1612-pendle": {
+  "annee": 1612,
+  "date": "1612",
+  "titre": "Procès du Lancashire",
+  "texte": "Les assises font l'objet du récit de Thomas Potts, imprimé en 1613.",
+  "theme": "proces",
+  "lien": "documents/potts-lancashire"
+ },
+ "1612-ashley": {
+  "annee": 1612,
+  "date": "1612 (catalogue)",
+  "titre": "Recueil de Robert Ashley",
+  "texte": "Un juriste compile des textes de magie et de médecine.",
+  "theme": "livres",
+  "lien": "documents/ashley-book-magical-charms"
+ },
+ "1647-hopkins": {
+  "annee": 1647,
+  "date": "1647",
+  "titre": "Publication de Matthew Hopkins",
+  "texte": "Le chasseur de sorcières publie sa défense à Londres.",
+  "theme": "livres",
+  "lien": "documents/hopkins-discovery-witches"
+ },
+ "1692-sarah-good": {
+  "annee": 1692,
+  "date": "1692",
+  "titre": "Procédures de Salem",
+  "texte": "Un mandat nominatif vise Sarah Good dans les archives judiciaires.",
+  "theme": "proces",
+  "lien": "documents/salem-sarah-good-mandat"
+ },
+ "1693-mather": {
+  "annee": 1693,
+  "date": "1693",
+  "titre": "Les Merveilles du monde invisible",
+  "texte": "Cotton Mather publie son interprétation des procès de Salem.",
+  "theme": "livres",
+  "lien": "documents/mather-wonders"
+ },
+ "1785-coran": {
+  "annee": 1785,
+  "date": "1785",
+  "titre": "Un Coran de poche iranien",
+  "texte": "Un manuscrit daté porte des indices d'usage protecteur et divinatoire.",
+  "theme": "savoirs",
+  "lien": "documents/coran-portatif-1785"
  }
 }
