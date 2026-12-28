@@ -1,4 +1,4 @@
-"""Construit src/content/entites.json à partir des corpus. Idempotent : repart de initial.json (les 34 fiches d'origine).
+"""Construit src/content/entites.json à partir des corpus. Idempotent : repart de base.json (les 239 fiches déjà publiées).
 
 Prérequis : python3 tools/collecte/entites/{recuperer,dico,weyer}.py
 """
