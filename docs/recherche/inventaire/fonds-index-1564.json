@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/ita-bnc-ald-00000310-001/manifest.json",
+ "pdf": "https://archive.org/download/ita-bnc-ald-00000310-001/ita-bnc-ald-00000310-001.pdf",
+ "notice": "https://archive.org/details/ita-bnc-ald-00000310-001",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/ita-bnc-ald-00000310-001/ita-bnc-ald-00000310-001.pdf",
+   "octets": 23188400,
+   "sha256": "bcc8ff88247a01122ad5ea0bf52ec73eb139f4d818da9f1cc98b75c0e7b5a911",
+   "collecte_le": "2026-12-28"
+  },
+  "ita-bnc-ald-00000310-001_djvu.txt": {
+   "url": "https://archive.org/download/ita-bnc-ald-00000310-001/ita-bnc-ald-00000310-001_djvu.txt",
+   "octets": 78529,
+   "sha256": "22f01e9d2c8dc91e9c3f095d919977d00524b3826dedb5ae47a94bab0363f1e0",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/ita-bnc-ald-00000310-001/manifest.json",
+   "octets": 89873,
+   "sha256": "010c506233643160bfd400cc66b02fb54f4fa4a3351088975d9c2711d87de7e4",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

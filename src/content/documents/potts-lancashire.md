@@ -8,17 +8,19 @@ annee: 1845
 type: "imprimé"
 collections: ["sorcellerie-proces"]
 langues: ["anglais"]
-institution: "Wellcome Collection, Londres (exemplaire de l'édition de 1845)"
+institution: "Wellcome Collection (notice) ; exemplaire numérisé diffusé par Internet Archive"
 cote: "EPB/B/41983 ; STC 20138 pour l'original"
 lieux: ["londres"]
 provenance: "Réimpression de Manchester, Chetham Society, d'un imprimé londonien de 1613."
 resume: "Un récit commandé par les juges, réédité et annoté deux siècles plus tard."
 images: []
 source: "https://www.gutenberg.org/ebooks/18253"
-droits: "Texte ancien et édition Crossley dans le domaine public ; licence Project Gutenberg conservée. Pas de fac-similé copié."
-assertions: [{"statut":"fait","texte":"Les procès relatés se déroulent en 1612 ; le livre paraît en 1613."},{"statut":"fait","texte":"La réédition de James Crossley date de 1845."},{"statut":"interpretation","texte":"Le commanditaire judiciaire impose de lire le récit comme une construction institutionnelle."}]
+droits: "Texte ancien et édition Crossley dans le domaine public. Image affichée depuis le serveur d’Internet Archive."
+assertions: [{"statut": "fait", "texte": "Les procès relatés se déroulent en 1612 ; le livre paraît en 1613."}, {"statut": "fait", "texte": "La réédition de James Crossley date de 1845."}, {"statut": "interpretation", "texte": "Le commanditaire judiciaire impose de lire le récit comme une construction institutionnelle."}]
 biblio: ["levack-1987"]
-relations: [{"vers":"documents/hopkins-discovery-witches","nature":"autre document anglais sur les poursuites"},{"vers":"documents/justice-criminelle-lorraine","nature":"comparaison des sources judiciaires, sans filiation"}]
+relations: [{"vers": "documents/hopkins-discovery-witches", "nature": "autre document anglais sur les poursuites"}, {"vers": "documents/justice-criminelle-lorraine", "nature": "comparaison des sources judiciaires, sans filiation"}]
+iiif: "potts-lancashire"
+image_distante: {"vue": 10, "legende": "Page de titre de la Chetham Society, avec sa date fautive « M.DCC.XLV » pour 1845"}
 ---
 
 ## Contexte

@@ -1,0 +1,51 @@
+{
+ "type": "met",
+ "piste": "Falnama",
+ "objet": 451016,
+ "cote": "50.23.1",
+ "titre": "\"Muhammad Revives the Sick Boy\", Folio from a Falnama (Book of Omens) of Ja'far al-Sadiq",
+ "date": "1550s",
+ "institution": "Metropolitan Museum of Art, New York",
+ "licence_declaree": "CC0 (Open Access)",
+ "notice": "https://www.metmuseum.org/art/collection/search/451016",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "objet.json": {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/451016",
+   "octets": 2789,
+   "sha256": "d1d23502234a86bf9b856189c901b8b1dc1fc0e25870720f7f57b37f84aff094",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/01.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/DP148339.jpg",
+   "octets": 2860667,
+   "sha256": "d532bd8fb65ac33ecd858e7226545dbcbc79ddf78419a66ce745b99afc82581e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/02.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/DP148340.jpg",
+   "octets": 3048648,
+   "sha256": "7f8b43f43aa4df5f74d3132b7f54518880292755db2bb30cb3a62a003e0f8f5c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/03.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/147003.jpg",
+   "octets": 3497106,
+   "sha256": "af91be5701de4e7d001f31db7efc0718e93e9470b0a02f3d0cf97b1d681bb33b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/04.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/150859.jpg",
+   "octets": 3361459,
+   "sha256": "8a1d0d4b4536f01e2fe6ba8fdb49f8891102dfcfbecb7ff5b7fdc1e9cb3f13f9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/05.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/sf50-23-1.jpg",
+   "octets": 488226,
+   "sha256": "8ef408bebe804c81fd408d8ade34785ae07afbcac80e9e519f51b17dcfa80dda",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

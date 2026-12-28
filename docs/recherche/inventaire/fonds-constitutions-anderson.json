@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/constitutionsoff00anderich/manifest.json",
+ "pdf": "https://archive.org/download/constitutionsoff00anderich/constitutionsoff00anderich.pdf",
+ "notice": "https://archive.org/details/constitutionsoff00anderich",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "constitutionsoff00anderich_djvu.txt": {
+   "url": "https://archive.org/download/constitutionsoff00anderich/constitutionsoff00anderich_djvu.txt",
+   "octets": 206219,
+   "sha256": "e0a7968d4867e0578f81afa70515cff0fbe7d328789b08c0708d39aff336a444",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/constitutionsoff00anderich/constitutionsoff00anderich.pdf",
+   "octets": 6290643,
+   "sha256": "a3bcf5dea55bbeeec14cb7d0d92a85b90a3103e8f1bc85b83b28ac603c2d358a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/constitutionsoff00anderich/manifest.json",
+   "octets": 154741,
+   "sha256": "5575febaad084f51adce7a13d6abc843cf3ca0a22cd4843709c2617f67404c93",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

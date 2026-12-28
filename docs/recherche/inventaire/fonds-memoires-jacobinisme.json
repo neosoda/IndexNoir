@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/mmoirespours01barr/manifest.json",
+ "pdf": "https://archive.org/download/mmoirespours01barr/mmoirespours01barr.pdf",
+ "notice": "https://archive.org/details/mmoirespours01barr",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/mmoirespours01barr/mmoirespours01barr.pdf",
+   "octets": 17125500,
+   "sha256": "e0e5dcc1d4873b0c74445eeee09eb5a7572add8adf89925491b17fe52ff134b3",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/mmoirespours01barr/manifest.json",
+   "octets": 348662,
+   "sha256": "dbe4ed78e4b02c257030e04d3be238f1ba2019102837f071152ed54781519ed1",
+   "collecte_le": "2026-12-28"
+  },
+  "mmoirespours01barr_djvu.txt": {
+   "url": "https://archive.org/download/mmoirespours01barr/mmoirespours01barr_djvu.txt",
+   "octets": 749104,
+   "sha256": "09d044b0795401eb3bb8c06602b9a089e46cf83f12d1b160058d1328446dc781",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

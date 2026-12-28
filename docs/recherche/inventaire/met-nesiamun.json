@@ -1,0 +1,27 @@
+{
+ "type": "met",
+ "piste": "Manuscrits funéraires égyptiens",
+ "objet": 550820,
+ "cote": "26.2.51",
+ "titre": "Nesiamun's Book of the Dead",
+ "date": "ca. 1080–945 BCE",
+ "institution": "Metropolitan Museum of Art, New York",
+ "licence_declaree": "CC0 (Open Access)",
+ "notice": "https://www.metmuseum.org/art/collection/search/550820",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "objet.json": {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/550820",
+   "octets": 1874,
+   "sha256": "06f6db681f32b32eb3fd0b86b6dae2031b07a0092113ac383ad7704e605a3827",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/01.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-26_2_51_EGDP026757-6761-Stitched.jpg",
+   "octets": 1952033,
+   "sha256": "864f169e96d898038becc14d089a65d2dc6b83a0b82b8061e65e31bfc3d173bb",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

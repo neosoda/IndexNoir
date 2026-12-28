@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978/manifest.json",
+ "pdf": "https://archive.org/download/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978/osl_henrici-cornelii-agrippae_folioA279o1533.pdf",
+ "notice": "https://archive.org/details/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978/osl_henrici-cornelii-agrippae_folioA279o1533.pdf",
+   "octets": 505869276,
+   "sha256": "30f2d774ca8627a3e6c074ca1ff27326924aa8d582979fd05d442a86ea7911e5",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978/manifest.json",
+   "octets": 590246,
+   "sha256": "1974bf13e9e26159f11841acf0c19471de3628fb003f26f7b40b4e7eac0c0341",
+   "collecte_le": "2026-12-28"
+  },
+  "osl_henrici-cornelii-agrippae_folioA279o1533_djvu.txt": {
+   "url": "https://archive.org/download/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978/osl_henrici-cornelii-agrippae_folioA279o1533_djvu.txt",
+   "octets": 1090947,
+   "sha256": "823a92e6c102658509b82a6d0aeb5b7d696e52bc2eeb6a1d509023f4e9a52001",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -64,8 +64,9 @@ Exception admise (décision du 28/12/2026) : les vues d'ouvrages anciens numéri
 | [Internet Archive](https://archive.org) | éditions anciennes | ouvert, IIIF |
 | [Biblissima](https://portail.biblissima.fr) | manuscrits médiévaux, notices | ouvert |
 | [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | les droits se lisent notice par notice : marque du domaine public sur Clm 849, « non commercial » sur la *Cautio criminalis* |
+| [Library of Congress, API](https://www.loc.gov) | fonds japonais en domaine public | ouvert avec `?fo=json` |
+| [Edinburgh DataShare](https://datashare.ed.ac.uk) | base des accusés d'Écosse | ouvert, CC BY 4.0 |
 | [Gallica](https://gallica.bnf.fr) | grimoires français, manuscrits | refuse la consultation automatique |
-| [Library of Congress](https://www.loc.gov) | démonologie | refuse la consultation automatique |
 | [HathiTrust](https://www.hathitrust.org) | éditions anciennes | refuse la consultation automatique |
 | [British Library](https://www.bl.uk) | manuscrits magiques | sans réponse lors de l'essai |
 | [Bodléienne](https://digital.bodleian.ox.ac.uk), [e-codices](https://www.e-codices.unifr.ch), [HAL](https://hal.science), [Persée](https://www.persee.fr) | manuscrits, recherche | site joignable, fonds à explorer |
@@ -81,9 +82,11 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 - Plusieurs numérisations d'Internet Archive n'indiquent aucun droit. L'ancienneté de l'ouvrage fonde la copie locale ; la fiche le dit.
 - Gallica, la British Library, le British Museum et la Library of Congress n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
 - Sans image à ce jour : le *Lemegeton* (British Library, Sloane), le *Tableau de l'inconstance* de Pierre de Lancre, et trois manuscrits de la Bibliothèque nationale de France (Italien 1524, Latin 17871, Français 24245), décrits d'après leurs notices et la recherche.
+- Le texte extrait par `traiter.py` (OCR des établissements, transcriptions participatives) n'est ni relu ni publié.
+- Les légendes du kodama et la traduction du japonais sont à faire relire par un japonisant.
 - Les biographies des vingt personnages ajoutés le 28/12/2026 reposent en partie sur des connaissances générales, non sur des ouvrages ouverts pendant la campagne. Les références modernes ajoutées à la bibliographie n'ont pas été lues : elles orientent, elles ne prouvent pas. Toutes n'ont pas pu être vérifiées dans un catalogue.
-- 51 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
-- 116 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
+- 54 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- 119 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.

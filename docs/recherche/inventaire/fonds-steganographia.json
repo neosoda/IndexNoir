@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/bub_gb_8A75sRz4b3gC/manifest.json",
+ "pdf": "https://archive.org/download/bub_gb_8A75sRz4b3gC/bub_gb_8A75sRz4b3gC.pdf",
+ "notice": "https://archive.org/details/bub_gb_8A75sRz4b3gC",
+ "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "bub_gb_8A75sRz4b3gC_djvu.txt": {
+   "url": "https://archive.org/download/bub_gb_8A75sRz4b3gC/bub_gb_8A75sRz4b3gC_djvu.txt",
+   "octets": 339666,
+   "sha256": "f527c919d258011a766e736126becdd8391ac056dc5dc0927d4ab0564120dbd8",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/bub_gb_8A75sRz4b3gC/bub_gb_8A75sRz4b3gC.pdf",
+   "octets": 12461888,
+   "sha256": "d0eb4449c3c279d973ae11b934961a9dc287701c9bf42ef6c51681768e94359f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/bub_gb_8A75sRz4b3gC/manifest.json",
+   "octets": 207230,
+   "sha256": "66f68694675fcf6b0bb96f960bf4f3d38d7a402a15ece3f54cf3296c5c148096",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

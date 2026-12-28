@@ -1,0 +1,35 @@
+{
+ "type": "ia",
+ "piste": "Bibliographie associée : critique des procès",
+ "ia": "bub_gb_DeLxDHqPtmAC",
+ "institution": "Internet Archive (numérisation Google)",
+ "cote": "Spee, Cautio criminalis",
+ "date": "1632",
+ "licence": "Domaine public",
+ "titre": "Cautio criminalis, seu De processibus contra sagas liber. Ad magistratus Germaniæ hoc tempore necessarius, tum autem consiliariis, et confessariis principum, inquisitoribus, iudicibus, aduocatis, confessariis reorum, concionatoribus, cæterisque lectu vtilissimus. Auctore incerto theologo Romano",
+ "auteur": "Friedrich : von Spee",
+ "licence_declaree": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "notice": "https://archive.org/details/bub_gb_DeLxDHqPtmAC",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "bub_gb_DeLxDHqPtmAC.pdf": {
+   "url": "https://archive.org/download/bub_gb_DeLxDHqPtmAC/bub_gb_DeLxDHqPtmAC.pdf",
+   "octets": 49885402,
+   "sha256": "3aac1a40b5295e6e0d4831365189fbafce1ecf17a710f8005728b534291d8939",
+   "collecte_le": "2026-12-28"
+  },
+  "bub_gb_DeLxDHqPtmAC_djvu.txt": {
+   "url": "https://archive.org/download/bub_gb_DeLxDHqPtmAC/bub_gb_DeLxDHqPtmAC_djvu.txt",
+   "octets": 496296,
+   "sha256": "a3a0966754327bc31f84507884479587b604d0220945f8a4fd26d1d1e9498400",
+   "collecte_le": "2026-12-28"
+  },
+  "metadata.json": {
+   "url": "https://archive.org/metadata/bub_gb_DeLxDHqPtmAC",
+   "octets": 5157,
+   "sha256": "40d8a5fea79971f7a1fff7bb5721a85e5dfedaff80b003257c3b29e0c021a021",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

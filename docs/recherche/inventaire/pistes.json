@@ -1,0 +1,122 @@
+[
+ {
+  "piste": "Grévin et Véronèse, caractères magiques",
+  "etat": "inaccessible",
+  "note": "Persée refuse le téléchargement automatique (403). À télécharger à la main.",
+  "url": "https://www.persee.fr/doc/bec_0373-6237_2004_num_162_2_463454"
+ },
+ {
+  "piste": "Necromancing Theurgic Magic (Radboud)",
+  "etat": "inaccessible",
+  "note": "403 pour les robots. À télécharger à la main.",
+  "url": "https://repository.ubn.ru.nl//bitstream/handle/2066/151128/151128.pdf"
+ },
+ {
+  "piste": "Gazu hyakki yagyō, tome 2",
+  "etat": "identifiée",
+  "note": "Absent d'Internet Archive sous la série Smithsonian ; chercher à la NDL ou à l'Iwase Bunko. L'édition de 1776 reste à localiser.",
+  "url": ""
+ },
+ {
+  "piste": "Archives judiciaires de Salem (manuscrits)",
+  "etat": "inaccessible",
+  "note": "salem.lib.virginia.edu a coupé la connexion ; reproduction soumise à autorisation. Remplacé par l'édition Woodward de 1864.",
+  "url": "https://salem.lib.virginia.edu/"
+ },
+ {
+  "piste": "Records of Salem Witchcraft, volume 1",
+  "etat": "inaccessible",
+  "note": "Les deux exemplaires récupérés sont le volume 2. Aucun volume 1 en accès libre trouvé sur Internet Archive (la réimpression de 1972 est en prêt restreint).",
+  "url": ""
+ },
+ {
+  "piste": "Fonds Roland Villeneuve (BnF, Arsenal)",
+  "etat": "identifiée",
+  "note": "Environ 700 volumes, inventaire sur place : aucune numérisation d'ensemble.",
+  "url": "https://www.bnf.fr/fr/fonds-roland-villeneuve"
+ },
+ {
+  "piste": "Fonds Sorcières et démonologie (Lyon)",
+  "etat": "identifiée",
+  "note": "La page décrit le fonds ; dépouiller le catalogue pour les cotes.",
+  "url": "https://www.bibliotheque-diderot.fr/le-fonds-sorcieres-et-demonologie"
+ },
+ {
+  "piste": "Archives Willermoz et Papus (BM Lyon)",
+  "etat": "identifiée",
+  "note": "Numelyo répondait 503 le 28/12/2026. Relancer.",
+  "url": "https://numelyo.bm-lyon.fr"
+ },
+ {
+  "piste": "Mandragore (BnF)",
+  "etat": "identifiée",
+  "note": "Base de consultation : pas d'export par lot utilisé. Interroger sujet par sujet.",
+  "url": "https://mandragore.bnf.fr/"
+ },
+ {
+  "piste": "Grand grimoire daté 1702 (BnF, Arsenal)",
+  "etat": "à vérifier",
+  "note": "Notice SRU obtenue : 1702, sans lieu ; le texte circule aussi sous le titre « Dragon rouge ». Date à contrôler sur l'exemplaire ; Gallica refuse les robots.",
+  "url": "https://catalogue.bnf.fr/ark%3A/12148/cb39310596k"
+ },
+ {
+  "piste": "Manuscrit magique anglais, BL RP 9152",
+  "etat": "à vérifier",
+  "note": "Notice d'une reproduction liée à une vente ; aucune numérisation.",
+  "url": "https://searcharchives.bl.uk/catalog/040-001605891"
+ },
+ {
+  "piste": "Onmyōdō (Kokugakuin)",
+  "etat": "identifiée",
+  "note": "Article d'encyclopédie, pas de source primaire collectée.",
+  "url": "https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8943"
+ },
+ {
+  "piste": "Ifa (UNESCO 00146)",
+  "etat": "identifiée",
+  "note": "Sert de contexte à la fiche de l'opon ifa ; pas de document à conserver.",
+  "url": "https://ich.unesco.org/fr/RL/le-systeme-de-divination-ifa-00146"
+ },
+ {
+  "piste": "Images de l'opon ifa et du pustaha",
+  "etat": "inaccessible",
+  "note": "Le Met ne les place pas en Open Access.",
+  "url": ""
+ },
+ {
+  "piste": "Édition savante de Mather (Nebraska)",
+  "etat": "identifiée",
+  "note": "Introduction protégée : lien seulement.",
+  "url": "https://digitalcommons.unl.edu/etas/19/"
+ },
+ {
+  "piste": "Pierre de Lancre, Tableau de l'inconstance",
+  "etat": "identifiée",
+  "note": "Aucun exemplaire trouvé sur Internet Archive ; Gallica refuse les robots.",
+  "url": ""
+ },
+ {
+  "piste": "Lemegeton, manuscrits Sloane (British Library)",
+  "etat": "identifiée",
+  "note": "Pas de numérisation accessible.",
+  "url": ""
+ },
+ {
+  "piste": "Transcriptions de vidéos TikTok",
+  "etat": "absente",
+  "note": "Aucune n'est dans le dépôt ni dans l'environnement de collecte. Les déposer dans docs/recherche/ pour les exploiter.",
+  "url": ""
+ },
+ {
+  "piste": "Traduction, reconnaissance d'écriture manuscrite (Kraken, eScriptorium)",
+  "etat": "à faire",
+  "note": "Aucun modèle local disponible dans l'environnement ; les manuscrits n'ont pas de texte, sauf Ashley (transcriptions participatives).",
+  "url": ""
+ },
+ {
+  "piste": "OCR de Cryptomenytices, Philosophie occulte (1567), Utriusque cosmi",
+  "etat": "à faire",
+  "note": "Volumes longs sans texte chez la Wellcome ; OCR interrompu. Lancer traiter.py --ocr sur ces trois lots.",
+  "url": ""
+ }
+]

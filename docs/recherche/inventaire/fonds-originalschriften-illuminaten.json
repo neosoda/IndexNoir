@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/einigeoriginalsc01duke_0/manifest.json",
+ "pdf": "https://archive.org/download/einigeoriginalsc01duke_0/einigeoriginalsc01duke_0.pdf",
+ "notice": "https://archive.org/details/einigeoriginalsc01duke_0",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/einigeoriginalsc01duke_0/einigeoriginalsc01duke_0.pdf",
+   "octets": 26638850,
+   "sha256": "ae59635e96f0af3b039d8bdeee130dac7ccb159269177d7b0e2e7bb27eb936f5",
+   "collecte_le": "2026-12-28"
+  },
+  "einigeoriginalsc01duke_0_djvu.txt": {
+   "url": "https://archive.org/download/einigeoriginalsc01duke_0/einigeoriginalsc01duke_0_djvu.txt",
+   "octets": 498487,
+   "sha256": "adacbf2e626f0caa75925e44f91004dc4bc0fb3602a7ac37a3931e8a212a2c78",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/einigeoriginalsc01duke_0/manifest.json",
+   "octets": 479682,
+   "sha256": "27b8370bfcecddb72c773ec3e79ee18c0cc048c7354da89368857932b9da480d",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

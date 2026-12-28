@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/proofsofconspira00robi/manifest.json",
+ "pdf": "https://archive.org/download/proofsofconspira00robi/proofsofconspira00robi.pdf",
+ "notice": "https://archive.org/details/proofsofconspira00robi",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/proofsofconspira00robi/proofsofconspira00robi.pdf",
+   "octets": 35520071,
+   "sha256": "8ecc4b7569c16574cdbb019f3efcc7471b07263869e0234b8cbea76cf5285a6b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/proofsofconspira00robi/manifest.json",
+   "octets": 450213,
+   "sha256": "becfff4824cb3d31446d2c530df36652bfe7dd2fd8ebf2268cba25492fd0086f",
+   "collecte_le": "2026-12-28"
+  },
+  "proofsofconspira00robi_djvu.txt": {
+   "url": "https://archive.org/download/proofsofconspira00robi/proofsofconspira00robi_djvu.txt",
+   "octets": 868047,
+   "sha256": "b3abc37016c5c0dba6005f7d8a443777f96c0c66aaf8736d5443e495596984c1",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json",
+ "pdf": null,
+ "notice": "https://digi.vatlib.it/mss/detail/Reg.lat.1283.pt.A",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "manifest.json": {
+   "url": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json",
+   "octets": 411432,
+   "sha256": "b83e8419eb98ec614c119e93c8ccfdb1d6b70ac658aa44cbeee4b7ef7db9d53e",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}
