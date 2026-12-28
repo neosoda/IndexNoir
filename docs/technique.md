@@ -76,3 +76,7 @@ L'image tourne sans privilèges et supporte un système de fichiers en lecture s
 ## Dépendances extérieures
 
 Le lecteur dépend des serveurs IIIF. Internet Archive répond parfois par une erreur 502 : le lecteur propose alors de redemander l'image. Les fiches et leurs planches principales restent lisibles sans ces serveurs.
+
+## Versions imposées
+
+`overrides`, dans `package.json`, remplace des versions vulnérables que deux outils de fabrication réclament encore : `css-select`, `css-what` et `domutils` pour svgo 4.1.0 (tiré par Astro), `glob` pour caporal 0.0.10 (tiré par `@gltf-transform/cli`). Quand ces outils auront suivi, retirer l'entrée correspondante, puis lancer `npm install` et `npm audit`. Ne pas lancer `npm audit fix --force` : la commande ferait reculer Astro en version 5.
