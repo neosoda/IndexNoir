@@ -1,0 +1,382 @@
+{
+ "londres": {
+  "nom": "Londres",
+  "pays": "Royaume-Uni",
+  "lat": 51.507,
+  "lon": -0.128,
+  "nature": [
+   "impression",
+   "savoir",
+   "conservation"
+  ],
+  "texte": "Barrett y publie The Magus en 1801, Mathers sa Key of Solomon en 1889. La Wellcome Collection y conserve la majorité des manuscrits présentés ici."
+ },
+ "mortlake": {
+  "nom": "Mortlake",
+  "pays": "Royaume-Uni",
+  "lat": 51.468,
+  "lon": -0.264,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Village au bord de la Tamise où John Dee avait sa maison et l’une des plus grandes bibliothèques privées d’Angleterre."
+ },
+ "paris": {
+  "nom": "Paris",
+  "pays": "France",
+  "lat": 48.857,
+  "lon": 2.352,
+  "nature": [
+   "impression",
+   "proces",
+   "conservation"
+  ],
+  "texte": "Procès de l’Affaire des poisons devant la Chambre ardente (1679-1682). Édition du Dictionnaire infernal illustré en 1863."
+ },
+ "rouen": {
+  "nom": "Rouen",
+  "pays": "France",
+  "lat": 49.443,
+  "lon": 1.099,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Romain de Beauvais y réimprime le Discours exécrable des sorciers en 1603. La ville est aussi un centre de l’imagerie et du livre de colportage."
+ },
+ "nancy": {
+  "nom": "Nancy",
+  "pays": "France",
+  "lat": 48.692,
+  "lon": 6.184,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Capitale du duché de Lorraine. Le tribunal des échevins de Nancy donne son avis sur les procès de sorcellerie du duché ; Nicolas Rémy en fut membre avant de devenir procureur général."
+ },
+ "saint-claude": {
+  "nom": "Saint-Claude",
+  "pays": "France",
+  "lat": 46.387,
+  "lon": 5.864,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Terre de l’abbaye où Henry Boguet, grand juge, instruit des procès de sorcellerie à la fin du XVIe siècle."
+ },
+ "loudun": {
+  "nom": "Loudun",
+  "pays": "France",
+  "lat": 47.011,
+  "lon": 0.084,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Possession des ursulines à partir de 1632 ; Urbain Grandier y est brûlé le 18 août 1634."
+ },
+ "lyon": {
+  "nom": "Lyon",
+  "pays": "France",
+  "lat": 45.764,
+  "lon": 4.836,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Grande place d’imprimerie. La Démonolâtrie de Nicolas Rémy y paraît en 1595."
+ },
+ "labourd": {
+  "nom": "Pays de Labourd",
+  "pays": "France",
+  "lat": 43.39,
+  "lon": -1.55,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Pierre de Lancre, conseiller au parlement de Bordeaux, y conduit en 1609 une commission contre la sorcellerie."
+ },
+ "bale": {
+  "nom": "Bâle",
+  "pays": "Suisse",
+  "lat": 47.56,
+  "lon": 7.588,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Oporin et ses successeurs y impriment Johann Weyer."
+ },
+ "cologne": {
+  "nom": "Cologne",
+  "pays": "Allemagne",
+  "lat": 50.938,
+  "lon": 6.96,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Ville natale d’Agrippa, où sort en 1533 l’édition complète de la Philosophie occulte."
+ },
+ "nuremberg": {
+  "nom": "Nuremberg",
+  "pays": "Allemagne",
+  "lat": 49.452,
+  "lon": 11.077,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Anton Koberger y imprime en 1494 une édition du Malleus maleficarum."
+ },
+ "sponheim": {
+  "nom": "Sponheim",
+  "pays": "Allemagne",
+  "lat": 49.843,
+  "lon": 7.733,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Abbaye bénédictine dirigée par Trithème, qui en constitua la célèbre bibliothèque."
+ },
+ "oppenheim": {
+  "nom": "Oppenheim",
+  "pays": "Allemagne",
+  "lat": 49.855,
+  "lon": 8.36,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Johann Theodor de Bry y publie Michael Maier et Robert Fludd."
+ },
+ "strasbourg": {
+  "nom": "Strasbourg",
+  "pays": "France",
+  "lat": 48.573,
+  "lon": 7.752,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Lazare Zetzner y imprime les Noces chymiques en 1616."
+ },
+ "heidelberg": {
+  "nom": "Heidelberg",
+  "pays": "Allemagne",
+  "lat": 49.399,
+  "lon": 8.672,
+  "nature": [
+   "conservation"
+  ],
+  "texte": "La bibliothèque universitaire conserve les manuscrits palatins, dont le livre de sorts Cpg 832."
+ },
+ "cassel": {
+  "nom": "Cassel",
+  "pays": "Allemagne",
+  "lat": 51.312,
+  "lon": 9.48,
+  "nature": [
+   "impression",
+   "savoir"
+  ],
+  "texte": "Le premier manifeste rosicrucien y est imprimé en 1614, à la cour du landgrave Maurice."
+ },
+ "hanau": {
+  "nom": "Hanau",
+  "pays": "Allemagne",
+  "lat": 50.133,
+  "lon": 8.917,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Lieu d’impression de l’Amphithéâtre de Khunrath dans son édition de 1609."
+ },
+ "anvers": {
+  "nom": "Anvers",
+  "pays": "Belgique",
+  "lat": 51.219,
+  "lon": 4.402,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Willem Silvius y publie la Monas hieroglyphica en 1564."
+ },
+ "arnhem": {
+  "nom": "Arnhem",
+  "pays": "Pays-Bas",
+  "lat": 51.985,
+  "lon": 5.899,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Ville du duché de Gueldre où Johann Weyer fut médecin avant d’entrer au service du duc de Clèves."
+ },
+ "amsterdam": {
+  "nom": "Amsterdam",
+  "pays": "Pays-Bas",
+  "lat": 52.37,
+  "lon": 4.895,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Place de publication des livres français que la censure du royaume empêche."
+ },
+ "prague": {
+  "nom": "Prague",
+  "pays": "Tchéquie",
+  "lat": 50.09,
+  "lon": 14.4,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Cour de Rodolphe II, où passent Dee, Kelley, Maier et Khunrath."
+ },
+ "trebon": {
+  "nom": "Třeboň",
+  "pays": "Tchéquie",
+  "lat": 49.004,
+  "lon": 14.771,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Chez Vilém de Rožmberk, Dee et Kelley poursuivent leurs séances de 1586 à 1589."
+ },
+ "rome": {
+  "nom": "Rome",
+  "pays": "Italie",
+  "lat": 41.9,
+  "lon": 12.48,
+  "nature": [
+   "proces",
+   "impression",
+   "conservation"
+  ],
+  "texte": "Siège de la Congrégation de l’Index, créée en 1571. La Vaticane y conserve l’astromagie d’Alphonse X."
+ },
+ "venise": {
+  "nom": "Venise",
+  "pays": "Italie",
+  "lat": 45.44,
+  "lon": 12.316,
+  "nature": [
+   "impression",
+   "proces"
+  ],
+  "texte": "Les Alde impriment l’Index tridentin en 1564. L’Inquisition vénitienne y saisit des clavicules au XVIIe siècle."
+ },
+ "milan": {
+  "nom": "Milan",
+  "pays": "Italie",
+  "lat": 45.464,
+  "lon": 9.19,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Francesco Maria Guazzo y publie son Compendium maleficarum."
+ },
+ "mantoue": {
+  "nom": "Mantoue",
+  "pays": "Italie",
+  "lat": 45.157,
+  "lon": 10.791,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Cour des Gonzague, à laquelle les manuscrits rattachent la traduction de la Clavicule par Abraham Colorno."
+ },
+ "ferrare": {
+  "nom": "Ferrare",
+  "pays": "Italie",
+  "lat": 44.838,
+  "lon": 11.62,
+  "nature": [
+   "impression",
+   "savoir"
+  ],
+  "texte": "Ville où Colorno fut ingénieur du duc d’Este."
+ },
+ "tolede": {
+  "nom": "Tolède",
+  "pays": "Espagne",
+  "lat": 39.863,
+  "lon": -4.027,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Atelier de traduction d’Alphonse X le Sage, où l’astrologie arabe passe en castillan puis en latin."
+ },
+ "chiraz": {
+  "nom": "Chiraz",
+  "pays": "Iran",
+  "lat": 29.592,
+  "lon": 52.583,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Cour du prince timouride Iskandar, pour qui fut dressé un horoscope enluminé en 1411."
+ },
+ "mesopotamie": {
+  "nom": "Mésopotamie",
+  "pays": "Irak",
+  "lat": 32.54,
+  "lon": 44.42,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Région d’origine des amulettes contre Lamashtu et des bols à incantations."
+ },
+ "memphis": {
+  "nom": "Memphis",
+  "pays": "Égypte",
+  "lat": 29.85,
+  "lon": 31.25,
+  "nature": [
+   "objet"
+  ],
+  "texte": "La stèle de Metternich y est rattachée par les inscriptions qui mentionnent le taureau Mnévis et Héliopolis."
+ },
+ "fostat": {
+  "nom": "Le Caire",
+  "pays": "Égypte",
+  "lat": 30.005,
+  "lon": 31.237,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Amulettes imprimées sur papier, produites en Égypte du Xe au XVe siècle."
+ },
+ "yemen": {
+  "nom": "Yémen",
+  "pays": "Yémen",
+  "lat": 13.58,
+  "lon": 44.02,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Sultanat rassoulide, dont un prince signa son propre astrolabe en 1291."
+ },
+ "edimbourg": {
+  "nom": "Édimbourg",
+  "pays": "Royaume-Uni",
+  "lat": 55.953,
+  "lon": -3.188,
+  "nature": [
+   "proces",
+   "impression"
+  ],
+  "texte": "Jacques VI y assiste aux interrogatoires de North Berwick (1590-1591) et y publie sa Démonologie en 1597."
+ },
+ "new-york": {
+  "nom": "New York",
+  "pays": "États-Unis",
+  "lat": 40.779,
+  "lon": -73.963,
+  "nature": [
+   "conservation"
+  ],
+  "texte": "Le Metropolitan Museum verse au domaine public les photographies des objets présentés ici."
+ },
+ "treves": {
+  "nom": "Trèves",
+  "pays": "Allemagne",
+  "lat": 49.75,
+  "lon": 6.64,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Trèves et sa région, frappées par de grandes persécutions à la fin du XVIe siècle."
+ }
+}

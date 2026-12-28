@@ -1,0 +1,8 @@
+---
+import Base from '@/layouts/Base.astro';
+import Manicule from '@/components/Manicule.astro';
+---
+<Base titre="Page absente" description="Cette page n’est pas dans l’ouvrage." indexer={false}>
+  <div class="cadre page"><h1>Ce feuillet manque au volume</h1><p>L’adresse est fausse, ou la page a été déplacée. Aucun document n’a été retiré des collections sans être signalé.</p><p class="g"><a class="bouton bouton-plein" href="/collections/">Aller aux collections</a><a class="bouton" href="/recherche/">Rechercher</a></p><Manicule class="grand" /></div>
+</Base>
+<style>.page { min-height: 70vh; display: grid; align-content: center; gap: 1.4rem; position: relative; } h1 { max-width: 12ch; } p { max-width: 32rem; } .g { display: flex; flex-wrap: wrap; gap: 0.7rem; } .page :global(.grand) { position: absolute; right: var(--marge); top: 50%; width: 34vw; color: var(--color-bordeaux); z-index: -1; } @media (max-width: 48rem) { .page :global(.grand) { position: static; width: 60vw; } }</style>

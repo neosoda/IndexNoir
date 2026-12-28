@@ -1,0 +1,9 @@
+---
+import Base from '@/layouts/Base.astro';
+import Lecteur from '@/islands/Lecteur';
+import '@/styles/lecteur.css';
+---
+<Base titre="Lecteur de manuscrits" description="Lecture en haute résolution des manuscrits et imprimés, avec transcription et traduction en regard. Compatible IIIF." corps="plein">
+  <Lecteur client:only="react"><p slot="fallback" class="cadre avis">Ouverture du lecteur…</p></Lecteur>
+  <noscript><p class="cadre avis">Le lecteur a besoin de JavaScript. Chaque <a href="/collections/">fiche</a> donne aussi le lien vers la numérisation d’origine.</p></noscript>
+</Base>

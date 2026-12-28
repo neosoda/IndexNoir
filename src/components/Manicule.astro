@@ -1,0 +1,5 @@
+---
+import { manicule } from '@/lib/manicule';
+interface Props { class?: string }
+---
+<svg viewBox={manicule.viewBox} class={Astro.props.class} fill="currentColor" aria-hidden="true"><path d={manicule.d} /></svg>

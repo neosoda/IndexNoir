@@ -1,0 +1,132 @@
+@import 'tailwindcss';
+@import '@fontsource/im-fell-double-pica/400.css';
+@import '@fontsource/im-fell-double-pica/400-italic.css';
+@import '@fontsource-variable/eb-garamond/wght.css';
+@import '@fontsource-variable/eb-garamond/wght-italic.css';
+@import '@fontsource-variable/ysabeau/wght.css';
+
+/* Cinq couleurs, imposées par la direction artistique. Les nuances en dérivent par mélange. */
+@theme {
+  --color-encre: #0c0d0e;
+  --color-charbon: #171717;
+  --color-parchemin: #e4d8c0;
+  --color-bronze: #a68b5b;
+  --color-bordeaux: #492329;
+
+  --color-bronze-clair: #c9b283;
+  --color-cendre: #b3a994;
+  --color-filet: #38332a;
+  --color-encre-brune: #1b1512;
+  --color-brun: #4a3d30;
+  --color-filet-clair: #b6a685;
+
+  --font-titre: 'IM Fell Double Pica', 'EB Garamond Variable', Georgia, serif;
+  --font-texte: 'EB Garamond Variable', Georgia, serif;
+  --font-outil: 'Ysabeau Variable', 'Gill Sans', Calibri, sans-serif;
+
+  --breakpoint-xs: 26rem;
+}
+
+:root {
+  --marge: clamp(1.15rem, 4.5vw, 5rem);
+  --glose: 15.5rem;
+  --mesure: 39rem;
+  --sortie: cubic-bezier(0.22, 0.8, 0.3, 1);
+  --h-entete: 4.25rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-encre);
+    color: var(--color-parchemin);
+    font-family: var(--font-texte);
+    font-size: 112.5%;
+    line-height: 1.55;
+    scroll-padding-top: calc(var(--h-entete) + 1rem);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    hanging-punctuation: first last;
+  }
+  body { min-height: 100dvh; overflow-x: clip; }
+  h1, h2, h3, h4 { font-family: var(--font-titre); font-weight: 400; line-height: 1.08; text-wrap: balance; }
+  h1 { font-size: clamp(2.5rem, 5.6vw, 5rem); letter-spacing: -0.012em; }
+  h2 { font-size: clamp(1.8rem, 3.1vw, 2.75rem); letter-spacing: -0.006em; }
+  h3 { font-size: clamp(1.3rem, 1.8vw, 1.6rem); line-height: 1.18; }
+  p { text-wrap: pretty; }
+  a { color: inherit; text-decoration-color: var(--color-bronze); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  a:hover { text-decoration-thickness: 2px; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  img { height: auto; }
+  ::selection { background: var(--color-bordeaux); color: var(--color-parchemin); }
+  :focus-visible { outline: 2px solid var(--color-bronze-clair); outline-offset: 3px; }
+  .feuille :focus-visible { outline-color: var(--color-bordeaux); }
+  hr { border: 0; border-top: 1px solid var(--color-filet); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .cadre { padding-inline: var(--marge); max-width: 100rem; margin-inline: auto; }
+  /* EB Garamond remplace u par v en latin. Les transcriptions gardent leurs lettres. */
+  [lang='la'] { font-feature-settings: 'locl' 0; }
+  .outil { font-family: var(--font-outil); font-size: 0.92rem; line-height: 1.4; font-weight: 440; }
+  .ital { font-family: var(--font-titre); font-style: italic; }
+  .discret { color: var(--color-cendre); }
+  .feuille .discret { color: var(--color-brun); }
+
+  /* La feuille : surface de papier sur laquelle on lit. L'encre y devient sombre. */
+  .feuille { background-color: var(--color-parchemin); color: var(--color-encre-brune); --color-filet: #b6a685; --color-cendre: #4a3d30; }
+  .feuille a { text-decoration-color: var(--color-bordeaux); }
+  .feuille ::selection { background: var(--color-bronze); color: var(--color-encre); }
+
+  /* Texte courant avec gloses en marge, comme dans les livres d'étude. */
+  .prose > * + * { margin-top: 0.95em; }
+  .prose h2 { margin-top: 1.9em; margin-bottom: 0.5em; font-size: 1.75rem; }
+  .prose h3 { margin-top: 1.6em; margin-bottom: 0.3em; font-size: 1.32rem; }
+  .prose p, .prose li { max-width: var(--mesure); hyphens: auto; }
+  .prose ul { list-style: none; padding: 0; }
+  .prose ul li { padding-left: 1.4em; text-indent: -1.4em; }
+  .prose ul li::before { content: '¶'; display: inline-block; width: 1.4em; text-indent: 0; color: var(--color-bronze); }
+  .feuille .prose ul li::before { color: var(--color-bordeaux); }
+  .prose blockquote { max-width: 36rem; padding-left: 1.6rem; font-style: italic; font-size: 1.12em; line-height: 1.45; }
+  .prose blockquote footer, .prose blockquote cite { font-style: normal; font-size: 0.85em; display: block; margin-top: 0.4em; }
+
+  .bouton { display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 2.75rem; padding: 0.45rem 1.15rem; font-family: var(--font-outil); font-weight: 520; font-size: 0.98rem; line-height: 1.2; border: 1px solid var(--color-bronze); background: transparent; color: inherit; text-decoration: none; transition: background-color 0.2s, color 0.2s; text-align: center; }
+  .bouton:hover { background: var(--color-parchemin); color: var(--color-encre); border-color: var(--color-parchemin); }
+  .bouton[aria-pressed='true'] { background: var(--color-bronze); color: var(--color-encre); }
+  .bouton:disabled { opacity: 0.45; cursor: not-allowed; background: none; color: inherit; }
+  .feuille .bouton { border-color: var(--color-bordeaux); }
+  .feuille .bouton:hover { background: var(--color-bordeaux); color: var(--color-parchemin); border-color: var(--color-bordeaux); }
+  .bouton-plein { background: var(--color-parchemin); color: var(--color-encre); border-color: var(--color-parchemin); }
+  .bouton-plein:hover { background: var(--color-bronze-clair); border-color: var(--color-bronze-clair); }
+  .feuille .bouton-plein { background: var(--color-bordeaux); color: var(--color-parchemin); }
+  .feuille .bouton-plein:hover { background: var(--color-encre); border-color: var(--color-encre); }
+  .lien-outil { display: inline-flex; align-items: center; min-height: 2.75rem; font-family: var(--font-outil); font-weight: 520; }
+
+  .champ { min-height: 2.75rem; width: 100%; padding: 0.4rem 0.75rem; background: var(--color-charbon); border: 1px solid #6d6350; font-family: var(--font-outil); font-size: 1rem; color: var(--color-parchemin); border-radius: 0; }
+  .champ::placeholder { color: var(--color-cendre); opacity: 1; }
+  select.champ { padding-right: 2rem; }
+
+  /* La manicule : doigt de lecteur dessiné dans la marge. Elle désigne la position ou la cible, jamais un décor. */
+  .doigt { position: relative; }
+  .doigt::before { content: ''; position: absolute; right: calc(100% + 0.7rem); top: 0.36em; width: 1.9rem; aspect-ratio: 200 / 113.5; background: var(--color-bronze); -webkit-mask: var(--manicule) center / contain no-repeat; mask: var(--manicule) center / contain no-repeat; opacity: 0; translate: -0.5rem 0; transition: opacity 0.25s, translate 0.35s var(--sortie); pointer-events: none; }
+  .doigt:hover::before, .doigt:focus-visible::before, .doigt[aria-current]::before, .doigt[data-actif]::before { opacity: 1; translate: 0 0; }
+  .feuille .doigt::before { background: var(--color-bordeaux); }
+  @media (max-width: 60rem) { .doigt::before { display: none; } }
+
+  .fac-simile { background: #1c1a17; }
+  .fac-simile img { display: block; width: 100%; }
+
+  .table-liens { width: 100%; }
+}
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sr:focus-visible { position: fixed; z-index: 100; inset: 0.75rem auto auto 0.75rem; width: auto; height: auto; clip-path: none; padding: 0.75rem 1rem; background: var(--color-parchemin); color: var(--color-encre); }
+
+@media print {
+  html { background: #fff; color: #000; font-size: 11pt; }
+  header.entete, footer.colophon, .sans-impression { display: none !important; }
+  .feuille { background: none; }
+}

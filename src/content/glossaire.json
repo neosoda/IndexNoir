@@ -1,0 +1,409 @@
+{
+ "abraxas": {
+  "terme": "Abraxas",
+  "etymologie": "grec ἀβρασάξ, d’origine discutée",
+  "definition": "Nom de puissance gravé sur des gemmes antiques, souvent près d’une figure à tête de coq et jambes de serpent. La valeur numérique de ses lettres grecques est 365.",
+  "voir": []
+ },
+ "agla": {
+  "terme": "AGLA",
+  "etymologie": "initiales de la prière hébraïque « Attah gibbor le-’olam Adonaï », « Tu es puissant à jamais, Seigneur »",
+  "definition": "Acronyme employé comme nom divin dans les amulettes et les pentacles.",
+  "voir": [
+   "documents/clavicules-rabbi-salomon"
+  ]
+ },
+ "apotropaique": {
+  "terme": "Apotropaïque",
+  "etymologie": "grec ἀποτρόπαιος, « qui détourne »",
+  "definition": "Qui détourne le mal. Se dit d’un objet, d’un geste ou d’une image de protection.",
+  "voir": [
+   "documents/baguette-apotropaique"
+  ]
+ },
+ "athanor": {
+  "terme": "Athanor",
+  "etymologie": "arabe at-tannūr, « le four »",
+  "definition": "Fourneau d’alchimiste conçu pour maintenir une chaleur longue et égale.",
+  "voir": [
+   "documents/amphitheatrum-khunrath"
+  ]
+ },
+ "azoth": {
+  "terme": "Azoth",
+  "etymologie": "arabe az-zāʾūq, « le mercure »",
+  "definition": "Terme alchimique pour le mercure ou pour un principe universel.",
+  "voir": [
+   "documents/douze-clefs"
+  ]
+ },
+ "bibliotheque-bleue": {
+  "terme": "Bibliothèque bleue",
+  "etymologie": "de la couleur du papier de couverture",
+  "definition": "Livres populaires à bon marché, imprimés notamment à Troyes et vendus par les colporteurs du XVIIe au XIXe siècle.",
+  "voir": [
+   "documents/petit-albert"
+  ]
+ },
+ "bulle": {
+  "terme": "Bulle",
+  "etymologie": "latin bulla, « sceau »",
+  "definition": "Acte pontifical scellé. La bulle Summis desiderantes affectibus (1484) autorise les poursuites de Kramer.",
+  "voir": [
+   "documents/malleus-maleficarum"
+  ]
+ },
+ "candarie": {
+  "terme": "Candarie",
+  "etymologie": "origine obscure",
+  "definition": "Dans les clavicules françaises, sceau ou caractère attribué à un esprit. La graphie varie : canderie, candarie.",
+  "voir": [
+   "documents/clavicules-rabbi-salomon"
+  ]
+ },
+ "caractere": {
+  "terme": "Caractère",
+  "etymologie": "grec χαρακτήρ, « marque gravée »",
+  "definition": "Signe tracé auquel on prête une action propre, distinct d’une lettre qui note un son.",
+  "voir": [
+   "documents/the-magus"
+  ]
+ },
+ "chambre-ardente": {
+  "terme": "Chambre ardente",
+  "definition": "Tribunal d’exception siégeant à la lueur des flambeaux. Celle de 1679-1682 jugea l’Affaire des poisons.",
+  "voir": [
+   "personnages/la-voisin"
+  ]
+ },
+ "cippe": {
+  "terme": "Cippe d’Horus",
+  "etymologie": "latin cippus, « borne »",
+  "definition": "Stèle égyptienne montrant Horus enfant sur des crocodiles. L’eau versée sur elle servait de remède.",
+  "voir": [
+   "documents/stele-magique-metternich"
+  ]
+ },
+ "clavicule": {
+  "terme": "Clavicule",
+  "etymologie": "latin clavicula, diminutif de clavis",
+  "definition": "Petite clé. Titre donné aux livres de magie attribués à Salomon.",
+  "voir": [
+   "documents/clavicule-colorno",
+   "personnages/salomon"
+  ]
+ },
+ "colportage": {
+  "terme": "Colportage",
+  "definition": "Vente ambulante de livres, d’images et de mercerie, principal canal de diffusion des grimoires imprimés en France.",
+  "voir": [
+   "documents/petit-albert"
+  ]
+ },
+ "conjuration": {
+  "terme": "Conjuration",
+  "etymologie": "latin conjurare, « jurer ensemble »",
+  "definition": "Formule qui lie un esprit par serment au nom d’une puissance supérieure.",
+  "voir": []
+ },
+ "cote": {
+  "terme": "Cote",
+  "etymologie": "latin quota",
+  "definition": "Référence qui identifie un document dans une bibliothèque ou un dépôt d’archives.",
+  "voir": []
+ },
+ "daimon": {
+  "terme": "Daimôn",
+  "etymologie": "grec δαίμων",
+  "definition": "Dans la Grèce ancienne, puissance intermédiaire entre dieux et hommes, ni bonne ni mauvaise par nature. Le christianisme en fait le démon.",
+  "voir": []
+ },
+ "demonologie": {
+  "terme": "Démonologie",
+  "etymologie": "grec daimôn et logos",
+  "definition": "Discours savant sur les démons, leur nature et leurs pouvoirs. Le mot s’impose à la fin du XVIe siècle.",
+  "voir": [
+   "documents/daemonologie"
+  ]
+ },
+ "ex-libris": {
+  "terme": "Ex-libris",
+  "etymologie": "latin « des livres de »",
+  "definition": "Marque de propriété collée ou inscrite dans un livre. Précieux pour établir une provenance.",
+  "voir": [
+   "documents/clavicules-papus"
+  ]
+ },
+ "fac-simile": {
+  "terme": "Fac-similé",
+  "etymologie": "latin « fais semblable »",
+  "definition": "Reproduction qui restitue l’apparence d’un original. Les images de cette bibliothèque sont des fac-similés numériques.",
+  "voir": []
+ },
+ "familier": {
+  "terme": "Esprit familier",
+  "etymologie": "latin familiaris, « de la maison »",
+  "definition": "Esprit attaché au service d’une personne. Dans les procès anglais, il prend souvent la forme d’un petit animal.",
+  "voir": []
+ },
+ "feuillet": {
+  "terme": "Feuillet",
+  "definition": "Unité d’un manuscrit, avec un recto et un verso. Le folio 27 recto est sa face avant.",
+  "voir": [
+   "documents/clavicules-rabbi-salomon"
+  ]
+ },
+ "geomancie": {
+  "terme": "Géomancie",
+  "etymologie": "grec gê, « terre », et manteia, d’après l’arabe ʿilm ar-raml, « science du sable »",
+  "definition": "Divination par seize figures obtenues en jetant des points au hasard.",
+  "voir": [
+   "documents/geomancie-knodius"
+  ]
+ },
+ "goetie": {
+  "terme": "Goétie",
+  "etymologie": "grec γοητεία, « sorcellerie, charlatanerie »",
+  "definition": "Magie qui s’adresse aux démons, par opposition à la théurgie.",
+  "voir": [
+   "documents/lemegeton-sloane"
+  ]
+ },
+ "grimoire": {
+  "terme": "Grimoire",
+  "etymologie": "altération de grammaire, le livre latin que le peuple ne comprenait pas",
+  "definition": "Livre de formules magiques. Le mot désigne d’abord un texte illisible.",
+  "voir": [
+   "documents/clavicules-grand-grimoire"
+  ]
+ },
+ "hermetisme": {
+  "terme": "Hermétisme",
+  "definition": "Ensemble de doctrines rattachées à Hermès Trismégiste. Par extension, ce qui est fermé.",
+  "voir": [
+   "personnages/hermes",
+   "documents/pimander"
+  ]
+ },
+ "heures-planetaires": {
+  "terme": "Heures planétaires",
+  "definition": "Division du jour et de la nuit en douze parts, chacune gouvernée par une planète. Leur suite a donné l’ordre des jours de la semaine.",
+  "voir": [
+   "documents/fourth-book-heptameron"
+  ]
+ },
+ "iiif": {
+  "terme": "IIIF",
+  "etymologie": "International Image Interoperability Framework",
+  "definition": "Norme internationale qui permet d’afficher et de comparer des images de plusieurs bibliothèques sans les copier. Prononcez « triple-aïe-ef ».",
+  "voir": []
+ },
+ "incunable": {
+  "terme": "Incunable",
+  "etymologie": "latin incunabula, « berceau »",
+  "definition": "Livre imprimé avant le 1er janvier 1501.",
+  "voir": [
+   "documents/malleus-maleficarum",
+   "documents/pimander"
+  ]
+ },
+ "index": {
+  "terme": "Index",
+  "etymologie": "latin index, « celui qui indique »",
+  "definition": "Le doigt ; la table d’un livre ; la liste des livres interdits par l’Église. Le nom de cette bibliothèque joue sur les trois.",
+  "voir": [
+   "documents/index-1564"
+  ]
+ },
+ "kabbale": {
+  "terme": "Kabbale",
+  "etymologie": "hébreu qabbalah, « réception »",
+  "definition": "Tradition mystique juive, développée à partir du XIIe siècle. La kabbale chrétienne de la Renaissance en adapte certains procédés.",
+  "voir": []
+ },
+ "lamen": {
+  "terme": "Lamen",
+  "etymologie": "latin lamina, « lame »",
+  "definition": "Plaque portée sur la poitrine par l’opérateur, avec le sceau de l’esprit.",
+  "voir": [
+   "documents/goetia-1916"
+  ]
+ },
+ "loup-garou": {
+  "terme": "Loup-garou",
+  "etymologie": "francique *wariwulf, « homme-loup », puis redoublement par loup",
+  "definition": "Humain changé en loup. Les démonologues débattent : métamorphose réelle ou illusion du diable ?",
+  "voir": [
+   "documents/discours-execrable-des-sorciers"
+  ]
+ },
+ "main-de-gloire": {
+  "terme": "Main de gloire",
+  "etymologie": "altération probable de mandragore, mandegloire",
+  "definition": "Main de pendu séchée, servant de chandelier aux voleurs selon les livres de secrets.",
+  "voir": [
+   "documents/petit-albert"
+  ]
+ },
+ "malefice": {
+  "terme": "Maléfice",
+  "etymologie": "latin maleficium, « mauvaise action »",
+  "definition": "Dommage causé par sorcellerie. C’est le crime que les juges cherchent à prouver.",
+  "voir": [
+   "documents/compendium-maleficarum"
+  ]
+ },
+ "manicule": {
+  "terme": "Manicule",
+  "etymologie": "latin manicula, « petite main »",
+  "definition": "Petite main à l’index tendu que les lecteurs dessinaient en marge pour signaler un passage. Emblème de cette bibliothèque.",
+  "voir": []
+ },
+ "necromancie": {
+  "terme": "Nécromancie",
+  "etymologie": "grec nekros et manteia",
+  "definition": "Divination par les morts. Au Moyen Âge, la forme nigromantia, « magie noire », désigne plus largement l’appel aux démons.",
+  "voir": [
+   "personnages/kelley"
+  ]
+ },
+ "nycticorax": {
+  "terme": "Nycticorax",
+  "etymologie": "grec νυκτικόραξ",
+  "definition": "« Corbeau de nuit ». Oiseau mal identifié des bestiaires, tantôt hibou, tantôt chouette ou héron. Weyer en fait la tête d’Amon et d’Andras.",
+  "voir": [
+   "entites/stolas",
+   "entites/andras"
+  ]
+ },
+ "occulte": {
+  "terme": "Occulte",
+  "etymologie": "latin occultus",
+  "definition": "Caché. Les qualités occultes sont celles dont on constate l’effet sans en voir la cause, comme l’aimant.",
+  "voir": [
+   "documents/de-occulta-philosophia"
+  ]
+ },
+ "ouroboros": {
+  "terme": "Ouroboros",
+  "etymologie": "grec οὐροβόρος, « qui dévore sa queue »",
+  "definition": "Serpent ou dragon qui se mord la queue, image du cycle et de la matière qui se transforme elle-même.",
+  "voir": [
+   "documents/atalanta-fugiens"
+  ]
+ },
+ "pacte": {
+  "terme": "Pacte",
+  "definition": "Contrat supposé entre un humain et le diable. Il transforme le maléfice en crime contre Dieu.",
+  "voir": [
+   "personnages/grandier"
+  ]
+ },
+ "pentacle": {
+  "terme": "Pentacle",
+  "etymologie": "latin médiéval pentaculum",
+  "definition": "Figure tracée, souvent circulaire, portant des noms et des signes de protection. Il n’a pas forcément cinq branches.",
+  "voir": [
+   "documents/key-of-solomon-mathers"
+  ]
+ },
+ "possession": {
+  "terme": "Possession",
+  "definition": "État d’une personne dont un démon occuperait le corps. À distinguer de la sorcellerie, où l’accusé agit de son plein gré.",
+  "voir": [
+   "documents/diables-de-loudun"
+  ]
+ },
+ "prevote": {
+  "terme": "Prévôté",
+  "etymologie": "latin praepositus",
+  "definition": "Circonscription judiciaire et administrative. En Lorraine ducale, les procès de sorcellerie y étaient instruits.",
+  "voir": [
+   "documents/daemonolatreia"
+  ]
+ },
+ "question": {
+  "terme": "Question",
+  "etymologie": "latin quaestio, « enquête »",
+  "definition": "Torture judiciaire. La question préparatoire cherche l’aveu, la question préalable les complices.",
+  "voir": []
+ },
+ "rubrique": {
+  "terme": "Rubrique",
+  "etymologie": "latin ruber, « rouge »",
+  "definition": "Titre ou consigne écrits à l’encre rouge dans un manuscrit.",
+  "voir": [
+   "documents/polygraphia"
+  ]
+ },
+ "sabbat": {
+  "terme": "Sabbat",
+  "etymologie": "hébreu shabbat, « repos »",
+  "definition": "Assemblée nocturne supposée des sorciers. Le terme détourne le nom du jour saint juif.",
+  "voir": [
+   "documents/sorcieres-baldung"
+  ]
+ },
+ "sceau": {
+  "terme": "Sceau",
+  "etymologie": "latin sigillum",
+  "definition": "Signe attribué à un esprit ou à une planète, qui l’identifie et le lie.",
+  "voir": [
+   "documents/goetia-1916"
+  ]
+ },
+ "speculum": {
+  "terme": "Speculum",
+  "etymologie": "latin speculum",
+  "definition": "Miroir. Désigne un objet de vision, ou un livre qui reflète un savoir.",
+  "voir": [
+   "documents/geomancie-knodius"
+  ]
+ },
+ "steganographie": {
+  "terme": "Stéganographie",
+  "etymologie": "grec steganos, « couvert »",
+  "definition": "Art de cacher l’existence d’un message, et pas seulement son contenu.",
+  "voir": [
+   "documents/steganographia"
+  ]
+ },
+ "talisman": {
+  "terme": "Talisman",
+  "etymologie": "arabe ṭilasm, du grec telesma",
+  "definition": "Objet fabriqué à un moment choisi pour capter une influence astrale.",
+  "voir": [
+   "documents/rouleau-talismanique"
+  ]
+ },
+ "tetragramme": {
+  "terme": "Tétragramme",
+  "etymologie": "grec « quatre lettres »",
+  "definition": "Les quatre lettres hébraïques יהוה du nom divin, que la tradition juive ne prononce pas.",
+  "voir": [
+   "documents/clavicules-rabbi-salomon"
+  ]
+ },
+ "theurgie": {
+  "terme": "Théurgie",
+  "etymologie": "grec θεουργία, « œuvre divine »",
+  "definition": "Rite visant à s’unir au divin ou à se faire assister par des êtres supérieurs.",
+  "voir": []
+ },
+ "velin": {
+  "terme": "Vélin",
+  "etymologie": "ancien français veel, « veau »",
+  "definition": "Peau de veau préparée pour l’écriture, plus fine que le parchemin ordinaire.",
+  "voir": [
+   "documents/clavis-inferni"
+  ]
+ },
+ "volvelle": {
+  "terme": "Volvelle",
+  "etymologie": "latin volvere, « tourner »",
+  "definition": "Disque de papier mobile fixé dans un livre pour calculer ou deviner.",
+  "voir": [
+   "documents/schicksalsbuch"
+  ]
+ }
+}

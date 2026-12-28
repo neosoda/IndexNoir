@@ -1,0 +1,421 @@
+{
+ "-1800-0": {
+  "annee": -1800,
+  "date": "vers 1800 av. n. è.",
+  "titre": "Baguettes d’ivoire égyptiennes",
+  "texte": "Des lames gravées protègent mères et enfants.",
+  "theme": "savoirs",
+  "lien": "documents/baguette-apotropaique"
+ },
+ "-900-1": {
+  "annee": -900,
+  "date": "vers 900 av. n. è.",
+  "titre": "Amulettes contre Lamashtu",
+  "texte": "On fabrique l’image du démon pour le chasser.",
+  "theme": "savoirs",
+  "lien": "documents/amulette-lamashtu"
+ },
+ "-700-2": {
+  "annee": -700,
+  "date": "VIIIe-VIIe s. av. n. è.",
+  "titre": "Têtes de Pazuzu",
+  "texte": "Un démon porté au cou pour en éloigner un autre.",
+  "theme": "savoirs",
+  "lien": "documents/pendentif-pazuzu"
+ },
+ "-350-3": {
+  "annee": -350,
+  "date": "360-343 av. n. è.",
+  "titre": "Stèle de Metternich",
+  "texte": "La plus complète des stèles guérisseuses.",
+  "theme": "savoirs",
+  "lien": "documents/stele-magique-metternich"
+ },
+ "200-4": {
+  "annee": 200,
+  "date": "IIe-IIIe siècle",
+  "titre": "Rédaction des traités hermétiques",
+  "texte": "En Égypte romaine, des auteurs écrivent sous le nom d’Hermès.",
+  "theme": "livres",
+  "lien": "personnages/hermes"
+ },
+ "550-5": {
+  "annee": 550,
+  "date": "Ve-VIe siècle",
+  "titre": "Bols à incantations",
+  "texte": "La Mésopotamie sassanide enterre ses démons sous les seuils.",
+  "theme": "savoirs",
+  "lien": "documents/bol-incantatoire-mandeen"
+ },
+ "1050-6": {
+  "annee": 1050,
+  "date": "XIe siècle",
+  "titre": "Amulettes imprimées en Égypte",
+  "texte": "Des textes protecteurs sont reproduits à la matrice.",
+  "theme": "savoirs",
+  "lien": "documents/rouleau-talismanique"
+ },
+ "1280-7": {
+  "annee": 1280,
+  "date": "vers 1280",
+  "titre": "Astromagie d’Alphonse X",
+  "texte": "Tolède traduit la magie des astres.",
+  "theme": "livres",
+  "lien": "documents/astromagia-vatican"
+ },
+ "1291-8": {
+  "annee": 1291,
+  "date": "1291",
+  "titre": "Astrolabe d’al-Ashraf",
+  "texte": "Un prince du Yémen signe son instrument.",
+  "theme": "savoirs",
+  "lien": "documents/astrolabe-al-ashraf"
+ },
+ "1411-9": {
+  "annee": 1411,
+  "date": "1411",
+  "titre": "Horoscope d’Iskandar",
+  "texte": "Chiraz peint le ciel d’un prince.",
+  "theme": "savoirs",
+  "lien": "documents/horoscope-iskandar"
+ },
+ "1440-10": {
+  "annee": 1440,
+  "date": "vers 1440",
+  "titre": "Premières mentions du tarot",
+  "texte": "En Italie du Nord, un jeu de cartes, sans usage divinatoire connu.",
+  "theme": "savoirs"
+ },
+ "1463-11": {
+  "annee": 1463,
+  "date": "1463",
+  "titre": "Ficin traduit Hermès",
+  "texte": "Le Pimandre passe avant Platon.",
+  "theme": "livres",
+  "lien": "personnages/ficin"
+ },
+ "1484-12": {
+  "annee": 1484,
+  "date": "5 décembre 1484",
+  "titre": "Bulle Summis desiderantes",
+  "texte": "Innocent VIII appuie les inquisiteurs d’Allemagne.",
+  "theme": "proces",
+  "lien": "personnages/kramer"
+ },
+ "1486-13": {
+  "annee": 1486,
+  "date": "1486",
+  "titre": "Malleus maleficarum",
+  "texte": "Première impression, à Spire.",
+  "theme": "livres",
+  "lien": "documents/malleus-maleficarum"
+ },
+ "1499-14": {
+  "annee": 1499,
+  "date": "vers 1499",
+  "titre": "Trithème écrit la Stéganographie",
+  "texte": "Un traité de chiffre déguisé en livre d’esprits.",
+  "theme": "livres",
+  "lien": "documents/steganographia"
+ },
+ "1510-15": {
+  "annee": 1510,
+  "date": "1510",
+  "titre": "Les Sorcières de Baldung",
+  "texte": "L’image du sabbat précède la plupart des traités illustrés.",
+  "theme": "savoirs",
+  "lien": "documents/sorcieres-baldung"
+ },
+ "1518-16": {
+  "annee": 1518,
+  "date": "1518",
+  "titre": "Polygraphia",
+  "texte": "Premier livre imprimé de cryptographie.",
+  "theme": "livres",
+  "lien": "documents/polygraphia"
+ },
+ "1519-17": {
+  "annee": 1519,
+  "date": "1519",
+  "titre": "Agrippa plaide à Metz",
+  "texte": "Il obtient la libération d’une femme de Woippy.",
+  "theme": "proces",
+  "lien": "personnages/agrippa"
+ },
+ "1533-18": {
+  "annee": 1533,
+  "date": "1533",
+  "titre": "De occulta philosophia",
+  "texte": "L’édition complète sort à Cologne.",
+  "theme": "livres",
+  "lien": "documents/de-occulta-philosophia"
+ },
+ "1559-19": {
+  "annee": 1559,
+  "date": "1559",
+  "titre": "Premier Index romain",
+  "texte": "Paul IV publie une liste jugée inapplicable.",
+  "theme": "livres"
+ },
+ "1563-20": {
+  "annee": 1563,
+  "date": "1563",
+  "titre": "Weyer contre les bûchers",
+  "texte": "De praestigiis daemonum paraît à Bâle.",
+  "theme": "livres",
+  "lien": "personnages/weyer"
+ },
+ "1564-21": {
+  "annee": 1564,
+  "date": "1564",
+  "titre": "Index du concile de Trente",
+  "texte": "La règle IX vise la magie et la divination.",
+  "theme": "livres",
+  "lien": "documents/index-1564"
+ },
+ "1577-22": {
+  "annee": 1577,
+  "date": "1577",
+  "titre": "Pseudomonarchia daemonum",
+  "texte": "Soixante-neuf démons en appendice.",
+  "theme": "livres",
+  "lien": "documents/de-praestigiis-daemonum"
+ },
+ "1580-23": {
+  "annee": 1580,
+  "date": "1580",
+  "titre": "Démonomanie de Bodin",
+  "texte": "Une réponse violente à Weyer.",
+  "theme": "livres",
+  "lien": "documents/demonomanie-des-sorciers"
+ },
+ "1582-24": {
+  "annee": 1582,
+  "date": "mars 1582",
+  "titre": "Kelley arrive chez Dee",
+  "texte": "Début des conversations angéliques.",
+  "theme": "savoirs",
+  "lien": "personnages/kelley"
+ },
+ "1584-25": {
+  "annee": 1584,
+  "date": "1584",
+  "titre": "Discoverie of Witchcraft",
+  "texte": "Scot démonte les pouvoirs des sorcières.",
+  "theme": "livres",
+  "lien": "documents/discoverie-of-witchcraft"
+ },
+ "1590-26": {
+  "annee": 1590,
+  "date": "1590-1591",
+  "titre": "Procès de North Berwick",
+  "texte": "Le roi d’Écosse assiste aux interrogatoires.",
+  "theme": "proces",
+  "lien": "personnages/jacques-vi"
+ },
+ "1591-27": {
+  "annee": 1591,
+  "date": "1591",
+  "titre": "Rémy, procureur général",
+  "texte": "Il contrôle les poursuites en Lorraine.",
+  "theme": "proces",
+  "lien": "personnages/remy"
+ },
+ "1595-28": {
+  "annee": 1595,
+  "date": "1595",
+  "titre": "Daemonolatreia",
+  "texte": "Neuf cents condamnés annoncés au titre.",
+  "theme": "livres",
+  "lien": "documents/daemonolatreia"
+ },
+ "1602-29": {
+  "annee": 1602,
+  "date": "1602",
+  "titre": "Discours de Boguet",
+  "texte": "Les procès de Saint-Claude en librairie.",
+  "theme": "livres",
+  "lien": "documents/discours-execrable-des-sorciers"
+ },
+ "1609-30": {
+  "annee": 1609,
+  "date": "1609",
+  "titre": "Commission du Labourd",
+  "texte": "De Lancre juge au Pays basque.",
+  "theme": "proces",
+  "lien": "personnages/lancre"
+ },
+ "1614-31": {
+  "annee": 1614,
+  "date": "1614",
+  "titre": "Fama Fraternitatis",
+  "texte": "La Rose-Croix s’annonce à Cassel. La même année, Casaubon date les textes d’Hermès.",
+  "theme": "societes",
+  "lien": "documents/fama-fraternitatis"
+ },
+ "1616-32": {
+  "annee": 1616,
+  "date": "1616",
+  "titre": "Noces chymiques",
+  "texte": "Un conte alchimique à Strasbourg.",
+  "theme": "societes",
+  "lien": "documents/chymische-hochzeit"
+ },
+ "1618-33": {
+  "annee": 1618,
+  "date": "1618",
+  "titre": "Atalanta fugiens",
+  "texte": "Cinquante emblèmes et cinquante fugues.",
+  "theme": "livres",
+  "lien": "documents/atalanta-fugiens"
+ },
+ "1624-34": {
+  "annee": 1624,
+  "date": "1624",
+  "titre": "Cryptomenytices",
+  "texte": "La Stéganographie est expliquée.",
+  "theme": "livres",
+  "lien": "documents/cryptomenytices"
+ },
+ "1634-35": {
+  "annee": 1634,
+  "date": "18 août 1634",
+  "titre": "Mort d’Urbain Grandier",
+  "texte": "Le curé de Loudun est brûlé vif.",
+  "theme": "proces",
+  "lien": "personnages/grandier"
+ },
+ "1650-36": {
+  "annee": 1650,
+  "date": "milieu du XVIIe s.",
+  "titre": "Compilation du Lemegeton",
+  "texte": "La liste de Weyer reçoit des sceaux.",
+  "theme": "livres",
+  "lien": "documents/lemegeton-sloane"
+ },
+ "1659-37": {
+  "annee": 1659,
+  "date": "1659",
+  "titre": "Les anges de Dee imprimés",
+  "texte": "Casaubon publie les cahiers.",
+  "theme": "livres",
+  "lien": "documents/true-faithful-relation"
+ },
+ "1677-38": {
+  "annee": 1677,
+  "date": "1677",
+  "titre": "Mutus liber",
+  "texte": "Quinze planches à La Rochelle.",
+  "theme": "livres",
+  "lien": "documents/mutus-liber"
+ },
+ "1679-39": {
+  "annee": 1679,
+  "date": "1679-1682",
+  "titre": "Affaire des poisons",
+  "texte": "La Chambre ardente juge devineresses et empoisonneurs.",
+  "theme": "proces",
+  "lien": "personnages/la-voisin"
+ },
+ "1682-40": {
+  "annee": 1682,
+  "date": "juillet 1682",
+  "titre": "Édit de Louis XIV",
+  "texte": "La sorcellerie est requalifiée en « prétendue magie » : escroquerie, sacrilège ou poison.",
+  "theme": "proces"
+ },
+ "1723-41": {
+  "annee": 1723,
+  "date": "1723",
+  "titre": "Constitutions d’Anderson",
+  "texte": "Les francs-maçons publient leur règlement.",
+  "theme": "societes",
+  "lien": "documents/constitutions-anderson"
+ },
+ "1758-42": {
+  "annee": 1758,
+  "date": "1758",
+  "titre": "Index de Benoît XIV",
+  "texte": "La procédure de censure est réformée.",
+  "theme": "livres",
+  "lien": "documents/index-benoit-xiv"
+ },
+ "1765-43": {
+  "annee": 1765,
+  "date": "1765",
+  "titre": "Le Petit Albert",
+  "texte": "Un livre de secrets sous fausse adresse.",
+  "theme": "livres",
+  "lien": "documents/petit-albert"
+ },
+ "1781-44": {
+  "annee": 1781,
+  "date": "1781",
+  "titre": "Invention du tarot égyptien",
+  "texte": "Court de Gébelin publie le tome VIII du Monde primitif.",
+  "theme": "livres",
+  "lien": "documents/monde-primitif"
+ },
+ "1782-45": {
+  "annee": 1782,
+  "date": "1782",
+  "titre": "Anna Göldi",
+  "texte": "À Glaris, l’une des dernières exécutions d’Europe liées à la sorcellerie. Le canton l’a réhabilitée en 2008.",
+  "theme": "proces"
+ },
+ "1801-46": {
+  "annee": 1801,
+  "date": "1801",
+  "titre": "The Magus",
+  "texte": "Barrett relance la magie rituelle anglaise.",
+  "theme": "livres",
+  "lien": "documents/the-magus"
+ },
+ "1856-47": {
+  "annee": 1856,
+  "date": "1854-1856",
+  "titre": "Dogme et rituel",
+  "texte": "Éliphas Lévi réunit tarot, kabbale et magie.",
+  "theme": "livres",
+  "lien": "documents/dogme-et-rituel"
+ },
+ "1863-48": {
+  "annee": 1863,
+  "date": "1863",
+  "titre": "Dictionnaire infernal illustré",
+  "texte": "Le Breton donne un visage aux démons.",
+  "theme": "livres",
+  "lien": "documents/dictionnaire-infernal"
+ },
+ "1888-49": {
+  "annee": 1888,
+  "date": "1888",
+  "titre": "Fondation de l’Aube dorée",
+  "texte": "L’ordre hermétique naît à Londres.",
+  "theme": "societes",
+  "lien": "personnages/mathers"
+ },
+ "1889-50": {
+  "annee": 1889,
+  "date": "1889",
+  "titre": "Key of Solomon et Tarot des bohémiens",
+  "texte": "Mathers et Papus publient la même année.",
+  "theme": "livres",
+  "lien": "documents/key-of-solomon-mathers"
+ },
+ "1904-51": {
+  "annee": 1904,
+  "date": "1904",
+  "titre": "Goetia imprimée",
+  "texte": "Les soixante-douze sceaux deviennent un livre de librairie.",
+  "theme": "livres",
+  "lien": "documents/goetia-1916"
+ },
+ "1966-52": {
+  "annee": 1966,
+  "date": "1966",
+  "titre": "Fin de l’Index",
+  "texte": "La liste des livres interdits perd toute force légale.",
+  "theme": "livres"
+ }
+}

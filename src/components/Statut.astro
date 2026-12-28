@@ -1,0 +1,16 @@
+---
+import { statuts, type Statut } from '@/data/statuts';
+interface Props { type: Statut; texte?: string }
+const s = statuts[Astro.props.type];
+---
+<aside class="statut" data-statut={Astro.props.type}>
+  <p class="nom outil"><span class="signe" aria-hidden="true">{s.signe}</span>{s.nom}</p>
+  <div class="dit">{Astro.props.texte ? <p>{Astro.props.texte}</p> : <slot />}</div>
+</aside>
+<style>
+  .statut { display: grid; grid-template-columns: 1fr; gap: 0.15rem; max-width: var(--mesure); }
+  .nom { font-weight: 600; display: flex; align-items: baseline; gap: 0.5rem; }
+  .signe { font-family: var(--font-texte); font-size: 1.35rem; line-height: 1; min-width: 1.1rem; color: var(--color-bronze-clair); }
+  :global(.feuille) .signe { color: var(--color-bordeaux); }
+  .dit { font-size: 0.98em; line-height: 1.45; padding-left: 1.6rem; }
+</style>

@@ -1,0 +1,30 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import { alphabetique, prov } from '@/lib/donnees';
+import { texte } from '@/lib/citations';
+const docs = await getCollection('documents');
+const inst = [...new Set(docs.map((d) => d.data.institution))].sort(alphabetique);
+const biblio = (await getCollection('bibliographie')).sort((a, b) => alphabetique(a.data.auteur, b.data.auteur));
+---
+<Base titre="Sources et crédits" description="Établissements, droits, bibliographie et outils employés par L’Index Noir.">
+  <div class="feuille"><div class="cadre page">
+    <h1>Sources et crédits</h1>
+    <section><h2>Établissements et droits</h2><p class="ch">Chaque document garde les conditions de l’établissement qui le conserve. Vérifiez-les avant toute réutilisation.</p>
+      {inst.map((i) => <details><summary>{i}<span class="outil">{docs.filter((d) => d.data.institution === i).length}</span></summary><ul>{docs.filter((d) => d.data.institution === i).map((d) => <li><a href={`/documents/${d.id}/`}>{d.data.titre}</a><span class="outil">{d.data.cote}. {d.data.droits}{prov(d.data.iiif)?.verifie_le && ` Accès vérifié le ${new Date(prov(d.data.iiif)!.verifie_le).toLocaleDateString('fr-FR')}.`}</span></li>)}</ul></details>)}
+    </section>
+    <section><h2>Bibliographie</h2><ul class="b">{biblio.map((b) => <li>{texte({ ...b.data })}</li>)}</ul></section>
+    <section class="prose"><h2>Fabrication</h2>
+      <p>Caractères : IM Fell Double Pica, numérisé par Igino Marini d’après les fontes léguées par John Fell à Oxford ; EB Garamond de Georg Duffner et Octavio Pardo ; Ysabeau de Christian Thalmann. Tous sous licence SIL Open Font.</p>
+      <p>Matières du grimoire : cuir d’après la reliure du manuscrit 2000, Wellcome Collection, domaine public ; les autres textures sont calculées par les scripts du dépôt. Modelé dans Blender.</p>
+      <p>Fond de l’atlas : Natural Earth, domaine public. Logiciels libres : Astro, React, Three.js, React Three Fiber, GSAP, OpenSeadragon, Leaflet, Cytoscape.js et Pagefind.</p>
+      <p>Aucun cookie, aucune mesure d’audience. Le lecteur demande les images directement aux établissements, qui voient donc votre adresse IP.</p>
+    </section>
+  </div></div>
+</Base>
+<style>
+  .page { padding-block: clamp(2.4rem, 6vw, 5rem) 5rem; } section { margin-top: 2.6rem; } .ch { max-width: var(--mesure); margin-block: 0.6rem 1.2rem; }
+  details { border-top: 1px solid var(--color-filet); } summary { display: flex; justify-content: space-between; align-items: center; min-height: 3.2rem; cursor: pointer; font-family: var(--font-titre); font-size: 1.3rem; } summary:hover { text-decoration: underline; }
+  ul { list-style: none; padding: 0; } details ul { padding: 0 0 1.4rem 1.6rem; } details li { padding-block: 0.4rem; } details li span { display: block; color: var(--color-brun); }
+  .b { columns: 24rem; column-gap: 4rem; margin-top: 1rem; } .b li { break-inside: avoid; padding-left: 1.4rem; text-indent: -1.4rem; margin-bottom: 0.6rem; }
+</style>

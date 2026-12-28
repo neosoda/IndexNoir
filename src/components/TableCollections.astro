@@ -1,0 +1,81 @@
+---
+/** Table des collections, composée comme une table des matières : titre, contenu réel, renvoi. L'image de la salle désignée apparaît en regard. */
+import { getCollection } from 'astro:content';
+import { collections } from '@/data/collections';
+import { image, estGravure } from '@/lib/images';
+import { pluriel } from '@/lib/donnees';
+const docs = await getCollection('documents');
+const n = { personnages: (await getCollection('personnages')).length, dossiers: (await getCollection('dossiers')).length, glossaire: (await getCollection('glossaire')).length };
+const compte = (c: (typeof collections)[number]) =>
+  c.genre === 'documents' ? pluriel(docs.filter((d) => d.data.collections.includes(c.slug)).length, 'document')
+  : c.genre === 'personnages' ? pluriel(n.personnages, 'notice')
+  : c.genre === 'dossiers' ? pluriel(n.dossiers, 'dossier')
+  : pluriel(n.glossaire, 'entrée');
+---
+<div class="table">
+  <ol>
+    {collections.map((c, i) => {
+      const im = image(c.image);
+      return (
+        <li>
+          <a class="doigt" href={c.href} data-i={i} data-actif={i === 0 ? '' : undefined}>
+            <img class:list={['mini', { gravure: estGravure(c.image) }]} src={im.petite} width={im.ls} height={im.hs} alt="" loading="lazy" />
+            <span class="nom">{c.nom}</span>
+            <span class="outil nb">{compte(c)}</span>
+            <span class="quoi">{c.resume}</span>
+          </a>
+        </li>
+      );
+    })}
+  </ol>
+  <div class="regard" aria-hidden="true">
+    {collections.map((c, i) => {
+      const im = image(c.image);
+      return <figure data-i={i} class:list={[{ vu: i === 0, gravure: estGravure(c.image) }]}><img src={i === 0 ? im.grande : undefined} data-src={i === 0 ? undefined : im.grande} width={im.l} height={im.h} alt="" /><figcaption class="outil discret">{c.legende}</figcaption></figure>;
+    })}
+  </div>
+</div>
+<script>
+  for (const t of document.querySelectorAll<HTMLElement>('.table')) {
+    const figs = [...t.querySelectorAll<HTMLElement>('.regard figure')];
+    const liens = [...t.querySelectorAll<HTMLAnchorElement>('a[data-i]')];
+    const montrer = (a: HTMLAnchorElement) => {
+      liens.forEach((l) => l.toggleAttribute('data-actif', l === a));
+      figs.forEach((f) => {
+        const oui = f.dataset.i === a.dataset.i;
+        const img = f.querySelector('img')!;
+        if (oui && img.dataset.src) { img.src = img.dataset.src; delete img.dataset.src; }
+        f.classList.toggle('vu', oui);
+      });
+    };
+    liens.forEach((a) => { a.addEventListener('pointerenter', () => montrer(a)); a.addEventListener('focus', () => montrer(a)); });
+  }
+</script>
+<style>
+  .table { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 7rem); padding-left: clamp(0rem, 3vw, 2.6rem); }
+  ol { list-style: none; padding: 0; }
+  li { border-top: 1px solid var(--color-filet); }
+  li:last-child { border-bottom: 1px solid var(--color-filet); }
+  a { display: grid; grid-template-columns: 1fr auto; gap: 0.1rem 1.5rem; align-items: baseline; padding-block: 0.85rem 0.95rem; text-decoration: none; }
+  .doigt::before { top: 1.25rem; }
+  .nom { font-family: var(--font-titre); font-size: clamp(1.4rem, 2.3vw, 2.05rem); line-height: 1.12; }
+  .nb { color: var(--color-cendre); white-space: nowrap; }
+  .quoi { grid-column: 1; color: var(--color-cendre); line-height: 1.4; }
+  a:hover .nom, a[data-actif] .nom { color: #f6ecd6; }
+  .mini { display: none; }
+  .regard { position: relative; }
+  .regard figure { position: sticky; top: calc(var(--h-entete) + 2rem); margin: 0; opacity: 0; visibility: hidden; height: 0; transition: opacity 0.45s; }
+  .regard figure.vu { opacity: 1; visibility: visible; height: auto; }
+  .regard img { display: block; width: 100%; max-height: calc(100dvh - 12rem); object-fit: contain; object-position: left top; background: var(--color-encre); }
+  .gravure img, img.gravure { background: var(--color-parchemin); }
+  .regard figcaption { margin-top: 0.6rem; }
+  @media (max-width: 60rem) {
+    .table { grid-template-columns: 1fr; padding-left: 0; }
+    .regard { display: none; }
+    .mini { display: block; grid-row: 1 / span 3; width: 5.2rem; height: 6.6rem; object-fit: cover; }
+    a { grid-template-columns: auto 1fr; gap: 0.1rem 1.1rem; }
+    .nom { grid-column: 2; align-self: end; }
+    .nb { grid-column: 2; }
+    .quoi { grid-column: 2; }
+  }
+</style>

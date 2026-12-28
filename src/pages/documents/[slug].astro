@@ -1,0 +1,195 @@
+---
+import { getCollection, getEntries, render } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Fac from '@/components/Fac.astro';
+import Statut from '@/components/Statut.astro';
+import Favori from '@/components/Favori.astro';
+import Citer from '@/components/Citer.astro';
+import Relations from '@/components/Relations.astro';
+import { prov, lienLecteur } from '@/lib/donnees';
+import { referenceDocument, texte as citer } from '@/lib/citations';
+import { collectionParSlug } from '@/data/collections';
+import { image } from '@/lib/images';
+
+export async function getStaticPaths() {
+  return (await getCollection('documents')).map((d) => ({ params: { slug: d.id }, props: { d } }));
+}
+const { d } = Astro.props;
+const x = d.data;
+const { Content } = await render(d);
+const p = prov(x.iiif);
+const auteurs = await getEntries(x.auteurs);
+const lieux = await getEntries(x.lieux);
+const biblio = await getEntries(x.biblio);
+const passages = (await getCollection('passages')).filter((q) => q.data.doc === d.id);
+const principale = x.images[0];
+const vueDe = (cle: string) => image(cle).vue;
+const href = principale && x.iiif ? lienLecteur(x.iiif, vueDe(principale.cle) ?? 0) : undefined;
+const distante = x.image_distante && x.iiif ? { ...x.image_distante, href: lienLecteur(x.iiif, x.image_distante.vue) } : undefined;
+const ref = referenceDocument(d, Astro.site);
+const jsonld = {
+  '@context': 'https://schema.org', '@type': x.type === 'manuscrit' ? 'Manuscript' : x.type === 'imprimé' ? 'Book' : 'VisualArtwork',
+  name: x.titre, alternateName: x.titre_original, author: x.auteur, dateCreated: x.date, inLanguage: x.langues, description: x.resume,
+  holdingArchive: { '@type': 'ArchiveOrganization', name: x.institution }, identifier: x.cote, sameAs: x.source,
+};
+---
+<Base titre={x.titre} description={x.resume} image={principale ? `/img/${principale.cle}.webp` : undefined} jsonld={jsonld}>
+  <article data-pagefind-body data-pagefind-filter="rubrique:Documents">
+    <header class:list={["cadre", "tete", { "sans-image": !principale && !distante }]}>
+      <div class="texte">
+        <p class="outil salles">{x.collections.map((c, i) => <>{i > 0 && ', '}<a href={`/collections/${c}/`}>{collectionParSlug[c]!.nom}</a></>)}</p>
+        <h1 data-pagefind-meta="title">{x.titre}</h1>
+        <p class="original ital" lang={x.langues[0] === 'latin' ? 'la' : x.langues[0] === 'anglais' ? 'en' : undefined}>{x.titre_original}</p>
+        <p class="resume">{x.resume}</p>
+        <p class="outil identite"><strong>{x.auteur}</strong><br />{x.date}{x.date_pretendue && <>, date affichée : {x.date_pretendue}</>}<br />{x.institution}, {x.cote}</p>
+        <div class="gestes sans-impression">
+          {x.iiif && <a class="bouton bouton-plein" href={href ?? distante?.href ?? lienLecteur(x.iiif)}>Ouvrir le fac-similé</a>}
+          {x.iiif && <a class="bouton" href={`/comparer/?a=${x.iiif}`}>Comparer</a>}
+        </div>
+      </div>
+      {principale && <div class="image"><Fac cle={principale.cle} alt={`${x.titre} : ${principale.legende}`} legende={principale.legende} href={href} etiquette={`Ouvrir dans le lecteur : ${principale.legende}`} prioritaire sizes="(max-width: 60rem) 92vw, 46vw" /></div>}
+      {distante && (
+        <figure class="image distante" data-doc={x.iiif} data-vue={x.image_distante!.vue}>
+          <a href={distante.href} aria-label={`Ouvrir dans le lecteur : ${distante.legende}`}><img alt={`${x.titre} : ${distante.legende}`} hidden /><span class="attente outil">Image chargée depuis l’établissement…</span></a>
+          <figcaption class="outil discret">{distante.legende}</figcaption>
+        </figure>
+      )}
+    </header>
+
+    <div class="feuille">
+      <div class="cadre corps">
+        <dl class="notice outil">
+          <div><dt>Titre original</dt><dd>{x.titre_original}</dd></div>
+          <div><dt>Auteur</dt><dd>{x.auteur}{auteurs.length > 0 && <ul>{auteurs.map((a) => <li><a href={`/personnages/${a.id}/`}>{a.data.nom}</a></li>)}</ul>}</dd></div>
+          <div><dt>Datation</dt><dd>{x.date}</dd></div>
+          {x.date_pretendue && <div><dt>Date affichée par le document</dt><dd>{x.date_pretendue}</dd></div>}
+          {x.publication && <div><dt>Publication</dt><dd>{x.publication}</dd></div>}
+          <div><dt>Conservation</dt><dd>{x.institution}</dd></div>
+          <div><dt>Cote ou référence</dt><dd>{x.cote}</dd></div>
+          <div><dt>Provenance</dt><dd>{x.provenance}</dd></div>
+          {x.langues.length > 0 && <div><dt>{x.langues.length > 1 ? 'Langues' : 'Langue'}</dt><dd>{x.langues.join(', ')}</dd></div>}
+          {x.support && <div><dt>Description matérielle</dt><dd>{x.support}</dd></div>}
+          {lieux.length > 0 && <div><dt>Lieux</dt><dd>{lieux.map((l, i) => <>{i > 0 && ', '}<a href={`/atlas/?lieu=${l.id}`}>{l.data.nom}</a></>)}</dd></div>}
+          <div><dt>Droits</dt><dd>{x.droits}</dd></div>
+          <div class="sans-impression"><dt>Accès</dt><dd><ul>
+            {x.source && <li><a href={x.source} rel="noopener" target="_blank">Notice de l’établissement</a></li>}
+            {p?.pdf && <li><a href={p.pdf} rel="noopener" target="_blank">Télécharger le PDF officiel</a></li>}
+            {p && <li><a href={p.manifeste} rel="noopener" target="_blank">Manifeste IIIF</a></li>}
+            {p && <li>{p.vues} vues, accès vérifié le {new Date(p.verifie_le).toLocaleDateString('fr-FR')}</li>}
+          </ul></dd></div>
+        </dl>
+
+        <div class="prose recit"><Content /></div>
+
+        <div class="marge">
+          <h2 class="sr">Ce qui est établi et ce qui ne l’est pas</h2>
+          {x.assertions.map((a) => <Statut type={a.statut} texte={a.texte} />)}
+          {x.assertions.length > 0 && <p class="outil"><a href="/methode/#statuts">Que signifient ces signes ?</a></p>}
+        </div>
+      </div>
+
+      {passages.length > 0 && (
+        <section class="cadre passages">
+          <h2>{passages.length > 1 ? 'Passages transcrits' : 'Passage transcrit'}</h2>
+          {passages.map((q) => (
+            <article>
+              <h3>{q.data.titre}</h3>
+              <div class:list={['regard', { seul: !q.data.traduction }]}>
+                <div lang={q.data.code}>{q.data.original.map((l) => <p>{l}</p>)}</div>
+                {q.data.traduction && <div lang="fr" class="trad">{q.data.traduction.map((l) => <p>{l}</p>)}</div>}
+              </div>
+              <p class="outil discret">{q.data.note} <a href={lienLecteur(q.data.doc, q.data.vue)}>Lire en regard du fac-similé, vue {q.data.vue + 1}</a></p>
+            </article>
+          ))}
+        </section>
+      )}
+
+      {x.images.length > 1 && (
+        <section class="cadre planches" aria-labelledby="planches">
+          <h2 id="planches">Planches choisies</h2>
+          <div class="rang">
+            {x.images.slice(1).map((i) => <Fac cle={i.cle} petite alt={`${x.titre} : ${i.legende}`} legende={i.legende} href={x.iiif && vueDe(i.cle) !== undefined ? lienLecteur(x.iiif, vueDe(i.cle)) : undefined} etiquette={`Ouvrir dans le lecteur : ${i.legende}`} />)}
+          </div>
+        </section>
+      )}
+
+      <section class="cadre suite">
+        <h2>Relations</h2>
+        <Relations reference={`documents/${d.id}`} />
+      </section>
+
+      <section class="cadre deux">
+        <div>
+          <h2>Pour aller plus loin</h2>
+          {biblio.length > 0
+            ? <ul class="biblio">{biblio.map((b) => <li>{citer({ ...b.data })}</li>)}</ul>
+            : <p>Aucune étude n’est encore citée pour cette fiche. La notice de l’établissement reste la référence.</p>}
+        </div>
+        <div>
+          <h2>Citer ce document</h2>
+          <Citer reference={ref} nom={d.id} />
+        </div>
+      </section>
+      <div class="cadre bas"><Favori reference={`documents/${d.id}`} titre={x.titre} href={`/documents/${d.id}/`} detail={`${x.date}, ${x.institution}`} image={principale ? image(principale.cle).petite : undefined} /></div>
+    </div>
+  </article>
+</Base>
+<script>
+  // Images non copiées localement : la vignette vient directement du serveur IIIF de l'établissement.
+  for (const f of document.querySelectorAll<HTMLElement>('.distante')) {
+    const img = f.querySelector('img')!, att = f.querySelector<HTMLElement>('.attente')!;
+    const panne = () => { att.textContent = 'L’établissement ne répond pas. Réessayez plus tard ou ouvrez sa notice.'; };
+    fetch(`/iiif/${f.dataset.doc}.json`).then((r) => r.json()).then((m) => {
+      const v = m.vues[Number(f.dataset.vue)];
+      img.onload = () => { img.hidden = false; att.remove(); };
+      img.onerror = panne;
+      img.src = `${v.s}/full/900,/0/default.jpg`;
+    }).catch(panne);
+  }
+</script>
+<style>
+  .tete { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(1.5rem, 5vw, 5rem); padding-block: clamp(1.8rem, 4vw, 3.6rem) clamp(2rem, 5vw, 4.5rem); align-items: start; }
+  .tete.sans-image { grid-template-columns: minmax(0, 52rem); }
+  .salles { color: var(--color-cendre); margin-bottom: 1.4rem; }
+  .salles a { display: inline-block; padding-block: 0.3rem; }
+  h1 { font-size: clamp(2.3rem, 4.6vw, 4.2rem); }
+  .original { font-size: 1.3rem; line-height: 1.35; color: var(--color-cendre); margin-top: 0.8rem; max-width: 34rem; }
+  .resume { font-size: 1.3rem; line-height: 1.42; margin-top: 1.5rem; max-width: 34rem; }
+  .identite { margin-top: 1.4rem; font-size: 1rem; }
+  .gestes { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.7rem; }
+  .image :global(img) { max-height: 82vh; object-fit: contain; object-position: center; }
+  .distante { margin: 0; }
+  .distante a { display: grid; place-items: center; min-height: 20rem; background: #1c1a17; }
+  .distante img { width: 100%; }
+  .attente { padding: 2rem; text-align: center; color: var(--color-cendre); }
+
+  .corps { display: grid; grid-template-columns: 14rem minmax(0, var(--mesure)) minmax(13rem, 17rem); justify-content: space-between; gap: 2.5rem clamp(1.8rem, 4vw, 4.5rem); padding-block: clamp(2.2rem, 5vw, 4.6rem); }
+  .notice > div { padding-block: 0.6rem; border-top: 1px solid var(--color-filet); }
+  .notice dt { color: var(--color-brun); font-size: 0.88rem; }
+  .notice dd { overflow-wrap: anywhere; }
+  .notice li a { display: inline-block; padding-block: 0.3rem; }
+  .recit :global(h2:first-child) { margin-top: 0; }
+  .marge { display: grid; gap: 1.6rem; align-content: start; }
+  @media (max-width: 76rem) { .corps { grid-template-columns: 14rem minmax(0, 1fr); } .marge { grid-column: 2; border-top: 1px solid var(--color-filet); padding-top: 1.6rem; } }
+  @media (max-width: 60rem) { .tete { grid-template-columns: 1fr; } .image { order: -1; margin-inline: calc(var(--marge) * -1); } .image :global(figcaption) { padding-inline: var(--marge); } .image :global(img) { max-height: 62vh; } }
+  @media (max-width: 52rem) { .corps { grid-template-columns: 1fr; } .marge { grid-column: 1; } .recit { order: -1; } .marge { order: 0; } .notice { order: 1; } }
+
+  section.cadre { padding-block: 2.4rem; }
+  section.cadre > h2, .deux h2 { margin-bottom: 1.1rem; }
+  .passages article + article { margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--color-filet); }
+  .passages h3 { font-style: italic; margin-bottom: 0.7rem; }
+  .regard { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem 3.5rem; max-width: 66rem; margin-bottom: 0.8rem; }
+  .regard.seul { grid-template-columns: minmax(0, var(--mesure)); }
+  .regard p + p { margin-top: 0.55em; }
+  .trad { font-style: italic; }
+  @media (max-width: 48rem) { .regard { grid-template-columns: 1fr; } }
+
+  .rang { display: flex; flex-wrap: wrap; gap: 1.6rem; align-items: flex-end; }
+  .rang :global(.fac) { flex: 0 1 15rem; }
+  @media (max-width: 40rem) { .rang :global(.fac) { flex: 1 1 42%; } }
+  .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4.5rem; border-top: 3px double var(--color-brun); }
+  .biblio { list-style: none; padding: 0; }
+  .biblio li { padding-left: 1.4rem; text-indent: -1.4rem; margin-bottom: 0.5rem; }
+  @media (max-width: 52rem) { .deux { grid-template-columns: 1fr; } }
+  .bas { padding-bottom: 3.5rem; }
+</style>

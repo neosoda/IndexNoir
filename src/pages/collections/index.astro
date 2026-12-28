@@ -1,0 +1,19 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Table from '@/components/TableCollections.astro';
+const docs = await getCollection('documents');
+---
+<Base titre="Collections" description="Treize collections sur l’histoire de la magie, de la sorcellerie, de la démonologie et des savoirs occultes, à partir de documents authentiques.">
+  <div class="cadre intro">
+    <h1>Collections</h1>
+    <p>Treize salles, {docs.length} documents décrits un par un. Un même document peut se trouver dans plusieurs salles : un procès est aussi un livre, un grimoire est parfois une image.</p>
+  </div>
+  <div class="cadre"><Table /></div>
+</Base>
+<style>
+  .intro { padding-block: clamp(2.4rem, 6vw, 5rem) clamp(1.5rem, 3vw, 2.6rem); display: grid; grid-template-columns: 1fr minmax(0, 32rem); gap: 1.4rem 4rem; align-items: end; }
+  .intro p { font-size: 1.2rem; }
+  .cadre:last-child { padding-bottom: 5rem; }
+  @media (max-width: 56rem) { .intro { grid-template-columns: 1fr; } }
+</style>

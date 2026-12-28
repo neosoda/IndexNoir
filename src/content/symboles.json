@@ -1,0 +1,178 @@
+{
+ "clavicules-rabbi-salomon-32": {
+  "nom": "La grande pentacule de Salomon",
+  "famille": "Pentacles et sceaux",
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 32,
+  "image": "d/clavicules-rabbi-salomon-32",
+  "texte": "Hexagramme entouré de noms divins hébreux et chrétiens, à l’encre rouge."
+ },
+ "clavicules-rabbi-salomon-52": {
+  "nom": "« Pentacule au Dimanche »",
+  "famille": "Pentacles et sceaux",
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 52,
+  "image": "d/clavicules-rabbi-salomon-52",
+  "texte": "« Pour les honneurs et les richesses », dit la page. Le tour cite un psaume en latin."
+ },
+ "clavicules-rabbi-salomon-100": {
+  "nom": "« Talisman contre les coups des traîtres »",
+  "famille": "Pentacles et sceaux",
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 100,
+  "image": "d/clavicules-rabbi-salomon-100",
+  "texte": "À faire « le mardi sous Mars ». Quatre noms ferment le cercle."
+ },
+ "clavicule-colorno-150": {
+  "nom": "Pentacle pour épouvanter les esprits",
+  "famille": "Pentacles et sceaux",
+  "doc": "clavicule-colorno",
+  "vue": 150,
+  "image": "d/clavicule-colorno-150",
+  "texte": "Seize lettres hébraïques en carré. Le copiste promet que les esprits « fléchissent » en le voyant."
+ },
+ "key-of-solomon-mathers-7": {
+  "nom": "Figure mystique de Salomon",
+  "famille": "Pentacles et sceaux",
+  "doc": "key-of-solomon-mathers",
+  "vue": 7,
+  "image": "d/key-of-solomon-mathers-7",
+  "texte": "Première planche de Mathers : la figure mystique et le cercle pour consacrer les pentacles."
+ },
+ "goetia-1916-8": {
+  "nom": "Sceaux de la Goetia",
+  "famille": "Pentacles et sceaux",
+  "doc": "goetia-1916",
+  "vue": 8,
+  "image": "d/goetia-1916-8",
+  "texte": "Les signes des esprits apparaissent dans les manuscrits anglais du XVIIe siècle. Weyer n’en donnait aucun."
+ },
+ "the-magus-174": {
+  "nom": "Sceaux du Soleil et de Vénus",
+  "famille": "Pentacles et sceaux",
+  "doc": "the-magus",
+  "vue": 174,
+  "image": "d/the-magus-174",
+  "texte": "Carrés de nombres, sceaux, intelligences et esprits de deux planètes, d’après Agrippa."
+ },
+ "clavis-inferni-14": {
+  "nom": "Pentagramme de la Clavis Inferni",
+  "famille": "Pentacles et sceaux",
+  "doc": "clavis-inferni",
+  "vue": 14,
+  "image": "d/clavis-inferni-14",
+  "texte": "Le mot AGLA au centre, les signes des planètes autour, à l’encre sur la page nue."
+ },
+ "clavicule-colorno-30": {
+  "nom": "Forme du cercle de l’art",
+  "famille": "Cercles",
+  "doc": "clavicule-colorno",
+  "vue": 30,
+  "image": "d/clavicule-colorno-30",
+  "texte": "Plan à tracer au sol avant l’opération."
+ },
+ "clavis-inferni-3": {
+  "nom": "Grand cercle dépliant",
+  "famille": "Cercles",
+  "doc": "clavis-inferni",
+  "vue": 3,
+  "image": "d/clavis-inferni-3",
+  "texte": "Le feuillet plié en tête du volume, peint en vert."
+ },
+ "compendium-rarissimum-16": {
+  "nom": "« Circulus Operationis Magicae »",
+  "famille": "Cercles",
+  "doc": "compendium-rarissimum",
+  "vue": 16,
+  "image": "d/compendium-rarissimum-16",
+  "texte": "Le titre l’annonce : un cercle d’opération. Des signes le bordent, des instruments en occupent le milieu."
+ },
+ "the-magus-256": {
+  "nom": "Sceaux des noms de Dieu",
+  "famille": "Pentacles et sceaux",
+  "doc": "the-magus",
+  "vue": 256,
+  "image": "d/the-magus-256",
+  "texte": "Planche « The Cabala » de Barrett : le sceau à deux faces et les pentacles qui protègent son porteur."
+ },
+ "de-occulta-philosophia-288": {
+  "nom": "Alphabets d’Agrippa",
+  "famille": "Alphabets et chiffres",
+  "doc": "de-occulta-philosophia",
+  "vue": 288,
+  "image": "d/de-occulta-philosophia-288",
+  "texte": "En haut, l’alphabet thébain, attribué à Honorius. En bas, l’écriture céleste et Malachim."
+ },
+ "the-magus-194": {
+  "nom": "Caractères géomantiques",
+  "famille": "Alphabets et chiffres",
+  "doc": "the-magus",
+  "vue": 194,
+  "image": "d/the-magus-194",
+  "texte": "Barrett range les signes des seize figures de la géomancie en face de leurs planètes."
+ },
+ "polygraphia-477": {
+  "nom": "Tables de Trithème",
+  "famille": "Alphabets et chiffres",
+  "doc": "polygraphia",
+  "vue": 477,
+  "image": "d/polygraphia-477",
+  "texte": "Une table de substitution où l’alphabet glisse d’un cran à chaque colonne."
+ },
+ "steganographia-11": {
+  "nom": "Roue des esprits",
+  "famille": "Alphabets et chiffres",
+  "doc": "steganographia",
+  "vue": 11,
+  "image": "d/steganographia-11",
+  "texte": "Seize directions et leurs esprits : en réalité, une clé de chiffre."
+ },
+ "monas-hieroglyphica-56": {
+  "nom": "La monade hiéroglyphique",
+  "famille": "Figures philosophiques",
+  "doc": "monas-hieroglyphica",
+  "vue": 56,
+  "image": "d/monas-hieroglyphica-56",
+  "texte": "Un signe pour la lune, le soleil, la croix et le bélier."
+ },
+ "de-occulta-philosophia-177": {
+  "nom": "L’homme inscrit",
+  "famille": "Figures philosophiques",
+  "doc": "de-occulta-philosophia",
+  "vue": 177,
+  "image": "d/de-occulta-philosophia-177",
+  "texte": "Le corps humain comme mesure du monde."
+ },
+ "atalanta-fugiens-72": {
+  "nom": "L’ouroboros",
+  "famille": "Figures philosophiques",
+  "doc": "atalanta-fugiens",
+  "vue": 72,
+  "image": "d/atalanta-fugiens-72",
+  "texte": "Le dragon qui dévore sa queue, emblème XIV."
+ },
+ "atalanta-fugiens-100": {
+  "nom": "Le cercle et le carré",
+  "famille": "Figures philosophiques",
+  "doc": "atalanta-fugiens",
+  "vue": 100,
+  "image": "d/atalanta-fugiens-100",
+  "texte": "« Fais du mâle et de la femelle un cercle » : l’emblème XXI trace la quadrature."
+ },
+ "amphitheatrum-khunrath-19": {
+  "nom": "La Porte de l’amphithéâtre",
+  "famille": "Figures philosophiques",
+  "doc": "amphitheatrum-khunrath",
+  "vue": 19,
+  "image": "d/amphitheatrum-khunrath-19",
+  "texte": "Un tunnel dans le roc, des versets en rayons, une lumière au fond."
+ },
+ "dogme-et-rituel-7": {
+  "nom": "Le double triangle de Salomon",
+  "famille": "Figures philosophiques",
+  "doc": "dogme-et-rituel",
+  "vue": 7,
+  "image": "d/dogme-et-rituel-7",
+  "texte": "Le macroprosope blanc et son reflet noir, dessinés par Éliphas Lévi."
+ }
+}

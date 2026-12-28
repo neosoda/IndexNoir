@@ -1,0 +1,93 @@
+---
+import Base from '@/layouts/Base.astro';
+import { liens, cible, alphabetique } from '@/lib/donnees';
+const l = await liens();
+const refs = [...new Set(l.filter((x) => !x.vers.startsWith('entites/')).map((x) => x.de))];
+const table = (await Promise.all(refs.map(async (r) => ({ s: await cible(r), v: await Promise.all(l.filter((x) => x.de === r && !x.vers.startsWith('entites/')).map(async (x) => ({ n: x.nature, c: await cible(x.vers) }))) })))).sort((a, b) => alphabetique(a.s.nom, b.s.nom));
+---
+<Base titre="Graphe des relations" description="Qui a écrit, lu, traduit, illustré ou combattu qui : le réseau des documents, des personnages et des entités.">
+  <header class="cadre tete"><h1>Graphe des relations</h1><p>Chaque trait vient d’une fiche : une traduction, une réponse, une copie, une rencontre. Choisissez un point pour isoler ses liens.</p></header>
+  <div class="cadre barre outil">
+    <label>Aller à<input class="champ" list="noms" id="aller" placeholder="Weyer, Atalanta…" autocomplete="off" /><datalist id="noms"></datalist></label>
+    <label class="coche"><input type="checkbox" id="entites" /> Montrer les entités</label>
+    <button type="button" class="bouton" id="tout">Tout le réseau</button>
+    <p class="cles"><span><i class="doc"></i>Document</span><span><i class="per"></i>Personnage</span><span><i class="ent"></i>Entité</span></p>
+  </div>
+  <div class="zone"><div id="graphe" role="img" aria-label="Réseau des relations. La même information figure en texte sous le graphe."><p class="outil attente">Mise en place du réseau…</p></div><aside id="info" class="feuille" aria-live="polite" hidden></aside></div>
+  <details class="cadre texte"><summary class="lien-outil">Lire les relations en texte</summary><ul>{table.map((t) => <li><a href={t.s.href}>{t.s.nom}</a><ul class="outil">{t.v.map((v) => <li>{v.n} <a href={v.c.href}>{v.c.nom}</a></li>)}</ul></li>)}</ul></details>
+</Base>
+<script>
+  import cytoscape, { type NodeSingular } from 'cytoscape';
+  interface N { id: string; nom: string; type: 'document' | 'personnage' | 'entite'; detail: string; resume: string }
+  const boite = document.querySelector<HTMLElement>('#graphe')!, info = document.querySelector<HTMLElement>('#info')!;
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  fetch('/donnees/relations.json').then((r) => { if (!r.ok) throw 0; return r.json() as Promise<{ noeuds: N[]; liens: { de: string; vers: string; nature: string }[] }>; }).then(async (g) => {
+    await document.fonts.ready;
+    boite.querySelector('.attente')?.remove();
+    const cy = cytoscape({
+      container: boite, minZoom: 0.25, maxZoom: 3, wheelSensitivity: 0.3,
+      elements: [...g.noeuds.map((n) => ({ group: 'nodes' as const, data: n })), ...g.liens.map((l, i) => ({ group: 'edges' as const, data: { id: `l${i}`, source: l.de, target: l.vers, nature: l.nature } }))],
+      style: [
+        { selector: 'node', style: { width: (n: NodeSingular) => 10 + Math.sqrt(n.degree(false)) * 5, height: (n: NodeSingular) => 10 + Math.sqrt(n.degree(false)) * 5, 'background-color': '#e4d8c0', label: 'data(nom)', 'font-family': 'IM Fell Double Pica', 'font-size': 13, color: '#e4d8c0', 'text-wrap': 'wrap', 'text-max-width': '120px', 'text-valign': 'bottom', 'text-margin-y': 5, 'text-outline-color': '#0c0d0e', 'text-outline-width': 2.5, 'min-zoomed-font-size': 8 } as cytoscape.Css.Node },
+        { selector: 'node[type="document"]', style: { shape: 'rectangle', 'background-color': '#a68b5b' } },
+        { selector: 'node[type="entite"]', style: { shape: 'diamond', 'background-color': '#8a3f4a' } },
+        { selector: 'edge', style: { width: 1, 'line-color': '#544c3d', 'curve-style': 'bezier', 'target-arrow-shape': 'triangle', 'target-arrow-color': '#544c3d', 'arrow-scale': 0.7 } },
+        { selector: '.pale', style: { opacity: 0.12 } },
+        { selector: 'edge.vif', style: { 'line-color': '#c9b283', 'target-arrow-color': '#c9b283', width: 1.8, label: 'data(nature)', 'font-family': 'Ysabeau Variable', 'font-size': 11, color: '#e4d8c0', 'text-background-color': '#0c0d0e', 'text-background-opacity': 0.9, 'text-background-padding': '3px', 'min-zoomed-font-size': 8 } },
+        { selector: 'node.elu', style: { 'border-width': 4, 'border-color': '#e4d8c0', 'background-color': '#492329' } },
+      ],
+    });
+    const ent = cy.nodes('[type="entite"]');
+    const seuls = cy.nodes().filter((n) => n.data('type') !== 'entite' && n.connectedEdges().length === 0);
+    const poser = (avec: boolean) => {
+      if (avec) ent.restore(), cy.add(liensEnt); else liensEnt = ent.connectedEdges().remove(), ent.remove();
+      cy.elements().difference(seuls).layout({ name: 'cose', animate: false, randomize: true, nodeRepulsion: () => 26000, idealEdgeLength: () => 85, nodeOverlap: 24, gravity: 0.35, numIter: 1400, componentSpacing: 90 }).run();
+      cy.fit(undefined, 30);
+    };
+    let liensEnt = cy.collection();
+    seuls.remove();
+    poser(false);
+    const tout = () => { cy.elements().removeClass('pale vif elu'); info.hidden = true; history.replaceState(null, '', location.pathname); cy.resize(); cy.animate({ fit: { eles: cy.elements(), padding: 30 }, duration: calme ? 0 : 450 }); };
+    const el = (t: string, x: string, c = '') => Object.assign(document.createElement(t), { textContent: x, className: c });
+    const choisir = (id: string) => {
+      let n = cy.getElementById(id);
+      if (n.empty() && id.startsWith('entites/')) { caseE.checked = true; poser(true); n = cy.getElementById(id); }
+      if (n.empty()) return;
+      const v = n.closedNeighborhood();
+      cy.elements().removeClass('vif elu').addClass('pale'); v.removeClass('pale'); n.connectedEdges().addClass('vif'); n.addClass('elu');
+      const d = n.data() as N;
+      const a = Object.assign(el('a', 'Ouvrir la fiche', 'bouton bouton-plein'), { href: `/${d.id}/` });
+      const ul = document.createElement('ul');
+      n.connectedEdges().forEach((e) => { const autre = e.source().id() === id ? e.target() : e.source(); const li = document.createElement('li'); const b = Object.assign(el('button', autre.data('nom')), { type: 'button', onclick: () => choisir(autre.id()) }); li.append(el('span', e.source().id() === id ? e.data('nature') : `${e.data('nature')} (sens inverse)`, 'outil'), b); ul.append(li); });
+      const f = Object.assign(el('button', 'Fermer', 'bouton'), { type: 'button', onclick: tout });
+      const g2 = el('p', '', 'gestes'); g2.append(a, f);
+      info.replaceChildren(el('h2', d.nom), el('p', d.detail, 'outil'), el('p', d.resume), g2, ul);
+      info.hidden = false; info.scrollTop = 0;
+      history.replaceState(null, '', `?ref=${id}`);
+      cy.resize(); cy.animate({ fit: { eles: v, padding: 50 }, duration: calme ? 0 : 450 });
+    };
+    cy.on('tap', 'node', (e) => choisir(e.target.id()));
+    cy.on('mouseover', 'node', () => (boite.style.cursor = 'pointer')); cy.on('mouseout', 'node', () => (boite.style.cursor = ''));
+    document.querySelector('#tout')!.addEventListener('click', tout);
+    const caseE = document.querySelector<HTMLInputElement>('#entites')!;
+    caseE.addEventListener('change', () => { tout(); poser(caseE.checked); });
+    document.querySelector('#noms')!.append(...g.noeuds.map((n) => Object.assign(document.createElement('option'), { value: n.nom })));
+    document.querySelector('#aller')!.addEventListener('input', (e) => { const n = g.noeuds.find((x) => x.nom === (e.target as HTMLInputElement).value); if (n) choisir(n.id); });
+    const r = new URLSearchParams(location.search).get('ref'); if (r) choisir(r);
+  }).catch(() => { const a = boite.querySelector('.attente'); if (a) a.textContent = 'Le réseau n’a pas pu être chargé. Les mêmes relations se lisent en texte ci-dessous.'; });
+</script>
+<style>
+  .tete { display: grid; grid-template-columns: 1fr minmax(0, 32rem); gap: 1.4rem 4rem; align-items: end; padding-block: 2.4rem 1.4rem; }
+  .barre { display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; align-items: end; padding-bottom: 1rem; } .barre label:first-child { display: grid; gap: 0.25rem; width: 17rem; }
+  .coche { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; } .coche input { width: 1.25rem; height: 1.25rem; accent-color: var(--color-bronze); }
+  .cles { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; margin-left: auto; min-height: 2.75rem; align-items: center; color: var(--color-cendre); } .cles span { display: inline-flex; align-items: center; gap: 0.45rem; } .cles i { width: 0.8rem; height: 0.8rem; } .doc { background: #a68b5b; } .per { background: #e4d8c0; border-radius: 50%; } .ent { background: #8a3f4a; rotate: 45deg; scale: 0.85; }
+  .zone { display: flex; height: min(50rem, calc(100dvh - var(--h-entete))); border-block: 1px solid var(--color-filet); }
+  #graphe { flex: 1; min-width: 0; position: relative; } .attente { position: absolute; inset: 0; display: grid; place-content: center; }
+  #info { width: 24rem; overflow-y: auto; padding: 1.5rem 1.6rem; } #info[hidden] { display: none; }
+  #info :global(h2) { font-size: 1.8rem; } #info :global(p) { margin-top: 0.5rem; } #info :global(.gestes) { display: flex; gap: 0.6rem; margin-top: 1rem; }
+  #info :global(ul) { list-style: none; padding: 0; margin-top: 1.4rem; } #info :global(li) { border-top: 1px solid var(--color-filet); padding-block: 0.4rem; } #info :global(li span) { display: block; color: var(--color-brun); }
+  #info :global(li button) { background: none; border: 0; padding: 0.3rem 0; font-family: var(--font-titre); font-size: 1.15rem; text-align: left; text-decoration: underline; text-decoration-color: var(--color-bordeaux); text-underline-offset: 0.2em; }
+  .texte { padding-block: 1rem 4rem; } .texte > ul { list-style: none; padding: 0; columns: 22rem; column-gap: 3rem; } .texte > ul > li { break-inside: avoid; margin-bottom: 1.1rem; } .texte ul ul { list-style: none; padding-left: 1.2rem; color: var(--color-cendre); }
+  .texte summary { cursor: pointer; }
+  @media (max-width: 60rem) { .tete { grid-template-columns: 1fr; } .zone { flex-direction: column; height: auto; } #graphe { flex: none; height: 64dvh; } #info { width: auto; } .cles { margin-left: 0; } }
+</style>

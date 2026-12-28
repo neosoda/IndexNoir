@@ -1,0 +1,361 @@
+{
+ "davies-2009": {
+  "type": "livre",
+  "auteur": "Davies, Owen",
+  "titre": "Grimoires: A History of Magic Books",
+  "annee": "2009",
+  "editeur": "Oxford University Press",
+  "lieu": "Oxford"
+ },
+ "mathiesen-2007": {
+  "type": "article",
+  "auteur": "Mathiesen, Robert",
+  "titre": "The Key of Solomon: Toward a Typology of the Manuscripts",
+  "annee": "2007",
+  "dans": "Societas Magica Newsletter, 17"
+ },
+ "skinner-rankine-2008": {
+  "type": "edition",
+  "auteur": "Skinner, Stephen ; Rankine, David",
+  "titre": "The Veritable Key of Solomon",
+  "annee": "2008",
+  "editeur": "Golden Hoard Press",
+  "lieu": "Singapour"
+ },
+ "skinner-rankine-2009": {
+  "type": "edition",
+  "auteur": "Skinner, Stephen ; Rankine, David",
+  "titre": "The Grimoire of St. Cyprian: Clavis Inferni",
+  "annee": "2009",
+  "editeur": "Golden Hoard Press",
+  "lieu": "Singapour"
+ },
+ "peterson-2001": {
+  "type": "edition",
+  "auteur": "Peterson, Joseph H. (éd.)",
+  "titre": "The Lesser Key of Solomon: Lemegeton Clavicula Salomonis",
+  "annee": "2001",
+  "editeur": "Weiser Books",
+  "lieu": "York Beach"
+ },
+ "boudet-2003": {
+  "type": "article",
+  "auteur": "Boudet, Jean-Patrice",
+  "titre": "Les who’s who démonologiques de la Renaissance et leurs ancêtres médiévaux",
+  "annee": "2003",
+  "dans": "Médiévales, 44",
+  "pages": "117-139"
+ },
+ "boudet-2006": {
+  "type": "livre",
+  "auteur": "Boudet, Jean-Patrice",
+  "titre": "Entre science et nigromance. Astrologie, divination et magie dans l’Occident médiéval (XIIe-XVe siècle)",
+  "annee": "2006",
+  "editeur": "Publications de la Sorbonne",
+  "lieu": "Paris"
+ },
+ "veronese-2007": {
+  "type": "edition",
+  "auteur": "Véronèse, Julien",
+  "titre": "L’Ars notoria au Moyen Âge. Introduction et édition critique",
+  "annee": "2007",
+  "editeur": "SISMEL, Edizioni del Galluzzo",
+  "lieu": "Florence"
+ },
+ "kieckhefer-1989": {
+  "type": "livre",
+  "auteur": "Kieckhefer, Richard",
+  "titre": "Magic in the Middle Ages",
+  "annee": "1989",
+  "editeur": "Cambridge University Press",
+  "lieu": "Cambridge"
+ },
+ "kieckhefer-1997": {
+  "type": "livre",
+  "auteur": "Kieckhefer, Richard",
+  "titre": "Forbidden Rites: A Necromancer’s Manual of the Fifteenth Century",
+  "annee": "1997",
+  "editeur": "Sutton",
+  "lieu": "Stroud"
+ },
+ "clark-1997": {
+  "type": "livre",
+  "auteur": "Clark, Stuart",
+  "titre": "Thinking with Demons: The Idea of Witchcraft in Early Modern Europe",
+  "annee": "1997",
+  "editeur": "Clarendon Press",
+  "lieu": "Oxford"
+ },
+ "muchembled-2000": {
+  "type": "livre",
+  "auteur": "Muchembled, Robert",
+  "titre": "Une histoire du diable, XIIe-XXe siècle",
+  "annee": "2000",
+  "editeur": "Seuil",
+  "lieu": "Paris"
+ },
+ "houdard-1992": {
+  "type": "livre",
+  "auteur": "Houdard, Sophie",
+  "titre": "Les Sciences du diable. Quatre discours sur la sorcellerie",
+  "annee": "1992",
+  "editeur": "Cerf",
+  "lieu": "Paris"
+ },
+ "mandrou-1968": {
+  "type": "livre",
+  "auteur": "Mandrou, Robert",
+  "titre": "Magistrats et sorciers en France au XVIIe siècle",
+  "annee": "1968",
+  "editeur": "Plon",
+  "lieu": "Paris"
+ },
+ "certeau-1970": {
+  "type": "livre",
+  "auteur": "Certeau, Michel de",
+  "titre": "La Possession de Loudun",
+  "annee": "1970",
+  "editeur": "Julliard",
+  "lieu": "Paris"
+ },
+ "briggs-1996": {
+  "type": "livre",
+  "auteur": "Briggs, Robin",
+  "titre": "Witches and Neighbours: The Social and Cultural Context of European Witchcraft",
+  "annee": "1996",
+  "editeur": "HarperCollins",
+  "lieu": "Londres"
+ },
+ "briggs-2007": {
+  "type": "livre",
+  "auteur": "Briggs, Robin",
+  "titre": "The Witches of Lorraine",
+  "annee": "2007",
+  "editeur": "Oxford University Press",
+  "lieu": "Oxford"
+ },
+ "levack-1987": {
+  "type": "livre",
+  "auteur": "Levack, Brian P.",
+  "titre": "The Witch-Hunt in Early Modern Europe",
+  "annee": "1987",
+  "editeur": "Longman",
+  "lieu": "Londres"
+ },
+ "mackay-2009": {
+  "type": "edition",
+  "auteur": "Mackay, Christopher S. (trad.)",
+  "titre": "The Hammer of Witches: A Complete Translation of the Malleus Maleficarum",
+  "annee": "2009",
+  "editeur": "Cambridge University Press",
+  "lieu": "Cambridge"
+ },
+ "mora-1991": {
+  "type": "edition",
+  "auteur": "Mora, George (éd.) ; Shea, John (trad.)",
+  "titre": "Witches, Devils, and Doctors in the Renaissance: Johann Weyer, De praestigiis daemonum",
+  "annee": "1991",
+  "editeur": "Medieval and Renaissance Texts and Studies",
+  "lieu": "Binghamton"
+ },
+ "jacques-chaquin-1993": {
+  "type": "edition",
+  "auteur": "Jacques-Chaquin, Nicole ; Préaud, Maxime (dir.)",
+  "titre": "Le Sabbat des sorciers en Europe, XVe-XVIIIe siècle",
+  "annee": "1993",
+  "editeur": "Jérôme Millon",
+  "lieu": "Grenoble"
+ },
+ "zika-2007": {
+  "type": "livre",
+  "auteur": "Zika, Charles",
+  "titre": "The Appearance of Witchcraft: Print and Visual Culture in Sixteenth-Century Europe",
+  "annee": "2007",
+  "editeur": "Routledge",
+  "lieu": "Londres"
+ },
+ "perrone-compagni-1992": {
+  "type": "edition",
+  "auteur": "Perrone Compagni, Vittoria (éd.)",
+  "titre": "Cornelius Agrippa, De occulta philosophia libri tres",
+  "annee": "1992",
+  "editeur": "Brill",
+  "lieu": "Leyde"
+ },
+ "lehrich-2003": {
+  "type": "livre",
+  "auteur": "Lehrich, Christopher I.",
+  "titre": "The Language of Demons and Angels: Cornelius Agrippa’s Occult Philosophy",
+  "annee": "2003",
+  "editeur": "Brill",
+  "lieu": "Leyde"
+ },
+ "brann-1999": {
+  "type": "livre",
+  "auteur": "Brann, Noel L.",
+  "titre": "Trithemius and Magical Theology",
+  "annee": "1999",
+  "editeur": "State University of New York Press",
+  "lieu": "Albany"
+ },
+ "reeds-1998": {
+  "type": "article",
+  "auteur": "Reeds, Jim",
+  "titre": "Solved: The Ciphers in Book III of Trithemius’s Steganographia",
+  "annee": "1998",
+  "dans": "Cryptologia, 22/4",
+  "pages": "291-317"
+ },
+ "clulee-1988": {
+  "type": "livre",
+  "auteur": "Clulee, Nicholas H.",
+  "titre": "John Dee’s Natural Philosophy: Between Science and Religion",
+  "annee": "1988",
+  "editeur": "Routledge",
+  "lieu": "Londres"
+ },
+ "harkness-1999": {
+  "type": "livre",
+  "auteur": "Harkness, Deborah E.",
+  "titre": "John Dee’s Conversations with Angels: Cabala, Alchemy, and the End of Nature",
+  "annee": "1999",
+  "editeur": "Cambridge University Press",
+  "lieu": "Cambridge"
+ },
+ "yates-1964": {
+  "type": "livre",
+  "auteur": "Yates, Frances A.",
+  "titre": "Giordano Bruno and the Hermetic Tradition",
+  "annee": "1964",
+  "editeur": "Routledge & Kegan Paul",
+  "lieu": "Londres"
+ },
+ "yates-1972": {
+  "type": "livre",
+  "auteur": "Yates, Frances A.",
+  "titre": "The Rosicrucian Enlightenment",
+  "annee": "1972",
+  "editeur": "Routledge & Kegan Paul",
+  "lieu": "Londres"
+ },
+ "copenhaver-1992": {
+  "type": "edition",
+  "auteur": "Copenhaver, Brian P. (trad.)",
+  "titre": "Hermetica: The Greek Corpus Hermeticum and the Latin Asclepius",
+  "annee": "1992",
+  "editeur": "Cambridge University Press",
+  "lieu": "Cambridge"
+ },
+ "principe-2013": {
+  "type": "livre",
+  "auteur": "Principe, Lawrence M.",
+  "titre": "The Secrets of Alchemy",
+  "annee": "2013",
+  "editeur": "University of Chicago Press",
+  "lieu": "Chicago"
+ },
+ "tilton-2003": {
+  "type": "livre",
+  "auteur": "Tilton, Hereward",
+  "titre": "The Quest for the Phoenix: Spiritual Alchemy and Rosicrucianism in the Work of Count Michael Maier",
+  "annee": "2003",
+  "editeur": "De Gruyter",
+  "lieu": "Berlin"
+ },
+ "huffman-1988": {
+  "type": "livre",
+  "auteur": "Huffman, William H.",
+  "titre": "Robert Fludd and the End of the Renaissance",
+  "annee": "1988",
+  "editeur": "Routledge",
+  "lieu": "Londres"
+ },
+ "decker-depaulis-dummett-1996": {
+  "type": "livre",
+  "auteur": "Decker, Ronald ; Depaulis, Thierry ; Dummett, Michael",
+  "titre": "A Wicked Pack of Cards: The Origins of the Occult Tarot",
+  "annee": "1996",
+  "editeur": "Duckworth",
+  "lieu": "Londres"
+ },
+ "charmasson-1980": {
+  "type": "livre",
+  "auteur": "Charmasson, Thérèse",
+  "titre": "Recherches sur une technique divinatoire : la géomancie dans l’Occident médiéval",
+  "annee": "1980",
+  "editeur": "Droz",
+  "lieu": "Genève"
+ },
+ "geneva-1995": {
+  "type": "livre",
+  "auteur": "Geneva, Ann",
+  "titre": "Astrology and the Seventeenth Century Mind: William Lilly and the Language of the Stars",
+  "annee": "1995",
+  "editeur": "Manchester University Press",
+  "lieu": "Manchester"
+ },
+ "mcintosh-1972": {
+  "type": "livre",
+  "auteur": "McIntosh, Christopher",
+  "titre": "Eliphas Lévi and the French Occult Revival",
+  "annee": "1972",
+  "editeur": "Rider",
+  "lieu": "Londres"
+ },
+ "bujanda-1984": {
+  "type": "edition",
+  "auteur": "Bujanda, Jesús Martínez de (dir.)",
+  "titre": "Index des livres interdits",
+  "annee": "1984-2002",
+  "editeur": "Centre d’études de la Renaissance ; Droz",
+  "lieu": "Sherbrooke ; Genève"
+ },
+ "naveh-shaked-1985": {
+  "type": "edition",
+  "auteur": "Naveh, Joseph ; Shaked, Shaul",
+  "titre": "Amulets and Magic Bowls: Aramaic Incantations of Late Antiquity",
+  "annee": "1985",
+  "editeur": "Magnes Press",
+  "lieu": "Jérusalem"
+ },
+ "king-1985": {
+  "type": "article",
+  "auteur": "King, David A.",
+  "titre": "The Medieval Yemeni Astrolabe in the Metropolitan Museum of Art in New York City",
+  "annee": "1985",
+  "dans": "Zeitschrift für Geschichte der Arabisch-Islamischen Wissenschaften, 2",
+  "pages": "99-122"
+ },
+ "scott-1951": {
+  "type": "article",
+  "auteur": "Scott, Nora E.",
+  "titre": "The Metternich Stela",
+  "annee": "1951",
+  "dans": "The Metropolitan Museum of Art Bulletin, 9/8",
+  "pages": "201-217"
+ },
+ "petitfils-1977": {
+  "type": "livre",
+  "auteur": "Petitfils, Jean-Christian",
+  "titre": "L’Affaire des Poisons. Alchimistes et sorciers sous Louis XIV",
+  "annee": "1977",
+  "editeur": "Albin Michel",
+  "lieu": "Paris"
+ },
+ "faivre-1996": {
+  "type": "livre",
+  "auteur": "Faivre, Antoine",
+  "titre": "Accès de l’ésotérisme occidental",
+  "annee": "1996",
+  "editeur": "Gallimard",
+  "lieu": "Paris"
+ },
+ "stevenson-1988": {
+  "type": "livre",
+  "auteur": "Stevenson, David",
+  "titre": "The Origins of Freemasonry: Scotland’s Century, 1590-1710",
+  "annee": "1988",
+  "editeur": "Cambridge University Press",
+  "lieu": "Cambridge"
+ }
+}

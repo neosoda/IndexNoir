@@ -1,0 +1,81 @@
+---
+import { getCollection, getEntries, render } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Statut from '@/components/Statut.astro';
+import Piece from '@/components/Piece.astro';
+import Glose from '@/components/Glose.astro';
+import Favori from '@/components/Favori.astro';
+import { image, estGravure } from '@/lib/images';
+import { texte as citer } from '@/lib/citations';
+export async function getStaticPaths() {
+  const l = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
+  return l.map((d, i) => ({ params: { slug: d.id }, props: { d, suivant: l[(i + 1) % l.length] } }));
+}
+const { d, suivant } = Astro.props;
+const x = d.data;
+const { Content, headings } = await render(d);
+const [pieces, personnes, biblio] = await Promise.all([getEntries(x.pieces), getEntries(x.personnes), getEntries(x.biblio)]);
+const i = image(x.image);
+const jsonld = { '@context': 'https://schema.org', '@type': 'Article', headline: x.titre, abstract: x.resume, inLanguage: 'fr', isAccessibleForFree: true };
+---
+<Base titre={x.titre} description={x.resume} image={i.grande} jsonld={jsonld}>
+  <article data-pagefind-body data-pagefind-filter="rubrique:Dossiers">
+    <header class:list={['ouverture', { gravure: estGravure(i.cle) }]}>
+      <div class="fond"><img src={i.grande} width={i.l} height={i.h} alt={x.legende} fetchpriority="high" /></div>
+      <div class="cadre">
+        <p class="outil"><a href="/dossiers/">Dossiers d’enquête</a></p>
+        <h1 data-pagefind-meta="title">{x.titre}</h1>
+        <p class="q ital">{x.question}</p>
+        <p class="outil">{x.periode}</p>
+      </div>
+    </header>
+    <div class="feuille">
+      <div class="cadre grille">
+        <nav class="plan outil" aria-label="Plan du dossier"><ol>{headings.filter((h) => h.depth === 2).map((h) => <li><a class="doigt" href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>
+        <div class="prose recit"><p class="chapeau">{x.resume}</p><Content components={{ Statut, Piece, Glose }} /></div>
+      </div>
+      <section class="cadre annexes">
+        <div><h2>Pièces au dossier</h2><ul>{pieces.map((p) => <li><a href={`/documents/${p.id}/`}>{p.data.titre}</a><span class="outil">{p.data.date}, {p.data.institution}</span></li>)}</ul></div>
+        <div><h2>Personnes</h2><ul>{personnes.map((p) => <li><a href={`/personnages/${p.id}/`}>{p.data.nom}</a><span class="outil">{p.data.role}</span></li>)}</ul></div>
+        <div><h2>Études citées</h2><ul>{biblio.map((b) => <li>{citer({ ...b.data })}</li>)}</ul></div>
+      </section>
+      <div class="cadre bas">
+        <Favori reference={`dossiers/${d.id}`} titre={x.titre} href={`/dossiers/${d.id}/`} detail={x.periode} image={i.petite} />
+        <a class="suite" href={`/dossiers/${suivant.id}/`}><span class="outil">Dossier suivant</span>{suivant.data.titre}</a>
+      </div>
+    </div>
+  </article>
+</Base>
+<script>
+  // Le doigt suit la lecture dans le plan.
+  const liens = [...document.querySelectorAll<HTMLAnchorElement>('.plan a')];
+  const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) liens.forEach((l) => l.toggleAttribute('data-actif', l.hash === `#${e.target.id}`)); }, { rootMargin: '-15% 0px -70% 0px' });
+  liens.forEach((l) => { const c = document.getElementById(decodeURIComponent(l.hash.slice(1))); if (c) io.observe(c); });
+</script>
+<style>
+  .ouverture { position: relative; min-height: min(78vh, 46rem); display: grid; align-items: end; overflow: hidden; }
+  .fond { position: absolute; inset: 0 0 0 38%; }
+  .fond img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+  .fond::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--color-encre), rgb(12 13 14 / 0.25) 45%, transparent); }
+  .gravure .fond { background: var(--color-parchemin); inset: 0 0 0 52%; } .gravure .fond img { object-fit: contain; object-position: center; padding: 2rem; } .gravure .fond::after { display: none; }
+  .ouverture .cadre { position: relative; width: 100%; padding-block: 3rem; }
+  h1 { font-size: clamp(3rem, 8vw, 7rem); max-width: 9ch; margin-block: 0.8rem 1.2rem; }
+  .q { font-size: clamp(1.3rem, 2.2vw, 1.85rem); line-height: 1.25; max-width: 26rem; margin-bottom: 1.1rem; }
+  .gravure h1, .gravure .q { max-width: min(46vw, 34rem); }
+  .grille { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(2rem, 5vw, 5.5rem); padding-block: clamp(2.4rem, 5vw, 4.6rem); }
+  .plan { position: sticky; top: calc(var(--h-entete) + 2rem); align-self: start; padding-left: 2.4rem; }
+  .plan ol { list-style: none; padding: 0; }
+  .plan a { display: block; padding-block: 0.45rem; text-decoration: none; line-height: 1.25; }
+  .plan a:hover { text-decoration: underline; }
+  .recit { position: relative; max-width: 58rem; font-size: 1.06rem; }
+  .chapeau { font-family: var(--font-titre); font-size: 1.55rem; line-height: 1.35; }
+  .recit :global(h2) { scroll-margin-top: 6rem; }
+  .recit :global(.statut) { margin-block: 1.5rem; padding-block: 0.9rem; border-block: 1px solid var(--color-filet); }
+  .annexes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem 3.5rem; padding-block: 2.4rem; border-top: 3px double var(--color-brun); }
+  .annexes h2 { font-size: 1.5rem; margin-bottom: 0.7rem; }
+  .annexes ul { list-style: none; padding: 0; } .annexes li { margin-bottom: 0.7rem; } .annexes a { display: inline-block; padding-block: 0.2rem; } .annexes li span { display: block; color: var(--color-brun); }
+  .bas { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: space-between; align-items: end; padding-block: 1rem 4rem; }
+  .suite { font-family: var(--font-titre); font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.1; } .suite span { display: block; }
+  @media (max-width: 60rem) { .grille { grid-template-columns: 1fr; } .plan { position: static; padding: 0; } .plan ol { columns: 2; } .plan a { padding-block: 0.6rem; } }
+  @media (max-width: 40rem) { .ouverture { display: block; min-height: 0; } .fond, .gravure .fond { position: relative; inset: auto; height: 44svh; } .fond::after { background: linear-gradient(transparent 70%, var(--color-encre)); } .ouverture .cadre { padding-block: 1.4rem 2.2rem; } .gravure h1, .gravure .q { max-width: none; } .plan ol { columns: 1; } }
+</style>

@@ -1,0 +1,1362 @@
+{
+ "d/amphitheatrum-khunrath-13": {
+  "l": 1400,
+  "h": 1192,
+  "ls": 560,
+  "hs": 477,
+  "doc": "amphitheatrum-khunrath",
+  "vue": 13
+ },
+ "d/amphitheatrum-khunrath-19": {
+  "l": 1400,
+  "h": 1197,
+  "ls": 560,
+  "hs": 479,
+  "doc": "amphitheatrum-khunrath",
+  "vue": 19
+ },
+ "d/amphitheatrum-khunrath-8": {
+  "l": 1107,
+  "h": 1800,
+  "ls": 467,
+  "hs": 760,
+  "doc": "amphitheatrum-khunrath",
+  "vue": 8
+ },
+ "d/ars-notoria-14": {
+  "l": 1357,
+  "h": 1800,
+  "ls": 560,
+  "hs": 743,
+  "doc": "ars-notoria",
+  "vue": 14
+ },
+ "d/atalanta-fugiens-100": {
+  "l": 1387,
+  "h": 1800,
+  "ls": 560,
+  "hs": 727,
+  "doc": "atalanta-fugiens",
+  "vue": 100
+ },
+ "d/atalanta-fugiens-136": {
+  "l": 1394,
+  "h": 1800,
+  "ls": 560,
+  "hs": 723,
+  "doc": "atalanta-fugiens",
+  "vue": 136
+ },
+ "d/atalanta-fugiens-72": {
+  "l": 1359,
+  "h": 1800,
+  "ls": 560,
+  "hs": 742,
+  "doc": "atalanta-fugiens",
+  "vue": 72
+ },
+ "d/atalanta-fugiens-8": {
+  "l": 1400,
+  "h": 1757,
+  "ls": 560,
+  "hs": 703,
+  "doc": "atalanta-fugiens",
+  "vue": 8
+ },
+ "d/christian-astrology-11": {
+  "l": 1298,
+  "h": 1800,
+  "ls": 548,
+  "hs": 760,
+  "doc": "christian-astrology",
+  "vue": 11
+ },
+ "d/christian-astrology-12": {
+  "l": 1298,
+  "h": 1800,
+  "ls": 548,
+  "hs": 760,
+  "doc": "christian-astrology",
+  "vue": 12
+ },
+ "d/chymische-hochzeit-4": {
+  "l": 1035,
+  "h": 1800,
+  "ls": 437,
+  "hs": 760,
+  "doc": "chymische-hochzeit",
+  "vue": 4
+ },
+ "d/chymische-hochzeit-8": {
+  "l": 1057,
+  "h": 1800,
+  "ls": 446,
+  "hs": 760,
+  "doc": "chymische-hochzeit",
+  "vue": 8
+ },
+ "d/clavicule-colorno-0": {
+  "l": 1400,
+  "h": 1710,
+  "ls": 560,
+  "hs": 684,
+  "doc": "clavicule-colorno",
+  "vue": 0
+ },
+ "d/clavicule-colorno-150": {
+  "l": 1400,
+  "h": 1637,
+  "ls": 560,
+  "hs": 655,
+  "doc": "clavicule-colorno",
+  "vue": 150
+ },
+ "d/clavicule-colorno-162": {
+  "l": 1400,
+  "h": 1629,
+  "ls": 560,
+  "hs": 652,
+  "doc": "clavicule-colorno",
+  "vue": 162
+ },
+ "d/clavicule-colorno-30": {
+  "l": 1400,
+  "h": 1750,
+  "ls": 560,
+  "hs": 700,
+  "doc": "clavicule-colorno",
+  "vue": 30
+ },
+ "d/clavicules-grand-grimoire-10": {
+  "l": 1400,
+  "h": 1648,
+  "ls": 560,
+  "hs": 659,
+  "doc": "clavicules-grand-grimoire",
+  "vue": 10
+ },
+ "d/clavicules-grand-grimoire-18": {
+  "l": 1400,
+  "h": 1626,
+  "ls": 560,
+  "hs": 650,
+  "doc": "clavicules-grand-grimoire",
+  "vue": 18
+ },
+ "d/clavicules-grand-grimoire-9": {
+  "l": 1400,
+  "h": 1592,
+  "ls": 560,
+  "hs": 637,
+  "doc": "clavicules-grand-grimoire",
+  "vue": 9
+ },
+ "d/clavicules-papus-3": {
+  "l": 1191,
+  "h": 1800,
+  "ls": 503,
+  "hs": 760,
+  "doc": "clavicules-papus",
+  "vue": 3
+ },
+ "d/clavicules-rabbi-salomon-100": {
+  "l": 1400,
+  "h": 1617,
+  "ls": 560,
+  "hs": 647,
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 100
+ },
+ "d/clavicules-rabbi-salomon-168": {
+  "l": 1400,
+  "h": 1676,
+  "ls": 560,
+  "hs": 670,
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 168
+ },
+ "d/clavicules-rabbi-salomon-32": {
+  "l": 1400,
+  "h": 1673,
+  "ls": 560,
+  "hs": 669,
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 32
+ },
+ "d/clavicules-rabbi-salomon-4": {
+  "l": 1400,
+  "h": 1732,
+  "ls": 560,
+  "hs": 693,
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 4
+ },
+ "d/clavicules-rabbi-salomon-52": {
+  "l": 1400,
+  "h": 1647,
+  "ls": 560,
+  "hs": 659,
+  "doc": "clavicules-rabbi-salomon",
+  "vue": 52
+ },
+ "d/clavis-inferni-0": {
+  "l": 1350,
+  "h": 1800,
+  "ls": 560,
+  "hs": 747,
+  "doc": "clavis-inferni",
+  "vue": 0
+ },
+ "d/clavis-inferni-14": {
+  "l": 1400,
+  "h": 978,
+  "ls": 560,
+  "hs": 391,
+  "doc": "clavis-inferni",
+  "vue": 14
+ },
+ "d/clavis-inferni-18": {
+  "l": 552,
+  "h": 1800,
+  "ls": 233,
+  "hs": 760,
+  "doc": "clavis-inferni",
+  "vue": 18
+ },
+ "d/clavis-inferni-3": {
+  "l": 1400,
+  "h": 977,
+  "ls": 560,
+  "hs": 391,
+  "doc": "clavis-inferni",
+  "vue": 3
+ },
+ "d/clavis-inferni-5": {
+  "l": 1400,
+  "h": 973,
+  "ls": 560,
+  "hs": 389,
+  "doc": "clavis-inferni",
+  "vue": 5
+ },
+ "d/clavis-inferni-7": {
+  "l": 1400,
+  "h": 973,
+  "ls": 560,
+  "hs": 389,
+  "doc": "clavis-inferni",
+  "vue": 7
+ },
+ "d/compendium-maleficarum-104": {
+  "l": 1292,
+  "h": 1800,
+  "ls": 546,
+  "hs": 760,
+  "doc": "compendium-maleficarum",
+  "vue": 104
+ },
+ "d/compendium-maleficarum-272": {
+  "l": 1279,
+  "h": 1800,
+  "ls": 540,
+  "hs": 760,
+  "doc": "compendium-maleficarum",
+  "vue": 272
+ },
+ "d/compendium-maleficarum-280": {
+  "l": 1279,
+  "h": 1800,
+  "ls": 540,
+  "hs": 760,
+  "doc": "compendium-maleficarum",
+  "vue": 280
+ },
+ "d/compendium-maleficarum-96": {
+  "l": 1292,
+  "h": 1800,
+  "ls": 546,
+  "hs": 760,
+  "doc": "compendium-maleficarum",
+  "vue": 96
+ },
+ "d/compendium-rarissimum-16": {
+  "l": 1400,
+  "h": 1766,
+  "ls": 560,
+  "hs": 706,
+  "doc": "compendium-rarissimum",
+  "vue": 16
+ },
+ "d/compendium-rarissimum-32": {
+  "l": 1400,
+  "h": 1755,
+  "ls": 560,
+  "hs": 702,
+  "doc": "compendium-rarissimum",
+  "vue": 32
+ },
+ "d/compendium-rarissimum-4": {
+  "l": 1400,
+  "h": 1716,
+  "ls": 560,
+  "hs": 686,
+  "doc": "compendium-rarissimum",
+  "vue": 4
+ },
+ "d/compendium-rarissimum-40": {
+  "l": 1400,
+  "h": 1766,
+  "ls": 560,
+  "hs": 706,
+  "doc": "compendium-rarissimum",
+  "vue": 40
+ },
+ "d/compendium-rarissimum-46": {
+  "l": 1400,
+  "h": 1760,
+  "ls": 560,
+  "hs": 704,
+  "doc": "compendium-rarissimum",
+  "vue": 46
+ },
+ "d/compendium-rarissimum-60": {
+  "l": 1400,
+  "h": 1766,
+  "ls": 560,
+  "hs": 706,
+  "doc": "compendium-rarissimum",
+  "vue": 60
+ },
+ "d/constitutions-anderson-8": {
+  "l": 1045,
+  "h": 1800,
+  "ls": 441,
+  "hs": 760,
+  "doc": "constitutions-anderson",
+  "vue": 8
+ },
+ "d/cryptomenytices-6": {
+  "l": 1156,
+  "h": 1800,
+  "ls": 488,
+  "hs": 760,
+  "doc": "cryptomenytices",
+  "vue": 6
+ },
+ "d/cryptomenytices-8": {
+  "l": 1151,
+  "h": 1800,
+  "ls": 486,
+  "hs": 760,
+  "doc": "cryptomenytices",
+  "vue": 8
+ },
+ "d/daemonolatreia-3": {
+  "l": 1194,
+  "h": 1800,
+  "ls": 504,
+  "hs": 760,
+  "doc": "daemonolatreia",
+  "vue": 3
+ },
+ "d/daemonologie-14": {
+  "l": 1265,
+  "h": 1800,
+  "ls": 534,
+  "hs": 760,
+  "doc": "daemonologie",
+  "vue": 14
+ },
+ "d/de-occulta-philosophia-156": {
+  "l": 1193,
+  "h": 1800,
+  "ls": 504,
+  "hs": 760,
+  "doc": "de-occulta-philosophia",
+  "vue": 156
+ },
+ "d/de-occulta-philosophia-177": {
+  "l": 1233,
+  "h": 1800,
+  "ls": 521,
+  "hs": 760,
+  "doc": "de-occulta-philosophia",
+  "vue": 177
+ },
+ "d/de-occulta-philosophia-183": {
+  "l": 1233,
+  "h": 1800,
+  "ls": 521,
+  "hs": 760,
+  "doc": "de-occulta-philosophia",
+  "vue": 183
+ },
+ "d/de-occulta-philosophia-288": {
+  "l": 1233,
+  "h": 1800,
+  "ls": 521,
+  "hs": 760,
+  "doc": "de-occulta-philosophia",
+  "vue": 288
+ },
+ "d/de-occulta-philosophia-4": {
+  "l": 1193,
+  "h": 1800,
+  "ls": 504,
+  "hs": 760,
+  "doc": "de-occulta-philosophia",
+  "vue": 4
+ },
+ "d/de-praestigiis-daemonum-0": {
+  "l": 1347,
+  "h": 1800,
+  "ls": 560,
+  "hs": 748,
+  "doc": "de-praestigiis-daemonum",
+  "vue": 0
+ },
+ "d/de-praestigiis-daemonum-1": {
+  "l": 1347,
+  "h": 1800,
+  "ls": 560,
+  "hs": 748,
+  "doc": "de-praestigiis-daemonum",
+  "vue": 1
+ },
+ "d/de-praestigiis-daemonum-464": {
+  "l": 1347,
+  "h": 1800,
+  "ls": 560,
+  "hs": 748,
+  "doc": "de-praestigiis-daemonum",
+  "vue": 464
+ },
+ "d/demonomanie-des-sorciers-10": {
+  "l": 1254,
+  "h": 1800,
+  "ls": 529,
+  "hs": 760,
+  "doc": "demonomanie-des-sorciers",
+  "vue": 10
+ },
+ "d/diables-de-loudun-5": {
+  "l": 945,
+  "h": 1800,
+  "ls": 399,
+  "hs": 760,
+  "doc": "diables-de-loudun",
+  "vue": 5
+ },
+ "d/diables-de-loudun-6": {
+  "l": 949,
+  "h": 1800,
+  "ls": 401,
+  "hs": 760,
+  "doc": "diables-de-loudun",
+  "vue": 6
+ },
+ "d/dictionnaire-infernal-10": {
+  "l": 1155,
+  "h": 1800,
+  "ls": 488,
+  "hs": 760,
+  "doc": "dictionnaire-infernal",
+  "vue": 10
+ },
+ "d/dictionnaire-infernal-9": {
+  "l": 1155,
+  "h": 1800,
+  "ls": 488,
+  "hs": 760,
+  "doc": "dictionnaire-infernal",
+  "vue": 9
+ },
+ "d/discours-execrable-des-sorciers-4": {
+  "l": 906,
+  "h": 1596,
+  "ls": 431,
+  "hs": 760,
+  "doc": "discours-execrable-des-sorciers",
+  "vue": 4
+ },
+ "d/discoverie-of-witchcraft-8": {
+  "l": 1400,
+  "h": 1701,
+  "ls": 560,
+  "hs": 680,
+  "doc": "discoverie-of-witchcraft",
+  "vue": 8
+ },
+ "d/disquisitiones-magicae-4": {
+  "l": 1388,
+  "h": 1800,
+  "ls": 560,
+  "hs": 726,
+  "doc": "disquisitiones-magicae",
+  "vue": 4
+ },
+ "d/dogme-et-rituel-7": {
+  "l": 1125,
+  "h": 1800,
+  "ls": 475,
+  "hs": 760,
+  "doc": "dogme-et-rituel",
+  "vue": 7
+ },
+ "d/dogme-et-rituel-8": {
+  "l": 1125,
+  "h": 1800,
+  "ls": 475,
+  "hs": 760,
+  "doc": "dogme-et-rituel",
+  "vue": 8
+ },
+ "d/douze-clefs-21": {
+  "l": 1168,
+  "h": 1800,
+  "ls": 493,
+  "hs": 760,
+  "doc": "douze-clefs",
+  "vue": 21
+ },
+ "d/douze-clefs-6": {
+  "l": 1161,
+  "h": 1800,
+  "ls": 490,
+  "hs": 760,
+  "doc": "douze-clefs",
+  "vue": 6
+ },
+ "d/etteilla-tablette-8": {
+  "l": 1165,
+  "h": 1800,
+  "ls": 492,
+  "hs": 760,
+  "doc": "etteilla-tablette",
+  "vue": 8
+ },
+ "d/etteilla-tarot-1": {
+  "l": 1096,
+  "h": 1800,
+  "ls": 463,
+  "hs": 760,
+  "doc": "etteilla-tarot",
+  "vue": 1
+ },
+ "d/fama-fraternitatis-4": {
+  "l": 1077,
+  "h": 1800,
+  "ls": 455,
+  "hs": 760,
+  "doc": "fama-fraternitatis",
+  "vue": 4
+ },
+ "d/fourth-book-heptameron-64": {
+  "l": 1400,
+  "h": 1773,
+  "ls": 560,
+  "hs": 709,
+  "doc": "fourth-book-heptameron",
+  "vue": 64
+ },
+ "d/fourth-book-heptameron-96": {
+  "l": 1400,
+  "h": 1773,
+  "ls": 560,
+  "hs": 709,
+  "doc": "fourth-book-heptameron",
+  "vue": 96
+ },
+ "d/geomancie-knodius-250": {
+  "l": 1275,
+  "h": 1800,
+  "ls": 538,
+  "hs": 760,
+  "doc": "geomancie-knodius",
+  "vue": 250
+ },
+ "d/geomancie-knodius-40": {
+  "l": 1296,
+  "h": 1800,
+  "ls": 547,
+  "hs": 760,
+  "doc": "geomancie-knodius",
+  "vue": 40
+ },
+ "d/goetia-1916-10": {
+  "l": 1174,
+  "h": 1800,
+  "ls": 496,
+  "hs": 760,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
+ "d/goetia-1916-8": {
+  "l": 1174,
+  "h": 1800,
+  "ls": 496,
+  "hs": 760,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "d/goetia-1916-9": {
+  "l": 1174,
+  "h": 1800,
+  "ls": 496,
+  "hs": 760,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "d/horoscope-iskandar-12": {
+  "l": 1199,
+  "h": 1800,
+  "ls": 506,
+  "hs": 760,
+  "doc": "horoscope-iskandar",
+  "vue": 12
+ },
+ "d/horoscope-iskandar-189": {
+  "l": 1400,
+  "h": 1090,
+  "ls": 560,
+  "hs": 436,
+  "doc": "horoscope-iskandar",
+  "vue": 189
+ },
+ "d/index-benoit-xiv-6": {
+  "l": 1065,
+  "h": 1800,
+  "ls": 450,
+  "hs": 760,
+  "doc": "index-benoit-xiv",
+  "vue": 6
+ },
+ "d/justice-criminelle-lorraine-6": {
+  "l": 1110,
+  "h": 1800,
+  "ls": 469,
+  "hs": 760,
+  "doc": "justice-criminelle-lorraine",
+  "vue": 6
+ },
+ "d/key-of-solomon-mathers-7": {
+  "l": 1251,
+  "h": 1800,
+  "ls": 528,
+  "hs": 760,
+  "doc": "key-of-solomon-mathers",
+  "vue": 7
+ },
+ "d/key-of-solomon-mathers-8": {
+  "l": 1221,
+  "h": 1800,
+  "ls": 516,
+  "hs": 760,
+  "doc": "key-of-solomon-mathers",
+  "vue": 8
+ },
+ "d/malleus-maleficarum-6": {
+  "l": 1338,
+  "h": 1800,
+  "ls": 560,
+  "hs": 753,
+  "doc": "malleus-maleficarum",
+  "vue": 6
+ },
+ "d/malleus-maleficarum-8": {
+  "l": 1338,
+  "h": 1800,
+  "ls": 560,
+  "hs": 753,
+  "doc": "malleus-maleficarum",
+  "vue": 8
+ },
+ "d/monas-hieroglyphica-56": {
+  "l": 1296,
+  "h": 1800,
+  "ls": 547,
+  "hs": 760,
+  "doc": "monas-hieroglyphica",
+  "vue": 56
+ },
+ "d/monas-hieroglyphica-8": {
+  "l": 1314,
+  "h": 1800,
+  "ls": 555,
+  "hs": 760,
+  "doc": "monas-hieroglyphica",
+  "vue": 8
+ },
+ "d/monde-primitif-710": {
+  "l": 1390,
+  "h": 1800,
+  "ls": 560,
+  "hs": 725,
+  "doc": "monde-primitif",
+  "vue": 710
+ },
+ "d/monde-primitif-714": {
+  "l": 1390,
+  "h": 1800,
+  "ls": 560,
+  "hs": 725,
+  "doc": "monde-primitif",
+  "vue": 714
+ },
+ "d/monde-primitif-8": {
+  "l": 1390,
+  "h": 1800,
+  "ls": 560,
+  "hs": 725,
+  "doc": "monde-primitif",
+  "vue": 8
+ },
+ "d/mutus-liber-14": {
+  "l": 1233,
+  "h": 1800,
+  "ls": 521,
+  "hs": 760,
+  "doc": "mutus-liber",
+  "vue": 14
+ },
+ "d/mutus-liber-6": {
+  "l": 1237,
+  "h": 1800,
+  "ls": 522,
+  "hs": 760,
+  "doc": "mutus-liber",
+  "vue": 6
+ },
+ "d/mutus-liber-8": {
+  "l": 1237,
+  "h": 1800,
+  "ls": 522,
+  "hs": 760,
+  "doc": "mutus-liber",
+  "vue": 8
+ },
+ "d/petit-albert-3": {
+  "l": 1071,
+  "h": 1800,
+  "ls": 452,
+  "hs": 760,
+  "doc": "petit-albert",
+  "vue": 3
+ },
+ "d/petit-albert-4": {
+  "l": 1071,
+  "h": 1800,
+  "ls": 452,
+  "hs": 760,
+  "doc": "petit-albert",
+  "vue": 4
+ },
+ "d/philosophie-occulte-1567-4": {
+  "l": 1323,
+  "h": 1800,
+  "ls": 559,
+  "hs": 760,
+  "doc": "philosophie-occulte-1567",
+  "vue": 4
+ },
+ "d/pimander-4": {
+  "l": 1400,
+  "h": 1749,
+  "ls": 560,
+  "hs": 700,
+  "doc": "pimander",
+  "vue": 4
+ },
+ "d/polygraphia-477": {
+  "l": 1314,
+  "h": 1800,
+  "ls": 555,
+  "hs": 760,
+  "doc": "polygraphia",
+  "vue": 477
+ },
+ "d/polygraphia-8": {
+  "l": 1238,
+  "h": 1800,
+  "ls": 523,
+  "hs": 760,
+  "doc": "polygraphia",
+  "vue": 8
+ },
+ "d/ripley-scroll-5": {
+  "l": 1163,
+  "h": 1800,
+  "ls": 491,
+  "hs": 760,
+  "doc": "ripley-scroll",
+  "vue": 5
+ },
+ "d/ripley-scroll-7": {
+  "l": 1163,
+  "h": 1800,
+  "ls": 491,
+  "hs": 760,
+  "doc": "ripley-scroll",
+  "vue": 7
+ },
+ "d/ripley-scroll-8": {
+  "l": 1163,
+  "h": 1800,
+  "ls": 491,
+  "hs": 760,
+  "doc": "ripley-scroll",
+  "vue": 8
+ },
+ "d/schicksalsbuch-180": {
+  "l": 1362,
+  "h": 1800,
+  "ls": 560,
+  "hs": 740,
+  "doc": "schicksalsbuch",
+  "vue": 180
+ },
+ "d/schicksalsbuch-27": {
+  "l": 1362,
+  "h": 1800,
+  "ls": 560,
+  "hs": 740,
+  "doc": "schicksalsbuch",
+  "vue": 27
+ },
+ "d/schicksalsbuch-45": {
+  "l": 1362,
+  "h": 1800,
+  "ls": 560,
+  "hs": 740,
+  "doc": "schicksalsbuch",
+  "vue": 45
+ },
+ "d/steganographia-1": {
+  "l": 1343,
+  "h": 1800,
+  "ls": 560,
+  "hs": 751,
+  "doc": "steganographia",
+  "vue": 1
+ },
+ "d/steganographia-11": {
+  "l": 1323,
+  "h": 1800,
+  "ls": 559,
+  "hs": 760,
+  "doc": "steganographia",
+  "vue": 11
+ },
+ "d/tarot-des-bohemiens-10": {
+  "l": 1177,
+  "h": 1800,
+  "ls": 497,
+  "hs": 760,
+  "doc": "tarot-des-bohemiens",
+  "vue": 10
+ },
+ "d/tarot-des-bohemiens-8": {
+  "l": 1177,
+  "h": 1800,
+  "ls": 497,
+  "hs": 760,
+  "doc": "tarot-des-bohemiens",
+  "vue": 8
+ },
+ "d/the-magus-174": {
+  "l": 1380,
+  "h": 1800,
+  "ls": 560,
+  "hs": 730,
+  "doc": "the-magus",
+  "vue": 174
+ },
+ "d/the-magus-194": {
+  "l": 1340,
+  "h": 1800,
+  "ls": 560,
+  "hs": 752,
+  "doc": "the-magus",
+  "vue": 194
+ },
+ "d/the-magus-256": {
+  "l": 1323,
+  "h": 1800,
+  "ls": 559,
+  "hs": 760,
+  "doc": "the-magus",
+  "vue": 256
+ },
+ "d/the-magus-272": {
+  "l": 1355,
+  "h": 1800,
+  "ls": 560,
+  "hs": 744,
+  "doc": "the-magus",
+  "vue": 272
+ },
+ "d/true-faithful-relation-10": {
+  "l": 1148,
+  "h": 1800,
+  "ls": 485,
+  "hs": 760,
+  "doc": "true-faithful-relation",
+  "vue": 10
+ },
+ "d/true-faithful-relation-8": {
+  "l": 1079,
+  "h": 1800,
+  "ls": 456,
+  "hs": 760,
+  "doc": "true-faithful-relation",
+  "vue": 8
+ },
+ "d/utriusque-cosmi-16": {
+  "l": 940,
+  "h": 1800,
+  "ls": 397,
+  "hs": 760,
+  "doc": "utriusque-cosmi",
+  "vue": 16
+ },
+ "d/utriusque-cosmi-34": {
+  "l": 1182,
+  "h": 1800,
+  "ls": 499,
+  "hs": 760,
+  "doc": "utriusque-cosmi",
+  "vue": 34
+ },
+ "d/utriusque-cosmi-8": {
+  "l": 1205,
+  "h": 1800,
+  "ls": 509,
+  "hs": 760,
+  "doc": "utriusque-cosmi",
+  "vue": 8
+ },
+ "e/abigor": {
+  "l": 760,
+  "h": 796,
+  "ls": 480,
+  "hs": 503,
+  "doc": "dictionnaire-infernal",
+  "vue": 16
+ },
+ "e/adramelech": {
+  "l": 717,
+  "h": 833,
+  "ls": 480,
+  "hs": 557,
+  "doc": "dictionnaire-infernal",
+  "vue": 21
+ },
+ "e/alocer": {
+  "l": 756,
+  "h": 840,
+  "ls": 480,
+  "hs": 533,
+  "doc": "dictionnaire-infernal",
+  "vue": 35
+ },
+ "e/amduscias": {
+  "l": 696,
+  "h": 833,
+  "ls": 480,
+  "hs": 574,
+  "doc": "dictionnaire-infernal",
+  "vue": 37
+ },
+ "e/amon": {
+  "l": 732,
+  "h": 840,
+  "ls": 480,
+  "hs": 551,
+  "doc": "dictionnaire-infernal",
+  "vue": 41
+ },
+ "e/andras": {
+  "l": 736,
+  "h": 837,
+  "ls": 480,
+  "hs": 546,
+  "doc": "dictionnaire-infernal",
+  "vue": 45
+ },
+ "e/asmodee": {
+  "l": 747,
+  "h": 825,
+  "ls": 480,
+  "hs": 530,
+  "doc": "dictionnaire-infernal",
+  "vue": 68
+ },
+ "e/astaroth": {
+  "l": 729,
+  "h": 840,
+  "ls": 480,
+  "hs": 553,
+  "doc": "dictionnaire-infernal",
+  "vue": 69
+ },
+ "e/bael": {
+  "l": 760,
+  "h": 825,
+  "ls": 480,
+  "hs": 521,
+  "doc": "dictionnaire-infernal",
+  "vue": 84
+ },
+ "e/barbatos": {
+  "l": 724,
+  "h": 824,
+  "ls": 480,
+  "hs": 546,
+  "doc": "dictionnaire-infernal",
+  "vue": 92
+ },
+ "e/behemoth": {
+  "l": 693,
+  "h": 834,
+  "ls": 480,
+  "hs": 578,
+  "doc": "dictionnaire-infernal",
+  "vue": 99
+ },
+ "e/belphegor": {
+  "l": 760,
+  "h": 834,
+  "ls": 480,
+  "hs": 527,
+  "doc": "dictionnaire-infernal",
+  "vue": 102
+ },
+ "e/belzebuth": {
+  "l": 724,
+  "h": 840,
+  "ls": 480,
+  "hs": 557,
+  "doc": "dictionnaire-infernal",
+  "vue": 102
+ },
+ "e/buer": {
+  "l": 756,
+  "h": 840,
+  "ls": 480,
+  "hs": 533,
+  "doc": "dictionnaire-infernal",
+  "vue": 136
+ },
+ "e/caacrinolaas": {
+  "l": 760,
+  "h": 840,
+  "ls": 480,
+  "hs": 531,
+  "doc": "dictionnaire-infernal",
+  "vue": 139
+ },
+ "e/caym": {
+  "l": 735,
+  "h": 840,
+  "ls": 480,
+  "hs": 549,
+  "doc": "dictionnaire-infernal",
+  "vue": 160
+ },
+ "e/deumus": {
+  "l": 760,
+  "h": 817,
+  "ls": 480,
+  "hs": 516,
+  "doc": "dictionnaire-infernal",
+  "vue": 222
+ },
+ "e/flauros": {
+  "l": 684,
+  "h": 840,
+  "ls": 480,
+  "hs": 589,
+  "doc": "dictionnaire-infernal",
+  "vue": 291
+ },
+ "e/furfur": {
+  "l": 733,
+  "h": 831,
+  "ls": 480,
+  "hs": 544,
+  "doc": "dictionnaire-infernal",
+  "vue": 303
+ },
+ "e/ipes": {
+  "l": 692,
+  "h": 822,
+  "ls": 480,
+  "hs": 571,
+  "doc": "dictionnaire-infernal",
+  "vue": 379
+ },
+ "e/leonard": {
+  "l": 668,
+  "h": 840,
+  "ls": 480,
+  "hs": 604,
+  "doc": "dictionnaire-infernal",
+  "vue": 417
+ },
+ "e/malphas": {
+  "l": 722,
+  "h": 822,
+  "ls": 480,
+  "hs": 546,
+  "doc": "dictionnaire-infernal",
+  "vue": 452
+ },
+ "e/mammon": {
+  "l": 760,
+  "h": 806,
+  "ls": 480,
+  "hs": 509,
+  "doc": "dictionnaire-infernal",
+  "vue": 452
+ },
+ "e/moloch": {
+  "l": 757,
+  "h": 840,
+  "ls": 480,
+  "hs": 533,
+  "doc": "dictionnaire-infernal",
+  "vue": 483
+ },
+ "e/nybbas": {
+  "l": 760,
+  "h": 837,
+  "ls": 480,
+  "hs": 529,
+  "doc": "dictionnaire-infernal",
+  "vue": 509
+ },
+ "e/orobas": {
+  "l": 735,
+  "h": 836,
+  "ls": 480,
+  "hs": 546,
+  "doc": "dictionnaire-infernal",
+  "vue": 523
+ },
+ "e/ronwe": {
+  "l": 747,
+  "h": 840,
+  "ls": 480,
+  "hs": 540,
+  "doc": "dictionnaire-infernal",
+  "vue": 597
+ },
+ "e/scox": {
+  "l": 760,
+  "h": 806,
+  "ls": 480,
+  "hs": 509,
+  "doc": "dictionnaire-infernal",
+  "vue": 614
+ },
+ "e/stolas": {
+  "l": 719,
+  "h": 833,
+  "ls": 480,
+  "hs": 556,
+  "doc": "dictionnaire-infernal",
+  "vue": 648
+ },
+ "e/ukobach": {
+  "l": 760,
+  "h": 762,
+  "ls": 480,
+  "hs": 481,
+  "doc": "dictionnaire-infernal",
+  "vue": 685
+ },
+ "e/volac": {
+  "l": 760,
+  "h": 839,
+  "ls": 480,
+  "hs": 530,
+  "doc": "dictionnaire-infernal",
+  "vue": 709
+ },
+ "e/wall": {
+  "l": 668,
+  "h": 829,
+  "ls": 480,
+  "hs": 596,
+  "doc": "dictionnaire-infernal",
+  "vue": 713
+ },
+ "e/zaebos": {
+  "l": 760,
+  "h": 813,
+  "ls": 480,
+  "hs": 513,
+  "doc": "dictionnaire-infernal",
+  "vue": 724
+ },
+ "o/alchimiste-bruegel": {
+  "l": 1400,
+  "h": 1051,
+  "ls": 560,
+  "hs": 420,
+  "doc": "alchimiste-bruegel",
+  "source": "https://www.metmuseum.org/art/collection/search/366817"
+ },
+ "o/amulette-lamashtu": {
+  "l": 1400,
+  "h": 1532,
+  "ls": 560,
+  "hs": 613,
+  "doc": "amulette-lamashtu",
+  "source": "https://www.metmuseum.org/art/collection/search/326961"
+ },
+ "o/astrolabe-al-ashraf": {
+  "l": 1348,
+  "h": 1800,
+  "ls": 560,
+  "hs": 748,
+  "doc": "astrolabe-al-ashraf",
+  "source": "https://www.metmuseum.org/art/collection/search/444408"
+ },
+ "o/baguette-apotropaique": {
+  "l": 1400,
+  "h": 788,
+  "ls": 560,
+  "hs": 315,
+  "doc": "baguette-apotropaique",
+  "source": "https://www.metmuseum.org/art/collection/search/545740"
+ },
+ "o/bol-incantatoire-mandeen": {
+  "l": 1361,
+  "h": 1800,
+  "ls": 560,
+  "hs": 741,
+  "doc": "bol-incantatoire-mandeen",
+  "source": "https://www.metmuseum.org/art/collection/search/322404"
+ },
+ "o/faust-rembrandt": {
+  "l": 1400,
+  "h": 1799,
+  "ls": 560,
+  "hs": 720,
+  "doc": "faust-rembrandt",
+  "source": "https://www.metmuseum.org/art/collection/search/359924"
+ },
+ "o/pendentif-pazuzu": {
+  "l": 1400,
+  "h": 1719,
+  "ls": 560,
+  "hs": 688,
+  "doc": "pendentif-pazuzu",
+  "source": "https://www.metmuseum.org/art/collection/search/327485"
+ },
+ "o/rouleau-talismanique": {
+  "l": 661,
+  "h": 1800,
+  "ls": 279,
+  "hs": 760,
+  "doc": "rouleau-talismanique",
+  "source": "https://www.metmuseum.org/art/collection/search/452895"
+ },
+ "o/sorciere-durer": {
+  "l": 1114,
+  "h": 1800,
+  "ls": 470,
+  "hs": 760,
+  "doc": "sorciere-durer",
+  "source": "https://www.metmuseum.org/art/collection/search/391137"
+ },
+ "o/sorcieres-baldung": {
+  "l": 1260,
+  "h": 1800,
+  "ls": 532,
+  "hs": 760,
+  "doc": "sorcieres-baldung",
+  "source": "https://www.metmuseum.org/art/collection/search/336235"
+ },
+ "o/stele-magique-metternich": {
+  "l": 1350,
+  "h": 1800,
+  "ls": 560,
+  "hs": 747,
+  "doc": "stele-magique-metternich",
+  "source": "https://www.metmuseum.org/art/collection/search/546037"
+ },
+ "p/kelley-cimetiere": {
+  "l": 1120,
+  "h": 1800,
+  "ls": 473,
+  "hs": 760,
+  "source": "https://iiif.wellcomecollection.org/image/V0003199/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/portrait-agrippa": {
+  "l": 1074,
+  "h": 1800,
+  "ls": 453,
+  "hs": 760,
+  "source": "https://iiif.wellcomecollection.org/image/V0000053EL/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/portrait-dee": {
+  "l": 1200,
+  "h": 1257,
+  "ls": 560,
+  "hs": 587,
+  "source": "https://iiif.wellcomecollection.org/image/V0001506/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/portrait-fludd": {
+  "l": 1200,
+  "h": 1751,
+  "ls": 521,
+  "hs": 760,
+  "source": "https://iiif.wellcomecollection.org/image/V0001947/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/portrait-hopkins": {
+  "l": 1200,
+  "h": 1589,
+  "ls": 560,
+  "hs": 742,
+  "source": "https://iiif.wellcomecollection.org/image/V0025870/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/portrait-kelley": {
+  "l": 1200,
+  "h": 1732,
+  "ls": 527,
+  "hs": 760,
+  "source": "https://iiif.wellcomecollection.org/image/V0003198/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/portrait-paracelse": {
+  "l": 1200,
+  "h": 1676,
+  "ls": 544,
+  "hs": 760,
+  "source": "https://iiif.wellcomecollection.org/image/V0004452/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/portrait-tritheme": {
+  "l": 1200,
+  "h": 1510,
+  "ls": 560,
+  "hs": 705,
+  "source": "https://iiif.wellcomecollection.org/image/V0005905/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ },
+ "p/sabbat-gravure": {
+  "l": 1201,
+  "h": 775,
+  "ls": 560,
+  "hs": 361,
+  "source": "https://iiif.wellcomecollection.org/image/V0025816/info.json",
+  "credit": "Wellcome Collection, domaine public"
+ }
+}

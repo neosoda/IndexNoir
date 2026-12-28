@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import { image } from '@/lib/images';
+import { suite } from '@/lib/typo';
+import { lienLecteur } from '@/lib/donnees';
+const s = await getCollection('symboles');
+const docs = Object.fromEntries((await getCollection('documents')).map((d) => [d.id, d.data]));
+const familles = [...new Set(s.map((x) => x.data.famille))];
+---
+<Base titre="Sceaux et symboles" description="Pentacles, cercles, alphabets et figures philosophiques, chacun relié à la page exacte du document où il se trouve.">
+  <div class="cadre">
+    <header><h1>Sceaux et symboles</h1><p>Aucun signe de cette page n’a été redessiné. Chacun ouvre, dans le lecteur, la page de l’original où il se trouve : approchez-vous jusqu’au trait de plume.</p></header>
+    <nav class="outil" aria-label="Familles">{familles.map((f, i) => <a href={`#f${i}`}>{f}</a>)}</nav>
+    {familles.map((f, i) => (
+      <section id={`f${i}`}>
+        <h2>{f}</h2>
+        <div class="mur">
+          {s.filter((x) => x.data.famille === f).map((x) => { const im = image(x.data.image); const d = docs[x.data.doc]; return (
+            <figure>
+              <a href={lienLecteur(x.data.doc, x.data.vue)} aria-label={`Ouvrir ${x.data.nom} dans le lecteur`}><img src={im.petite} srcset={`${im.petite} ${im.ls}w, ${im.grande} ${im.l}w`} sizes="(max-width: 40rem) 90vw, 24rem" width={im.l} height={im.h} alt={`${x.data.nom}, ${d.titre}`} loading="lazy" /></a>
+              <figcaption><h3>{x.data.nom}</h3><p>{x.data.texte}</p><p class="outil discret"><a href={`/documents/${x.data.doc}/`}>{d.titre}, {suite(d.date)}, vue {x.data.vue + 1}</a></p></figcaption>
+            </figure>); })}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>
+<style>
+  header { display: grid; grid-template-columns: 1fr minmax(0, 32rem); gap: 1.4rem 4rem; align-items: end; padding-block: clamp(2.4rem, 6vw, 5rem) 2rem; }
+  header p { font-size: 1.2rem; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 1.8rem; border-block: 1px solid var(--color-filet); }
+  nav a { display: inline-flex; align-items: center; min-height: 3rem; }
+  section { padding-block: 3rem 1rem; }
+  h2 { font-style: italic; margin-bottom: 1.6rem; }
+  .mur { columns: 19rem 4; column-gap: 2rem; }
+  figure { margin: 0 0 2.6rem; break-inside: avoid; }
+  figure a { display: block; }
+  figure img { width: 100%; display: block; transition: filter 0.25s; }
+  figure a:hover img { filter: brightness(1.12); }
+  h3 { margin-top: 0.8rem; font-size: 1.35rem; }
+  figcaption p { line-height: 1.42; margin-top: 0.25rem; }
+  @media (max-width: 56rem) { header { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,135 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Fac from '@/components/Fac.astro';
+import { collections } from '@/data/collections';
+import { suite } from '@/lib/typo';
+import { image, estGravure } from '@/lib/images';
+import { parDate, siecle, pluriel, lienLecteur } from '@/lib/donnees';
+
+export function getStaticPaths() {
+  return collections.filter((c) => c.genre === 'documents').map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const docs = (await getCollection('documents', (d) => d.data.collections.includes(c.slug))).sort(parDate);
+const transcrits = new Set((await getCollection('passages')).map((p) => p.data.doc));
+const im = image(c.image);
+const uniques = (f: (d: (typeof docs)[number]) => string | string[]) => [...new Set(docs.flatMap(f))].filter(Boolean);
+// Un filtre n'apparaît que s'il distingue réellement les documents de la salle.
+const filtres = [
+  { cle: 'siecle', nom: 'Époque', valeurs: uniques((d) => siecle(d.data.annee)) },
+  { cle: 'type', nom: 'Nature', valeurs: uniques((d) => d.data.type).sort() },
+  { cle: 'langue', nom: 'Langue', valeurs: uniques((d) => d.data.langues).sort() },
+  { cle: 'lieu', nom: 'Conservation', valeurs: uniques((d) => d.data.institution).sort() },
+].filter((f) => f.valeurs.length > 1);
+const suivante = collections[(collections.indexOf(collections.find((x) => x.slug === c.slug)!) + 1) % collections.length];
+---
+<Base titre={c.nom} description={c.intro} image={`/img/${c.image}.webp`}>
+  <header class="cadre tete" data-pagefind-body data-pagefind-filter="rubrique:Collections">
+    <div>
+      <h1>{c.nom}</h1>
+      <p class="intro">{c.intro}</p>
+    </div>
+    <Fac cle={c.image} alt={c.legende} legende={c.legende} href={im.doc && im.vue !== undefined ? lienLecteur(im.doc, im.vue) : im.doc ? `/documents/${im.doc}/` : undefined} etiquette={`Voir ${c.legende}`} prioritaire />
+  </header>
+
+  <section class="cadre salle" aria-label="Documents de la collection">
+    <form class="filtres" role="search" aria-label="Filtrer la collection">
+      {filtres.map((f) => (
+        <label class="outil"><span>{f.nom}</span>
+          <select class="champ" name={f.cle}><option value="">Toutes</option>{f.valeurs.map((v) => <option>{v}</option>)}</select>
+        </label>
+      ))}
+      <label class="outil"><span>Ordre</span><select class="champ" name="ordre"><option value="">Du plus ancien au plus récent</option><option value="recent">Du plus récent au plus ancien</option><option value="titre">Par titre</option></select></label>
+      <label class="outil coche"><input type="checkbox" name="lisible" /> Avec transcription</label>
+      <button type="reset" class="bouton">Effacer les filtres</button>
+    </form>
+    <p class="outil compte" role="status">{pluriel(docs.length, 'document')}</p>
+
+    <ul class="liste">
+      {docs.map((d) => {
+        const i = d.data.images[0] && image(d.data.images[0].cle);
+        return (
+          <li data-siecle={siecle(d.data.annee)} data-type={d.data.type} data-langue={d.data.langues.join('|')} data-lieu={d.data.institution} data-annee={d.data.annee} data-titre={d.data.titre} data-lisible={transcrits.has(d.id) ? '1' : ''}>
+            <a href={`/documents/${d.id}/`} class="entree">
+              <span class:list={['vignette', { gravure: i && estGravure(i.cle) }]}>
+                {i ? <img src={i.petite} width={i.ls} height={i.hs} alt="" loading="lazy" /> : <span class="vide outil">{d.data.image_distante ? 'Image à distance' : 'Sans image'}</span>}
+              </span>
+              <span class="mots">
+                <span class="titre">{d.data.titre}</span>
+                <span class="outil discret">{d.data.auteur}, {suite(d.data.date)}</span>
+                <span class="res">{d.data.resume}</span>
+                <span class="outil discret">{d.data.institution}{transcrits.has(d.id) && <>. <b>Passages transcrits</b></>}</span>
+              </span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+    <div class="vide-etat" hidden>
+      <p class="ital">Aucun document de cette salle ne répond à ces critères.</p>
+      <p>Retirez un filtre, ou cherchez dans toute la bibliothèque depuis la <a href="/recherche/">recherche intégrale</a>.</p>
+    </div>
+  </section>
+  <nav class="cadre suivante" aria-label="Salle suivante"><p class="outil discret">Salle suivante</p><a class="doigt" href={suivante.href}>{suivante.nom}</a></nav>
+</Base>
+<script>
+  const form = document.querySelector<HTMLFormElement>('.filtres')!;
+  const liste = document.querySelector<HTMLElement>('.liste')!;
+  const items = [...liste.children] as HTMLElement[];
+  const compte = document.querySelector<HTMLElement>('.compte')!, vide = document.querySelector<HTMLElement>('.vide-etat')!;
+  const q = new URLSearchParams(location.search);
+  for (const el of form.elements as unknown as HTMLInputElement[]) if (el.name && q.has(el.name)) { if (el.type === 'checkbox') el.checked = true; else el.value = q.get(el.name)!; }
+  const appliquer = () => {
+    const f = new FormData(form);
+    const p = new URLSearchParams();
+    for (const [k, v] of f) if (v) p.set(k, String(v));
+    history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+    let n = 0;
+    for (const i of items) {
+      const ok = ['siecle', 'type', 'langue', 'lieu'].every((k) => !f.get(k) || i.dataset[k]!.split('|').includes(String(f.get(k)))) && (!f.get('lisible') || i.dataset.lisible === '1');
+      i.hidden = !ok;
+      if (ok) n++;
+    }
+    const o = f.get('ordre');
+    items.sort((a, b) => (o === 'titre' ? a.dataset.titre!.localeCompare(b.dataset.titre!, 'fr') : (o === 'recent' ? -1 : 1) * (Number(a.dataset.annee) - Number(b.dataset.annee))));
+    liste.append(...items);
+    compte.textContent = n === items.length ? `${n} documents` : `${n} sur ${items.length} documents`;
+    vide.hidden = n > 0;
+  };
+  form.addEventListener('input', appliquer);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('reset', () => setTimeout(appliquer));
+  if (location.search) appliquer();
+</script>
+<style>
+  .tete { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(1.5rem, 5vw, 5rem); padding-block: clamp(2rem, 5vw, 4rem); align-items: end; }
+  .intro { font-size: 1.25rem; line-height: 1.48; max-width: 38rem; margin-top: 1.4rem; }
+  .tete :global(img) { max-height: 62vh; object-fit: contain; object-position: left bottom; }
+  .tete :global(.plaque) { background: none; }
+  .salle { padding-block: 1.5rem 3rem; border-top: 1px solid var(--color-filet); }
+  .filtres { display: flex; flex-wrap: wrap; gap: 0.9rem 1.1rem; align-items: end; }
+  .filtres label { display: grid; gap: 0.25rem; flex: 0 1 12rem; }
+  .filtres .coche { display: flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; flex-basis: auto; }
+  .coche input { width: 1.25rem; height: 1.25rem; accent-color: var(--color-bronze); }
+  .compte { margin-block: 1.2rem 0.6rem; color: var(--color-cendre); }
+  .liste { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr)); gap: 0 clamp(2rem, 4vw, 4rem); }
+  .liste li { border-top: 1px solid var(--color-filet); }
+  .liste li[hidden] { display: none; }
+  .entree { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1.3rem; padding-block: 1.3rem; text-decoration: none; height: 100%; align-items: start; }
+  .vignette { display: block; background: #1c1a17; }
+  .vignette img { display: block; width: 100%; max-height: 11rem; object-fit: cover; object-position: top; transition: filter 0.25s; }
+  .vignette.gravure { background: var(--color-parchemin); padding: 0.5rem; }
+  .vide { display: grid; place-items: center; aspect-ratio: 3 / 4; padding: 0.6rem; text-align: center; color: var(--color-cendre); border: 1px solid var(--color-filet); }
+  .mots { display: grid; gap: 0.3rem; }
+  .titre { font-family: var(--font-titre); font-size: 1.42rem; line-height: 1.15; }
+  .entree:hover .titre { text-decoration: underline; text-decoration-color: var(--color-bronze); text-underline-offset: 0.18em; }
+  .entree:hover img { filter: brightness(1.12); }
+  .res { line-height: 1.42; }
+  .vide-etat { padding-block: 2.5rem; }
+  .vide-etat .ital { font-size: 1.6rem; margin-bottom: 0.5rem; }
+  .suivante { padding-block: 1.5rem 4rem; border-top: 3px double var(--color-filet); }
+  .suivante a { font-family: var(--font-titre); font-size: clamp(1.8rem, 3.4vw, 3rem); line-height: 1.15; margin-left: clamp(0rem, 3vw, 2.6rem); display: inline-block; }
+  @media (max-width: 56rem) { .tete { grid-template-columns: 1fr; } .suivante a { margin-left: 0; } }
+  @media (max-width: 34rem) { .entree { grid-template-columns: 5.6rem 1fr; gap: 1rem; } .filtres label { flex: 1 1 45%; } }
+</style>

@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import { statuts } from '@/data/statuts';
+import { prov } from '@/lib/donnees';
+const docs = await getCollection('documents');
+const ass = [...docs, ...(await getCollection('personnages'))].flatMap((d) => d.data.assertions);
+const numer = docs.filter((d) => d.data.iiif);
+const vues = numer.reduce((n, d) => n + (prov(d.data.iiif)?.vues ?? 0), 0);
+const passages = await getCollection('passages');
+---
+<Base titre="Méthode" description="Comment les documents sont choisis, vérifiés et décrits, et comment L’Index Noir distingue faits, croyances, légendes, interprétations et hypothèses.">
+  <div class="feuille"><div class="cadre page">
+    <header><h1>Méthode</h1><p class="ital">On peut étudier les démons sans y croire, et ceux qui y croyaient sans les mépriser.</p></header>
+    <div class="prose">
+      <h2>Ce qui entre dans l’Index</h2>
+      <p>Un document n’a de fiche que s’il existe dans une institution identifiée, sous une cote ou une référence vérifiable. {docs.length} documents répondent à cette règle. {numer.length} se lisent dans le lecteur, soit {vues.toLocaleString('fr-FR')} vues servies par les établissements eux-mêmes.</p>
+      <p>Pour chaque document, la notice de l’établissement, le manifeste IIIF et la mention de droits ont été consultés un par un. Quand une date de catalogue contredit le livre, la fiche le dit.</p>
+    </div>
+    <section id="statuts">
+      <h2>Cinq signes</h2>
+      <dl>{Object.entries(statuts).map(([k, s]) => <div><dt><span aria-hidden="true">{s.signe}</span>{s.nom}</dt><dd>{s.sens} <span class="outil">Employé {ass.filter((a) => a.statut === k).length} fois dans les fiches.</span></dd></div>)}</dl>
+    </section>
+    <div class="prose">
+      <h2>Textes, transcriptions, traductions</h2>
+      <p>{passages.length} passages sont transcrits. Ils ont été lus sur l’image, et non recopiés d’une reconnaissance automatique, sauf mention contraire. Les abréviations sont résolues, l’usage des lettres u et v est précisé pour chaque passage. Le reste de chaque volume n’est pas transcrit, et le lecteur l’indique.</p>
+      <h2>Ce qui a été fait avec une intelligence artificielle</h2>
+      <p>Les notices, les dossiers, les traductions et le code de ce site ont été rédigés avec Claude, un modèle d’Anthropic, à partir des documents et des études citées. Ils n’ont pas été relus par un comité scientifique. Une erreur reste possible : l’original est toujours à un clic, et il fait foi.</p>
+      <p>Aucune image de document n’a été générée, retouchée ou complétée. Les gravures du Dictionnaire infernal ont seulement été détourées de leur page.</p>
+      <h2>Le grimoire de l’accueil</h2>
+      <p>C’est une reconstitution en trois dimensions, modélisée pour ce site. Aucun livre réel n’a cette forme exacte. Le cuir de ses plats vient d’une photographie de la reliure du manuscrit 2000 de la Wellcome Collection ; les images de ses pages viennent des documents des collections.</p>
+      <h2>Ce qui manque</h2>
+      <ul>
+        <li>Gallica, la British Library, le British Museum et plusieurs dépôts d’archives n’autorisent pas la consultation automatique. Leurs documents sont cités ou signalés, mais les images ne s’affichent pas ici. Vous pouvez ouvrir leurs manifestes IIIF dans le lecteur quand ils en publient.</li>
+        <li>Les manuscrits du Lemegeton conservés à Londres, Sloane 2731 et 3825, n’ont pas de numérisation réutilisable. La fiche renvoie au catalogue.</li>
+        <li>Les pièces originales des procès lorrains sont aux Archives départementales de Meurthe-et-Moselle. Seules des éditions imprimées sont consultables ici.</li>
+        <li>Les cultures magiques hors d’Europe et du Proche-Orient ancien sont à peu près absentes. C’est une limite du corpus, pas un jugement.</li>
+      </ul>
+    </div>
+  </div></div>
+</Base>
+<style>
+  header { padding-block: clamp(2.4rem, 6vw, 5rem) 1rem; } header p { font-size: clamp(1.4rem, 2.6vw, 2.1rem); line-height: 1.25; max-width: 34rem; margin-top: 1rem; }
+  .page { padding-bottom: 5rem; }
+  #statuts { margin-block: 3rem 1rem; }
+  dl { margin-top: 1rem; } dl div { display: grid; grid-template-columns: 17rem minmax(0, var(--mesure)); gap: 0.3rem 2rem; padding-block: 1.1rem; border-top: 1px solid var(--color-filet); align-items: baseline; }
+  dt { font-family: var(--font-titre); font-size: 1.5rem; line-height: 1.1; display: flex; align-items: center; gap: 0.9rem; } dt span { font-family: var(--font-texte); font-size: 2.6rem; width: 2rem; text-align: center; color: var(--color-bordeaux); }
+  dd span { display: block; color: var(--color-brun); }
+  @media (max-width: 44rem) { dl div { grid-template-columns: 1fr; } }
+</style>

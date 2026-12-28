@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import { image, estGravure } from '@/lib/images';
+const d = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
+---
+<Base titre="Dossiers d’enquête" description="Quatre affaires suivies pièce à pièce : les procès de Lorraine, Loudun, le visage de Baël et le tarot des pharaons.">
+  <div class="cadre">
+    <header><h1>Dossiers d’enquête</h1><p>Chaque dossier part d’une question. Il montre les pièces, dit d’où elles viennent, et s’arrête où les sources s’arrêtent.</p></header>
+    {d.map((x) => { const i = image(x.data.image); return (
+      <a class="dossier" href={`/dossiers/${x.id}/`}>
+        <span class:list={['im', { gravure: estGravure(i.cle) }]}><img src={i.grande} width={i.l} height={i.h} alt="" loading={x.data.ordre === 1 ? 'eager' : 'lazy'} /></span>
+        <span class="m"><span class="t">{x.data.titre}</span><span class="q ital">{x.data.question}</span><span>{x.data.resume}</span><span class="outil discret">{x.data.periode}. {x.data.pieces.length} pièces au dossier</span></span>
+      </a>); })}
+  </div>
+</Base>
+<style>
+  header { display: grid; grid-template-columns: 1fr minmax(0, 32rem); gap: 1.4rem 4rem; align-items: end; padding-block: clamp(2.4rem, 6vw, 5rem) 2.4rem; }
+  header p { font-size: 1.2rem; }
+  .dossier { display: grid; grid-template-columns: minmax(0, 0.62fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 5rem); padding-block: clamp(2rem, 4vw, 3.4rem); border-top: 1px solid var(--color-filet); text-decoration: none; align-items: center; }
+  .dossier:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr); }
+  .dossier:nth-of-type(even) .im { order: 2; }
+  .im { display: block; height: clamp(16rem, 34vw, 27rem); overflow: hidden; background: #1c1a17; }
+  .im img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; transition: scale 0.9s var(--sortie); }
+  .im.gravure { background: var(--color-parchemin); padding: 1.6rem; } .im.gravure img { object-fit: contain; object-position: center; }
+  .dossier:hover img { scale: 1.03; }
+  .m { display: grid; gap: 0.8rem; max-width: 36rem; }
+  .t { font-family: var(--font-titre); font-size: clamp(2.1rem, 4.4vw, 3.8rem); line-height: 1.02; }
+  .q { font-size: 1.35rem; line-height: 1.3; }
+  @media (max-width: 48rem) { header, .dossier, .dossier:nth-of-type(even) { grid-template-columns: 1fr; } .dossier:nth-of-type(even) .im { order: 0; } }
+</style>

@@ -1,0 +1,50 @@
+# L'Index Noir
+
+Bibliothèque numérique francophone sur l'histoire de la magie, de la sorcellerie, de la démonologie et des sciences occultes.
+
+On entre par un grimoire en trois dimensions, posé sur une table. Ses pages mènent à treize salles et à de vrais documents, lus dans leur fac-similé et décrits avec leur cote, leurs droits et leur degré de certitude.
+
+![Le grimoire fermé](docs/captures/accueil-clos-ordinateur.jpg)
+
+![La table des salles](docs/captures/accueil-table-ordinateur.jpg)
+
+## Contenu
+
+- 66 documents, 37 personnages, 34 entités, 22 sceaux et symboles, 54 entrées de glossaire
+- 4 dossiers d'enquête, 53 dates, 37 lieux
+- lecteur IIIF avec transcription et traduction en regard, comparateur, atlas, graphe des relations, recherche intégrale
+- carnet de recherche conservé dans le navigateur, export BibTeX et RIS
+
+## Lancer
+
+Node 22 ou suivant.
+
+```
+npm install
+npm run build
+npm run preview
+```
+
+Le site répond sur http://localhost:4321. `npm run dev` suffit pour écrire, mais la recherche demande un build.
+
+Avec Docker :
+
+```
+docker compose up --build
+```
+
+## Documentation
+
+- [Technique](docs/technique.md) : architecture, scène, vérifications, déploiement sur Coolify
+- [Éditoriale](docs/editorial.md) : vérification des sources, statuts, limites connues
+- [Direction artistique](DESIGN.md)
+
+## Honnêteté
+
+Les documents sont conservés par les établissements cités. Leurs images ne sont ni générées ni redessinées. Le grimoire de l'accueil est une reconstitution. Les textes et le code ont été rédigés avec une IA et n'ont pas été relus par un comité scientifique.
+
+Les images gardent les droits indiqués sur chaque fiche. Caractères IM Fell, EB Garamond et Ysabeau sous licence OFL. Fond de carte Natural Earth, domaine public.
+
+![Les diables de Loudun](docs/captures/dossier-ordinateur.jpg)
+
+![Le lecteur](docs/captures/lecteur-ordinateur.jpg)

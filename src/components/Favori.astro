@@ -1,0 +1,40 @@
+---
+/** Boutons du carnet : favori et note rapide, et consigne la visite dans l'historique local. */
+interface Props { reference: string; titre: string; href: string; detail: string; image?: string }
+const p = Astro.props;
+---
+<div class="carnet sans-impression" data-ref={p.reference} data-titre={p.titre} data-href={p.href} data-detail={p.detail} data-image={p.image}>
+  <button type="button" class="bouton favori" aria-pressed="false">Garder dans mon carnet</button>
+  <button type="button" class="bouton ouvre" aria-expanded="false">Prendre une note</button>
+  <form hidden>
+    <label class="outil" for="note-rapide">Note sur « {p.titre} »</label>
+    <textarea id="note-rapide" class="champ" rows="4" required></textarea>
+    <button class="bouton bouton-plein" type="submit">Enregistrer la note</button>
+  </form>
+  <p class="etat outil" role="status"></p>
+</div>
+<script>
+  import { basculerFavori, estFavori, enregistrerNote, noterVisite } from '@/scripts/carnet';
+  for (const z of document.querySelectorAll<HTMLElement>('.carnet[data-ref]')) {
+    const { ref, titre, href, detail, image } = z.dataset as Record<string, string>;
+    const f = z.querySelector<HTMLButtonElement>('.favori')!, o = z.querySelector<HTMLButtonElement>('.ouvre')!;
+    const form = z.querySelector('form')!, zone = z.querySelector('textarea')!, etat = z.querySelector<HTMLElement>('.etat')!;
+    const peindre = (oui: boolean) => { f.setAttribute('aria-pressed', String(oui)); f.textContent = oui ? 'Dans mon carnet' : 'Garder dans mon carnet'; };
+    const panne = () => { etat.textContent = 'Ce navigateur refuse le stockage local. Le carnet est indisponible, sans doute à cause de la navigation privée.'; };
+    estFavori(ref).then(peindre).then(() => noterVisite({ ref, titre, href })).catch(panne);
+    f.addEventListener('click', () => basculerFavori({ ref, titre, href, detail, image }).then((oui) => { peindre(oui); etat.textContent = oui ? 'Ajouté au carnet.' : 'Retiré du carnet.'; }).catch(panne));
+    o.addEventListener('click', () => { form.hidden = !form.hidden; o.setAttribute('aria-expanded', String(!form.hidden)); if (!form.hidden) zone.focus(); });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!zone.value.trim()) return;
+      enregistrerNote({ texte: zone.value.trim(), ref, titre, href }).then(() => { zone.value = ''; form.hidden = true; o.setAttribute('aria-expanded', 'false'); etat.innerHTML = 'Note enregistrée. <a href="/carnet/">Ouvrir le carnet</a>'; }).catch(panne);
+    });
+  }
+</script>
+<style>
+  .carnet { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; }
+  form { flex-basis: 100%; display: grid; gap: 0.5rem; max-width: 32rem; justify-items: start; }
+  form[hidden] { display: none; }
+  .etat { flex-basis: 100%; min-height: 1.3em; }
+  :global(.feuille) .champ { background: #efe6d2; color: var(--color-encre); border-color: var(--color-brun); }
+</style>

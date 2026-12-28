@@ -1,0 +1,81 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import { cible, siecle, parDate } from '@/lib/donnees';
+const ev = await Promise.all((await getCollection('evenements')).sort((a, b) => a.data.annee - b.data.annee).map(async (e) => ({ id: e.id, ...e.data, vers: e.data.lien ? await cible(e.data.lien) : undefined })));
+const docs = (await getCollection('documents')).sort(parDate);
+const themes = { livres: 'Livres', proces: 'Procès et lois', savoirs: 'Savoirs et objets', societes: 'Sociétés' } as const;
+// Échelle par paliers : l'Antiquité est resserrée, l'époque moderne déployée. Les repères datés rendent le resserrement visible.
+const paliers = [[-1900, 0], [1200, 0.13], [1440, 0.24], [1760, 0.8], [1980, 1]] as const;
+const x = (a: number) => { for (let i = 1; i < paliers.length; i++) { const [a1, p1] = paliers[i], [a0, p0] = paliers[i - 1]; if (a <= a1) return ((p0 + ((a - a0) / (a1 - a0)) * (p1 - p0)) * 100).toFixed(2); } return '100'; };
+const reperes = [-1500, 0, 1200, 1450, 1500, 1550, 1600, 1650, 1700, 1750, 1850, 1950];
+const groupes = [...new Set(ev.map((e) => siecle(e.annee)))];
+---
+<Base titre="Chronologie" description="Livres, procès, savoirs et sociétés : les dates de l’histoire de la magie, de la Mésopotamie au XXe siècle.">
+  <header class="cadre tete"><h1>Chronologie</h1><p>{ev.length} dates. Survolez la frise pour lire, choisissez un point pour aller à sa notice. L’échelle est resserrée avant 1440 et après 1760.</p></header>
+  <div class="frise">
+    <div class="cadre">
+      <div class="filtres outil" role="group" aria-label="Thèmes">{Object.entries(themes).map(([k, n]) => <button type="button" class="bouton" data-theme={k} aria-pressed="true">{n}</button>)}</div>
+      <div class="defile" tabindex="0" role="region" aria-label="Frise, défilement horizontal">
+        <div class="axe">
+          {reperes.map((r) => <span class="rep outil" style={`left:${x(r)}%`}>{r < 0 ? `${-r} av.` : r}</span>)}
+          {Object.entries(themes).map(([k, n]) => (
+            <div class="voie" data-voie={k}><span class="nomvoie outil">{n}</span>
+              {ev.filter((e) => e.theme === k).map((e) => <a class="pt" href={`#e${e.id}`} style={`left:${x(e.annee)}%`} aria-label={`${e.date}, ${e.titre}`} data-date={e.date} data-titre={e.titre}><i /></a>)}
+            </div>
+          ))}
+          <div class="voie docs"><span class="nomvoie outil">Dans la bibliothèque</span>{docs.map((d) => <a class="pt doc" href={`/documents/${d.id}/`} style={`left:${x(d.data.annee)}%`} aria-label={`${d.data.date}, ${d.data.titre}, ouvrir la fiche`} data-date={d.data.date} data-titre={d.data.titre}><i /></a>)}</div>
+        </div>
+      </div>
+      <p class="lecture" aria-hidden="true"><span class="d"></span><span class="t">Chaque trait est une date.</span></p>
+    </div>
+  </div>
+  <div class="cadre liste" data-pagefind-body data-pagefind-filter="rubrique:Chronologie">
+    {groupes.map((g) => (
+      <section><h2>{g}</h2><ol>{ev.filter((e) => siecle(e.annee) === g).map((e) => (
+        <li id={`e${e.id}`} data-theme={e.theme}><p class="date">{e.date}</p><div><h3>{e.vers ? <a class="doigt" href={e.vers.href}>{e.titre}</a> : e.titre}</h3><p>{e.texte}</p><p class="outil discret">{themes[e.theme]}{e.vers && e.vers.nom !== e.titre && <>. {e.vers.nom}</>}</p></div></li>))}</ol></section>
+    ))}
+  </div>
+</Base>
+<script>
+  const d = document.querySelector('.lecture .d')!, t = document.querySelector('.lecture .t')!;
+  const dire = (e: Event) => { const p = (e.target as HTMLElement).closest<HTMLElement>('.pt'); if (p) { d.textContent = p.dataset.date!; t.textContent = p.dataset.titre!; } };
+  const axe = document.querySelector('.axe')!;
+  axe.addEventListener('pointerover', dire); axe.addEventListener('focusin', dire);
+  const b = [...document.querySelectorAll<HTMLButtonElement>('.filtres [data-theme]')];
+  b.forEach((x) => x.addEventListener('click', () => {
+    x.setAttribute('aria-pressed', String(x.getAttribute('aria-pressed') !== 'true'));
+    const oui = new Set(b.filter((y) => y.getAttribute('aria-pressed') === 'true').map((y) => y.dataset.theme));
+    document.querySelectorAll<HTMLElement>('.voie[data-voie]').forEach((v) => (v.hidden = !oui.has(v.dataset.voie)));
+    document.querySelectorAll<HTMLElement>('.liste li').forEach((l) => (l.hidden = !oui.has(l.dataset.theme)));
+    document.querySelectorAll<HTMLElement>('.liste section').forEach((s) => (s.hidden = !s.querySelector('li:not([hidden])')));
+  }));
+  const bouge = document.querySelector('.defile')!; bouge.scrollLeft = bouge.scrollWidth * 0.22;
+</script>
+<style>
+  .tete { display: grid; grid-template-columns: 1fr minmax(0, 32rem); gap: 1.4rem 4rem; align-items: end; padding-block: clamp(2.4rem, 6vw, 4.5rem) 2rem; }
+  .frise { background: var(--color-charbon); border-block: 1px solid var(--color-filet); padding-block: 1.4rem 1.6rem; }
+  .filtres { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
+  .defile { overflow-x: auto; scrollbar-color: #6d6350 transparent; }
+  .axe { position: relative; min-width: 62rem; padding: 2.2rem 0 0.4rem; }
+  .rep { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--color-filet); padding-left: 0.4rem; color: var(--color-cendre); pointer-events: none; }
+  .voie { position: relative; height: 3.4rem; border-top: 1px solid var(--color-filet); }
+  .voie[hidden] { display: none; }
+  .nomvoie { position: sticky; left: 0; display: inline-block; font-size: 0.86rem; color: var(--color-cendre); padding: 0.15rem 0.4rem 0 0; }
+  .pt { position: absolute; bottom: 0; translate: -50% 0; width: 1.5rem; height: 2.75rem; display: grid; place-items: end center; }
+  .pt i { width: 3px; height: 1.5rem; background: var(--color-parchemin); transition: height 0.2s, background-color 0.2s; }
+  .pt:hover, .pt:focus-visible { z-index: 2; } .pt:hover i, .pt:focus-visible i { height: 2.4rem; background: var(--color-bronze-clair); width: 5px; }
+  .voie[data-voie='proces'] i { background: #b5626c; }
+  .doc i { background: var(--color-bronze); width: 1px; }
+  .lecture { min-height: 2.6rem; margin-top: 0.9rem; font-family: var(--font-titre); font-size: 1.5rem; display: flex; flex-wrap: wrap; gap: 0 1.2rem; } .lecture .d { color: var(--color-bronze-clair); }
+  .liste { padding-block: 2rem 5rem; }
+  .liste section { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 1rem 3rem; padding-block: 2.2rem; border-top: 1px solid var(--color-filet); } .liste section[hidden], .liste li[hidden] { display: none; }
+  .liste section:first-child { border-top: 0; }
+  .liste h2 { position: sticky; top: calc(var(--h-entete) + 1.5rem); align-self: start; font-style: italic; font-size: 1.9rem; }
+  ol { list-style: none; padding: 0; }
+  li { display: grid; grid-template-columns: 11rem minmax(0, var(--mesure)); gap: 0 2.6rem; padding-block: 0.8rem; scroll-margin-top: 7rem; }
+  li:target { outline: 1px solid var(--color-bronze); outline-offset: 0.6rem; }
+  .date { font-family: var(--font-titre); font-size: 1.25rem; line-height: 1.25; color: var(--color-bronze-clair); }
+  @media (max-width: 60rem) { .tete, .liste section { grid-template-columns: 1fr; } .liste h2 { position: static; } }
+  @media (max-width: 40rem) { li { grid-template-columns: 1fr; } }
+</style>

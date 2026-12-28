@@ -1,0 +1,80 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import { image } from '@/lib/images';
+import { alphabetique } from '@/lib/donnees';
+const e = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
+const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.filter((x) => x.data.aspects.includes(a)).length > 1).sort(alphabetique);
+---
+<Base titre="Encyclopédie des entités" description="Les démons du Dictionnaire infernal, de la Pseudomonarchia de Weyer et de la Goetia, avec leurs notices sourcées et les gravures de 1863.">
+  <div class="feuille">
+    <div class="cadre">
+      <header>
+        <h1>Encyclopédie des entités</h1>
+        <div>
+          <p>{e.length} noms tirés de trois livres : l’inventaire de Johann Weyer, la <i>Goetia</i> anglaise et le <i>Dictionnaire infernal</i> de 1863, dont voici les gravures. Aucun de ces êtres n’est présenté comme réel. Ce qui l’est, c’est l’histoire de leurs noms.</p>
+          <p class="outil"><a href="/dossiers/le-visage-de-bael/">Comment ces visages ont été inventés</a></p>
+        </div>
+      </header>
+      <form class="filtres" aria-label="Filtrer les entités">
+        <label class="outil"><span>Nom</span><input class="champ" type="search" name="nom" placeholder="Stolas, Eligos…" autocomplete="off" /></label>
+        <label class="outil"><span>Source</span><select class="champ" name="source"><option value="">Toutes</option><option value="weyer">Citées par Weyer</option><option value="goetia">Dans la Goetia</option><option value="seul">Absentes des deux</option></select></label>
+        <label class="outil"><span>Aspect</span><select class="champ" name="aspect"><option value="">Tous</option>{aspects.map((a) => <option>{a}</option>)}</select></label>
+        <button class="bouton" type="reset">Effacer</button>
+        <p class="outil" role="status">{e.length} entités</p>
+      </form>
+      <ul class="planche">
+        {e.map((x) => {
+          const i = x.data.gravure ? image(`e/${x.id}`) : undefined;
+          return <li data-nom={[x.data.nom, ...x.data.variantes].join(' ').toLowerCase()} data-weyer={x.data.weyer ? 1 : ''} data-goetia={x.data.goetia ? 1 : ''} data-aspect={x.data.aspects.join('|')}>
+            <a href={`/entites/${x.id}/`}>
+              <span class="g">{i ? <img src={i.petite} width={i.ls} height={i.hs} alt={`Gravure de ${x.data.nom}, 1863`} loading="lazy" /> : <span class="sans outil">Sans gravure dans l’édition de 1863</span>}</span>
+              <span class="n">{x.data.nom}</span>
+              <span class="outil d">{x.data.nature}</span>
+            </a></li>;
+        })}
+      </ul>
+      <p class="rien" hidden>Aucune entité ne répond à ces critères. Essayez une autre graphie : les copistes en changeaient souvent.</p>
+    </div>
+  </div>
+</Base>
+<script>
+  const f = document.querySelector<HTMLFormElement>('.filtres')!;
+  const li = [...document.querySelectorAll<HTMLElement>('.planche li')];
+  const nu = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  const go = () => {
+    const d = new FormData(f), q = nu(String(d.get('nom') ?? '').trim()), s = d.get('source'), a = String(d.get('aspect') ?? '');
+    let n = 0;
+    for (const l of li) {
+      const w = l.dataset.weyer, g = l.dataset.goetia;
+      const ok = nu(l.dataset.nom!).includes(q) && (!s || (s === 'weyer' && w) || (s === 'goetia' && g) || (s === 'seul' && !w && !g)) && (!a || l.dataset.aspect!.split('|').includes(a));
+      l.hidden = !ok; if (ok) n++;
+    }
+    f.querySelector('[role=status]')!.textContent = `${n} ${n > 1 ? 'entités' : 'entité'}`;
+    document.querySelector<HTMLElement>('.rien')!.hidden = n > 0;
+  };
+  f.addEventListener('input', go); f.addEventListener('reset', () => setTimeout(go)); f.addEventListener('submit', (e) => e.preventDefault());
+</script>
+<style>
+  .feuille { padding-bottom: 5rem; }
+  header { display: grid; grid-template-columns: 1fr minmax(0, 34rem); gap: 1.4rem 4rem; align-items: end; padding-block: clamp(2.4rem, 5vw, 4.4rem) 2rem; }
+  header p { font-size: 1.12rem; } header p + p { margin-top: 0.7rem; font-size: 1rem; }
+  .filtres { display: flex; flex-wrap: wrap; gap: 0.9rem 1.1rem; align-items: end; padding-block: 1.2rem; border-block: 1px solid var(--color-filet); }
+  .filtres label { display: grid; gap: 0.25rem; flex: 0 1 13rem; }
+  .filtres [role=status] { margin-left: auto; align-self: center; }
+  .champ { background: #efe6d2; color: var(--color-encre); border-color: var(--color-brun); }
+  .champ::placeholder { color: #5b4d3e; }
+  .planche { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 13.5rem), 1fr)); gap: 2.6rem 1.6rem; padding-top: 2.4rem; }
+  .planche li[hidden] { display: none; }
+  .planche a { display: grid; grid-template-rows: 13rem auto auto; text-decoration: none; justify-items: center; text-align: center; }
+  .g { display: grid; place-items: end center; height: 13rem; width: 100%; }
+  .g img { max-height: 13rem; width: auto; max-width: 100%; object-fit: contain; transition: scale 0.5s var(--sortie); transform-origin: 50% 100%; }
+  a:hover img { scale: 1.05; }
+  .sans { max-width: 9rem; align-self: center; color: var(--color-brun); }
+  .n { font-family: var(--font-titre); font-size: 1.6rem; line-height: 1.1; margin-top: 0.8rem; }
+  a:hover .n { color: var(--color-bordeaux); text-decoration: underline; }
+  .d { color: var(--color-brun); }
+  .rien { padding-block: 3rem; font-size: 1.25rem; }
+  @media (max-width: 56rem) { header { grid-template-columns: 1fr; } }
+  @media (max-width: 34rem) { .planche a { grid-template-rows: 10rem auto auto; } .g, .g img { height: 10rem; max-height: 10rem; } .filtres label { flex: 1 1 44%; } }
+</style>

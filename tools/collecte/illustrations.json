@@ -1,0 +1,546 @@
+{
+ "documents": {
+  "clavicules-rabbi-salomon": [
+   4,
+   32,
+   52,
+   100,
+   168
+  ],
+  "clavicule-colorno": [
+   30,
+   0,
+   150,
+   162
+  ],
+  "clavicules-grand-grimoire": [
+   10,
+   9,
+   18
+  ],
+  "clavicules-papus": [
+   3
+  ],
+  "clavis-inferni": [
+   5,
+   0,
+   3,
+   7,
+   14,
+   18
+  ],
+  "compendium-rarissimum": [
+   4,
+   16,
+   32,
+   40,
+   46,
+   60
+  ],
+  "key-of-solomon-mathers": [
+   7,
+   8
+  ],
+  "goetia-1916": [
+   8,
+   9,
+   10
+  ],
+  "petit-albert": [
+   3,
+   4
+  ],
+  "ars-notoria": [
+   14
+  ],
+  "de-praestigiis-daemonum": [
+   0,
+   1,
+   464
+  ],
+  "dictionnaire-infernal": [
+   9,
+   10
+  ],
+  "demonomanie-des-sorciers": [
+   10
+  ],
+  "disquisitiones-magicae": [
+   4
+  ],
+  "daemonologie": [
+   14
+  ],
+  "diables-de-loudun": [
+   5,
+   6
+  ],
+  "daemonolatreia": [
+   3
+  ],
+  "malleus-maleficarum": [
+   6,
+   8
+  ],
+  "discours-execrable-des-sorciers": [
+   4
+  ],
+  "compendium-maleficarum": [
+   96,
+   104,
+   272,
+   280
+  ],
+  "justice-criminelle-lorraine": [
+   6
+  ],
+  "discoverie-of-witchcraft": [
+   8
+  ],
+  "polygraphia": [
+   8,
+   477
+  ],
+  "steganographia": [
+   1,
+   11
+  ],
+  "monas-hieroglyphica": [
+   8,
+   56
+  ],
+  "de-occulta-philosophia": [
+   4,
+   177,
+   183,
+   156,
+   288
+  ],
+  "philosophie-occulte-1567": [
+   4
+  ],
+  "cryptomenytices": [
+   8,
+   6
+  ],
+  "fourth-book-heptameron": [
+   96,
+   64
+  ],
+  "the-magus": [
+   174,
+   194,
+   256,
+   272
+  ],
+  "true-faithful-relation": [
+   10,
+   8
+  ],
+  "ripley-scroll": [
+   5,
+   7,
+   8
+  ],
+  "mutus-liber": [
+   6,
+   8,
+   14
+  ],
+  "atalanta-fugiens": [
+   8,
+   72,
+   100,
+   136
+  ],
+  "amphitheatrum-khunrath": [
+   19,
+   8,
+   13
+  ],
+  "pimander": [
+   4
+  ],
+  "douze-clefs": [
+   6,
+   21
+  ],
+  "chymische-hochzeit": [
+   4,
+   8
+  ],
+  "monde-primitif": [
+   8,
+   710,
+   714
+  ],
+  "etteilla-tarot": [
+   1
+  ],
+  "etteilla-tablette": [
+   8
+  ],
+  "geomancie-knodius": [
+   40,
+   250
+  ],
+  "christian-astrology": [
+   11,
+   12
+  ],
+  "utriusque-cosmi": [
+   8,
+   34,
+   16
+  ],
+  "horoscope-iskandar": [
+   189,
+   12
+  ],
+  "tarot-des-bohemiens": [
+   8,
+   10
+  ],
+  "schicksalsbuch": [
+   45,
+   27,
+   180
+  ],
+  "fama-fraternitatis": [
+   4
+  ],
+  "constitutions-anderson": [
+   8
+  ],
+  "dogme-et-rituel": [
+   7,
+   8
+  ],
+  "index-benoit-xiv": [
+   6
+  ]
+ },
+ "gravures_dictionnaire_infernal": {
+  "bael": {
+   "vue": 84,
+   "cadre": [
+    0.125,
+    0.5601,
+    0.365,
+    0.258
+   ]
+  },
+  "abigor": {
+   "vue": 16,
+   "cadre": [
+    0.1237,
+    0.2885,
+    0.355,
+    0.2388
+   ]
+  },
+  "adramelech": {
+   "vue": 21,
+   "cadre": [
+    0.1363,
+    0.5649,
+    0.3463,
+    0.2604
+   ]
+  },
+  "alocer": {
+   "vue": 35,
+   "cadre": [
+    0.1412,
+    0.117,
+    0.365,
+    0.2604
+   ]
+  },
+  "amduscias": {
+   "vue": 37,
+   "cadre": [
+    0.5325,
+    0.5513,
+    0.345,
+    0.2668
+   ]
+  },
+  "amon": {
+   "vue": 41,
+   "cadre": [
+    0.1187,
+    0.4607,
+    0.36,
+    0.2652
+   ]
+  },
+  "andras": {
+   "vue": 45,
+   "cadre": [
+    0.1187,
+    0.4079,
+    0.3588,
+    0.2628
+   ]
+  },
+  "asmodee": {
+   "vue": 68,
+   "cadre": [
+    0.1163,
+    0.2837,
+    0.37,
+    0.2668
+   ]
+  },
+  "astaroth": {
+   "vue": 69,
+   "cadre": [
+    0.545,
+    0.1571,
+    0.3688,
+    0.2724
+   ]
+  },
+  "barbatos": {
+   "vue": 92,
+   "cadre": [
+    0.1412,
+    0.355,
+    0.3463,
+    0.258
+   ]
+  },
+  "behemoth": {
+   "vue": 99,
+   "cadre": [
+    0.1375,
+    0.3229,
+    0.3387,
+    0.2636
+   ]
+  },
+  "belphegor": {
+   "vue": 102,
+   "cadre": [
+    0.1125,
+    0.1571,
+    0.37,
+    0.2604
+   ]
+  },
+  "belzebuth": {
+   "vue": 102,
+   "cadre": [
+    0.535,
+    0.1787,
+    0.3475,
+    0.2588
+   ]
+  },
+  "buer": {
+   "vue": 136,
+   "cadre": [
+    0.5337,
+    0.5665,
+    0.3387,
+    0.2412
+   ]
+  },
+  "caacrinolaas": {
+   "vue": 139,
+   "cadre": [
+    0.1338,
+    0.3213,
+    0.3387,
+    0.2404
+   ]
+  },
+  "caym": {
+   "vue": 160,
+   "cadre": [
+    0.1562,
+    0.1114,
+    0.3538,
+    0.2596
+   ]
+  },
+  "deumus": {
+   "vue": 222,
+   "cadre": [
+    0.115,
+    0.1514,
+    0.3638,
+    0.2548
+   ]
+  },
+  "flauros": {
+   "vue": 291,
+   "cadre": [
+    0.145,
+    0.3045,
+    0.3225,
+    0.254
+   ]
+  },
+  "furfur": {
+   "vue": 303,
+   "cadre": [
+    0.5288,
+    0.1659,
+    0.3625,
+    0.2668
+   ]
+  },
+  "ipes": {
+   "vue": 379,
+   "cadre": [
+    0.5212,
+    0.5962,
+    0.3425,
+    0.2668
+   ]
+  },
+  "leonard": {
+   "vue": 417,
+   "cadre": [
+    0.5387,
+    0.1546,
+    0.3287,
+    0.2652
+   ]
+  },
+  "malphas": {
+   "vue": 452,
+   "cadre": [
+    0.53,
+    0.1322,
+    0.3575,
+    0.2668
+   ]
+  },
+  "mammon": {
+   "vue": 452,
+   "cadre": [
+    0.5238,
+    0.508,
+    0.3713,
+    0.2564
+   ]
+  },
+  "moloch": {
+   "vue": 483,
+   "cadre": [
+    0.5175,
+    0.2388,
+    0.3625,
+    0.258
+   ]
+  },
+  "nybbas": {
+   "vue": 509,
+   "cadre": [
+    0.1138,
+    0.1867,
+    0.3675,
+    0.2604
+   ]
+  },
+  "orobas": {
+   "vue": 523,
+   "cadre": [
+    0.5312,
+    0.0994,
+    0.36,
+    0.2636
+   ]
+  },
+  "ronwe": {
+   "vue": 597,
+   "cadre": [
+    0.5238,
+    0.3325,
+    0.3575,
+    0.258
+   ]
+  },
+  "scox": {
+   "vue": 614,
+   "cadre": [
+    0.5225,
+    0.6002,
+    0.3675,
+    0.25
+   ]
+  },
+  "ukobach": {
+   "vue": 685,
+   "cadre": [
+    0.12,
+    0.4928,
+    0.3488,
+    0.2244
+   ]
+  },
+  "volac": {
+   "vue": 709,
+   "cadre": [
+    0.1113,
+    0.3357,
+    0.3738,
+    0.2644
+   ]
+  },
+  "wall": {
+   "vue": 713,
+   "cadre": [
+    0.1163,
+    0.3197,
+    0.33,
+    0.266
+   ]
+  },
+  "zaebos": {
+   "vue": 724,
+   "cadre": [
+    0.1075,
+    0.6042,
+    0.3725,
+    0.2556
+   ]
+  },
+  "stolas": {
+   "vue": 648,
+   "cadre": [
+    0.53,
+    0.5946,
+    0.3613,
+    0.2708
+   ]
+  }
+ },
+ "met": {
+  "bol-incantatoire-mandeen": 322404,
+  "pendentif-pazuzu": 327485,
+  "amulette-lamashtu": 326961,
+  "stele-magique-metternich": 546037,
+  "baguette-apotropaique": 545740,
+  "astrolabe-al-ashraf": 444408,
+  "rouleau-talismanique": 452895,
+  "sorcieres-baldung": 336235,
+  "sorciere-durer": 391137,
+  "faust-rembrandt": 359924,
+  "alchimiste-bruegel": 366817
+ },
+ "wellcome": {
+  "portrait-dee": "V0001506",
+  "portrait-agrippa": "V0000053EL",
+  "portrait-paracelse": "V0004452",
+  "portrait-tritheme": "V0005905",
+  "portrait-kelley": "V0003198",
+  "kelley-cimetiere": "V0003199",
+  "portrait-hopkins": "V0025870",
+  "sabbat-gravure": "V0025816",
+  "portrait-fludd": "V0001947"
+ }
+}

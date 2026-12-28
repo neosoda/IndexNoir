@@ -1,0 +1,78 @@
+# Documentation technique
+
+Site statique, sans serveur applicatif ni base de données.
+
+| Besoin | Choix |
+| --- | --- |
+| Pages | Astro, TypeScript, collections de contenu validées par Zod |
+| Interfaces | React, chargé seulement sur l'accueil, le lecteur, le comparateur et le carnet |
+| Scène | Three.js, React Three Fiber, GSAP |
+| Lecteur | OpenSeadragon, manifestes IIIF Presentation 2 et 3 |
+| Atlas, graphe | Leaflet sur un fond Natural Earth local, Cytoscape |
+| Recherche | Pagefind, index créé au build |
+| Carnet | IndexedDB, dans le navigateur du lecteur |
+
+## Arborescence
+
+```
+src/content/      documents, personnages, dossiers (Markdown) ; entités, lieux, glossaire, passages (JSON)
+src/data/         collections, statuts, dimensions des images, provenance relevée dans les manifestes
+src/islands/      composants React
+src/scripts/scene/  géométrie des feuillets et composition des pages du grimoire
+public/iiif/      manifestes allégés
+public/img/       images du domaine public (d documents, e entités, o objets, p portraits)
+public/scene/     modèle GLB en deux qualités, papier, fond, rendu fixe
+tools/            collecte, Blender, identité, vérification
+```
+
+## Ajouter un document
+
+1. Ajouter la source dans `tools/collecte/sources.json`, puis `python tools/collecte/manifestes.py <id>`.
+2. Voir les vues d'un coup d'œil : `python tools/collecte/planche_contact.py <id> planche.jpg`.
+3. Choisir les images dans `tools/collecte/illustrations.json`, puis `python tools/collecte/illustrations.py <id>`.
+4. Écrire `src/content/documents/<id>.md`. Le schéma est dans `src/content.config.ts`.
+5. `npm run build`, puis `npm run verifier`.
+
+Attention aux numéros : `vue` compte à partir de 0 dans les données, à partir de 1 dans l'adresse et dans les textes.
+
+## La scène
+
+`tools/blender/grimoire.py` construit la reliure, les fermoirs, la table et les objets avec le module `bpy`, sans interface. Le livre s'ouvre par une cinématique : chaque feuillet suit un arc centré sur la charnière, puis une droite, à longueur constante. La formule est la même dans Blender et dans `src/scripts/scene/feuillets.ts`, ce qui permet d'animer l'ouverture en direct.
+
+Les pages sont composées dans un canevas par `pages.ts`, à partir des vraies fiches. Leurs zones cliquables sont doublées par une liste accessible au clavier.
+
+Reconstruire le modèle (Python 3.11 ou suivant, module `bpy`, Pillow, NumPy) :
+
+```
+python tools/blender/sources.py
+python tools/blender/textures.py
+python tools/blender/grimoire.py glb
+node tools/blender/compresser.mjs
+```
+
+Adaptation : modèle léger et moins de poussières sur petit écran, résolution réduite si la cadence baisse, rendu arrêté hors de l'écran, image fixe sans WebGL 2, en mouvement réduit ou en économie de données.
+
+## Vérifier
+
+```
+npm run check      types
+npm run verifier   liens, ancres, vues, données et images du site construit
+npm run parcours   actionne chaque commande dans Chrome, aux quatre largeurs
+npm run captures   refait docs/captures
+```
+
+`parcours` et `captures` demandent Google Chrome et un site servi (`npm run preview`). `SITE=http://…` change l'adresse testée. `npm run parcours -- atlas` ne lance que les essais dont le nom contient « atlas ».
+
+## Déployer
+
+```
+docker compose up --build
+```
+
+Sur Coolify : ressource de type Dockerfile, port 8080, contrôle de santé sur `/sante`. Déclarer `SITE_URL` comme **variable de build**, avec l'adresse publique complète : elle entre dans les URL canoniques, le plan du site et `robots.txt`. Aucun secret, aucun volume.
+
+L'image tourne sans privilèges et supporte un système de fichiers en lecture seule. La politique de sécurité n'admet aucun script extérieur. Les images restent ouvertes à `https:`, car elles viennent des établissements.
+
+## Dépendances extérieures
+
+Le lecteur dépend des serveurs IIIF. Internet Archive répond parfois par une erreur 502 : le lecteur propose alors de redemander l'image. Les fiches et leurs planches principales restent lisibles sans ces serveurs.

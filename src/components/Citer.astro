@@ -1,0 +1,31 @@
+---
+import { bibtex, ris, texte, type Reference } from '@/lib/citations';
+interface Props { reference: Reference; nom: string }
+const { reference: r, nom } = Astro.props;
+---
+<div class="citer sans-impression" data-nom={nom} data-bibtex={bibtex(r)} data-ris={ris(r)} data-texte={texte(r)}>
+  <p class="ref">{texte(r)}</p>
+  <div class="boutons">
+    <button type="button" class="bouton" data-format="copie">Copier la référence</button>
+    <button type="button" class="bouton" data-format="bibtex">BibTeX</button>
+    <button type="button" class="bouton" data-format="ris">RIS (Zotero)</button>
+  </div>
+  <p class="outil" role="status"></p>
+</div>
+<script>
+  import { telecharger } from '@/scripts/telecharger';
+  for (const c of document.querySelectorAll<HTMLElement>('.citer')) {
+    const { nom, bibtex, ris, texte } = c.dataset as Record<string, string>;
+    const etat = c.querySelector<HTMLElement>('[role=status]')!;
+    c.addEventListener('click', async (e) => {
+      const f = (e.target as HTMLElement).closest<HTMLElement>('[data-format]')?.dataset.format;
+      if (f === 'bibtex') { telecharger(`${nom}.bib`, bibtex); etat.textContent = 'Fichier BibTeX téléchargé.'; }
+      if (f === 'ris') { telecharger(`${nom}.ris`, ris); etat.textContent = 'Fichier RIS téléchargé.'; }
+      if (f === 'copie') await navigator.clipboard.writeText(texte).then(() => (etat.textContent = 'Référence copiée.'), () => (etat.textContent = 'Copie refusée par le navigateur. Sélectionnez le texte ci-dessus.'));
+    });
+  }
+</script>
+<style>
+  .ref { max-width: var(--mesure); overflow-wrap: anywhere; }
+  .boutons { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-block: 0.9rem 0.4rem; }
+</style>

@@ -1,0 +1,50 @@
+/** Contrôle le site construit et les données. Lancer après `npm run build`. Sort en erreur si une référence est cassée. */
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+const lire = (p) => JSON.parse(readFileSync(p, 'utf8'));
+const err = [];
+const D = 'dist';
+if (!existsSync(D)) { console.error('dist/ absent : lancez npm run build'); process.exit(1); }
+
+const pages = [];
+(function va(d) { for (const f of readdirSync(d)) { const p = join(d, f); statSync(p).isDirectory() ? va(p) : f.endsWith('.html') && pages.push(p); } })(D);
+const ids = new Map();
+const idsDe = (p) => { if (!ids.has(p)) ids.set(p, new Set([...readFileSync(p, 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))); return ids.get(p); };
+
+const docs = new Map(lire(join(D, 'donnees/documents.json')).map((d) => [d.id, d]));
+const nbVues = (d) => (d.iiif ? lire(`public/iiif/${d.iiif}.json`).vues.length : d.planches.length);
+let liens = 0;
+for (const p of pages) {
+  const h = readFileSync(p, 'utf8');
+  if (/—/.test(h.replace(/<script[\s\S]*?<\/script>/g, ''))) err.push(`${p} : tiret cadratin`);
+  if (/undefined|\[object Object\]|NaN/.test(h.replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ''))) err.push(`${p} : valeur technique affichée`);
+  if ((h.match(/<h1[\s>]/g) ?? []).length < 1 && !/astro-island/.test(h)) err.push(`${p} : pas de h1`);
+  for (const [, brut] of h.matchAll(/\s(?:href|src)="(\/[^"/][^"]*|\/|#[^"]+)"/g)) {
+    liens++;
+    const u = new URL(brut.replace(/&amp;|&#38;/g, '&'), `http://x/${p.slice(D.length).replace(/\\/g, '/').replace(/index\.html$/, '')}`);
+    const f = join(D, decodeURIComponent(u.pathname), u.pathname.endsWith('/') ? 'index.html' : '');
+    if (!existsSync(f)) { err.push(`${p} -> ${brut}`); continue; }
+    if (u.hash && f.endsWith('.html') && !idsDe(f).has(decodeURIComponent(u.hash.slice(1)))) err.push(`${p} -> ancre ${brut}`);
+    if (u.pathname === '/lecteur/' && u.searchParams.has('doc')) {
+      const d = docs.get(u.searchParams.get('doc')), v = Number(u.searchParams.get('vue') ?? 1);
+      if (!d) err.push(`${p} -> lecteur, document inconnu ${brut}`);
+      else if (v < 1 || v > nbVues(d)) err.push(`${p} -> lecteur, vue ${v} hors volume (${nbVues(d)}) ${d.id}`);
+    }
+  }
+}
+// Données
+const prov = lire('src/data/provenance.json');
+for (const [id, d] of docs) {
+  if (d.iiif && !prov[d.iiif]) err.push(`${id} : provenance absente`);
+  if (!d.droits) err.push(`${id} : droits absents`);
+  if (d.source && !d.source.startsWith('https://')) err.push(`${id} : source non https`);
+  for (const r of d.reperes) if (r.vue >= nbVues(d)) err.push(`${id} : repère ${r.vue} hors volume`);
+}
+for (const [k, p] of Object.entries(lire('src/content/passages.json'))) { const d = docs.get(p.doc); if (!d || p.vue >= nbVues(d)) err.push(`passage ${k} : vue ou document invalide`); if (p.traduction && p.traduction.length !== p.original.length) err.push(`passage ${k} : ${p.original.length} lignes, ${p.traduction.length} traduites`); }
+for (const [k, s] of Object.entries(lire('src/content/symboles.json'))) { const d = docs.get(s.doc); if (!d || s.vue >= nbVues(d)) err.push(`symbole ${k} : invalide`); }
+const im = lire('src/data/images.json');
+for (const k of Object.keys(im)) for (const s of ['', '-s']) if (!existsSync(`public/img/${k}${s}.webp`)) err.push(`image absente ${k}${s}`);
+
+console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length} images contrôlés.`);
+if (err.length) { console.error(`${err.length} défauts :\n${[...new Set(err)].slice(0, 60).join('\n')}`); process.exit(1); }
+console.log('Aucune référence cassée.');

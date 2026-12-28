@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import { alphabetique, cible } from '@/lib/donnees';
+const t = (await getCollection('glossaire')).sort((a, b) => alphabetique(a.data.terme, b.data.terme));
+const lettre = (s: string) => s.normalize('NFD')[0].toUpperCase();
+const lettres = [...new Set(t.map((x) => lettre(x.data.terme)))];
+const avec = await Promise.all(t.map(async (x) => ({ id: x.id, ...x.data, liens: await Promise.all(x.data.voir.map(cible)) })));
+---
+<Base titre="Glossaire" description="Les mots de la magie, de la démonologie et du manuscrit : définitions courtes, étymologies attestées et renvois vers les documents.">
+  <div class="feuille"><div class="cadre">
+    <header><h1>Glossaire</h1><p>{t.length} mots, avec leur origine quand elle est établie.</p></header>
+    <div class="deux">
+      <nav aria-label="Lettres">{lettres.map((l) => <a href={`#l-${l}`}>{l}</a>)}</nav>
+      <div data-pagefind-body data-pagefind-filter="rubrique:Glossaire">
+        <h1 class="sr" data-pagefind-meta="title">Glossaire</h1>
+        {lettres.map((l) => (
+          <section id={`l-${l}`} aria-label={`Lettre ${l}`}>
+            <span class="lettrine" aria-hidden="true">{l}</span>
+            <dl>{avec.filter((x) => lettre(x.terme) === l).map((x) => (
+              <div id={x.id}><dt>{x.terme}</dt>
+                <dd>{x.etymologie && <span class="ety">{x.etymologie}. </span>}{x.definition}
+                  {x.liens.length > 0 && <span class="outil voir">Voir {x.liens.map((v, i) => <>{i > 0 && ', '}<a href={v.href}>{v.nom}</a></>)}</span>}</dd></div>))}</dl>
+          </section>))}
+      </div>
+    </div>
+  </div></div>
+</Base>
+<style>
+  header { display: flex; flex-wrap: wrap; gap: 0.6rem 3rem; align-items: baseline; padding-block: clamp(2.4rem, 5vw, 4.4rem) 1.6rem; }
+  .deux { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: 2rem; padding-bottom: 5rem; }
+  nav { position: sticky; top: calc(var(--h-entete) + 1rem); align-self: start; display: grid; max-height: calc(100dvh - 7rem); overflow-y: auto; }
+  nav a { font-family: var(--font-titre); font-size: 1.25rem; min-width: 2.75rem; padding: 0.22rem 0.5rem; text-decoration: none; }
+  nav a:hover { color: var(--color-bordeaux); text-decoration: underline; }
+  section { display: grid; grid-template-columns: 7rem minmax(0, 1fr); border-top: 1px solid var(--color-filet); padding-block: 1.6rem; }
+  .lettrine { font-family: var(--font-titre); font-size: 4.6rem; line-height: 0.85; font-feature-settings: 'swsh' 0, 'calt' 0, 'liga' 0; color: var(--color-bordeaux); }
+  dl > div { padding-block: 0.6rem; }
+  dl > div:target { background: #d6c6a4; box-shadow: 0 0 0 0.7rem #d6c6a4; }
+  dt { font-family: var(--font-titre); font-size: 1.5rem; line-height: 1.2; }
+  dd { max-width: var(--mesure); }
+  .ety { font-style: italic; }
+  .voir { display: block; margin-top: 0.15rem; }
+  .voir a { display: inline-block; padding-block: 0.25rem; }
+  @media (max-width: 44rem) {
+    .deux { grid-template-columns: 1fr; }
+    nav { display: flex; overflow-x: auto; top: var(--h-entete); background: var(--color-parchemin); z-index: 2; margin-inline: calc(var(--marge) * -1); padding-inline: var(--marge); border-bottom: 1px solid var(--color-filet); }
+    nav a { min-height: 2.75rem; display: grid; place-items: center; }
+    section { grid-template-columns: 1fr; gap: 0.6rem; scroll-margin-top: 8rem; } .lettrine { font-size: 3.6rem; }
+  }
+</style>

@@ -1,0 +1,11 @@
+.git
+.claude
+.astro
+node_modules
+dist
+docs
+tools/blender
+tools/collecte
+tools/.venv-blender
+*.log
+.env*

@@ -1,0 +1,57 @@
+---
+import Base from '@/layouts/Base.astro';
+---
+<Base titre="Recherche intégrale" description="Recherche dans toutes les fiches, notices, dossiers et passages transcrits de L’Index Noir." indexer={false}>
+  <div class="cadre page">
+    <h1>Recherche intégrale</h1>
+    <form role="search"><label class="sr" for="q">Mots à chercher</label><input id="q" name="q" class="champ" type="search" placeholder="Un nom, un mot latin, une ville" autocomplete="off" /></form>
+    <div class="rubriques outil" role="group" aria-label="Rubriques" hidden></div>
+    <p class="outil" id="etat" role="status">La recherche porte sur les fiches, les dossiers, le glossaire et les passages transcrits, en latin, en anglais ou en français.</p>
+    <ol id="res"></ol>
+    <button type="button" class="bouton" id="plus" hidden>Afficher la suite</button>
+  </div>
+</Base>
+<script>
+  interface R { url: string; excerpt: string; meta: Record<string, string>; filters: Record<string, string[]>; sub_results?: { title: string; url: string; excerpt: string }[] }
+  interface P { options(o: object): Promise<void>; init(): Promise<void>; filters(): Promise<Record<string, Record<string, number>>>; debouncedSearch(q: string, o?: object, ms?: number): Promise<{ results: { data(): Promise<R> }[]; filters: Record<string, Record<string, number>> } | null> }
+  const q = document.querySelector<HTMLInputElement>('#q')!, etat = document.querySelector<HTMLElement>('#etat')!, res = document.querySelector<HTMLElement>('#res')!, plus = document.querySelector<HTMLButtonElement>('#plus')!, rub = document.querySelector<HTMLElement>('.rubriques')!;
+  const accueil = etat.textContent!;
+  let rubrique = '', suite: { data(): Promise<R> }[] = [], jeton = 0;
+  const chemin = '/pagefind/pagefind.js';
+  const moteur = (import(/* @vite-ignore */ chemin) as Promise<P>).then(async (p) => { await p.options({ excerptLength: 26 }); await p.init(); return p; });
+  moteur.catch(() => { etat.textContent = 'L’index de recherche n’est pas disponible. Il est créé par la commande npm run build.'; q.disabled = true; });
+  const item = (r: R) => {
+    const li = document.createElement('li'), a = document.createElement('a'), s = document.createElement('span'), p = document.createElement('p');
+    a.href = r.url; a.textContent = r.meta.title; a.className = 'doigt'; s.className = 'outil discret'; s.textContent = r.filters.rubrique?.[0] ?? ''; p.innerHTML = r.excerpt; // extrait échappé par Pagefind, seules les balises <mark> sont ajoutées
+    li.append(a, s, p); return li;
+  };
+  const afficher = async (n: number) => { const lot = suite.splice(0, n), j = jeton; const d = await Promise.all(lot.map((r) => r.data())); if (j !== jeton) return; res.append(...d.map(item)); plus.hidden = !suite.length; };
+  const chercher = async () => {
+    const t = q.value.trim(), j = ++jeton;
+    history.replaceState(null, '', t ? `?q=${encodeURIComponent(t)}${rubrique ? `&rubrique=${encodeURIComponent(rubrique)}` : ''}` : location.pathname);
+    if (!t) { res.replaceChildren(); plus.hidden = true; rub.hidden = true; etat.textContent = accueil; return; }
+    etat.textContent = 'Recherche…';
+    const p = await moteur, r = await p.debouncedSearch(t, rubrique ? { filters: { rubrique } } : {}, 160);
+    if (!r || j !== jeton) return;
+    res.replaceChildren(); suite = r.results; const n = suite.length;
+    if (!rubrique) { const f = Object.entries(r.filters.rubrique ?? {}).filter(([, c]) => c > 0); rub.hidden = f.length < 2; rub.replaceChildren(...f.map(([k, c]) => bouton(k, c))); }
+    etat.textContent = n ? `${n} ${n > 1 ? 'résultats' : 'résultat'} pour « ${t} »` : `Rien pour « ${t} ». Essayez une autre graphie, ou le mot latin : u et v, i et j sont souvent échangés dans les sources.`;
+    await afficher(15);
+  };
+  const bouton = (k: string, c: number) => { const b = Object.assign(document.createElement('button'), { type: 'button', className: 'bouton', textContent: `${k} (${c})` }); b.setAttribute('aria-pressed', 'false'); b.onclick = () => { const oui = rubrique !== k; rubrique = oui ? k : ''; rub.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(oui && x === b))); chercher(); }; return b; };
+  q.addEventListener('input', () => { rubrique = ''; chercher(); });
+  document.querySelector('form')!.addEventListener('submit', (e) => { e.preventDefault(); chercher(); });
+  plus.addEventListener('click', () => afficher(15));
+  q.value = new URLSearchParams(location.search).get('q') ?? '';
+  if (q.value) moteur.then(chercher, () => {}); else if (matchMedia('(pointer: fine)').matches) q.focus();
+</script>
+<style>
+  .page { padding-block: clamp(2.4rem, 6vw, 4.5rem) 5rem; min-height: 70vh; }
+  form { margin-block: 1.6rem 1rem; }
+  #q { font-family: var(--font-titre); font-size: clamp(1.5rem, 3.4vw, 2.6rem); padding: 0.7rem 1rem; max-width: 60rem; }
+  .rubriques { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; } .rubriques[hidden] { display: none; }
+  ol { list-style: none; padding: 0 0 0 clamp(0rem, 3vw, 2.6rem); margin-block: 1.2rem 1.6rem; max-width: 60rem; }
+  ol :global(li) { padding-block: 1rem; border-top: 1px solid var(--color-filet); }
+  ol :global(a) { font-family: var(--font-titre); font-size: 1.55rem; line-height: 1.15; } ol :global(span) { display: block; margin-block: 0.15rem; }
+  ol :global(mark) { background: var(--color-bronze-clair); color: var(--color-encre); padding-inline: 0.12em; }
+</style>

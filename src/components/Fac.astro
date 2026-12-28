@@ -1,0 +1,23 @@
+---
+/** Fac-similé avec légende. `gravure` : encre détourée, posée sur papier. */
+import { image, estGravure } from '@/lib/images';
+interface Props { cle: string; alt: string; legende?: string; href?: string; sizes?: string; prioritaire?: boolean; class?: string; petite?: boolean; etiquette?: string }
+const { cle, alt, legende, href, sizes = '(max-width: 48rem) 92vw, 40vw', prioritaire = false, petite = false, etiquette } = Astro.props;
+const i = image(cle);
+const Balise = href ? 'a' : 'div';
+---
+<figure class:list={['fac', { gravure: estGravure(cle) }, Astro.props.class]}>
+  <Balise href={href} class="plaque" aria-label={href ? (etiquette ?? `${alt}. Ouvrir`) : undefined}>
+    <img src={petite ? i.petite : i.grande} srcset={petite ? undefined : `${i.petite} ${i.ls}w, ${i.grande} ${i.l}w`} sizes={petite ? undefined : sizes} width={petite ? i.ls : i.l} height={petite ? i.hs : i.h} alt={alt} loading={prioritaire ? 'eager' : 'lazy'} fetchpriority={prioritaire ? 'high' : undefined} decoding="async" />
+  </Balise>
+  {legende && <figcaption class="outil discret">{legende}</figcaption>}
+</figure>
+<style>
+  .fac { margin: 0; }
+  .plaque { display: block; background: #1c1a17; }
+  .plaque img { display: block; width: 100%; height: auto; transition: filter 0.3s; }
+  a.plaque:hover img { filter: brightness(1.08); }
+  .gravure .plaque { background: var(--color-parchemin); padding: 6%; }
+  :global(.feuille) .gravure .plaque { background: none; padding: 0; }
+  figcaption { margin-top: 0.55rem; max-width: 32rem; }
+</style>

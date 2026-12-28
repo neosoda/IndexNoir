@@ -1,0 +1,77 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Favori from '@/components/Favori.astro';
+import { image } from '@/lib/images';
+import { alphabetique, lienLecteur } from '@/lib/donnees';
+export async function getStaticPaths() {
+  const l = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
+  return l.map((e, i) => ({ params: { slug: e.id }, props: { e, avant: l[(i - 1 + l.length) % l.length], apres: l[(i + 1) % l.length] } }));
+}
+const { e, avant, apres } = Astro.props;
+const x = e.data;
+const im = x.gravure ? image(`e/${e.id}`) : undefined;
+const latin = (await getCollection('passages')).find((p) => p.id === `weyer-${e.id}`);
+const anglais = (await getCollection('passages')).find((p) => p.id === `goetia-${e.id}`);
+---
+<Base titre={x.nom} description={`${x.nom}, ${x.nature.toLowerCase()} : notice du Dictionnaire infernal de 1863, gravure, sources et histoire du nom.`} image={im?.grande}>
+  <div class="feuille">
+    <article class="cadre" data-pagefind-body data-pagefind-filter="rubrique:Entités">
+      <div class="double">
+        <div class="image">{im ? <a href={lienLecteur('dictionnaire-infernal', x.vue)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure de 1863 d’après Louis Le Breton`} fetchpriority="high" /></a> : <p class="outil sans">Cette entité n’a pas de gravure dans l’édition de 1863.</p>}</div>
+        <div class="mots">
+          <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
+          <h1 data-pagefind-meta="title">{x.nom}</h1>
+          <p class="nature">{x.nature}{x.variantes.length > 0 && <>, aussi écrit {x.variantes.join(', ')}</>}</p>
+          <figure>
+            <blockquote><p>« {x.nom}, {x.notice.replace(/ \[…\] /g, ' […] ')} »</p></blockquote>
+            <figcaption class="outil"><a href={lienLecteur('dictionnaire-infernal', x.vue)}>Collin de Plancy, <i>Dictionnaire infernal</i>, 1863, vue {x.vue + 1}</a>. Croyance rapportée, citée d’après l’original.</figcaption>
+          </figure>
+          <h2>Ce que l’on peut en dire</h2>
+          <p class="com">{x.commentaire}</p>
+          <h2>Présence dans les catalogues</h2>
+          <table class="outil">
+            <thead><tr><th scope="col">Source</th><th scope="col">Rang</th><th scope="col">Légions</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="/documents/de-praestigiis-daemonum/">Weyer, Pseudomonarchia, 1577</a></th>{x.weyer ? <><td>présent</td><td>{latin ? 'voir le passage' : 'à lire dans le fac-similé'}</td></> : <td colspan="2">absent</td>}</tr>
+              <tr><th scope="row"><a href="/documents/goetia-1916/">Goetia, éd. 1904</a></th>{x.goetia ? <><td>{x.goetia.rang}, no {x.goetia.numero}</td><td>{x.goetia.legions}</td></> : <td colspan="2">absent</td>}</tr>
+              <tr><th scope="row"><a href="/documents/dictionnaire-infernal/">Dictionnaire infernal, 1863</a></th><td>{x.nature.toLowerCase()}</td><td>{(x.notice.match(/([A-ZÀ-Ü]?[a-zà-ü-]+(?:-[a-zà-ü]+)*) (?:légions|cohortes)/)?.[1] ?? 'non précisé').toLowerCase()}</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      {[latin, anglais].filter((p) => p !== undefined).map((p) => (
+        <section class="passage">
+          <h2>{p.data.doc === 'goetia-1916' ? 'Dans la Goetia' : 'Chez Weyer'}</h2>
+          <div class="regard"><div lang={p.data.code}>{p.data.original.map((t) => <p>{t}</p>)}</div><div>{p.data.traduction?.map((t) => <p><i>{t}</i></p>)}</div></div>
+          <p class="outil">{p.data.note} <a href={lienLecteur(p.data.doc, p.data.vue)}>Lire sur le fac-similé</a></p>
+        </section>
+      ))}
+      <Favori reference={`entites/${e.id}`} titre={x.nom} href={`/entites/${e.id}/`} detail={x.nature} image={im?.petite} />
+      <nav class="tourner" aria-label="Entités voisines"><a href={`/entites/${avant.id}/`} rel="prev">Page précédente : {avant.data.nom}</a><a href={`/entites/${apres.id}/`} rel="next">Page suivante : {apres.data.nom}</a></nav>
+    </article>
+  </div>
+</Base>
+<style>
+  .double { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(1.5rem, 6vw, 6rem); padding-block: clamp(1.8rem, 4vw, 3.6rem); align-items: start; }
+  .image { position: sticky; top: calc(var(--h-entete) + 1.5rem); }
+  .image img { width: 100%; max-height: 78vh; object-fit: contain; }
+  .sans { padding: 4rem 0; }
+  h1 { font-size: clamp(3rem, 7vw, 6rem); margin-block: 0.3rem 0.4rem; }
+  .nature { font-size: 1.2rem; }
+  figure { margin: 1.8rem 0 0; }
+  blockquote { font-size: 1.24rem; line-height: 1.5; font-style: italic; }
+  figcaption { margin-top: 0.8rem; }
+  h2 { font-size: 1.55rem; margin-block: 2rem 0.5rem; }
+  .com { max-width: var(--mesure); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 0.6rem 0.8rem 0.6rem 0; border-bottom: 1px solid var(--color-filet); font-weight: 450; vertical-align: top; }
+  thead th { font-weight: 620; }
+  .passage { border-top: 1px solid var(--color-filet); padding-bottom: 2rem; }
+  .regard { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 3.5rem; margin-bottom: 0.8rem; }
+  .regard p + p { margin-top: 0.5em; }
+  .tourner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding-block: 2rem 3rem; font-family: var(--font-titre); font-size: 1.25rem; }
+  .tourner a { display: inline-flex; min-height: 2.75rem; align-items: center; }
+  @media (max-width: 56rem) { .double, .regard { grid-template-columns: minmax(0, 1fr); } .image { position: static; } .image img { max-height: 46vh; } }
+  @media (max-width: 26rem) { th, td { padding-right: 0.5rem; overflow-wrap: anywhere; hyphens: auto; } }
+</style>

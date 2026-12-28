@@ -1,0 +1,8 @@
+---
+import Base from '@/layouts/Base.astro';
+import Comparer from '@/islands/Comparer';
+import '@/styles/lecteur.css';
+---
+<Base titre="Comparer" description="Deux manuscrits ou imprimés côte à côte, avec zoom synchronisé.">
+  <Comparer client:only="react"><p slot="fallback" class="cadre avis">Préparation des deux pupitres…</p></Comparer>
+</Base>

@@ -1,0 +1,29 @@
+---
+import { voisins } from '@/lib/donnees';
+interface Props { reference: string }
+const v = await voisins(Astro.props.reference);
+const groupes = [
+  { titre: 'Depuis cette fiche', l: v.filter((r) => r.sens === 'sort') },
+  { titre: 'Fiches qui y renvoient', l: v.filter((r) => r.sens === 'entre' && r.type !== 'entites') },
+].filter((g) => g.l.length);
+---
+<div class="groupes">
+  {groupes.map((g) => (
+    <section>
+      <h3>{g.titre}</h3>
+      <ul>
+        {g.l.slice(0, 14).map((r) => <li><span class="outil discret">{r.nature}</span><a class="doigt" href={r.href}>{r.nom}</a></li>)}
+      </ul>
+      {g.l.length > 14 && <p class="outil"><a href="/relations/">Voir les {g.l.length} liens dans le graphe</a></p>}
+    </section>
+  ))}
+</div>
+<style>
+  .groupes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2rem 4rem; }
+  h3 { font-style: italic; margin-bottom: 0.6rem; }
+  ul { list-style: none; padding: 0; }
+  li { padding-block: 0.45rem; border-top: 1px solid var(--color-filet); }
+  li span { display: block; }
+  a { font-family: var(--font-titre); font-size: 1.22rem; line-height: 1.25; }
+  li a { display: inline-block; padding-block: 0.2rem; }
+</style>

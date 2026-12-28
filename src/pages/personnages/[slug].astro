@@ -1,0 +1,61 @@
+---
+import { getCollection, getEntries, render } from 'astro:content';
+import Base from '@/layouts/Base.astro';
+import Fac from '@/components/Fac.astro';
+import Statut from '@/components/Statut.astro';
+import Favori from '@/components/Favori.astro';
+import Relations from '@/components/Relations.astro';
+import { texte as citer } from '@/lib/citations';
+import { image } from '@/lib/images';
+import { lienLecteur } from '@/lib/donnees';
+export async function getStaticPaths() {
+  return (await getCollection('personnages')).map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const x = p.data;
+const { Content } = await render(p);
+const [lieux, biblio] = await Promise.all([getEntries(x.lieux), getEntries(x.biblio)]);
+const im = x.image ? image(x.image) : undefined;
+const jsonld = { '@context': 'https://schema.org', '@type': 'Person', name: x.nom, description: x.resume, jobTitle: x.role };
+---
+<Base titre={x.nom} description={x.resume} image={im?.grande} jsonld={/\d/.test(x.dates) ? jsonld : undefined}>
+  <article data-pagefind-body data-pagefind-filter="rubrique:Personnages">
+    <header class:list={['cadre', 'tete', { nu: !im }]}>
+      <div>
+        <p class="outil salles"><a href="/personnages/">Personnages historiques</a></p>
+        <h1 data-pagefind-meta="title">{x.nom}</h1>
+        <p class="outil quand">{x.dates}<br />{x.role}</p>
+        <p class="resume">{x.resume}</p>
+        {lieux.length > 0 && <p class="outil">Sur l’atlas : {lieux.map((l, i) => <>{i > 0 && ', '}<a href={`/atlas/?lieu=${l.id}`}>{l.data.nom}</a></>)}</p>}
+      </div>
+      {im && <Fac cle={im.cle} alt={x.legende ?? x.nom} legende={x.legende} prioritaire href={im.doc && im.vue !== undefined ? lienLecteur(im.doc, im.vue) : undefined} etiquette="Voir l’image dans le lecteur" />}
+    </header>
+    <div class="feuille">
+      <div class="cadre corps">
+        <div class="prose"><Content /></div>
+        <div class="marge">{x.assertions.map((a) => <Statut type={a.statut} texte={a.texte} />)}</div>
+      </div>
+      <section class="cadre suite"><h2>Œuvres et relations</h2><Relations reference={`personnages/${p.id}`} /></section>
+      {biblio.length > 0 && <section class="cadre suite"><h2>Pour aller plus loin</h2><ul class="biblio">{biblio.map((b) => <li>{citer({ ...b.data })}</li>)}</ul></section>}
+      <div class="cadre bas"><Favori reference={`personnages/${p.id}`} titre={x.nom} href={`/personnages/${p.id}/`} detail={`${x.role}, ${x.dates}`} image={im?.petite} /></div>
+    </div>
+  </article>
+</Base>
+<style>
+  .tete { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(1.5rem, 6vw, 6rem); padding-block: clamp(1.8rem, 4vw, 3.6rem) clamp(2rem, 5vw, 4rem); align-items: end; }
+  .tete.nu { grid-template-columns: minmax(0, 52rem); }
+  .salles { margin-bottom: 1.4rem; color: var(--color-cendre); }
+  h1 { font-size: clamp(2.4rem, 5vw, 4.4rem); }
+  .quand { font-size: 1.05rem; margin-top: 1.1rem; }
+  .resume { font-size: 1.4rem; line-height: 1.4; margin-block: 1.3rem; max-width: 34rem; font-family: var(--font-titre); }
+  .tete :global(img) { max-height: 66vh; object-fit: contain; object-position: left bottom; }
+  .tete :global(.plaque) { background: none; }
+  .corps { display: grid; grid-template-columns: minmax(0, var(--mesure)) minmax(14rem, 19rem); gap: 2.5rem clamp(2rem, 8vw, 9rem); padding-block: clamp(2.2rem, 5vw, 4.4rem); }
+  .marge { display: grid; gap: 1.6rem; align-content: start; }
+  .suite { padding-block: 1.6rem 2rem; }
+  .suite h2 { margin-bottom: 1rem; }
+  .biblio { list-style: none; padding: 0; max-width: 48rem; }
+  .biblio li { padding-left: 1.4rem; text-indent: -1.4rem; margin-bottom: 0.5rem; }
+  .bas { padding-block: 1.6rem 3.5rem; }
+  @media (max-width: 60rem) { .tete { grid-template-columns: 1fr; } .corps { grid-template-columns: 1fr; } }
+</style>
