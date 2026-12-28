@@ -13,6 +13,8 @@ const x = e.data;
 const im = x.gravure && x.vue !== undefined ? image(`e/${e.id}`) : undefined;
 const latin = (await getCollection('passages')).find((p) => p.id === `weyer-${e.id}`);
 const anglais = (await getCollection('passages')).find((p) => p.id === `goetia-${e.id}`);
+const autres = await getCollection('entites');
+const liees = autres.flatMap((p) => [...(x.relations ?? []).filter((r) => r.vers === `entites/${p.id}`).map((r) => ({ p, nature: r.nature })), ...(p.data.relations ?? []).filter((r) => r.vers === `entites/${e.id}` && !(x.relations ?? []).some((q) => q.vers === `entites/${p.id}`)).map((r) => ({ p, nature: r.nature + ' (relation entrante)' }))]);
 ---
 <Base titre={x.nom} description={`${x.nom}, ${x.nature.toLowerCase()} : attestations, sources et contexte historique.`} image={im?.grande}>
   <div class="feuille">
@@ -55,6 +57,10 @@ const anglais = (await getCollection('passages')).find((p) => p.id === `goetia-$
           <p class="outil">{p.data.note} <a href={lienLecteur(p.data.doc, p.data.vue)}>Lire sur le fac-similé</a></p>
         </section>
       ))}
+      {liees.length > 0 && <section class="passage">
+        <h2>Entités liées</h2>
+        <ul class="sources">{liees.map(({ p, nature }) => <li><a href={`/entites/${p.id}/`}>{p.data.nom}</a> <span class="outil">({nature})</span></li>)}</ul>
+      </section>}
       <Favori reference={`entites/${e.id}`} titre={x.nom} href={`/entites/${e.id}/`} detail={x.nature} image={im?.petite} />
       <nav class="tourner" aria-label="Entités voisines"><a href={`/entites/${avant.id}/`} rel="prev">Page précédente : {avant.data.nom}</a><a href={`/entites/${apres.id}/`} rel="next">Page suivante : {apres.data.nom}</a></nav>
     </article>
