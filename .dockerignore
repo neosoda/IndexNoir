@@ -6,6 +6,8 @@ dist
 docs
 tools/blender
 tools/collecte
+# Le vérificateur, lancé pendant la construction, relit ce fichier.
+!tools/collecte/illustrations.json
 tools/.venv-blender
 *.log
 .env*
