@@ -57,6 +57,9 @@ for (const [id, e] of Object.entries(entites)) {
     if (s.url && !s.url.startsWith('https://')) err.push(`entité ${id} : URL de source non HTTPS`);
   }
 }
+const weyerNumeros = Object.values(entites).flatMap(e => (e.sources ?? []).filter(s => s.doc === 'de-praestigiis-daemonum' && /^Pseudomonarchia daemonum, § \d+$/.test(s.repere)).map(s => Number(s.repere.split('§ ')[1]))).sort((a,b) => a-b);
+if (weyerNumeros.length !== 69 || weyerNumeros.some((n,i) => n !== i+1)) err.push('Weyer : références manquantes ou en double');
+for (const [id,e] of Object.entries(entites)) for (const r of e.relations ?? []) if (r.vers.startsWith('entites/') && !entites[r.vers.slice(8)]) err.push(`entité ${id} : cible inexistante ${r.vers}`);
 numeros.sort((a,b) => a-b);
 if (numeros.length !== 72 || numeros.some((n,i) => n !== i+1)) err.push('Goetia : numéros manquants ou en double');
 // Tout manuscrit ou imprimé sans passage transcrit a un résumé de son contenu, et aucun document n'a les deux.
