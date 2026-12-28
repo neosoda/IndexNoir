@@ -33,9 +33,8 @@ export async function liens(): Promise<Lien[]> {
   }
   for (const p of pers) for (const r of p.data.relations) l.push({ de: `personnages/${p.id}`, vers: r.vers, nature: r.nature });
   for (const e of ent) {
-    l.push({ de: 'documents/dictionnaire-infernal', vers: `entites/${e.id}`, nature: 'décrit' });
-    if (e.data.weyer) l.push({ de: 'documents/de-praestigiis-daemonum', vers: `entites/${e.id}`, nature: 'décrit' });
-    if (e.data.goetia) l.push({ de: 'documents/goetia-1916', vers: `entites/${e.id}`, nature: 'décrit' });
+    for (const doc of new Set(e.data.sources.map((s) => s.doc))) l.push({ de: `documents/${doc}`, vers: `entites/${e.id}`, nature: 'décrit' });
+    for (const r of e.data.relations) l.push({ de: `entites/${e.id}`, vers: r.vers, nature: r.nature });
   }
   return l;
 }
