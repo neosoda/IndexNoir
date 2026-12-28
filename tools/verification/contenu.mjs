@@ -60,6 +60,18 @@ for (const [id, e] of Object.entries(entites)) {
 const weyerNumeros = Object.values(entites).flatMap(e => (e.sources ?? []).filter(s => s.doc === 'de-praestigiis-daemonum' && /^Pseudomonarchia daemonum, § \d+$/.test(s.repere)).map(s => Number(s.repere.split('§ ')[1]))).sort((a,b) => a-b);
 if (weyerNumeros.length !== 69 || weyerNumeros.some((n,i) => n !== i+1)) err.push('Weyer : références manquantes ou en double');
 for (const [id,e] of Object.entries(entites)) for (const r of e.relations ?? []) if (r.vers.startsWith('entites/') && !entites[r.vers.slice(8)]) err.push(`entité ${id} : cible inexistante ${r.vers}`);
+// Iconographie : toute référence locale doit exister ; les titres Commons sont des fichiers nommés.
+const iconographie = lire('src/data/entites-iconographie.json');
+const imagesEntites = lire('src/data/images.json');
+for (const [id, pieces] of Object.entries(iconographie)) {
+  if (!entites[id]) err.push(`iconographie : entité inconnue ${id}`);
+  for (const p of pieces) {
+    if (!['representation','sceau','contexte'].includes(p.type) || !p.legende || !p.credit || !p.droits || Boolean(p.cle) === Boolean(p.fichier)) err.push(`iconographie : pièce invalide ${id}`);
+    if (p.cle && (!imagesEntites[p.cle] || imagesEntites[p.cle].doc !== p.doc || imagesEntites[p.cle].vue !== p.vue)) err.push(`iconographie : provenance locale incorrecte ${id} / ${p.cle}`);
+    if (p.fichier && !/\.(png|jpe?g)$/i.test(p.fichier)) err.push(`iconographie : titre Commons invalide ${id}`);
+  }
+}
+for (const [id,e] of Object.entries(entites)) if (e.goetia && !(iconographie[id] ?? []).some(p => p.type === 'sceau')) err.push(`Goetia : sceau absent ${id}`);
 numeros.sort((a,b) => a-b);
 if (numeros.length !== 72 || numeros.some((n,i) => n !== i+1)) err.push('Goetia : numéros manquants ou en double');
 // Tout manuscrit ou imprimé sans passage transcrit a un résumé de son contenu, et aucun document n'a les deux.

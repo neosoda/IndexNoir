@@ -1,9 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
-import { image } from '@/lib/images';
+import { illustrationsEntite, typeIllustration } from '@/lib/iconographie';
 import { alphabetique } from '@/lib/donnees';
 const e = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
+const iconographie = new Map(e.map((x) => [x.id, illustrationsEntite(x)]));
+const avecVisuel = e.filter((x) => iconographie.get(x.id)!.length).length;
+const avecIndividuel = e.filter((x) => iconographie.get(x.id)!.some((i) => i.type !== 'contexte')).length;
 const familles = [...new Set(e.map((x) => x.data.categorie))].sort(alphabetique);
 const traditions = [...new Set(e.flatMap((x) => x.data.traditions))].sort(alphabetique);
 const periodes = [...new Set(e.flatMap((x) => x.data.periodes))].sort(alphabetique);
@@ -19,6 +22,7 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
         <h1>Encyclopédie des entités</h1>
         <div>
           <p>{e.length} entités issues de {docs.length} documents référencés. Les traditions et les éditions sont distinguées ; aucune existence surnaturelle n’est tenue pour établie. Ce qui est documenté, c’est l’histoire des noms, des récits et des croyances.</p>
+          <p class="outil">{avecIndividuel} fiches avec une représentation ou un sceau individuel ; {avecVisuel - avecIndividuel} avec un document de contexte seulement.</p>
           <p class="outil"><a href="/dossiers/le-visage-de-bael/">Comment ces visages ont été inventés</a></p>
         </div>
       </header>
@@ -30,17 +34,19 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
         <label class="outil"><span>Tradition</span><select class="champ" name="tradition"><option value="">Toutes</option>{traditions.map((x) => <option>{x}</option>)}</select></label>
         <label class="outil"><span>Période</span><select class="champ" name="periode"><option value="">Toutes</option>{periodes.map((x) => <option>{x}</option>)}</select></label>
         <label class="outil"><span>Initiale</span><select class="champ" name="initiale"><option value="">Toutes</option>{initiales.map((x) => <option>{x}</option>)}</select></label>
+        <label class="outil"><span>Iconographie</span><select class="champ" name="iconographie"><option value="">Toutes</option><option value="representation">Représentation</option><option value="sceau">Sceau</option><option value="contexte">Document de contexte</option><option value="aucune">Sans image</option></select></label>
         <button class="bouton" type="reset">Effacer</button>
         <p class="outil" role="status">{e.length} entités</p>
       </form>
       <ul class="planche">
         {e.map((x) => {
-          const i = x.data.gravure ? image(`e/${x.id}`) : undefined;
-          return <li data-nom={[x.data.nom, ...x.data.variantes].join(' ').toLowerCase()} data-sources={x.data.sources.map((s) => s.doc).join('|')} data-famille={x.data.categorie} data-traditions={x.data.traditions.join('|')} data-periodes={x.data.periodes.join('|')} data-initiale={x.data.nom.normalize('NFD').replace(/\p{M}/gu, '').charAt(0).toUpperCase()} data-aspect={x.data.aspects.join('|')}>
+          const visuels = iconographie.get(x.id)!;
+          const i = visuels[0];
+          return <li data-iconographie={visuels.length ? [...new Set(visuels.map((v) => v.type))].join('|') : 'aucune'} data-nom={[x.data.nom, ...x.data.variantes].join(' ').toLowerCase()} data-sources={x.data.sources.map((s) => s.doc).join('|')} data-famille={x.data.categorie} data-traditions={x.data.traditions.join('|')} data-periodes={x.data.periodes.join('|')} data-initiale={x.data.nom.normalize('NFD').replace(/\p{M}/gu, '').charAt(0).toUpperCase()} data-aspect={x.data.aspects.join('|')}>
             <a href={`/entites/${x.id}/`}>
-              <span class="g">{i ? <img src={i.petite} width={i.ls} height={i.hs} alt={`Gravure de ${x.data.nom}, 1863`} loading="lazy" /> : <span class="sans outil">Sans illustration vérifiée</span>}</span>
+              <span class:list={['g', i?.type]}>{i ? <><img src={i.petite} width={i.largeur} height={i.hauteur} alt={i.legende} loading="lazy" decoding="async" referrerpolicy={i.distante ? 'no-referrer' : undefined} data-illustration /><span class="sans outil" hidden>Image indisponible</span></> : <span class="monogramme" aria-hidden="true">{x.data.nom.charAt(0)}</span>}</span>
               <span class="n">{x.data.nom}</span>
-              <span class="outil d">{x.data.nature}</span>
+              <span class="outil d">{x.data.nature}</span><span class="outil etiquette">{i ? typeIllustration(i.type) : "Pas d’illustration identifiée"}</span>
             </a></li>;
         })}
       </ul>
@@ -57,12 +63,17 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
     let n = 0;
     for (const l of li) {
       const match = (key: string, value: string | undefined) => !d.get(key) || (value ?? '').split('|').includes(String(d.get(key)));
-      const ok = nu(l.dataset.nom!).includes(q) && (!s || l.dataset.sources!.split('|').includes(String(s))) && (!a || l.dataset.aspect!.split('|').includes(a)) && match('famille',l.dataset.famille) && match('tradition',l.dataset.traditions) && match('periode',l.dataset.periodes) && match('initiale',l.dataset.initiale);
+      const ok = nu(l.dataset.nom!).includes(q) && (!s || l.dataset.sources!.split('|').includes(String(s))) && (!a || l.dataset.aspect!.split('|').includes(a)) && match('famille',l.dataset.famille) && match('tradition',l.dataset.traditions) && match('periode',l.dataset.periodes) && match('initiale',l.dataset.initiale) && match('iconographie',l.dataset.iconographie);
       l.hidden = !ok; if (ok) n++;
     }
     f.querySelector('[role=status]')!.textContent = `${n} ${n > 1 ? 'entités' : 'entité'}`;
     document.querySelector<HTMLElement>('.rien')!.hidden = n > 0;
   };
+  for (const img of document.querySelectorAll<HTMLImageElement>('[data-illustration]')) {
+    const erreur = () => { img.hidden = true; const p = img.nextElementSibling; if (p instanceof HTMLElement) p.hidden = false; };
+    img.addEventListener('error', erreur);
+    if (img.complete && !img.naturalWidth) erreur();
+  }
   f.addEventListener('input', go); f.addEventListener('reset', () => setTimeout(go)); f.addEventListener('submit', (e) => e.preventDefault());
 </script>
 <style>
@@ -76,15 +87,20 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
   .champ::placeholder { color: #5b4d3e; }
   .planche { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 13.5rem), 1fr)); gap: 2.6rem 1.6rem; padding-top: 2.4rem; }
   .planche li[hidden] { display: none; }
-  .planche a { display: grid; grid-template-rows: 13rem auto auto; text-decoration: none; justify-items: center; text-align: center; }
+  .planche a { display: grid; grid-template-rows: 13rem auto auto auto; text-decoration: none; justify-items: center; text-align: center; }
   .g { display: grid; place-items: end center; height: 13rem; width: 100%; }
   .g img { max-height: 13rem; width: auto; max-width: 100%; object-fit: contain; transition: scale 0.5s var(--sortie); transform-origin: 50% 100%; }
   a:hover img { scale: 1.05; }
+  .g img[hidden], .sans[hidden] { display: none; }
+  .g.sceau { place-items: center; } .g.sceau img { max-height: 10rem; }
+  .g.contexte img { max-height: 11rem; }
+  .monogramme { align-self: center; display: grid; place-items: center; width: 6rem; height: 7rem; border: 1px solid var(--color-filet); font-family: var(--font-titre); font-size: 4.5rem; color: var(--color-brun); }
+  .etiquette { font-size: .75rem; margin-top: .35rem; }
   .sans { max-width: 9rem; align-self: center; color: var(--color-brun); }
   .n { font-family: var(--font-titre); font-size: 1.6rem; line-height: 1.1; margin-top: 0.8rem; }
   a:hover .n { color: var(--color-bordeaux); text-decoration: underline; }
   .d { color: var(--color-brun); }
   .rien { padding-block: 3rem; font-size: 1.25rem; }
   @media (max-width: 56rem) { header { grid-template-columns: 1fr; } }
-  @media (max-width: 34rem) { .planche a { grid-template-rows: 10rem auto auto; } .g, .g img { height: 10rem; max-height: 10rem; } .filtres label { flex: 1 1 44%; } }
+  @media (max-width: 34rem) { .planche a { grid-template-rows: 10rem auto auto auto; } .g, .g img { height: 10rem; max-height: 10rem; } .filtres label { flex: 1 1 44%; } }
 </style>
