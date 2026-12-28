@@ -112,3 +112,7 @@ Les 34 fiches antérieures conservent leurs identifiants, notices et vues. Les n
 ## Deuxième campagne : Lemegeton et Weyer (28/12/2026)
 
 Les folios cités sont ceux de la transcription de Sloane 3825 par Joseph H. Peterson, non des vues examinées dans le lecteur. Les noms et les données de classement sont relevés dans les textes historiques ; aucun passage, dessin ou traduction protégés de l’édition moderne n’est reproduit. Les homonymes provenant de catalogues différents sont distingués en fiches d’attestation, et liés lorsque leur nom coïncide. Gabriel reçoit une attestation supplémentaire explicitement limitée au rapprochement nominal. Les 48 ducs des quatre empereurs ont des notices brèves : aucune biographie ni attribution individuelle n’est inventée. Les 69 numéros de Weyer sont couverts par des références de paragraphe ; les numéros de Goetia et Weyer sont indépendants. Les 239 fiches ne constituent donc pas une affirmation de 239 identités surnaturelles distinctes.
+
+## Iconographie des entités
+
+Les fiches distinguent représentation historique, sceau et document de contexte. Les œuvres plus tardives sont datées ou contextualisées. Une page de titre ou une planche collective ne vaut pas portrait individuel. Une image indisponible ou non identifiée reste signalée ; aucune gravure n’est inventée. Les titres des images distantes Commons sont relevés dans les catalogues et la fiche lie leur notice de droits. La collecte et la vérification des fichiers sont détaillées dans l’inventaire iconographique.

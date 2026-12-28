@@ -79,6 +79,18 @@ const attestations = Object.values(entites).flatMap((e) => e.attestations);
 const couvre = (l, n, quoi) => { l.sort((a, b) => a - b); if (l.length !== n || l.some((v, i) => v !== i + 1)) err.push(`${quoi} : numéros manquants ou en double`); };
 couvre(attestations.filter((a) => a.source === 'goetia').map((a) => a.numero), 72, 'Goetia');
 couvre(attestations.filter((a) => a.source === 'weyer').flatMap((a) => (a.repere?.match(/§ (\d+)$/) ? [Number(a.repere.split('§ ')[1])] : [])), 69, 'Weyer');
+// Iconographie : toute référence locale doit exister ; les titres Commons sont des fichiers nommés.
+const iconographie = lire('src/data/entites-iconographie.json');
+for (const [id, pieces] of Object.entries(iconographie)) {
+  if (!entites[id]) err.push(`iconographie : entité inconnue ${id}`);
+  for (const p of pieces) {
+    if (!['representation', 'sceau', 'contexte'].includes(p.type) || !p.legende || !p.credit || !p.droits || Boolean(p.cle) === Boolean(p.fichier)) err.push(`iconographie : pièce invalide ${id}`);
+    if (p.cle && (!im[p.cle] || im[p.cle].doc !== p.doc || im[p.cle].vue !== p.vue)) err.push(`iconographie : provenance locale incorrecte ${id} / ${p.cle}`);
+    if (p.fichier && !/\.(png|jpe?g)$/i.test(p.fichier)) err.push(`iconographie : titre Commons invalide ${id}`);
+  }
+}
+for (const [id, e] of Object.entries(entites)) if (e.attestations.some((a) => a.source === 'goetia') && !(iconographie[id] ?? []).some((p) => p.type === 'sceau')) err.push(`Goetia : sceau absent ${id}`);
+
 console.log(`${Object.keys(entites).length} entités contrôlées.`);
 console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length} images contrôlés.`);
 if (err.length) { console.error(`${err.length} défauts :\n${[...new Set(err)].slice(0, 60).join('\n')}`); process.exit(1); }

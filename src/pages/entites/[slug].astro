@@ -3,7 +3,8 @@ import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import Favori from '@/components/Favori.astro';
 import { statuts } from '@/data/statuts';
-import { image } from '@/lib/images';
+import { illustrationsEntite } from '@/lib/iconographie';
+import IllustrationEntite from '@/components/IllustrationEntite.astro';
 import { lienLecteur } from '@/lib/donnees';
 import { lesEntites, lesSources, CATEGORIES, TRADITIONS, DOCUMENTATION, LECTURE, type Entite } from '@/lib/entites';
 export async function getStaticPaths() {
@@ -27,7 +28,8 @@ export async function getStaticPaths() {
 }
 const { e, avant, apres, sources, latin, anglais, liees } = Astro.props;
 const x = e.data;
-const im = x.gravure ? image(`e/${e.id}`) : undefined;
+const illustrations = illustrationsEntite(e);
+const im = illustrations[0];
 const src = (id: string) => sources.get(id)!.data;
 const att = x.attestations;
 const chiffres = att.filter((a) => a.rang || a.legions != null);
@@ -39,7 +41,7 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
   <div class="feuille">
     <article class="cadre" data-pagefind-body data-pagefind-filter="rubrique:Entités">
       <div class:list={['double', !im && 'seule']}>
-        {im && <div class="image"><a href={lienLecteur('dictionnaire-infernal', im.vue)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure du Dictionnaire infernal de 1863`} fetchpriority="high" /></a></div>}
+        {im && <div class="image"><IllustrationEntite illustration={im} prioritaire /></div>}
         <div class="mots">
           <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
           <h1 data-pagefind-meta="title">{x.nom}</h1>
@@ -53,9 +55,16 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
           {x.aspects.length > 0 && <p><strong>Aspects rapportés :</strong> {x.aspects.join(', ')}.</p>}
           {x.attributs.length > 0 && <p><strong>Attributions du texte :</strong> {x.attributs.join(', ')}.</p>}
           {x.commentaire && <><h2>Ce que l’on peut en dire</h2><p class="com">{x.commentaire}</p></>}
-          {!im && <p class="outil">Aucune gravure associée à ce nom dans les ouvrages dépouillés.</p>}
+          {!im && <p class="outil">Aucune illustration identifiée pour ce nom.</p>}
         </div>
       </div>
+
+      {illustrations.length > 1 && (
+        <section>
+          <h2>Iconographie et documents</h2>
+          <div class="galerie">{illustrations.slice(1).map((i) => <IllustrationEntite illustration={i} />)}</div>
+        </section>
+      )}
 
       {chiffres.length > 1 && (
         <section>
@@ -125,6 +134,7 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
   dl { margin-top: 1.4rem; } dl div { display: grid; grid-template-columns: minmax(0, 14rem) 1fr; gap: 0 1rem; padding-block: 0.4rem; border-bottom: 1px solid var(--color-filet); } dt { color: var(--color-brun); } dd { margin: 0; }
   h2 { font-size: 1.55rem; margin-block: 2rem 0.5rem; }
   .com { max-width: var(--mesure); }
+  .galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 2rem; align-items: start; }
   section { border-top: 1px solid var(--color-filet); padding-bottom: 1.6rem; }
   .att { padding-top: 1.4rem; max-width: 46rem; } .att h3 { font-size: 1.3rem; } .att p { margin-top: 0.4rem; }
   .ref, .note { color: var(--color-brun); }
