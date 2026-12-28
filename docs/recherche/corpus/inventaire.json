@@ -1,0 +1,35 @@
+[
+  {
+    "file": "hopkins-14015.txt",
+    "octets": 41726,
+    "git_blob": "312a4429f425b8d644ecf73bf04d8cfd42ce5d78",
+    "source": "https://github.com/GITenberg/The-Discovery-of-Witches_14015/blob/master/14015.txt",
+    "notice": "https://www.gutenberg.org/ebooks/14015",
+    "edition": "Texte de 1647 ; transcription Gutenberg, version du miroir",
+    "droits": "Domaine public du texte ancien ; conserver la licence et les crédits Project Gutenberg inclus dans le fichier. Vérifier les conditions applicables avant redistribution publique.",
+    "statut": "recupere_octets_identiques",
+    "date_collecte": "2026-12-28"
+  },
+  {
+    "file": "potts-18253.txt",
+    "octets": 544441,
+    "git_blob": "7f4388e4bf2841fca2dcf40a9be8416b5a1840a1",
+    "source": "https://github.com/GITenberg/Discovery-of-WitchesThe-Wonderfull-Discoverie-of-Witches-in-the-Countie-of-Lancaster_18253/blob/master/18253.txt",
+    "notice": "https://www.gutenberg.org/ebooks/18253",
+    "edition": "Texte de 1613, réédition annotée par James Crossley en 1845",
+    "droits": "Domaine public du texte ancien ; conserver la licence et les crédits Project Gutenberg inclus dans le fichier. Vérifier les conditions applicables avant redistribution publique.",
+    "statut": "recupere_octets_identiques",
+    "date_collecte": "2026-12-28"
+  },
+  {
+    "file": "mather-28513.txt",
+    "octets": 512533,
+    "git_blob": "6b89be0cad13acf3dd8c3c45928b3b42bb556959",
+    "source": "https://github.com/GITenberg/The-Wonders-of-the-Invisible-World--13-Being-an-Account-of-the-Tryals-of-Several-Witches-Late__28513/blob/master/28513.txt",
+    "notice": "https://www.gutenberg.org/ebooks/28513",
+    "edition": "Édition londonienne de 1862, Cotton et Increase Mather",
+    "droits": "Domaine public du texte ancien ; conserver la licence et les crédits Project Gutenberg inclus dans le fichier. Vérifier les conditions applicables avant redistribution publique.",
+    "statut": "recupere_octets_identiques",
+    "date_collecte": "2026-12-28"
+  }
+]

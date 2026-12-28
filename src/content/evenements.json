@@ -505,5 +505,109 @@
   "texte": "La peau sur laquelle sera écrit un texte que personne n’a lu.",
   "theme": "livres",
   "lien": "documents/voynich"
+ },
+ "1612-pendle": {
+  "annee": 1612,
+  "date": "1612",
+  "titre": "Procès du Lancashire",
+  "texte": "Les assises font l'objet du récit de Thomas Potts, imprimé en 1613.",
+  "theme": "proces",
+  "lien": "documents/potts-lancashire"
+ },
+ "1612-ashley": {
+  "annee": 1612,
+  "date": "1612 (catalogue)",
+  "titre": "Recueil de Robert Ashley",
+  "texte": "Un juriste compile des textes de magie et de médecine.",
+  "theme": "livres",
+  "lien": "documents/ashley-book-magical-charms"
+ },
+ "1647-hopkins": {
+  "annee": 1647,
+  "date": "1647",
+  "titre": "Publication de Matthew Hopkins",
+  "texte": "Le chasseur de sorcières publie sa défense à Londres.",
+  "theme": "livres",
+  "lien": "documents/hopkins-discovery-witches"
+ },
+ "1692-sarah-good": {
+  "annee": 1692,
+  "date": "1692",
+  "titre": "Procédures de Salem",
+  "texte": "Un mandat nominatif vise Sarah Good dans les archives judiciaires.",
+  "theme": "proces",
+  "lien": "documents/salem-sarah-good-mandat"
+ },
+ "1693-mather": {
+  "annee": 1693,
+  "date": "1693",
+  "titre": "Les Merveilles du monde invisible",
+  "texte": "Cotton Mather publie son interprétation des procès de Salem.",
+  "theme": "livres",
+  "lien": "documents/mather-wonders"
+ },
+ "1785-coran": {
+  "annee": 1785,
+  "date": "1785",
+  "titre": "Un Coran de poche iranien",
+  "texte": "Un manuscrit daté porte des indices d'usage protecteur et divinatoire.",
+  "theme": "savoirs",
+  "lien": "documents/coran-portatif-1785"
+ },
+ "1489-molitor": {
+  "annee": 1489,
+  "date": "1489",
+  "titre": "Les sorcières en images",
+  "texte": "Le dialogue de Molitor paraît avec des gravures sur bois.",
+  "theme": "livres",
+  "lien": "documents/sorcieres-molitor"
+ },
+ "1517-reuchlin": {
+  "annee": 1517,
+  "date": "1517",
+  "titre": "La kabbale chrétienne",
+  "texte": "Reuchlin publie le De arte cabalistica.",
+  "theme": "savoirs",
+  "lien": "documents/de-arte-cabalistica"
+ },
+ "1575-arbatel": {
+  "annee": 1575,
+  "date": "1575",
+  "titre": "L’Arbatel à Bâle",
+  "texte": "Un rituel aux sept esprits olympiques paraît sans nom d’auteur.",
+  "theme": "livres",
+  "lien": "documents/arbatel-1575"
+ },
+ "1610-logrono": {
+  "annee": 1610,
+  "date": "novembre 1610",
+  "titre": "Autodafé de Logroño",
+  "texte": "L’Inquisition espagnole juge des accusés de sorcellerie du pays basque.",
+  "theme": "proces",
+  "lien": "documents/autodafe-logrono-1610"
+ },
+ "1611-gaufridy": {
+  "annee": 1611,
+  "date": "1611",
+  "titre": "Exécution de Louis Gaufridy",
+  "texte": "Le prêtre est brûlé à Aix après une affaire de possession.",
+  "theme": "proces",
+  "lien": "documents/possession-gaufridy-michaelis"
+ },
+ "1631-spee": {
+  "annee": 1631,
+  "date": "1631",
+  "titre": "La Cautio criminalis",
+  "texte": "Friedrich Spee dénonce la torture dans les procès de sorcellerie.",
+  "theme": "livres",
+  "lien": "documents/cautio-criminalis-spee"
+ },
+ "1897-taxil": {
+  "annee": 1897,
+  "date": "avril 1897",
+  "titre": "L’aveu de Léo Taxil",
+  "texte": "La fable d’une maçonnerie luciférienne s’effondre.",
+  "theme": "societes",
+  "lien": "documents/diable-xixe-siecle-taxil"
  }
 }

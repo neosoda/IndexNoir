@@ -25,6 +25,25 @@
   "page": "https://archive.org/details/BIUSante_pharma_res005272",
   "pdf": "https://archive.org/download/BIUSante_pharma_res005272/BIUSante_pharma_res005272.pdf"
  },
+ "amulette-hebraique-esther": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b32274737",
+  "etiquette": "MS Hebrew A28",
+  "vues": 8,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "Amulet for the safe pregnancy and delivery of Esther, wife of Shabbetai Hayyim, \n                        son of Bruneta.",
+   "Publication/creation": "ca. 18th century",
+   "Physical description": "vellum; Material: vellum; 1 folio; dimensions: diameter 26 cm, length 13 cm",
+   "Subjects": "Pregnancy; Childbirth; Cabala; Amulets (Judaism)",
+   "Acquisition note": "Purchased from Steven's 28.10.1930",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/re4s6ebr",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b32274737"
+ },
  "apologie-naude": {
   "manifeste": "https://iiif.archive.org/iiif/apologiepovrtovs00naud/manifest.json",
   "etiquette": "Apologie povr tovs les grands personnages qui ont esté faussement soupçonnez de magie",
@@ -50,6 +69,76 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/apologiepovrtovs00naud",
   "pdf": "https://archive.org/download/apologiepovrtovs00naud/apologiepovrtovs00naud.pdf"
+ },
+ "apparitions-vampires-calmet": {
+  "manifeste": "https://iiif.archive.org/iiif/dissertationssu00conggoog/manifest.json",
+  "etiquette": "Dissertations sur les apparitions des anges, des démons & des esprits et sur les revenans et vampires de Hongrie, de Boheme, de Moravie & de Silesie ..",
+  "vues": 555,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "google-id": "xdMNAAAAYAAJ",
+   "identifier": "dissertationssu00conggoog",
+   "scanner": "google",
+   "title": "Dissertations sur les apparitions des anges, des démons & des esprits et sur les revenans et vampires de Hongrie, de Boheme, de Moravie & de Silesie ..",
+   "source": "http://books.google.com/books?id=xdMNAAAAYAAJ&oe=UTF-8",
+   "notes": "\"Dissertation sur ce qu'on doit penser de l'apparition des esprits, a l'occasion de l'avanture [sic] arrivée a Saint Maur [par Poupart] ... Paris, 1707\" (p. [467]-500) has special t. p.\n\n",
+   "creator": "Calmet, Augustin, 1672-1757 ; Poupart, fl. 1707 ; Pre-1801 Imprint Collection (Library of Congress) DLC",
+   "mediatype": "texts",
+   "collection": "americana",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "identifier-access": "http://www.archive.org/details/dissertationssu00conggoog",
+   "year": "1746",
+   "date": "1746",
+   "contributor": "Harvard University"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/dissertationssu00conggoog",
+  "pdf": "https://archive.org/download/dissertationssu00conggoog/dissertationssu00conggoog.pdf"
+ },
+ "arbatel-1575": {
+  "manifeste": "https://www.e-rara.ch/i3f/v20/2475456/manifest",
+  "etiquette": "Arbatel de magia veterum",
+  "vues": 94,
+  "licence": "",
+  "attribution": "e-rara, the platform for digitized rare books from Swiss institutions",
+  "metadonnees": {
+   "Titel": "Arbatel de magia veterum : summum sapientiae studium ... = Arb ʿatʾel",
+   "Impressum": "Basileae : [Peter Perna], 1575",
+   "Umfang": "87, [1] S. : Ill. ; 8°",
+   "Bibliografische Referenz": "VD16 ZV 22511 ; Perini 247",
+   "Besitzende Institution": "Universitätsbibliothek Basel, AN VI 37",
+   "Online seit": "15.2.2012",
+   "DOI": "https://doi.org/10.3931/e-rara-8789"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://www.e-rara.ch/bau_1/content/titleinfo/2475456"
+ },
+ "archives-bastille-poisons": {
+  "manifeste": "https://iiif.archive.org/iiif/archivesbastille06rava/manifest.json",
+  "etiquette": "Archives de la Bastille; documents inédits recueillis et publiés",
+  "vues": 520,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Archives de la Bastille; documents inédits recueillis et publiés",
+   "volume": "6",
+   "creator": "Ravaisson, François Nicolas Napoléon, 1811-1884 ; Ravaisson-Mollien, Louis Jean Félix, 1851-1922 ; Archives de la Bastille",
+   "date": "1866",
+   "language": "fre",
+   "page-progression": "lr",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "sponsor": "Internet Archive",
+   "contributor": "University of California Libraries",
+   "scanningcenter": "la",
+   "mediatype": "texts",
+   "call_number": "srlf_ucla:LAGE-2680590",
+   "collection-library": "srlf_ucla",
+   "identifier-bib": "LAGE-2680590"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/archivesbastille06rava",
+  "pdf": "https://archive.org/download/archivesbastille06rava/archivesbastille06rava.pdf"
  },
  "ars-notoria": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b18937135",
@@ -92,6 +181,25 @@
   "page": "https://wellcomecollection.org/works/yn4sttw2",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19370647"
  },
+ "arts-interdits-hartlieb": {
+  "manifeste": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg478/manifest.json",
+  "etiquette": "Buch aller verbotenen Kunst",
+  "vues": 168,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/deed.de",
+  "attribution": "Universitätsbibliothek Heidelberg ; Heidelberg University Library",
+  "metadonnees": {
+   "Author": "Hartlieb, Johannes",
+   "Location": "Augsburg",
+   "Date": "um 1465",
+   "Published": "Augsburg, um 1465",
+   "Identifier (URN)": "http://nbn-resolving.de/urn:nbn:de:bsz:16-diglit-5373",
+   "Identifier (DOI)": "https://doi.org/10.11588/diglit.537",
+   "Bibliographic Information": "http://katalog.ub.uni-heidelberg.de/cgi-bin/search.cgi?query=si:1647194822+-(teil:ezblf)&pos=1",
+   "Shelfmark": "Heidelberg, Universitätsbibliothek Heidelberg, Cod. Pal. germ. 478"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://digi.ub.uni-heidelberg.de/diglit/cpg478"
+ },
  "astromagia-vatican": {
   "manifeste": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json",
   "etiquette": "Reg.lat.1283.pt.A",
@@ -104,6 +212,32 @@
   },
   "verifie_le": "2026-12-28",
   "page": "https://digi.vatlib.it/mss/detail/Reg.lat.1283.pt.A"
+ },
+ "astronomia-magna-paracelse": {
+  "manifeste": "https://iiif.archive.org/iiif/b11147957_0002/manifest.json",
+  "etiquette": "Astronomia Magna: oder die gantze Philosophia sagax der grossen und kleinen Welt .... Darinn er lehrt des gantzen natürlichen Liechts vermögen, und unvermögen, auch alle philosophische, und astronomische Geheimnussen der grossen und kleinen Welt ... Vor nie in Truck auszgangen",
+  "vues": 378,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "b11147957_0002",
+   "associated-names": "Darmstaedter, Ernst, 1877- former owner. -- Copy 2",
+   "betterpdf": "true",
+   "contributor": "Wellcome Library",
+   "creator": "Paracelsus, 1493-1541",
+   "date": "1571",
+   "language": "ger",
+   "mediatype": "texts",
+   "page-progression": "lr",
+   "references": "Sudhoff 131",
+   "repub_state": "20",
+   "rights": "<a href=\"http://creativecommons.org/publicdomain/mark/1.0/\" rel=\"ugc nofollow\">This work is available under the Creative Commons, Public Domain Mark</a>",
+   "scanningcenter": "euston",
+   "shiptracking": "WL000237"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/b11147957_0002",
+  "pdf": "https://archive.org/download/b11147957_0002/b11147957_0002.pdf"
  },
  "atalanta-fugiens": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b1220674x",
@@ -124,6 +258,71 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/ut2w4vzd",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b1220674x"
+ },
+ "aurora-consurgens": {
+  "manifeste": "https://www.e-codices.unifr.ch/metadata/iiif/zbz-Ms-Rh-0172/manifest.json",
+  "etiquette": "Zürich, Zentralbibliothek, Ms. Rh. 172",
+  "vues": 208,
+  "licence": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "attribution": "e-codices - Virtual Manuscript Library of Switzerland",
+  "metadonnees": {
+   "Location": "Zürich",
+   "Collection Name": "Zentralbibliothek",
+   "Shelfmark": "Ms. Rh. 172",
+   "Document Type": "Manuscript",
+   "DOI": "10.5076/e-codices-zbz-Ms-Rh-0172",
+   "Title (English)": "Aurora consurgens",
+   "Material": "Parchment",
+   "Place of Origin (English)": "St. Gall",
+   "Date of Origin (English)": "15th century",
+   "Number of Pages": "100",
+   "Dimensions": "20.4 x 13.9 cm",
+   "Online Since": "2011-06-09T00:00:00.000000Z",
+   "Summary (English)": "In its first part, the parchment manuscript contains the text that has been named, on the basis of its outstanding cycle of illustrations, the <i>Aurora consurgens</i>. The manuscript also contains numerous other alchemical treatises, for e",
+   "Digitized by": "Zentralbibliothek Zürich"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://www.e-codices.unifr.ch/en/list/one/zbz/Ms-Rh-0172"
+ },
+ "autodafe-logrono-1610": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b30363755",
+  "etiquette": "Auto de Fé celebrado en la ciudad de Logroño en los días 7 y 8 de Noviembre del año de 1610 siendo Inquisidor General el Cardenal, Arzobispo de Toledo, Don Bernardo de Sandobal y Roxas / Ilustrada con notas por el Bachiller Gines de Posadilla [pseud.] natural de Yebenes.",
+  "vues": 128,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "Madrid : Impr. de Collado, 1820.",
+   "Physical description": "128 pages ; (8vo)",
+   "Contributors": "Fernández de Moratín, Leandro, 1760-1828.; Sandoval y Rojas, Bernardo de, Cardinal.; Gines de Posadilla, Bachiller.",
+   "Notes": "\"La primera edicion se hizo en Logroño en 1610 [1611?] imprenta de Juan de Mongaston, con el título de 'Relacion de las personas que salieron al auto de la fe ...'\"; The present edition includes (p. 9) reprint of the original title.",
+   "Subjects": "Inquisition; Spain",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/ukwq5s3m",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b30363755"
+ },
+ "cautio-criminalis-spee": {
+  "manifeste": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10393952/manifest",
+  "etiquette": "Spee, Friedrich von: Cautio Criminalis, Seu De Processibus Contra Sagas Liber",
+  "vues": 442,
+  "licence": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+  "attribution": "München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek ; München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek ; München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek",
+  "metadonnees": {
+   "Title ; Titel ; 題名": "Cautio Criminalis, Seu De Processibus Contra Sagas Liber : Magistratibus Germaniae hoc tempore summe necessarius, Praeprimis Consiliariis & Confessariis Principum, Inquisitoribus, Iudicibus, Advocatis, Confessoribus Reorum, Concionatoribus,",
+   "By ; Von ; 作者": "[Verf.: Friedrich von Spee]. [Am Ende des Vorworts: Joannes Gronaeus]",
+   "Creator ; Urheber ; 創作者": "Spee, Friedrich von, 1591-1635 -- (GND: <a href=\"https://d-nb.info/gnd/11861598X\">11861598X</a>)",
+   "Contributor ; Beteiligt ; 參與者": "Gronaeus, Joannes",
+   "Published ; Erschienen ; 出版資訊": "Solisbaci : Endterus",
+   "Date ; Zeit ; 時間": "1695",
+   "Extent ; Umfang ; 數量": "[11] Bl., 407 S.",
+   "Dimensions ; Maße ; 尺寸": "12°",
+   "Language ; Sprache ; 作品語文": "Latin ; Latein ; 拉丁语",
+   "Note ; Anmerkung ; 註記": "VD17-Nummer 2019 maschinell ergänzt"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10393952-7"
  },
  "christian-astrology": {
   "manifeste": "https://iiif.archive.org/iiif/b30338724/manifest.json",
@@ -176,6 +375,26 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/chymischehochzei00rose",
   "pdf": "https://archive.org/download/chymischehochzei00rose/chymischehochzei00rose.pdf"
+ },
+ "clavicula-italienne-4668": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19262243",
+  "etiquette": "Pseudo-Solomon",
+  "vues": 237,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "Clavicula, in Italian and Latin: preceded by 'Tre tavole di Livio Agrippa'. Illustrated by numerous pen-drawings of magical figures, sigils, talismans, etc. The directions have been translated into Italian, but the prayers and invocations, ",
+   "Reference": "MS.4668",
+   "Publication/creation": "c. 1775",
+   "Physical description": "1 volume 96 pp. + 57 ff. folio. 31 × 20 cm. Original boards, worn.",
+   "Subjects": "Talismans; Magic; Jewish literature",
+   "Acquisition note": "Purchased 1933.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/sa8jcshp",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b19262243"
  },
  "clavicule-colorno": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19662853",
@@ -276,6 +495,22 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/d88atgmk",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19431132"
+ },
+ "codex-borgia": {
+  "manifeste": "https://digi.vatlib.it/iiif/MSS_Borg.mess.1/manifest.json",
+  "etiquette": "Borg.mess.1",
+  "vues": 78,
+  "licence": "",
+  "attribution": "Images Copyright Biblioteca Apostolica Vaticana",
+  "metadonnees": {
+   "Shelfmark": "Borg.mess.1",
+   "Title": "Testi di carattere calendariale, astronomico, divanatorio e rituale.",
+   "Date": "sec. XV ex.",
+   "Place": "Puebla-Tlaxcala",
+   "Contributor": "NTT DATA"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://digi.vatlib.it/mss/detail/Borg.mess.1"
  },
  "codex-gigas": {
   "manifeste": "https://www.manuscripta.se/iiif/100500/manifest.json",
@@ -448,6 +683,32 @@
   "page": "https://wellcomecollection.org/works/fr7znavf",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b30333039"
  },
+ "de-arte-cabalistica": {
+  "manifeste": "https://iiif.archive.org/iiif/b13135004_0001/manifest.json",
+  "etiquette": "Ioannis Reuchlin Phorcensis LL. Doc. De arte cabalistica libri tres Leoni X. dicati",
+  "vues": 186,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "b13135004_0001",
+   "associated-names": "Leo X, Pope, 1475-1521; Pirckheimer, Willibald, 1470-1530, former owner. -- Copy 1; Norfolk, Henry Howard, Duke of, 1628-1684, former owner. -- Copy 1; Royal Society (Great Britain), former owner",
+   "betterpdf": "true",
+   "contributor": "Wellcome Library",
+   "creator": "Reuchlin, Johann, 1455-1522",
+   "date": "1517",
+   "mediatype": "texts",
+   "page-progression": "lr",
+   "references": "Proctor 11685; Adams R381",
+   "repub_state": "20",
+   "rights": "<a href=\"http://creativecommons.org/publicdomain/mark/1.0/\" rel=\"ugc nofollow\">This work is available under the Creative Commons, Public Domain Mark</a>",
+   "scanningcenter": "euston",
+   "shiptracking": "WL000255",
+   "slip_order": "4"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/b13135004_0001",
+  "pdf": "https://archive.org/download/b13135004_0001/b13135004_0001.pdf"
+ },
  "de-occulta-philosophia": {
   "manifeste": "https://iiif.archive.org/iiif/McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978/manifest.json",
   "etiquette": "Henrici Cornelii Agrippae ab Nettesheym ... De occulta philosophia libri tres ..",
@@ -526,6 +787,32 @@
   "page": "https://archive.org/details/delademonomanied00bodi",
   "pdf": "https://archive.org/download/delademonomanied00bodi/delademonomanied00bodi.pdf"
  },
+ "diable-xixe-siecle-taxil": {
+  "manifeste": "https://iiif.archive.org/iiif/1894-nov-bataille-le-diable-au-xixe-siecle-volume-2/manifest.json",
+  "etiquette": "Le Diable Au XIXe Siècle ;  ou Les Mystères du Spiritisme: la Franc-Maçonnerie Luciférienne, révélations complètes sur le Palladisme, la Théurgie, la Goétie et tout le Satanisme moderne ; Magnétisme occulte, pseudo-spirites et vocates procédants, les médiums lucifériens, la Cabale fin-de-siècle, Mag",
+  "vues": 1021,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "1894-nov-bataille-le-diable-au-xixe-siecle-volume-2",
+   "mediatype": "texts",
+   "creator": "Dr. BATAILLE  (aka Dr. Charles Hacks)",
+   "date": "1894",
+   "language": "fre",
+   "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+   "subject": "luciférisme ; palladisme",
+   "title": "Le Diable Au XIXe Siècle ;  ou Les Mystères du Spiritisme: la Franc-Maçonnerie Luciférienne, révélations complètes sur le Palladisme, la Théurgie, la Goétie et tout le Satanisme moderne ; Magnétisme occulte, pseudo-spirites et vocates procé",
+   "addeddate": "2020-07-11 11:37:06",
+   "identifier-access": "http://archive.org/details/1894-nov-bataille-le-diable-au-xixe-siecle-volume-2",
+   "identifier-ark": "ark:/13960/t92898g4k",
+   "ppi": "600",
+   "page_number_confidence": "99",
+   "ocr_module_version": "0.0.21"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/1894-nov-bataille-le-diable-au-xixe-siecle-volume-2",
+  "pdf": "https://archive.org/download/1894-nov-bataille-le-diable-au-xixe-siecle-volume-2/_1894_nov_BATAILLE_Le_diable_au_XIXe_si%C3%A8cle_Volume_2.pdf"
+ },
  "diables-de-loudun": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b3300075x",
   "etiquette": "Histoire des diables de Loudun, ou, de la possession des religieuses ursulines, et de la condamnation et du suplice d'Urbain Grandier, curé de la même ville / [Anon].",
@@ -569,6 +856,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/McGillLibrary-104434-147",
   "pdf": "https://archive.org/download/McGillLibrary-104434-147/104434.pdf"
+ },
+ "directorium-inquisitorum": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb_RJQY6qZZ95sC/manifest.json",
+  "etiquette": "Directorium inquisitorum f. Nicolai Eymerici ordinis Praedicatorum, cum commentariis Francisci Pegņe ..",
+  "vues": 978,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb_RJQY6qZZ95sC",
+   "creator": "Eymerich, Nicolás",
+   "date": "1607",
+   "google-id": "RJQY6qZZ95sC",
+   "language": "lat",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=RJQY6qZZ95sC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "Directorium inquisitorum f. Nicolai Eymerici ordinis Praedicatorum, cum commentariis Francisci Pegņe ..",
+   "year": "1607",
+   "collection": "europeanlibraries",
+   "addeddate": "2016-08-13 16:14:06"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb_RJQY6qZZ95sC",
+  "pdf": "https://archive.org/download/bub_gb_RJQY6qZZ95sC/bub_gb_RJQY6qZZ95sC.pdf"
  },
  "discours-execrable-des-sorciers": {
   "manifeste": "https://iiif.archive.org/iiif/BIUSante_39589/manifest.json",
@@ -617,6 +930,32 @@
   "page": "https://wellcomecollection.org/works/dhtwajwy",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b21720307"
  },
+ "hopkins-discovery-witches": {
+  "manifeste": "https://iiif.archive.org/iiif/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/manifest.json",
+  "etiquette": "The Discovery of Witches in Answer to Severall Queries  1647: Iss 488",
+  "vues": 12,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+   "adaptive_ocr": "true",
+   "auditor": "associate-jonathan-balignot@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40607927",
+   "canister": "IA40607927-34",
+   "collection": "pub_witchcraft-in-europe-and-america ; bim_microfilm ; sim_microfilm ; periodicals",
+   "collection-catalog-number": "NA",
+   "contrast_max": "229",
+   "contrast_min": "50",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Hopkins Matthew",
+   "date": "1647"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+  "pdf": "https://archive.org/download/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488.pdf"
+ },
  "disquisitiones-magicae": {
   "manifeste": "https://iiif.archive.org/iiif/bub_gb_W_RhnLdzIzEC/manifest.json",
   "etiquette": "Disquisitionum magicarum libri sex. Quibus continetur accurata curiosarum artium, et vanarum superstitionum confutatio ... Auctore Martino Delrio Societatis Iesu presbytero ... Prodit opus vltimis curis longe & auctius & castigatius",
@@ -642,6 +981,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/bub_gb_W_RhnLdzIzEC",
   "pdf": "https://archive.org/download/bub_gb_W_RhnLdzIzEC/bub_gb_W_RhnLdzIzEC.pdf"
+ },
+ "divination-liuren-1621": {
+  "manifeste": "https://iiif.archive.org/iiif/q_134_liuren_v07_0001/manifest.json",
+  "etiquette": "[Liu ren tu xiang] : er shi si juan",
+  "vues": 68,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "chi",
+   "scanningcenter": "uoft",
+   "sponsor": "The National Central Library (Taiwan)",
+   "contributor": "Cheng Yu Tung East Asian Library - University of Toronto",
+   "date": "1621",
+   "subject": "Astrology, Chinese ; Divination",
+   "title": "[Liu ren tu xiang] : er shi si juan",
+   "collection": "ealmucollection ; chengyutung ; toronto ; university_of_toronto",
+   "shiptracking": "qing08",
+   "call_number": "BF1773.2 .C5 L586",
+   "volume": "7",
+   "page-progression": "rl",
+   "title-alt-script": "[六壬圖象] : 二十四卷",
+   "mediatype": "texts"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/q_134_liuren_v07_0001",
+  "pdf": "https://archive.org/download/q_134_liuren_v07_0001/q_134_liuren_v07_0001.pdf"
  },
  "dogme-et-rituel": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b24884340_0001",
@@ -693,6 +1058,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/qss4ugsf",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33030169"
+ },
+ "enchiridion-leon-1633": {
+  "manifeste": "https://iiif.archive.org/iiif/hin-wel-all-00002245-001/manifest.json",
+  "etiquette": "Enchiridion Leonis Papae ... Imp. Carolo Magno ... datum. Nuperrime mendis omnibus purgatum / [Leo III]",
+  "vues": 244,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "hin-wel-all-00002245-001",
+   "contributor": "The Wellcome Library, London",
+   "coverage": "Germany\nMainz",
+   "creator": "Leo III, Pope",
+   "date": "1633",
+   "external-identifier": "proquest:hin-wel-all-00002245-001",
+   "imprint": "[Mainz: s.n., 1633",
+   "language": "lat",
+   "mediatype": "texts",
+   "notes": "Handwritten page/insert\nIlluminated lettering\nIllustrated page borders\nIllustration\nManuscript (i.e. handwritten) marginalia and other annotation\nPrinters Mark - Colophon\nPrinters Mark - Title Page\nMainz\nPp. 200 and 198 printed on verso of ",
+   "scanner": "Internet Archive Python library 0.7.2",
+   "shelfmark": "3725/A",
+   "title": "Enchiridion Leonis Papae ... Imp. Carolo Magno ... datum. Nuperrime mendis omnibus purgatum / [Leo III]",
+   "addeddate": "2014-10-24 21:20:23"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/hin-wel-all-00002245-001",
+  "pdf": "https://archive.org/download/hin-wel-all-00002245-001/hin-wel-all-00002245-001.pdf"
  },
  "etteilla-tablette": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19175334",
@@ -756,6 +1147,58 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/p2tj427p",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b28759345"
+ },
+ "figures-secretes-rose-croix": {
+  "manifeste": "https://iiif.archive.org/iiif/Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788/manifest.json",
+  "etiquette": "Geheime Figuren der Rosenkreuzer des 16. und 17. Jahrhunderts • 3 Hefte • Altona 1785/ 1788",
+  "vues": 60,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788",
+   "mediatype": "texts",
+   "creator": "Anonymus",
+   "date": "1788",
+   "language": "ger",
+   "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+   "subject": "Geheime Figuren der Rosenkreuzer ; des 16. und 17. Jahrhunderts ; Altona ; 1785 ; 1788 ; Figuren ; Rosenkreuzer",
+   "title": "Geheime Figuren der Rosenkreuzer des 16. und 17. Jahrhunderts • 3 Hefte • Altona 1785/ 1788",
+   "addeddate": "2022-07-02 11:14:50",
+   "identifier-access": "http://archive.org/details/Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788",
+   "identifier-ark": "ark:/13960/s2vh08cwkwz",
+   "ppi": "200",
+   "ocr": "tesseract 5.1.0-1-ge935",
+   "ocr_parameters": "-l deu+Fraktur"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788",
+  "pdf": "https://archive.org/download/Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788/Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788.pdf"
+ },
+ "flagellum-daemonum": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb_LD86AFlxC2YC/manifest.json",
+  "etiquette": "Flagellum daemonum, exorcismos terribiles, potentissimos, et efficaces. Remediaque probatissima, ac doctrinam singularem in malignos spiritus expellendos, facturasque & maleficia fuganda de obsessis corporibus complectens, cum suis benedictionibus, & omnibus requisitis ad eorum expulsionem. Accessit",
+  "vues": 246,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb_LD86AFlxC2YC",
+   "creator": "Girolamo 1610m Menghi",
+   "date": "1644",
+   "google-id": "LD86AFlxC2YC",
+   "language": "Latin",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=LD86AFlxC2YC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "Flagellum daemonum, exorcismos terribiles, potentissimos, et efficaces. Remediaque probatissima, ac doctrinam singularem in malignos spiritus expellendos, facturasque & maleficia fuganda de obsessis corporibus complectens, cum suis benedict",
+   "year": "1644",
+   "collection": "europeanlibraries",
+   "addeddate": "2014-12-06 10:25:05"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb_LD86AFlxC2YC",
+  "pdf": "https://archive.org/download/bub_gb_LD86AFlxC2YC/bub_gb_LD86AFlxC2YC.pdf"
  },
  "fourth-book-heptameron": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b20458563",
@@ -958,6 +1401,32 @@
   "page": "https://wellcomecollection.org/works/e32hqhkq",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b30535554"
  },
+ "index-inquisition-espagnole": {
+  "manifeste": "https://iiif.archive.org/iiif/A020201/manifest.json",
+  "etiquette": "Índice de los libros prohibidos por el Santo Oficio de la Inquisición Española desde su primer decreto hasta el último, que espidió en 29 de mayo de 1819 y por los Rdos. obispos españoles ... hasta fin de diciembre de 1872",
+  "vues": 699,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "A020201",
+   "mediatype": "texts",
+   "collection": "bibliotecauniversitariadesevilla ; patron-library-collection",
+   "contributor": "Madrid : Impr. de Antonio Pérez Dubrull ; Biblioteca de la Universidad de Sevilla",
+   "creator": "Carbonero y Sol y Merás, León María, m. 1894 ; Carbonero y Sol, León, 1812-1902 ; Pérez Dubrull, Antonio ; Consejo de Inquisición (España)",
+   "date": "1873",
+   "language": "spa",
+   "recache": "1",
+   "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+   "subject": "Fondo Antiguo ; Libros del Siglo XIX ; Iglesia e Historia de la Iglesia",
+   "title": "Índice de los libros prohibidos por el Santo Oficio de la Inquisición Española desde su primer decreto hasta el último, que espidió en 29 de mayo de 1819 y por los Rdos. obispos españoles ... hasta fin de diciembre de 1872",
+   "addeddate": "2017-05-30 17:29:04",
+   "identifier-access": "http://archive.org/details/A020201",
+   "identifier-ark": "ark:/13960/t2q581z31"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/A020201",
+  "pdf": "https://archive.org/download/A020201/A020201.pdf"
+ },
  "justice-criminelle-lorraine": {
   "manifeste": "https://iiif.archive.org/iiif/justicecriminell02dumouoft/manifest.json",
   "etiquette": "Justice criminelle des duchés de Lorraine et de Bar, du Gassigny, et des trois évêchés (Meurthe, Meuse, Moselle, Vosges, Haute-Marne)",
@@ -984,6 +1453,32 @@
   "page": "https://archive.org/details/justicecriminell02dumouoft",
   "pdf": "https://archive.org/download/justicecriminell02dumouoft/justicecriminell02dumouoft.pdf"
  },
+ "kabbala-denudata": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb_oDUgg6Xh8LgC/manifest.json",
+  "etiquette": "Kabbala Denudata seu Doctrina Hebraeorum Tanscendentalis et Metaphysica atque Theologica Opus Antiquissimae Philosophiae Barbaricae variis speciminibus refertissimum. In Quo Ante ipsam Translationem Libri difficillimi atque in Literatura Hebraica Summi, Commentarii nempe in Pentateuchum, & quasi tot",
+  "vues": 776,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb_oDUgg6Xh8LgC",
+   "creator": "Christian Knorr von Rosenroth",
+   "date": "1677",
+   "google-id": "oDUgg6Xh8LgC",
+   "language": "Latin",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=oDUgg6Xh8LgC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "Kabbala Denudata seu Doctrina Hebraeorum Tanscendentalis et Metaphysica atque Theologica Opus Antiquissimae Philosophiae Barbaricae variis speciminibus refertissimum. In Quo Ante ipsam Translationem Libri difficillimi atque in Literatura He",
+   "year": "1677",
+   "collection": "europeanlibraries",
+   "addeddate": "2015-03-08 10:36:17"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb_oDUgg6Xh8LgC",
+  "pdf": "https://archive.org/download/bub_gb_oDUgg6Xh8LgC/bub_gb_oDUgg6Xh8LgC.pdf"
+ },
  "key-of-solomon-mathers": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b24884431",
   "etiquette": "The Key of Solomon the king (Clavicula Salomonis) / now first translated and edited from ancient MSS in the British Museum by S. Lidell MacGregor Mathers.",
@@ -1002,6 +1497,78 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/xhh2qvud",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b24884431"
+ },
+ "kitab-al-bulhan": {
+  "manifeste": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/5c9da286-6a02-406c-b990-0896b8ddbbb0.json",
+  "etiquette": "Bodleian Library MS. Bodl. Or. 133",
+  "vues": 366,
+  "licence": "",
+  "attribution": "<span>Photo: © Bodleian Libraries, University of Oxford. Terms of use: <a href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>. For more information, please see <a href=\"https://digital.bodleian.ox.ac.uk/terms/\">https://digital.bodleian.ox.ac.uk/terms/</a></span>",
+  "metadonnees": {
+   "Homepage": "<span><a href=\"https://digital.bodleian.ox.ac.uk/objects/5c9da286-6a02-406c-b990-0896b8ddbbb0/\">View on Digital Bodleian</a></span>",
+   "Catalogue Description": "<a href=\"https://www.fihrist.org.uk/catalog/manuscript_857\">Full catalogue record in Fihrist: Union Catalogue of Manuscripts from the Islamicate World</a>",
+   "Title": "Kitāb al-Bulhān ('Book of Wonders') and other works",
+   "Shelfmark": "Bodleian Library MS. Bodl. Or. 133",
+   "Author": "Jaʻfar al-Ṣādiq, 702?-765 or 6",
+   "Scribe": "Haydar ibn al-Haji Adb al Karim ibn al-Jawad al-Mawsili",
+   "Language": "Arabic",
+   "Date Statement": "1330–1450",
+   "Description": "Composite manuscript in Arabic of divinatory works, dating principally from the late 14th century A.D., containing astrological, astronomical and geomantic texts compiled by Abd al-Ḥasan Al-Iṣfāhānī, with illustrations. Fol. 81a is in Turki"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://digital.bodleian.ox.ac.uk/objects/5c9da286-6a02-406c-b990-0896b8ddbbb0/"
+ },
+ "livre-henoch-martin": {
+  "manifeste": "https://iiif.archive.org/iiif/lelivredhnoch00mart/manifest.json",
+  "etiquette": "Le livre d'Hénoch",
+  "vues": 484,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Le livre d'Hénoch",
+   "creator": "Martin, François, 1867-1928 ; Delaporte, Louis, 1874-1944",
+   "date": "1906",
+   "language": "fre ; eth",
+   "page-progression": "lr",
+   "sponsor": "University of Ottawa",
+   "contributor": "Kelly - University of Toronto",
+   "scanningcenter": "uoft",
+   "mediatype": "texts",
+   "call_number": "AWU-6988",
+   "updatedate": "2009-10-22 17:37:42",
+   "updater": "Marlete Kurten",
+   "identifier": "lelivredhnoch00mart",
+   "addeddate": "2009-10-22 17:37:44"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/lelivredhnoch00mart",
+  "pdf": "https://archive.org/download/lelivredhnoch00mart/lelivredhnoch00mart.pdf"
+ },
+ "magie-naturelle-porta": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb_tJjiSRaYziMC/manifest.json",
+  "etiquette": "Io. Bapt. Portae Neapolitani Magiae naturalis libri 20. Ab ipso authore expurgati, superaucti, in quibus scientiarum naturalium diuitiae, & delitiae demonstrantur ..",
+  "vues": 315,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb_tJjiSRaYziMC",
+   "creator": "Giovan Battista Della Porta",
+   "date": "1589",
+   "google-id": "tJjiSRaYziMC",
+   "language": "Latin",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=tJjiSRaYziMC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "Io. Bapt. Portae Neapolitani Magiae naturalis libri 20. Ab ipso authore expurgati, superaucti, in quibus scientiarum naturalium diuitiae, & delitiae demonstrantur ..",
+   "year": "1589",
+   "collection": "europeanlibraries",
+   "addeddate": "2014-12-19 06:53:23"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb_tJjiSRaYziMC",
+  "pdf": "https://archive.org/download/bub_gb_tJjiSRaYziMC/bub_gb_tJjiSRaYziMC.pdf"
  },
  "malleus-maleficarum": {
   "manifeste": "https://iiif.archive.org/iiif/9413083.nlm.nih.gov/manifest.json",
@@ -1028,6 +1595,26 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/9413083.nlm.nih.gov",
   "pdf": "https://archive.org/download/9413083.nlm.nih.gov/9413083.pdf"
+ },
+ "manuel-necromancie-munich": {
+  "manifeste": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037155/manifest",
+  "etiquette": "Liber incantationum, exorcismorum et fascinationum variarum - BSB Clm 849",
+  "vues": 317,
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek ; München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek ; München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek",
+  "metadonnees": {
+   "Title ; Titel ; 題名": "Liber incantationum, exorcismorum et fascinationum variarum - BSB Clm 849",
+   "Published ; Erschienen ; 出版資訊": "[S.l.]",
+   "Date ; Zeit ; 時間": "15. Jh.",
+   "Extent ; Umfang ; 數量": "156 Bl. - Papier",
+   "Dimensions ; Maße ; 尺寸": "4",
+   "Languages ; Sprachen ; 作品語文": "Latin ; German ; Latein ; Deutsch ; 拉丁语 ; 德语",
+   "Note ; Anmerkung ; 註記": "BSB-Provenienz: München, alte kurfürstliche Hofbibliothek vor 1803",
+   "Media type ; Medienart ; 媒體類型": "Book ; Buch ; 圖書",
+   "Identifier ; Identifikator ; 識別碼": "BSB-Hss Clm 849"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00037155-2"
  },
  "memoires-jacobinisme": {
   "manifeste": "https://iiif.archive.org/iiif/mmoirespours01barr/manifest.json",
@@ -1124,6 +1711,32 @@
   "page": "https://archive.org/details/mondeprimitifana08cour",
   "pdf": "https://archive.org/download/mondeprimitifana08cour/mondeprimitifana08cour.pdf"
  },
+ "monsieur-oufle-bordelon": {
+  "manifeste": "https://iiif.archive.org/iiif/lhistoiredesima01bordgoog/manifest.json",
+  "etiquette": "L' histoire des imaginations extravagantes de Monsieur Oufle : servant de preservatif contre la lecture des livres qui traitent de la magie .̤ ; avec un très-grand nombre de notes .̤ Partie 1-5",
+  "vues": 895,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "google-id": "1mMOAAAAQAAJ",
+   "identifier": "lhistoiredesima01bordgoog",
+   "scanner": "google",
+   "title": "L' histoire des imaginations extravagantes de Monsieur Oufle : servant de preservatif contre la lecture des livres qui traitent de la magie .̤ ; avec un très-grand nombre de notes .̤ Partie 1-5",
+   "source": "http://books.google.com/books?id=1mMOAAAAQAAJ&oe=UTF-8",
+   "creator": "Bordelon, Laurent",
+   "mediatype": "texts",
+   "collection": "europeanlibraries",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "identifier-access": "http://www.archive.org/details/lhistoiredesima01bordgoog",
+   "contributor": "University of Lausanne",
+   "oclc-id": "245852481",
+   "scandate": "20071115000000",
+   "copyright-region": "US"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/lhistoiredesima01bordgoog",
+  "pdf": "https://archive.org/download/lhistoiredesima01bordgoog/lhistoiredesima01bordgoog.pdf"
+ },
  "mutus-liber": {
   "manifeste": "https://iiif.archive.org/iiif/b14557551_0002/manifest.json",
   "etiquette": "Mutus liber, in quo tamen tota philosophia hermetica, figuris hieroglyphicis depingitur ...",
@@ -1150,6 +1763,58 @@
   "page": "https://archive.org/details/b14557551_0002",
   "pdf": "https://archive.org/download/b14557551_0002/b14557551_0002.pdf"
  },
+ "oedipus-aegyptiacus-kircher": {
+  "manifeste": "https://iiif.archive.org/iiif/A027084/manifest.json",
+  "etiquette": "Athanasii Kircheri e Soc. Iesu, Oedipus Aegyptiacus : hoc est Vniuersalis hieroglyphicae veterum doctrinae temporum iniuria abolitae instauratio : opus ex omni orientalium doctrina & sapientia conditum, nec non viginti diuersarium linguarum, authoritate stabilitum, felicibus auspiciis Ferdinandi III",
+  "vues": 568,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "A027084",
+   "mediatype": "texts",
+   "collection": "bibliotecauniversitariadesevilla ; patron-library-collection",
+   "contributor": "Biblioteca de la Universidad de Sevilla",
+   "creator": "Kircher, Athanasius, (S.I.), 1602-1680 ; Mascardi, Vitale",
+   "date": "1652",
+   "language": "lat",
+   "recache": "1",
+   "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+   "subject": "Fondo Antiguo ; Libros del Siglo XVII ; Antigüedad ; Historia Universal",
+   "title": "Athanasii Kircheri e Soc. Iesu, Oedipus Aegyptiacus : hoc est Vniuersalis hieroglyphicae veterum doctrinae temporum iniuria abolitae instauratio : opus ex omni orientalium doctrina & sapientia conditum, nec non viginti diuersarium linguarum",
+   "addeddate": "2017-05-03 18:04:25",
+   "identifier-access": "http://archive.org/details/A027084",
+   "identifier-ark": "ark:/13960/t56f1717m"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/A027084",
+  "pdf": "https://archive.org/download/A027084/A027084.pdf"
+ },
+ "ombres-des-idees-bruno": {
+  "manifeste": "https://iiif.archive.org/iiif/gri_iordanusbrun00brun/manifest.json",
+  "etiquette": "Iordanvs Brvnvs nolanvs De vmbris idearvm : implicantibus artem quaerendi, inueniendi, iudicandi, ordinandi, &amp; applicandi : ad internam scripturam, &amp; non vulgares per memoriam operationes explicatis",
+  "vues": 251,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "gri_iordanusbrun00brun",
+   "contributor": "Getty Research Institute",
+   "language": "lat",
+   "mediatype": "texts",
+   "oclc-id": "82724642",
+   "operator": "Aguilar Ming",
+   "page-progression": "lr",
+   "scan-center": "getty",
+   "scan-date": "201118051611",
+   "sponsor": "Getty Research Institute",
+   "scanner": "gri-digital-services",
+   "title": "Iordanvs Brvnvs nolanvs De vmbris idearvm : implicantibus artem quaerendi, inueniendi, iudicandi, ordinandi, &amp; applicandi : ad internam scripturam, &amp; non vulgares per memoriam operationes explicatis",
+   "addeddate": "2011-07-26 19:58:25",
+   "creator": "Bruno, Giordano, 1548-1600 ; Bruno, Giordano, 1548-1600. Ars memoriae"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/gri_iordanusbrun00brun",
+  "pdf": "https://archive.org/download/gri_iordanusbrun00brun/gri_iordanusbrun00brun.pdf"
+ },
  "originalschriften-illuminaten": {
   "manifeste": "https://iiif.archive.org/iiif/einigeoriginalsc01duke_0/manifest.json",
   "etiquette": "Einige Originalschriften des Illuminatenordens, welche bey dem gewesenen Regierungsrath Zwack durch vorgenommene Hausvisitation zu Landshut den 11. und 12. Oktob. &C. 1786 vorgefunden worden : auf höchsten Befehl Seiner Churfürstlichen Durchleucht zum druck befördert",
@@ -1175,6 +1840,25 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/einigeoriginalsc01duke_0",
   "pdf": "https://archive.org/download/einigeoriginalsc01duke_0/einigeoriginalsc01duke_0.pdf"
+ },
+ "papyrus-magiques-berlin": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b24855972",
+  "etiquette": "Zwei griechische Zauberpapyri des Berliner Museums / herausgegeben und erklärt [von G. Parthey].",
+  "vues": 86,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "Berlin : F. Dümmler, 1866.",
+   "Physical description": "3 unnumbered pages, 110-180 pages : facsimiles",
+   "Contributors": "Parthey, G. 1798-1872.",
+   "Notes": "\"Aus den Abhandlungen der Königl. Akademie der Wissenschaften zu Berlin, 1865\"",
+   "Subjects": "Manuscripts (Papyri) - Greek; Magic; Ancient; Greece; Königliche Museen zu Berlin",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/gjkqzx5b",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b24855972"
  },
  "petit-albert": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33016306",
@@ -1249,6 +1933,58 @@
   "page": "https://wellcomecollection.org/works/ukbqdd75",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33552137"
  },
+ "possession-gaufridy-michaelis": {
+  "manifeste": "https://iiif.archive.org/iiif/per_witchcraft-in-europe-and-america_michaelis-sebastie_1613_664/manifest.json",
+  "etiquette": "Histoire admirable de la possession et conversion d'vne penitente, seduite par vn magicien, la faisant sorciere & princesse des sorciers au pays de Prouence, conduite à la S.  1613: Iss 664",
+  "vues": 729,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "per_witchcraft-in-europe-and-america_michaelis-sebastie_1613_664",
+   "adaptive_ocr": "true",
+   "auditor": "associate-russelpamela-maglasang@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40607927",
+   "canister": "IA40607927-50",
+   "collection": "pub_witchcraft-in-europe-and-america ; bim_microfilm ; sim_microfilm ; periodicals",
+   "collection-catalog-number": "NA",
+   "contrast_max": "253",
+   "contrast_min": "75",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Michaelis, Sebastien.",
+   "date": "1613"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/per_witchcraft-in-europe-and-america_michaelis-sebastie_1613_664",
+  "pdf": "https://archive.org/download/per_witchcraft-in-europe-and-america_michaelis-sebastie_1613_664/per_witchcraft-in-europe-and-america_michaelis-sebastie_1613_664.pdf"
+ },
+ "proces-salem-calef": {
+  "manifeste": "https://iiif.archive.org/iiif/morewondersofinv00cale_1/manifest.json",
+  "etiquette": "More wonders of the invisible world: or, The wonders of the invisible world, display'd in five parts. Part. I. An account of the sufferings of Margaret Rule, written by the Reverend Mr. C.M. P. II. Several letters to the author, &c. And his reply relating to witchcraft. P. III. The differences betwe",
+  "vues": 176,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "eng",
+   "scanningcenter": "providence",
+   "sponsor": "John Carter Brown Library",
+   "contributor": "John Carter Brown Library",
+   "date": "1700",
+   "subject": "Rule, Margaret ; Phips, William, Sir, 1651-1695 ; Parris, Samuel, 1653-1720 ; Mather, Cotton, 1663-1728. Wonders of the invisible world ; Mather, Cotton, 1663-1728. Pietas in patriam ; Witchcraft -- New England",
+   "title": "More wonders of the invisible world: or, The wonders of the invisible world, display'd in five parts. Part. I. An account of the sufferings of Margaret Rule, written by the Reverend Mr. C.M. P. II. Several letters to the author, &c. And his",
+   "creator": "Calef, Robert, 1648-1719",
+   "collection": "JohnCarterBrownLibrary ; americana",
+   "shiptracking": "ST015062",
+   "accession": "01951",
+   "physical": "2",
+   "digital": "1",
+   "call_number": "DA700 .C148m"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/morewondersofinv00cale_1",
+  "pdf": "https://archive.org/download/morewondersofinv00cale_1/morewondersofinv00cale_1.pdf"
+ },
  "proofs-of-a-conspiracy": {
   "manifeste": "https://iiif.archive.org/iiif/proofsofconspira00robi/manifest.json",
   "etiquette": "Proofs of a conspiracy against all the religions and governments of Europe : carried on in the secret meetings of Free Masons, Illuminati, and reading societies",
@@ -1314,6 +2050,51 @@
   "page": "https://wellcomecollection.org/works/c6zug9t9",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b18968831"
  },
+ "rouleau-ethiopien-wellcome-20": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b24724488",
+  "etiquette": "MS Ethiopian 20",
+  "vues": 26,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "Prayers of magical character.",
+   "Publication/creation": "Ethiopia, 18th-19th century",
+   "Physical description": "Vellum; Material: vellum; 3 strips (the third one is shorter) The scroll would have been designed to be equal in length to the height of the person the scroll was composed for, in order that the entirety of the person was protected against ",
+   "Subjects": "Incantations, Ethiopic",
+   "Acquisition note": "Acquired by Wellcome Library after 1972.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/trf9njfq",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b24724488"
+ },
+ "royale-chymie-croll": {
+  "manifeste": "https://iiif.archive.org/iiif/BIUSante_pharma_res011147/manifest.json",
+  "etiquette": "La royale chymie de Crollius. Traduitte en françois par J. Marcel de Boulene.",
+  "vues": 649,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "BIUSante_pharma_res011147",
+   "biusante-callnumber": "BIU Santé Pharmacie RES 11147",
+   "collection": "bibliothequeinteruniversitairedesante ; medicalheritagelibrary ; medicallibrary ; patron-schools-colleges-university-libraries ; patron-library-collection",
+   "contributor": "<a href=\"https://archive.org/details/bibliothequeinteruniversitairedesante\" rel=\"ugc nofollow\">Bibliothèque interuniversitaire de santé (Paris)</a>",
+   "creator": "Oswald Crollius",
+   "date": "1633",
+   "mediatype": "texts",
+   "medica-id": "pharma_res011147",
+   "rights": "<a href=\"http://www.etalab.gouv.fr/licence-ouverte-open-licence\" rel=\"ugc nofollow\">Licence ouverte / Open licence Etalab</a>",
+   "scanner": "Internet Archive Python library 1.7.4",
+   "subject": "Bibliothèque du Collège de pharmacie",
+   "title": "La royale chymie de Crollius. Traduitte en françois par J. Marcel de Boulene.",
+   "year": "1633 (17e siècle / 17th century)",
+   "addeddate": "2018-03-03 15:12:29"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/BIUSante_pharma_res011147",
+  "pdf": "https://archive.org/download/BIUSante_pharma_res011147/BIUSante_pharma_res011147.pdf"
+ },
  "schicksalsbuch": {
   "manifeste": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg832/manifest.json",
   "etiquette": "Heidelberger Schicksalsbuch",
@@ -1331,6 +2112,24 @@
   },
   "verifie_le": "2026-12-28",
   "page": "https://digi.ub.uni-heidelberg.de/diglit/cpg832"
+ },
+ "science-des-lettres-arabe-716": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b2029847x",
+  "etiquette": "MS Arabic 716",
+  "vues": 74,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "Collection of treatises and poetry on subjects concerning Islamic occult sciences",
+   "Physical description": "Material: chart; 65 ff.; leaf dimensions: width 158 mm, height 254 mm; written dimensions: width 125 mm, height 205 mm",
+   "Subjects": "Fortune-telling; Sufism; Arabic poetry; Islamic occultism; Arabic alphabet",
+   "Acquisition note": "Wellcome Library accession number: 65991",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/tj9f6tdr",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b2029847x"
  },
  "secrets-misterieux-salomon": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19145111",
@@ -1369,6 +2168,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/jwp9qecn",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b28774541"
+ },
+ "sorcieres-molitor": {
+  "manifeste": "https://iiif.archive.org/iiif/per_witchcraft-in-europe-and-america_molitor-ulrich_1489_673/manifest.json",
+  "etiquette": "De lamiis et phitonicis mulieribus.  1489: Iss 673",
+  "vues": 53,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "per_witchcraft-in-europe-and-america_molitor-ulrich_1489_673",
+   "adaptive_ocr": "true",
+   "auditor": "associate-russelpamela-maglasang@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40607927",
+   "canister": "IA40607927-50",
+   "collection": "pub_witchcraft-in-europe-and-america ; bim_microfilm ; sim_microfilm ; periodicals",
+   "collection-catalog-number": "NA",
+   "contrast_max": "253",
+   "contrast_min": "68",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Molitor, Ulrich.",
+   "date": "1489"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/per_witchcraft-in-europe-and-america_molitor-ulrich_1489_673",
+  "pdf": "https://archive.org/download/per_witchcraft-in-europe-and-america_molitor-ulrich_1489_673/per_witchcraft-in-europe-and-america_molitor-ulrich_1489_673.pdf"
  },
  "steganographia": {
   "manifeste": "https://iiif.archive.org/iiif/bub_gb_8A75sRz4b3gC/manifest.json",
