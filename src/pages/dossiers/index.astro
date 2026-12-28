@@ -4,7 +4,7 @@ import Base from '@/layouts/Base.astro';
 import { image, estGravure } from '@/lib/images';
 const d = (await getCollection('dossiers')).sort((a, b) => a.data.ordre - b.data.ordre);
 ---
-<Base titre="Dossiers d’enquête" description="Quatre affaires suivies pièce à pièce : les procès de Lorraine, Loudun, le visage de Baël et le tarot des pharaons.">
+<Base titre="Dossiers d’enquête" description="Cinq affaires suivies pièce à pièce : les procès de Lorraine, Loudun, le visage de Baël, le tarot des pharaons et le vol des sorcières.">
   <div class="cadre">
     <header><h1>Dossiers d’enquête</h1><p>Chaque dossier part d’une question. Il montre les pièces, dit d’où elles viennent, et s’arrête où les sources s’arrêtent.</p></header>
     {d.map((x) => { const i = image(x.data.image); return (

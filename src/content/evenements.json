@@ -86,14 +86,6 @@
   "texte": "En Italie du Nord, un jeu de cartes, sans usage divinatoire connu.",
   "theme": "savoirs"
  },
- "1446-clavicules": {
-  "annee": 1446,
-  "date": "1446",
-  "titre": "Les Clavicules passent en italien",
-  "texte": "Un traducteur de Lombardie copie la Clavicula di Salomone.",
-  "theme": "livres",
-  "lien": "documents/clavicula-italien-1524"
- },
  "1463-11": {
   "annee": 1463,
   "date": "1463",
@@ -173,13 +165,6 @@
   "theme": "livres",
   "lien": "personnages/weyer"
  },
- "1563-ecosse": {
-  "annee": 1563,
-  "date": "1563",
-  "titre": "Loi écossaise contre la sorcellerie",
-  "texte": "La sorcellerie devient un crime passible de mort en Écosse.",
-  "theme": "proces"
- },
  "1564-21": {
   "annee": 1564,
   "date": "1564",
@@ -228,14 +213,6 @@
   "theme": "proces",
   "lien": "personnages/jacques-vi"
  },
- "1590-berwick": {
-  "annee": 1590,
-  "date": "1590-1591",
-  "titre": "Procès de North Berwick",
-  "texte": "Des accusés avouent sous la contrainte des maléfices contre Jacques VI.",
-  "theme": "proces",
-  "lien": "documents/newes-from-scotland"
- },
  "1591-27": {
   "annee": 1591,
   "date": "1591",
@@ -267,22 +244,6 @@
   "texte": "De Lancre juge au Pays basque.",
   "theme": "proces",
   "lien": "personnages/lancre"
- },
- "1612-pendle": {
-  "annee": 1612,
-  "date": "1612",
-  "titre": "Procès du Lancashire",
-  "texte": "Les assises font l'objet du récit de Thomas Potts, imprimé en 1613.",
-  "theme": "proces",
-  "lien": "documents/potts-lancashire"
- },
- "1612-ashley": {
-  "annee": 1612,
-  "date": "1612 (catalogue)",
-  "titre": "Recueil de Robert Ashley",
-  "texte": "Un juriste compile des textes de magie et de médecine.",
-  "theme": "livres",
-  "lien": "documents/ashley-book-magical-charms"
  },
  "1614-31": {
   "annee": 1614,
@@ -316,22 +277,6 @@
   "theme": "livres",
   "lien": "documents/cryptomenytices"
  },
- "1625-naude": {
-  "annee": 1625,
-  "date": "1625",
-  "titre": "Naudé défend les prétendus magiciens",
-  "texte": "L’Apologie examine la source de chaque accusation de magie.",
-  "theme": "savoirs",
-  "lien": "documents/apologie-naude"
- },
- "1631-spee": {
-  "annee": 1631,
-  "date": "1631",
-  "titre": "Cautio criminalis",
-  "texte": "Friedrich Spee dénonce sans se nommer la torture dans les procès.",
-  "theme": "livres",
-  "lien": "documents/cautio-criminalis"
- },
  "1634-35": {
   "annee": 1634,
   "date": "18 août 1634",
@@ -339,14 +284,6 @@
   "texte": "Le curé de Loudun est brûlé vif.",
   "theme": "proces",
   "lien": "personnages/grandier"
- },
- "1647-hopkins": {
-  "annee": 1647,
-  "date": "1647",
-  "titre": "Publication de Matthew Hopkins",
-  "texte": "Le chasseur de sorcières publie sa défense à Londres.",
-  "theme": "livres",
-  "lien": "documents/hopkins-discovery-witches"
  },
  "1650-36": {
   "annee": 1650,
@@ -364,21 +301,6 @@
   "theme": "livres",
   "lien": "documents/true-faithful-relation"
  },
- "1662-ecosse": {
-  "annee": 1662,
-  "date": "1661-1662",
-  "titre": "Grande chasse écossaise",
-  "texte": "La base d’Édimbourg montre un des pics d’accusation de la période.",
-  "theme": "proces"
- },
- "1670-gabalis": {
-  "annee": 1670,
-  "date": "1670",
-  "titre": "Le Comte de Gabalis",
-  "texte": "L’abbé de Villars fait entrer sylphes et gnomes dans les salons.",
-  "theme": "livres",
-  "lien": "documents/comte-de-gabalis"
- },
  "1677-38": {
   "annee": 1677,
   "date": "1677",
@@ -395,60 +317,12 @@
   "theme": "proces",
   "lien": "personnages/la-voisin"
  },
- "1681-glanvill": {
-  "annee": 1681,
-  "date": "1681",
-  "titre": "Saducismus triumphatus",
-  "texte": "Glanvill et More défendent la réalité des sorcières par des récits.",
-  "theme": "livres",
-  "lien": "documents/saducismus-triumphatus"
- },
  "1682-40": {
   "annee": 1682,
   "date": "juillet 1682",
   "titre": "Édit de Louis XIV",
   "texte": "La sorcellerie est requalifiée en « prétendue magie » : escroquerie, sacrilège ou poison.",
   "theme": "proces"
- },
- "1692-bekker": {
-  "annee": 1692,
-  "date": "1692",
-  "titre": "Bekker perd sa chaire",
-  "texte": "Son Église dépose le pasteur qui niait le pouvoir du diable.",
-  "theme": "savoirs",
-  "lien": "documents/monde-enchante"
- },
- "1692-sarah-good": {
-  "annee": 1692,
-  "date": "1692",
-  "titre": "Procédures de Salem",
-  "texte": "Un mandat nominatif vise Sarah Good dans les archives judiciaires.",
-  "theme": "proces",
-  "lien": "documents/salem-sarah-good-mandat"
- },
- "1693-mather": {
-  "annee": 1693,
-  "date": "1693",
-  "titre": "Les Merveilles du monde invisible",
-  "texte": "Cotton Mather publie son interprétation des procès de Salem.",
-  "theme": "livres",
-  "lien": "documents/mather-wonders"
- },
- "1703-thiers": {
-  "annee": 1703,
-  "date": "12 mars 1703",
-  "titre": "Le Traité des superstitions à l’Index",
-  "texte": "Rome condamne un livre écrit contre les superstitions.",
-  "theme": "livres",
-  "lien": "documents/traite-des-superstitions"
- },
- "1718-hutchinson": {
-  "annee": 1718,
-  "date": "1718",
-  "titre": "Essai historique de Hutchinson",
-  "texte": "Un aumônier du roi fait l’histoire critique des procès.",
-  "theme": "livres",
-  "lien": "documents/hutchinson-essay"
  },
  "1723-41": {
   "annee": 1723,
@@ -457,13 +331,6 @@
   "texte": "Les francs-maçons publient leur règlement.",
   "theme": "societes",
   "lien": "documents/constitutions-anderson"
- },
- "1736-abrogation": {
-  "annee": 1736,
-  "date": "1736",
-  "titre": "Abrogation de la loi de 1563",
-  "texte": "Le Parlement de Grande-Bretagne met fin au crime de sorcellerie.",
-  "theme": "proces"
  },
  "1758-42": {
   "annee": 1758,
@@ -481,22 +348,6 @@
   "theme": "livres",
   "lien": "documents/petit-albert"
  },
- "1776-illumines": {
-  "annee": 1776,
-  "date": "1er mai 1776",
-  "titre": "Fondation des Illuminés de Bavière",
-  "texte": "Adam Weishaupt réunit ses premiers membres à Ingolstadt.",
-  "theme": "societes",
-  "lien": "personnages/weishaupt"
- },
- "1776-sekien": {
-  "annee": 1776,
-  "date": "1776",
-  "titre": "Les yōkai de Sekien",
-  "texte": "Toriyama Sekien publie le Gazu hyakki yagyō.",
-  "theme": "savoirs",
-  "lien": "documents/gazu-hyakki-yagyo"
- },
  "1781-44": {
   "annee": 1781,
   "date": "1781",
@@ -511,38 +362,6 @@
   "titre": "Anna Göldi",
   "texte": "À Glaris, l’une des dernières exécutions d’Europe liées à la sorcellerie. Le canton l’a réhabilitée en 2008.",
   "theme": "proces"
- },
- "1785-coran": {
-  "annee": 1785,
-  "date": "1785",
-  "titre": "Un Coran de poche iranien",
-  "texte": "Un manuscrit daté porte des indices d'usage protecteur et divinatoire.",
-  "theme": "savoirs",
-  "lien": "documents/coran-portatif-1785"
- },
- "1786-cagliostro": {
-  "annee": 1786,
-  "date": "31 mai 1786",
-  "titre": "Cagliostro acquitté",
-  "texte": "Le Parlement de Paris le met hors de cause dans l’affaire du collier.",
-  "theme": "proces",
-  "lien": "documents/requete-cagliostro"
- },
- "1787-illumines": {
-  "annee": 1787,
-  "date": "1787",
-  "titre": "Les papiers des Illuminés imprimés",
-  "texte": "Chiffre, calendrier et liste des membres, publiés sur ordre de l’électeur.",
-  "theme": "societes",
-  "lien": "documents/originalschriften-illuminaten"
- },
- "1798-robison": {
-  "annee": 1798,
-  "date": "1798",
-  "titre": "L’alarme des Illuminés en Amérique",
-  "texte": "Le livre de Robison, réimprimé à Philadelphie, nourrit la peur d’un complot.",
-  "theme": "societes",
-  "lien": "documents/proofs-of-a-conspiracy"
  },
  "1801-46": {
   "annee": 1801,
@@ -584,14 +403,6 @@
   "theme": "livres",
   "lien": "documents/key-of-solomon-mathers"
  },
- "1889-gyosai": {
-  "annee": 1889,
-  "date": "1889",
-  "titre": "Les démons de Gyōsai",
-  "texte": "Parution du Gyōsai hyakki gadan.",
-  "theme": "livres",
-  "lien": "documents/gyosai-hyakki-gadan"
- },
  "1904-51": {
   "annee": 1904,
   "date": "1904",
@@ -606,5 +417,306 @@
   "titre": "Fin de l’Index",
   "texte": "La liste des livres interdits perd toute force légale.",
   "theme": "livres"
+ },
+ "1625-naude": {
+  "annee": 1625,
+  "date": "1625",
+  "titre": "Naudé défend les prétendus magiciens",
+  "texte": "L’Apologie examine la source de chaque accusation de magie.",
+  "theme": "savoirs",
+  "lien": "documents/apologie-naude"
+ },
+ "1670-gabalis": {
+  "annee": 1670,
+  "date": "1670",
+  "titre": "Le Comte de Gabalis",
+  "texte": "L’abbé de Villars fait entrer sylphes et gnomes dans les salons.",
+  "theme": "livres",
+  "lien": "documents/comte-de-gabalis"
+ },
+ "1692-bekker": {
+  "annee": 1692,
+  "date": "1692",
+  "titre": "Bekker perd sa chaire",
+  "texte": "Son Église dépose le pasteur qui niait le pouvoir du diable.",
+  "theme": "savoirs",
+  "lien": "documents/monde-enchante"
+ },
+ "1703-thiers": {
+  "annee": 1703,
+  "date": "12 mars 1703",
+  "titre": "Le Traité des superstitions à l’Index",
+  "texte": "Rome condamne un livre écrit contre les superstitions.",
+  "theme": "livres",
+  "lien": "documents/traite-des-superstitions"
+ },
+ "1776-illumines": {
+  "annee": 1776,
+  "date": "1er mai 1776",
+  "titre": "Fondation des Illuminés de Bavière",
+  "texte": "Adam Weishaupt réunit ses premiers membres à Ingolstadt.",
+  "theme": "societes",
+  "lien": "personnages/weishaupt"
+ },
+ "1786-cagliostro": {
+  "annee": 1786,
+  "date": "31 mai 1786",
+  "titre": "Cagliostro acquitté",
+  "texte": "Le Parlement de Paris le met hors de cause dans l’affaire du collier.",
+  "theme": "proces",
+  "lien": "documents/requete-cagliostro"
+ },
+ "1787-illumines": {
+  "annee": 1787,
+  "date": "1787",
+  "titre": "Les papiers des Illuminés imprimés",
+  "texte": "Chiffre, calendrier et liste des membres, publiés sur ordre de l’électeur.",
+  "theme": "societes",
+  "lien": "documents/originalschriften-illuminaten"
+ },
+ "1798-robison": {
+  "annee": 1798,
+  "date": "1798",
+  "titre": "L’alarme des Illuminés en Amérique",
+  "texte": "Le livre de Robison, réimprimé à Philadelphie, nourrit la peur d’un complot.",
+  "theme": "societes",
+  "lien": "documents/proofs-of-a-conspiracy"
+ },
+ "1446-clavicules": {
+  "annee": 1446,
+  "date": "1446",
+  "titre": "Les Clavicules passent en italien",
+  "texte": "Un traducteur de Lombardie copie la Clavicula di Salomone.",
+  "theme": "livres",
+  "lien": "documents/clavicula-italien-1524"
+ },
+ "1204-gigas": {
+  "annee": 1204,
+  "date": "1204 à 1230",
+  "titre": "Le Codex Gigas",
+  "texte": "Une Bible géante de Bohême reçoit une image du diable en pleine page.",
+  "theme": "livres",
+  "lien": "documents/codex-gigas"
+ },
+ "1404-voynich": {
+  "annee": 1404,
+  "date": "1404 à 1438",
+  "titre": "Parchemin du manuscrit de Voynich",
+  "texte": "La peau sur laquelle sera écrit un texte que personne n’a lu.",
+  "theme": "livres",
+  "lien": "documents/voynich"
+ },
+ "1612-pendle": {
+  "annee": 1612,
+  "date": "1612",
+  "titre": "Procès du Lancashire",
+  "texte": "Les assises font l'objet du récit de Thomas Potts, imprimé en 1613.",
+  "theme": "proces",
+  "lien": "documents/potts-lancashire"
+ },
+ "1612-ashley": {
+  "annee": 1612,
+  "date": "1612 (catalogue)",
+  "titre": "Recueil de Robert Ashley",
+  "texte": "Un juriste compile des textes de magie et de médecine.",
+  "theme": "livres",
+  "lien": "documents/ashley-book-magical-charms"
+ },
+ "1647-hopkins": {
+  "annee": 1647,
+  "date": "1647",
+  "titre": "Publication de Matthew Hopkins",
+  "texte": "Le chasseur de sorcières publie sa défense à Londres.",
+  "theme": "livres",
+  "lien": "documents/hopkins-discovery-witches"
+ },
+ "1692-sarah-good": {
+  "annee": 1692,
+  "date": "1692",
+  "titre": "Procédures de Salem",
+  "texte": "Un mandat nominatif vise Sarah Good dans les archives judiciaires.",
+  "theme": "proces",
+  "lien": "documents/salem-sarah-good-mandat"
+ },
+ "1693-mather": {
+  "annee": 1693,
+  "date": "1693",
+  "titre": "Les Merveilles du monde invisible",
+  "texte": "Cotton Mather publie son interprétation des procès de Salem.",
+  "theme": "livres",
+  "lien": "documents/mather-wonders"
+ },
+ "1785-coran": {
+  "annee": 1785,
+  "date": "1785",
+  "titre": "Un Coran de poche iranien",
+  "texte": "Un manuscrit daté porte des indices d'usage protecteur et divinatoire.",
+  "theme": "savoirs",
+  "lien": "documents/coran-portatif-1785"
+ },
+ "1489-molitor": {
+  "annee": 1489,
+  "date": "1489",
+  "titre": "Les sorcières en images",
+  "texte": "Le dialogue de Molitor paraît avec des gravures sur bois.",
+  "theme": "livres",
+  "lien": "documents/sorcieres-molitor"
+ },
+ "1517-reuchlin": {
+  "annee": 1517,
+  "date": "1517",
+  "titre": "La kabbale chrétienne",
+  "texte": "Reuchlin publie le De arte cabalistica.",
+  "theme": "savoirs",
+  "lien": "documents/de-arte-cabalistica"
+ },
+ "1575-arbatel": {
+  "annee": 1575,
+  "date": "1575",
+  "titre": "L’Arbatel à Bâle",
+  "texte": "Un rituel aux sept esprits olympiques paraît sans nom d’auteur.",
+  "theme": "livres",
+  "lien": "documents/arbatel-1575"
+ },
+ "1610-logrono": {
+  "annee": 1610,
+  "date": "novembre 1610",
+  "titre": "Autodafé de Logroño",
+  "texte": "L’Inquisition espagnole juge des accusés de sorcellerie du pays basque.",
+  "theme": "proces",
+  "lien": "documents/autodafe-logrono-1610"
+ },
+ "1611-gaufridy": {
+  "annee": 1611,
+  "date": "1611",
+  "titre": "Exécution de Louis Gaufridy",
+  "texte": "Le prêtre est brûlé à Aix après une affaire de possession.",
+  "theme": "proces",
+  "lien": "documents/possession-gaufridy-michaelis"
+ },
+ "1631-spee": {
+  "annee": 1631,
+  "date": "1631",
+  "titre": "La Cautio criminalis",
+  "texte": "Friedrich Spee dénonce la torture dans les procès de sorcellerie.",
+  "theme": "livres",
+  "lien": "documents/cautio-criminalis-spee"
+ },
+ "1897-taxil": {
+  "annee": 1897,
+  "date": "avril 1897",
+  "titre": "L’aveu de Léo Taxil",
+  "texte": "La fable d’une maçonnerie luciférienne s’effondre.",
+  "theme": "societes",
+  "lien": "documents/diable-xixe-siecle-taxil"
+ },
+ "1517-54": {
+  "annee": 1517,
+  "date": "1517",
+  "titre": "La Fourmilière de Geiler",
+  "texte": "Grüninger imprime à Strasbourg les sermons sur les sorcières et l’armée furieuse.",
+  "theme": "livres",
+  "lien": "documents/geiler-emeis"
+ },
+ "1577-55": {
+  "annee": 1577,
+  "date": "1577",
+  "titre": "Le Fouet des démons",
+  "texte": "Menghi publie à Bologne son manuel d’exorcisme.",
+  "theme": "livres",
+  "lien": "documents/menghi-flagellum"
+ },
+ "1612-56": {
+  "annee": 1612,
+  "date": "1612",
+  "titre": "Flamel devient alchimiste en librairie",
+  "texte": "Les figures du cimetière des Innocents paraissent sous son nom.",
+  "theme": "savoirs",
+  "lien": "documents/flamel-figures"
+ },
+ "1615-57": {
+  "annee": 1615,
+  "date": "1615",
+  "titre": "Un médecin contre le loup-garou",
+  "texte": "Nynauld réfute Bodin sur la métamorphose.",
+  "theme": "savoirs",
+  "lien": "documents/nynauld-lycanthropie"
+ },
+ "1652-60": {
+  "annee": 1652,
+  "date": "1652",
+  "titre": "Kircher et les hiéroglyphes",
+  "texte": "Premier tome de l’Oedipus Aegyptiacus, à Rome.",
+  "theme": "savoirs",
+  "lien": "documents/oedipus-aegyptiacus-kircher"
+ },
+ "1746-61": {
+  "annee": 1746,
+  "date": "1746",
+  "titre": "Calmet examine les vampires",
+  "texte": "Les Dissertations de l’abbé de Senones.",
+  "theme": "livres",
+  "lien": "documents/apparitions-vampires-calmet"
+ },
+ "1784-62": {
+  "annee": 1784,
+  "date": "1784",
+  "titre": "Le fluide introuvable",
+  "texte": "Des commissions royales rejettent le magnétisme animal de Mesmer.",
+  "theme": "savoirs",
+  "lien": "documents/mesmer-memoire"
+ },
+ "1563-ecosse": {
+  "annee": 1563,
+  "date": "1563",
+  "titre": "Loi écossaise contre la sorcellerie",
+  "texte": "La sorcellerie devient un crime passible de mort en Écosse.",
+  "theme": "proces"
+ },
+ "1662-ecosse": {
+  "annee": 1662,
+  "date": "1661-1662",
+  "titre": "Grande chasse écossaise",
+  "texte": "La base d’Édimbourg montre un des pics d’accusation de la période.",
+  "theme": "proces"
+ },
+ "1681-glanvill": {
+  "annee": 1681,
+  "date": "1681",
+  "titre": "Saducismus triumphatus",
+  "texte": "Glanvill et More défendent la réalité des sorcières par des récits.",
+  "theme": "livres",
+  "lien": "documents/glanvill-saducismus"
+ },
+ "1718-hutchinson": {
+  "annee": 1718,
+  "date": "1718",
+  "titre": "Essai historique de Hutchinson",
+  "texte": "Un aumônier du roi fait l’histoire critique des procès.",
+  "theme": "livres",
+  "lien": "documents/hutchinson-essay"
+ },
+ "1736-abrogation": {
+  "annee": 1736,
+  "date": "1736",
+  "titre": "Abrogation de la loi de 1563",
+  "texte": "Le Parlement de Grande-Bretagne met fin au crime de sorcellerie.",
+  "theme": "proces"
+ },
+ "1776-sekien": {
+  "annee": 1776,
+  "date": "1776",
+  "titre": "Les yōkai de Sekien",
+  "texte": "Toriyama Sekien publie le Gazu hyakki yagyō.",
+  "theme": "savoirs",
+  "lien": "documents/gazu-hyakki-yagyo"
+ },
+ "1889-gyosai": {
+  "annee": 1889,
+  "date": "1889",
+  "titre": "Les démons de Gyōsai",
+  "texte": "Parution du Gyōsai hyakki gadan.",
+  "theme": "livres",
+  "lien": "documents/gyosai-hyakki-gadan"
  }
 }

@@ -30,6 +30,14 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 - Une traduction du site est signée comme telle et mentionne l'assistance d'une IA.
 - Une lecture incertaine est signalée. On ne complète pas une lacune.
 
+## Résumés du contenu
+
+- Tout manuscrit ou imprimé sans passage transcrit a un résumé dans `src/content/resumes.json`. `npm run verifier` le contrôle. Trois feuillets peints en sont dispensés : leur fiche les décrit.
+- Dire sur quoi le résumé s'appuie : `ouvrage` (tables, titres et pages du volume), `notice` (la description de l'établissement), `oeuvre` (ce que l'on sait du texte par ses éditions et les études). La page l'affiche.
+- Chaque vue citée est regardée. Comme partout dans les données, elle se compte à partir de zéro.
+- Rapporter ce que le livre affirme sans le reprendre à son compte, et ne donner ni recette ni marche à suivre.
+- Quand un passage est transcrit, retirer le résumé.
+
 ## Reconstitutions et IA
 
 - Aucune image de document n'est générée, retouchée ou complétée. Les gravures du *Dictionnaire infernal* sont détourées : le trait n'est pas redessiné.
@@ -38,7 +46,9 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 
 ## Droits
 
-Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest), elle est affichée depuis son serveur ou seulement liée.
+Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest, Bodleian, e-codices, mention « non commercial » à Munich, CC BY), elle est affichée depuis son serveur ou seulement liée.
+
+Exception admise (décision du 28/12/2026) : les vues d'ouvrages anciens numérisés sur l'Internet Archive sans licence déclarée (microfilms, bibliothèques universitaires) peuvent être copiées dans le dépôt. La fiche le dit : « sans licence déclarée ». Elle ne s'étend ni aux licences restrictives ni aux établissements cités ci-dessus.
 
 ## Se méfier du titre et de la date
 
@@ -53,10 +63,13 @@ Une image n'est copiée dans le dépôt que si l'établissement la place dans le
 | [Wellcome Collection](https://wellcomecollection.org) | magie, alchimie, livres de secrets | ouvert, IIIF, domaine public |
 | [Internet Archive](https://archive.org) | éditions anciennes | ouvert, IIIF |
 | [Biblissima](https://portail.biblissima.fr) | manuscrits médiévaux, notices | ouvert |
-| [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | site ouvert, réutilisation des images à vérifier |
+| [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | les droits se lisent notice par notice : marque du domaine public sur Clm 849, « non commercial » sur la *Cautio criminalis* |
 | [Library of Congress, API](https://www.loc.gov) | fonds japonais en domaine public | ouvert avec `?fo=json` |
 | [Edinburgh DataShare](https://datashare.ed.ac.uk) | base des accusés d'Écosse | ouvert, CC BY 4.0 |
 | [Gallica](https://gallica.bnf.fr) | grimoires français, manuscrits | refuse la consultation automatique |
+| [HathiTrust](https://www.hathitrust.org) | éditions anciennes | refuse la consultation automatique |
+| [British Library](https://www.bl.uk) | manuscrits magiques | sans réponse lors de l'essai |
+| [Bodléienne](https://digital.bodleian.ox.ac.uk), [e-codices](https://www.e-codices.unifr.ch), [HAL](https://hal.science), [Persée](https://www.persee.fr) | manuscrits, recherche | site joignable, fonds à explorer |
 | [Bibliothèques virtuelles humanistes](https://www.bvh.univ-tours.fr) | traités de la Renaissance | sans réponse lors de l'essai |
 
 ## Écrire
@@ -65,11 +78,15 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 
 ## Limites connues
 
-- Gallica, la British Library, le British Museum, la Library of Congress et la bibliothèque de Munich n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
+- Campagne du 28 décembre : les fiches ont été rédigées par une IA et n'ont pas été relues par une personne. Les vues citées ont été regardées ; le contexte historique repose en partie sur des connaissances générales, pas sur des ouvrages ouverts pendant la campagne. Les références de bibliographie renvoient à des lectures, elles n'ont pas été reconsultées.
+- Plusieurs numérisations d'Internet Archive n'indiquent aucun droit. L'ancienneté de l'ouvrage fonde la copie locale ; la fiche le dit.
+- Gallica, la British Library, le British Museum et la Library of Congress n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
 - Sans image à ce jour : le *Lemegeton* (British Library, Sloane), le *Tableau de l'inconstance* de Pierre de Lancre, et trois manuscrits de la Bibliothèque nationale de France (Italien 1524, Latin 17871, Français 24245), décrits d'après leurs notices et la recherche.
 - Le texte extrait par `traiter.py` (OCR des établissements, transcriptions participatives) n'est ni relu ni publié.
 - Les légendes du kodama et la traduction du japonais sont à faire relire par un japonisant.
-- 45 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- Les biographies des vingt personnages ajoutés le 28/12/2026 reposent en partie sur des connaissances générales, non sur des ouvrages ouverts pendant la campagne. Les références modernes ajoutées à la bibliographie n'ont pas été lues : elles orientent, elles ne prouvent pas. Toutes n'ont pas pu être vérifiées dans un catalogue.
+- 54 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- 119 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.

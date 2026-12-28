@@ -1,0 +1,1961 @@
+{
+ "amphitheatrum-khunrath": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le livre conduit son lecteur vers la sagesse par la prière et par le travail du laboratoire. Des planches gravées ouvrent le volume. Suivent des versets des Proverbes et de la Sagesse, donnés dans deux versions latines en colonnes, puis longuement commentés. Khunrath y répète que le livre montre seulement le chemin : l’intelligence vient de Dieu. Des introductions expliquent ensuite les figures de l’amphithéâtre, et un épilogue rappelle qu’il faut à la fois prier et œuvrer."
+  ],
+  "parties": [
+   {
+    "vue": 68,
+    "titre": "Les versets en deux versions",
+    "texte": "Le texte biblique est mis en colonnes pour être comparé."
+   },
+   {
+    "vue": 290,
+    "titre": "Introduction à une figure",
+    "texte": "L’auteur explique le sens d’une de ses planches."
+   },
+   {
+    "vue": 318,
+    "titre": "Épilogue",
+    "texte": "La conclusion de l’ouvrage s’adresse aux « mortels »."
+   }
+  ]
+ },
+ "amulette-hebraique-esther": {
+  "appui": "notice",
+  "texte": [
+   "Le texte demande une grossesse et un accouchement sans danger pour Esther, femme de Shabbetai Hayyim. Il associe une demande suivie, une grille de lettres et des sceaux. La notice ne le traduit pas."
+  ],
+  "parties": []
+ },
+ "amulette-tibetaine": {
+  "appui": "notice",
+  "texte": [
+   "L’inscription tient surtout à des signes. Au centre, un carré magique de neuf nombres repose sur une tortue. Les huit trigrammes chinois l’entourent, puis les douze animaux du zodiaque tibétain. En haut, un monogramme de syllabes sanskrites, dit des « dix puissants », figure l’unité du monde et du corps. Sous la tortue, des signes marquent les jours de la semaine."
+  ],
+  "parties": []
+ },
+ "arbatel-1575": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le livre annonce neuf parties, mais seule la première, l’*Isagoge*, est connue. Elle réunit quarante-neuf aphorismes groupés par sept. Les premiers règlent la vie de celui qui cherche la sagesse : prier, se taire, aider son prochain. D’autres présentent sept esprits qui gouverneraient chacun une part du monde, d’Aratron à Phul. Les derniers distinguent la bonne magie, don de Dieu, de la mauvaise. L’ensemble tient plus du livre de sagesse que du recueil de formules."
+  ],
+  "parties": [
+   {
+    "vue": 30,
+    "titre": "Bethor",
+    "texte": "L’un des sept esprits, avec son signe."
+   }
+  ]
+ },
+ "archives-bastille-poisons": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le tome réunit, dans l’ordre des dates, les pièces de l’affaire des Poisons à partir d’octobre 1679. On y lit des interrogatoires, des confrontations et les lettres de Louvois au lieutenant de police La Reynie. La Voisin et Lesage s’accusent l’un l’autre. Des personnes de la cour sont entendues, dont le duc de Luxembourg et la duchesse de Bouillon. En 1680, les déclarations de la fille de La Voisin, de la Filastre et du prêtre Guibourg portent sur des messes et des conjurations. Le nom de Madame de Montespan revient alors souvent."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "La Voisin, octobre 1679",
+    "texte": "Le premier interrogatoire du volume."
+   },
+   {
+    "vue": 124,
+    "titre": "La duchesse de Bouillon",
+    "texte": "Une personne de la cour répond aux juges."
+   },
+   {
+    "vue": 157,
+    "titre": "La question donnée à La Voisin",
+    "texte": "Début du procès-verbal de torture, février 1680."
+   },
+   {
+    "vue": 233,
+    "titre": "Interrogatoire de Guibourg",
+    "texte": "Le prêtre est questionné à son tour."
+   }
+  ]
+ },
+ "ars-notoria": {
+  "appui": "notice",
+  "texte": [
+   "La Wellcome compte cinq ensembles dans ce volume. Le premier est une version anglaise incomplète de l’*Ars notoria*, un art qui promet la connaissance rapide des sciences par la prière et la contemplation de figures. Le *Thesaurus spirituum*, le « trésor des esprits », suit, lui aussi incomplet. Des extraits d’ouvrages d’expériences magiques et de magie cérémonielle complètent le recueil, en latin et en anglais."
+  ],
+  "parties": []
+ },
+ "arts-interdits-hartlieb": {
+  "appui": "oeuvre",
+  "texte": [
+   "Hartlieb s’adresse à un prince pour le détourner des sept arts interdits. La nécromancie vient en tête. Suivent les divinations par la terre, l’eau, l’air et le feu, puis par la main et par l’omoplate d’un animal. Il dit pour chacune comment les praticiens procèdent, puis pourquoi un chrétien doit s’en garder. Derrière ces arts, il voit toujours une tromperie du diable."
+  ],
+  "parties": [
+   {
+    "vue": 4,
+    "titre": "Début de la préface"
+   }
+  ]
+ },
+ "ashley-book-magical-charms": {
+  "appui": "notice",
+  "texte": [
+   "La Newberry décrit un cahier commencé par ses deux bouts. D’un côté se suivent des textes de magie, des charmes et des remèdes. De l’autre, on lit des prières et des listes religieuses. Beaucoup de feuillets sont restés blancs entre les deux."
+  ],
+  "parties": []
+ },
+ "astromagia-vatican": {
+  "appui": "oeuvre",
+  "texte": [
+   "Ce qui subsiste du livre traite des images et des rites attachés aux astres. Des sections suivent les degrés des signes du zodiaque, les demeures de la Lune et les planètes. À chaque position du ciel correspondent une figure, un moment et un effet attendu. Le texte castillan accompagne les roues peintes et cite des autorités arabes et antiques."
+  ],
+  "parties": []
+ },
+ "astronomia-magna-paracelse": {
+  "appui": "ouvrage",
+  "texte": [
+   "Paracelse range tous les savoirs cachés sous le nom d’astronomie et les répartit en quatre livres. Le premier traite de l’astronomie naturelle : comment le ciel et l’être humain se répondent, et quels arts en découlent. Le deuxième passe à l’astronomie surnaturelle, celle de l’être humain régénéré par le Christ. Le troisième devait traiter des forces de la foi, mais l’éditeur signale qu’il n’a pas été retrouvé. Le quatrième porte sur l’astronomie infernale, l’action des esprits mauvais. Chaque art a ainsi un bon usage et un abus."
+  ],
+  "parties": [
+   {
+    "vue": 40,
+    "titre": "Livre I",
+    "texte": "L’astronomie naturelle."
+   },
+   {
+    "vue": 240,
+    "titre": "Livre II",
+    "texte": "L’astronomie céleste."
+   },
+   {
+    "vue": 342,
+    "titre": "Livre III",
+    "texte": "Une page suffit à dire que le texte manque."
+   },
+   {
+    "vue": 344,
+    "titre": "Livre IV",
+    "texte": "Les forces infernales."
+   }
+  ]
+ },
+ "aurora-consurgens": {
+  "appui": "notice",
+  "texte": [
+   "Le premier texte, l’*Aurora consurgens*, décrit le travail alchimique dans la langue de la Bible : la Sagesse y parle comme une fiancée. Le recueil contient aussi des traités mis sous les noms d’Albert le Grand, d’Hermès, de Jean de Garlande et de Geber, et la *Vision d’Arisleus*. Les images accompagnent la partie principale."
+  ],
+  "parties": [
+   {
+    "vue": 60,
+    "titre": "Une figure ailée à tête noire"
+   }
+  ]
+ },
+ "autodafe-logrono-1610": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le prologue de 1820 accuse l’Inquisition d’avoir retardé l’Espagne. Vient ensuite le texte de 1611 : la procession, les cinquante-trois personnes conduites à l’estrade, puis les sentences. Onze accusés de sorcellerie sont livrés au bûcher, six en personne et cinq en effigie, presque tous pour avoir nié. La suite, bien plus longue, rapporte ce que les sentences disaient de l’aquelarre, l’assemblée de sorciers : enfants enrôlés, crapauds gardés en troupeau, repas de cadavres. Les notes de bas de page raillent ces récits et rappellent les peines bien réelles qu’ils ont entraînées."
+  ],
+  "parties": [
+   {
+    "vue": 2,
+    "titre": "Prologue de l’éditeur"
+   },
+   {
+    "vue": 8,
+    "titre": "Relation de 1611",
+    "texte": "Titre et approbation."
+   },
+   {
+    "vue": 12,
+    "titre": "La cérémonie"
+   },
+   {
+    "vue": 23,
+    "titre": "L’aquelarre",
+    "texte": "Ce que rapportent les sentences."
+   },
+   {
+    "vue": 125,
+    "titre": "Fin de la relation",
+    "texte": "La dernière note résume les condamnations."
+   }
+  ]
+ },
+ "bandelette-justice": {
+  "appui": "notice",
+  "texte": [
+   "La notice parle de prières de caractère magique, en guèze, et les date du XVIIIe siècle. Des titres rouges les séparent les unes des autres. Elle n’en donne pas la traduction."
+  ],
+  "parties": []
+ },
+ "budge-egyptian-magic": {
+  "appui": "ouvrage",
+  "texte": [
+   "Budge soutient que la magie est aussi ancienne que la religion égyptienne et ne s’en sépare pas. Il en décrit ensuite les outils, un chapitre après l’autre : amulettes de pierre, figurines, images et formules, puissance des noms, cérémonies. Le dernier chapitre rassemble la possession, les songes, les fantômes, les jours fastes et néfastes, les horoscopes et le culte des animaux. L’auteur cite et traduit de nombreux textes funéraires."
+  ],
+  "parties": [
+   {
+    "vue": 24,
+    "titre": "Chapitre I",
+    "texte": "L’ancienneté des pratiques magiques."
+   },
+   {
+    "vue": 48,
+    "titre": "Chapitre II",
+    "texte": "Les pierres et les amulettes."
+   },
+   {
+    "vue": 88,
+    "titre": "Chapitre III",
+    "texte": "Les figures magiques."
+   },
+   {
+    "vue": 127,
+    "titre": "Chapitre IV",
+    "texte": "Les images, les formules et les charmes."
+   },
+   {
+    "vue": 229,
+    "titre": "Chapitre VII",
+    "texte": "Possession, songes, calendrier et horoscopes."
+   }
+  ]
+ },
+ "cardan-metoposcopie": {
+  "appui": "ouvrage",
+  "texte": [
+   "Cardan prétend lire le caractère et le destin dans les lignes du front. Il attribue chacune des sept lignes à une planète. Les treize livres suivent ce plan : les règles générales, les combinaisons de lignes, un livre par planète, les mélanges, les fronts de femmes. Le dernier passe aux taches et grains de beauté du visage, rapportés aux signes du zodiaque. Le livre avance surtout par exemples : une tête gravée, puis son présage en quelques mots."
+  ],
+  "parties": [
+   {
+    "vue": 4,
+    "titre": "Livre I",
+    "texte": "Les règles générales."
+   },
+   {
+    "vue": 56,
+    "titre": "Livre III",
+    "texte": "Les figures de la ligne de Saturne."
+   },
+   {
+    "vue": 168,
+    "titre": "Livre XII",
+    "texte": "Les lignes du front chez les femmes."
+   },
+   {
+    "vue": 200,
+    "titre": "Livre XIII",
+    "texte": "Les taches du visage."
+   },
+   {
+    "vue": 241,
+    "titre": "Table des treize livres"
+   }
+  ]
+ },
+ "cautio-criminalis-spee": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le livre avance par une cinquantaine de questions, que l’auteur appelle des doutes. Y a-t-il vraiment des sorcières ? Oui, répond-il, mais bien moins qu’on ne croit. Il examine alors la procédure : dénonciations, rumeur, prison, aveux obtenus par la torture. Son argument central est simple. Sous de telles douleurs, n’importe qui avouerait et accuserait d’autres personnes. Il demande aux princes de surveiller leurs juges, car ils répondront devant Dieu des innocents exécutés."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Page de titre"
+   }
+  ]
+ },
+ "christian-astrology": {
+  "appui": "ouvrage",
+  "texte": [
+   "Lilly veut mettre l’astrologie entre les mains de qui lit l’anglais. Le premier livre explique les éphémérides, les maisons, les planètes et les signes. Le deuxième enseigne à répondre à une question d’après le ciel de l’instant où elle est posée : un navire est-il perdu, un absent est-il vivant ? Des cas résolus illustrent la méthode. Le troisième est consacré aux nativités, c’est-à-dire aux horoscopes de naissance, et s’achève sur un exemple traité de bout en bout."
+  ],
+  "parties": [
+   {
+    "vue": 24,
+    "titre": "Adresse au lecteur",
+    "texte": "Lilly raconte son apprentissage et son premier maître."
+   },
+   {
+    "vue": 46,
+    "titre": "Table des chapitres",
+    "texte": "Elle court sur plusieurs vues."
+   }
+  ]
+ },
+ "chymische-hochzeit": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le récit dure sept jours. La veille de Pâques, le narrateur reçoit une lettre qui l’invite aux noces d’un roi. Il se met en route le deuxième jour et parvient au château. Les invités y sont pesés, et les indignes chassés. Les époux royaux sont ensuite décapités, puis rendus à la vie par une opération alchimique dans une tour. Le narrateur est fait chevalier, puis doit garder la porte pour avoir vu ce qu’il ne devait pas voir. Le texte s’interrompt sur une lacune annoncée."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Premier jour",
+    "texte": "La veille de Pâques, à table."
+   },
+   {
+    "vue": 8,
+    "titre": "L’invitation",
+    "texte": "Le poème commence par « Heut, heut, heut »."
+   },
+   {
+    "vue": 17,
+    "titre": "Deuxième jour",
+    "texte": "Le départ à travers la forêt."
+   }
+  ]
+ },
+ "clavicula-italien-1524": {
+  "appui": "oeuvre",
+  "texte": [
+   "Boudet et Moulinier-Brogi comptent quinze textes dans le volume. Ils portent sur l’astrologie, la magie et la médecine, tous mis en italien par un traducteur anonyme. La *Clavicula di Salomone* vient en dernier et s’interrompt par endroits : le traducteur prévient que ses modèles étaient déchirés et laisse des blancs."
+  ],
+  "parties": []
+ },
+ "clavicula-italienne-4668": {
+  "appui": "notice",
+  "texte": [
+   "Trois tables attribuées à Livio Agrippa ouvrent le volume. Elles servent à trouver les années dites climatériques, la planète dominante et l’heure du lever du soleil. La *Clavicule* occupe la suite. Les instructions sont en italien, tandis que les prières et les invocations restent en latin. Des feuillets volants, écrits vers 1920, copient un autre manuscrit, triangulaire, avec la clef de son alphabet chiffré."
+  ],
+  "parties": [
+   {
+    "vue": 40,
+    "titre": "Second livre de la *Clavicule*"
+   },
+   {
+    "vue": 50,
+    "titre": "Un cercle d’opération"
+   }
+  ]
+ },
+ "clavicule-colorno": {
+  "appui": "notice",
+  "texte": [
+   "Le titre annonce la *Clavicule* de Salomon, traduite de l’hébreu en italien par Abraham Colorno pour le duc de Mantoue, puis mise en français. Le texte présente le cercle, les préparatifs et les conjurations. Une longue série de pentacles en couleurs le suit, chacun avec l’effet qu’on lui prête. L’original hébreu n’a pas été retrouvé."
+  ],
+  "parties": [
+   {
+    "vue": 30,
+    "titre": "Le cercle de l’art"
+   },
+   {
+    "vue": 150,
+    "titre": "Un pentacle"
+   }
+  ]
+ },
+ "clavicules-grand-grimoire": {
+  "appui": "notice",
+  "texte": [
+   "La même main a copié quatre livres. Les *Clavicules de Salomon* occupent les 132 premières pages. La *Lumière sortie des ténèbres*, autre nom du *Grand Grimoire*, promet la découverte des trésors et l’obéissance des esprits. Un *Schemhammaphoras* traite du nom de Dieu qu’Adam et Moïse auraient connu. Le *Grimoire du pape Honorius* ferme le volume."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "Début des *Clavicules*"
+   }
+  ]
+ },
+ "clavicules-papus": {
+  "appui": "notice",
+  "texte": [
+   "Le volume contient une version française des *Clavicules de Salomon*. La notice y signale de nombreuses figures à la plume, pentacles et sceaux, tracés en rouge et en vert. Elle ne détaille pas les chapitres."
+  ],
+  "parties": [
+   {
+    "vue": 3,
+    "titre": "L’ex-libris de Papus"
+   }
+  ]
+ },
+ "codex-borgia": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le livre se lit par sections. Il s’ouvre sur le calendrier rituel de 260 jours, avec ses signes et les dieux qui les gouvernent. D’autres pages associent des divinités aux directions du monde, aux mariages, aux voyages ou à la pluie. Une longue suite centrale montre des scènes que les spécialistes lisent comme des rites ou comme un récit cosmique. Leur sens est toujours discuté."
+  ],
+  "parties": [
+   {
+    "vue": 40,
+    "titre": "Une page de la suite centrale"
+   }
+  ]
+ },
+ "codex-gigas": {
+  "appui": "notice",
+  "texte": [
+   "Le livre réunit en un seul volume une bibliothèque : l’Ancien et le Nouveau Testament, les deux grands ouvrages historiques de Flavius Josèphe, l’encyclopédie d’Isidore de Séville, des traités de médecine et la chronique de Cosmas de Prague. Entre ces textes se placent une confession des péchés, le portrait du diable, puis quelques conjurations contre les maladies et contre les voleurs. Un calendrier et une liste de défunts le terminent."
+  ],
+  "parties": [
+   {
+    "vue": 576,
+    "titre": "Le diable"
+   },
+   {
+    "vue": 577,
+    "titre": "Les conjurations"
+   }
+  ]
+ },
+ "compendium-maleficarum": {
+  "appui": "ouvrage",
+  "texte": [
+   "Guazzo compile en trois livres ce que les démonologues disent des sorciers. Le premier décrit la force de l’imagination, le pacte, le vol et l’assemblée. Le deuxième passe en revue les maléfices : sommeil provoqué, poisons, maladies, tempêtes. Le troisième donne les remèdes admis par l’Église : foi, sacrements, signe de croix, eau bénite, cloches. Il s’achève sur des exorcismes et des bénédictions. Chaque chapitre énonce une doctrine, puis l’appuie sur des exemples pris à d’autres auteurs."
+  ],
+  "parties": [
+   {
+    "vue": 26,
+    "titre": "Livre I",
+    "texte": "L’imagination et le pouvoir des sorciers."
+   },
+   {
+    "vue": 166,
+    "titre": "Livre II",
+    "texte": "Les différentes espèces de maléfices."
+   },
+   {
+    "vue": 302,
+    "titre": "Livre III",
+    "texte": "Les remèdes naturels et religieux."
+   }
+  ]
+ },
+ "compendium-rarissimum": {
+  "appui": "notice",
+  "texte": [
+   "Le titre, en allemand et en latin, promet un abrégé de tout l’art magique. L’image domine : trente et une aquarelles montrent des démons, souvent nommés. Trois pages de signes et de sceaux s’y ajoutent. Vers la fin, une partie du texte est écrite en blanc sur papier gris-vert."
+  ],
+  "parties": [
+   {
+    "vue": 4,
+    "titre": "Page de titre"
+   },
+   {
+    "vue": 40,
+    "titre": "Dagol"
+   }
+  ]
+ },
+ "constitutions-anderson": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le livre a quatre parties. La première raconte une histoire légendaire du métier, d’Adam aux loges de Londres, en passant par Noé et le temple de Salomon. Viennent ensuite les devoirs du maçon, dont celui qui n’impose que « la religion sur laquelle tous les hommes s’accordent ». Les règlements généraux organisent les loges, le vote et la Grande Loge. Des chants ferment le volume."
+  ],
+  "parties": [
+   {
+    "vue": 16,
+    "titre": "L’histoire légendaire",
+    "texte": "Noé parmi les ancêtres du métier."
+   },
+   {
+    "vue": 68,
+    "titre": "Règlements généraux",
+    "texte": "Les droits du maître d’une loge."
+   },
+   {
+    "vue": 103,
+    "titre": "Le chant de l’apprenti",
+    "texte": "Paroles de Matthew Birkhead."
+   }
+  ]
+ },
+ "coran-portatif-1785": {
+  "appui": "notice",
+  "texte": [
+   "Le volume contient le texte du Coran, en arabe, dans un format à garder sur soi. Une table de divination a été placée à la fin : elle sert à tirer un présage du livre. Un cartouche emploie le mot talisman, d’où le musée déduit un usage protecteur."
+  ],
+  "parties": []
+ },
+ "cryptomenytices": {
+  "appui": "oeuvre",
+  "texte": [
+   "L’auteur, caché sous le nom de Gustavus Selenus, reprend et ordonne tout ce que l’on sait alors des écritures secrètes. Le point de départ est la *Stéganographie* de Trithème, qu’il explique comme un ouvrage de chiffre et non de magie. Les neuf livres passent ensuite en revue les alphabets de substitution, les mots convenus, les lettres déplacées, les signes et les messages transmis autrement que par l’écrit."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "Le titre gravé"
+   }
+  ]
+ },
+ "daemonologie": {
+  "appui": "ouvrage",
+  "texte": [
+   "Philomathes doute, Épistémon répond : le roi expose sa doctrine sous forme de dialogue. Le premier livre définit la magie et la nécromancie, et montre comment la curiosité y conduit. Le deuxième prouve la réalité de la sorcellerie par l’Écriture, puis décrit les pactes, les déplacements et les maléfices. Le troisième classe les esprits qui troublent les humains : spectres, possesseurs, incubes, fées. Il se termine sur le jugement et la peine de mort."
+  ],
+  "parties": [
+   {
+    "vue": 16,
+    "titre": "Préface",
+    "texte": "Le roi y nomme les auteurs qu’il combat."
+   },
+   {
+    "vue": 48,
+    "titre": "Livre II",
+    "texte": "La sorcellerie."
+   },
+   {
+    "vue": 76,
+    "titre": "Livre III",
+    "texte": "Les quatre sortes d’esprits."
+   }
+  ]
+ },
+ "de-arte-cabalistica": {
+  "appui": "ouvrage",
+  "texte": [
+   "Trois hommes se retrouvent dans une auberge de Francfort : Philolaüs le pythagoricien, Marranus le musulman et Simon, un savant juif. Au premier livre, Simon présente la kabbale comme une révélation reçue et transmise, tournée vers le Messie. Au deuxième, Philolaüs expose la doctrine de Pythagore, que Reuchlin juge venue des Hébreux. Au troisième, Simon revient aux textes : portes de l’intelligence, noms divins, permutations de lettres. La dédicace à Léon X demande au pape de protéger ces études."
+  ],
+  "parties": [
+   {
+    "vue": 16,
+    "titre": "Dédicace à Léon X"
+   },
+   {
+    "vue": 18,
+    "titre": "Livre I",
+    "texte": "La rencontre et l’exposé de Simon."
+   },
+   {
+    "vue": 62,
+    "titre": "Livre II",
+    "texte": "La philosophie de Pythagore."
+   },
+   {
+    "vue": 116,
+    "titre": "Livre III",
+    "texte": "L’art kabbalistique."
+   }
+  ]
+ },
+ "de-occulta-philosophia": {
+  "appui": "ouvrage",
+  "texte": [
+   "Agrippa distingue trois mondes, élémentaire, céleste et intellectuel, et donne un livre à chacun. Le premier traite des éléments, des vertus cachées des choses, des parfums, des songes et de la force des passions. Le deuxième porte sur les nombres, les carrés planétaires, l’harmonie et les images célestes. Le troisième passe à la religion : noms divins, anges, démons, purification. L’avis au lecteur défend le mot « mage », qui désigne pour l’auteur un sage et non un sorcier."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Avis au lecteur",
+    "texte": "Agrippa prend les devants contre ses accusateurs."
+   },
+   {
+    "vue": 14,
+    "titre": "Table des chapitres"
+   },
+   {
+    "vue": 166,
+    "titre": "Livre II",
+    "texte": "Les carrés planétaires."
+   },
+   {
+    "vue": 226,
+    "titre": "Livre III",
+    "texte": "De la nécessité de la religion."
+   }
+  ]
+ },
+ "demonomanie-des-sorciers": {
+  "appui": "ouvrage",
+  "texte": [
+   "Bodin commence par définir le sorcier : celui qui, « par moyens diaboliques, sciemment », cherche à parvenir à quelque chose. Le mot « sciemment » fonde tout le procès. Le livre I sépare les moyens licites et illicites de connaître les choses cachées. Le livre II décrit la magie, les invocations et les actes prêtés aux sorciers. Le livre III examine les moyens de s’en protéger. Le livre IV traite de l’enquête, des preuves et des peines. Une réfutation de Jean Wier termine le volume."
+  ],
+  "parties": [
+   {
+    "vue": 15,
+    "titre": "Préface",
+    "texte": "Le procès de Jeanne Harvillier, point de départ du livre."
+   },
+   {
+    "vue": 34,
+    "titre": "Sommaire des chapitres"
+   },
+   {
+    "vue": 36,
+    "titre": "Livre I",
+    "texte": "La définition du sorcier."
+   },
+   {
+    "vue": 364,
+    "titre": "Livre IV",
+    "texte": "L’enquête et les preuves."
+   },
+   {
+    "vue": 470,
+    "titre": "Réfutation des opinions de Jean Wier"
+   }
+  ]
+ },
+ "diable-xixe-siecle-taxil": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le « docteur Bataille », médecin de marine, prétend raconter ce qu’il a vu. Ses voyages le mènent en Asie et en Amérique, d’une loge à l’autre, où il découvre un culte secret de Lucifer. Prodiges, cérémonies et complots se succèdent comme dans un roman-feuilleton. Tout est inventé : Léo Taxil et ses associés ont écrit l’ouvrage pour exploiter la peur de la franc-maçonnerie."
+  ],
+  "parties": [
+   {
+    "vue": 7,
+    "titre": "La couverture"
+   }
+  ]
+ },
+ "directorium-inquisitorum": {
+  "appui": "ouvrage",
+  "texte": [
+   "Eymerich divise son manuel en trois parties. La première rappelle ce qu’il faut croire, à coups de décrets et de textes d’Église, sans presque rien ajouter de lui. La deuxième définit l’hérésie, dresse la liste des hérétiques et précise qui relève de l’inquisiteur : blasphémateurs, apostats, devins, et ceux qui invoquent les démons. La troisième est pratique. Elle suit le procès, de l’accusation, de la dénonciation ou de l’enquête jusqu’à treize manières de le conclure, puis répond à cent trente et une questions. Les commentaires de Francisco Peña entourent le texte ancien."
+  ],
+  "parties": [
+   {
+    "vue": 14,
+    "titre": "Résumé des trois parties",
+    "texte": "Peña y donne le plan de l’ouvrage."
+   },
+   {
+    "vue": 38,
+    "titre": "Première partie",
+    "texte": "La foi à défendre."
+   },
+   {
+    "vue": 115,
+    "titre": "Deuxième partie",
+    "texte": "L’hérésie et ceux qui en sont accusés."
+   },
+   {
+    "vue": 462,
+    "titre": "Troisième partie",
+    "texte": "La conduite du procès."
+   }
+  ]
+ },
+ "discoverie-of-witchcraft": {
+  "appui": "ouvrage",
+  "texte": [
+   "Scot démonte la croyance aux sorcières en seize livres. Il critique d’abord les procès, les aveux et les autorités qui les justifient. Il reprend ensuite, un à un, les mots hébreux que l’on traduit par « sorcière », et conclut qu’ils désignent autre chose. Le livre XIII explique les tours des jongleurs. Le livre XV reproduit un catalogue de démons et des conjurations, pour s’en moquer. Un discours sur les diables et les esprits clôt l’ouvrage."
+  ],
+  "parties": [
+   {
+    "vue": 331,
+    "titre": "Livre XIII",
+    "texte": "La magie naturelle et les tours."
+   },
+   {
+    "vue": 410,
+    "titre": "Livre XV",
+    "texte": "Conjurations et noms de démons."
+   }
+  ]
+ },
+ "disquisitiones-magicae": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le jésuite Del Rio construit une somme en six livres. Il traite de la magie en général et de la magie naturelle, puis de la magie démoniaque. Le troisième livre porte sur le maléfice et les vaines observances, le quatrième sur la divination. Les deux derniers s’adressent aux praticiens : le cinquième au juge, le sixième au confesseur. Chaque question est posée à la manière scolastique, discutée, puis tranchée avec des exemples récents."
+  ],
+  "parties": [
+   {
+    "vue": 4,
+    "titre": "Page de titre et plan"
+   },
+   {
+    "vue": 417,
+    "titre": "Tome second",
+    "texte": "Le maléfice, la vaine observance et la divination."
+   }
+  ]
+ },
+ "divination-liuren-1621": {
+  "appui": "notice",
+  "texte": [
+   "Le volume est le septième d’un ouvrage en vingt-quatre livres sur le *liuren*, un art qui tire des présages du moment où l’on consulte. Des figures peintes occupent les pages. La légende de chacune donne une heure, une direction et un signe du calendrier."
+  ],
+  "parties": [
+   {
+    "vue": 24,
+    "titre": "Une figure armée et un oiseau"
+   }
+  ]
+ },
+ "dogme-et-rituel": {
+  "appui": "ouvrage",
+  "texte": [
+   "Ce tome contient le *Dogme*, première moitié de l’ouvrage. Un discours préliminaire et une introduction précèdent vingt-deux chapitres. Lévi part de l’adepte et de l’unité du dogme, puis suit les nombres : deux principes, triangle de Salomon, tétragramme, pentagramme, septénaire. Les chapitres suivants appliquent cette grille à la kabbale, au grand œuvre, à la nécromancie, à la magie noire, aux philtres et à la divination. Le dernier résume quatre sciences : kabbale, magie, alchimie et magnétisme."
+  ],
+  "parties": [
+   {
+    "vue": 11,
+    "titre": "Explication des figures"
+   },
+   {
+    "vue": 408,
+    "titre": "Table des matières",
+    "texte": "Le plan des vingt-deux chapitres."
+   }
+  ]
+ },
+ "dore-superstitions": {
+  "appui": "ouvrage",
+  "texte": [
+   "Ce volume est consacré à Confucius et aux figures que le culte lui associe. Le jésuite Henri Doré y présente ses disciples et les lettrés honorés à ses côtés. Il passe ensuite à la morale enseignée par l’exemple : les traits de piété filiale, puis des récits qui illustrent la civilité, la justice, l’intégrité ou la pudeur. Chacun est accompagné d’une image populaire. Le mot « superstitions » est celui d’un missionnaire : il juge ce qu’il décrit."
+  ],
+  "parties": [
+   {
+    "vue": 18,
+    "titre": "Liste des illustrations",
+    "texte": "Elle donne les sujets du volume."
+   },
+   {
+    "vue": 20,
+    "titre": "Les vertus illustrées",
+    "texte": "Suite de la liste."
+   }
+  ]
+ },
+ "douze-clefs": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le premier traité décrit la préparation de la pierre en douze étapes, chacune donnée sous forme d’allégorie : rois, combats, noces, mort et résurrection. Le titre annonce aussi l’*Azoth*, dialogue sur la matière secrète des alchimistes. L’auteur supposé, le moine Basile Valentin, s’adresse à ses confrères et répète que la réussite dépend de Dieu autant que du travail."
+  ],
+  "parties": [
+   {
+    "vue": 21,
+    "titre": "Planche de l’avant-propos"
+   }
+  ]
+ },
+ "enchiridion-leon-1633": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le volume est un recueil de prières. Il s’ouvre par un calendrier des saints en français. Viennent ensuite des psaumes en latin, puis des oraisons contre les ennemis, les dangers et les maléfices, semées de croix et de noms divins. La tradition veut que le pape Léon III ait envoyé ces prières à Charlemagne. Aucune source ancienne ne le confirme."
+  ],
+  "parties": [
+   {
+    "vue": 20,
+    "titre": "Le calendrier",
+    "texte": "Le mois d’avril."
+   },
+   {
+    "vue": 60,
+    "titre": "Le psaume *De profundis*"
+   },
+   {
+    "vue": 120,
+    "titre": "Une oraison contre les ennemis"
+   }
+  ]
+ },
+ "enoch-laurence": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le volume donne en anglais le texte éthiopien du *Livre d’Hénoch*. Hénoch y annonce le jugement. Des anges, les Veilleurs, descendent sur terre, s’unissent à des femmes et enseignent aux humains des arts interdits. Hénoch visite ensuite le ciel et les lieux du châtiment, reçoit des visions du « Fils de l’homme », puis l’ange Uriel lui explique la marche des astres. Des songes résument l’histoire d’Israël. Une longue introduction discute l’âge et l’auteur du livre."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "Préface"
+   },
+   {
+    "vue": 253,
+    "titre": "Table des sections selon Murray",
+    "texte": "Un essai de découpage du livre en sources distinctes."
+   }
+  ]
+ },
+ "etteilla-tablette": {
+  "appui": "notice",
+  "texte": [
+   "Le manuscrit est un dictionnaire. Pour chaque carte du « livre de Thot », il énumère des synonymes à employer dans la prédiction. La notice pense qu’il combine deux publications de l’école d’Etteilla, le *Dictionnaire synonymique* et le *Code pratique de la cartomancie égyptienne*. Un chapitre de cartomancie occupe les pages 148 à 153."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "Page de titre"
+   }
+  ]
+ },
+ "etteilla-tarot": {
+  "appui": "notice",
+  "texte": [
+   "La feuille n’est pas un texte suivi. Elle montre les cartes du tarot d’Etteilla dans l’ordre qu’elles auraient eu au temple du feu de Memphis, avec un portrait de l’auteur. Les noms et les mots portés sur les cartes en guident la lecture."
+  ],
+  "parties": []
+ },
+ "evangiles-quenouilles": {
+  "appui": "ouvrage",
+  "texte": [
+   "Des femmes se réunissent le soir pour filer et tiennent des « évangiles » de leur façon. Un clerc leur sert de secrétaire. Six veillées se suivent, chacune présidée par une femme différente. Elles y énoncent des croyances sur le mariage, la grossesse, les enfants, les animaux et les présages, que les autres commentent dans des gloses souvent moqueuses. L’éditeur de 1855 rappelle que la scène est inventée. Il y voit pourtant un témoignage précieux sur les opinions du temps."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "Préface de l’éditeur"
+   },
+   {
+    "vue": 32,
+    "titre": "Première journée",
+    "texte": "Dame Ysengrine prend la parole."
+   },
+   {
+    "vue": 183,
+    "titre": "Glossaire"
+   }
+  ]
+ },
+ "fama-fraternitatis": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le recueil suit l’édition de Cassel de 1614. Il s’ouvre par une satire, la « réforme générale du monde », où des sages débattent en vain des remèdes à donner à leur siècle. Vient ensuite la *Fama* : la vie de Christian Rosencreutz, son voyage en Orient, la fondation d’une fraternité qui soigne gratuitement, enfin la découverte de son tombeau. Le texte se termine par un appel aux savants d’Europe."
+  ],
+  "parties": []
+ },
+ "figures-secretes-rose-croix": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le premier cahier s’ouvre par un texte plus ancien, l’*Aureum seculum redivivum*, « l’âge d’or revenu », signé Henricus Madathanus. C’est le récit d’un songe : Salomon apparaît au narrateur avec ses femmes, dans la langue du Cantique des cantiques. Le reste est fait de grandes planches. Leurs légendes relient la Bible, les nombres trois, quatre et sept, les éléments et la matière première des alchimistes."
+  ],
+  "parties": [
+   {
+    "vue": 3,
+    "titre": "L’*Aureum seculum redivivum*"
+   },
+   {
+    "vue": 7,
+    "titre": "Une planche de principes",
+    "texte": "Nature, quintessence, éléments, sel."
+   },
+   {
+    "vue": 57,
+    "titre": "La *Table d’émeraude*"
+   }
+  ]
+ },
+ "flagellum-daemonum": {
+  "appui": "ouvrage",
+  "texte": [
+   "Ce manuel réunit la théorie et la pratique de l’exorcisme. Les premiers chapitres disent à quels signes se reconnaît un possédé, ce que peuvent les démons, et comment l’exorciste doit se conduire : jeûner, se méfier des ruses, ne pas poser de questions curieuses, ne pas rester seul avec une femme. Les exorcismes viennent ensuite. L’index du début suffit à montrer l’inquiétude de l’auteur devant les abus de ses confrères."
+  ],
+  "parties": [
+   {
+    "vue": 4,
+    "titre": "Index des matières",
+    "texte": "Les mises en garde y sont nombreuses."
+   },
+   {
+    "vue": 13,
+    "titre": "La conscience du possédé",
+    "texte": "Le deuxième chapitre en demande l’examen."
+   }
+  ]
+ },
+ "flamel-figures": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le volume contient trois traités. Le premier, d’Artéphius, décrit l’art de la transmutation, en latin et en français sur des pages qui se font face. Le deuxième est mis sous le nom de Nicolas Flamel. Il y raconte l’achat d’un livre énigmatique, son pèlerinage, la réussite de l’œuvre, puis explique une à une les figures peintes au cimetière des Innocents. Le troisième, attribué à Synésius, revient sur la pierre des philosophes."
+  ],
+  "parties": [
+   {
+    "vue": 5,
+    "titre": "Préface au lecteur"
+   },
+   {
+    "vue": 7,
+    "titre": "Artéphius, *Le Livre secret*"
+   },
+   {
+    "vue": 51,
+    "titre": "Le récit de « Flamel »",
+    "texte": "L’achat du livre énigmatique."
+   },
+   {
+    "vue": 95,
+    "titre": "Le livre attribué à Synésius"
+   }
+  ]
+ },
+ "fourth-book-heptameron": {
+  "appui": "notice",
+  "texte": [
+   "Robert Turner réunit six textes en anglais. Le premier, d’Agrippa, enseigne la géomancie. Le *Quatrième livre* explique comment composer les noms et les signes des esprits, et préparer les cérémonies. L’*Heptameron* attribué à Pierre d’Abano donne un rituel pour chaque jour de la semaine. Suivent un discours de Georg Pictorius sur la nature des esprits, la *Géomancie astronomique* de Gérard de Crémone et l’*Arbatel*."
+  ],
+  "parties": [
+   {
+    "vue": 64,
+    "titre": "Caractères des esprits",
+    "texte": "Dans le *Quatrième livre*."
+   },
+   {
+    "vue": 96,
+    "titre": "L’*Heptameron*"
+   }
+  ]
+ },
+ "geomancie-arabe-664": {
+  "appui": "notice",
+  "texte": [
+   "Ce traité anonyme enseigne la géomancie, l’art de tirer des présages de points tracés au hasard. Il associe les seize figures aux planètes et aux maisons, puis indique comment chercher une réponse. Des pages de traits et de points montrent des essais de tirage."
+  ],
+  "parties": [
+   {
+    "vue": 33,
+    "titre": "Les figures et leurs planètes"
+   },
+   {
+    "vue": 39,
+    "titre": "La recherche de l’inconnu"
+   }
+  ]
+ },
+ "geomancie-knodius": {
+  "appui": "notice",
+  "texte": [
+   "Knodius expose une géomancie liée à l’astrologie : les seize figures y sont placées dans les maisons du ciel et mises en rapport avec les astres. La dédicace s’adresse à l’empereur Rodolphe II. Deux dessins, dont un sans doute inachevé, montrent un « miroir philosophique royal ». Le texte, de la main de l’auteur, n’a jamais été imprimé, selon la notice."
+  ],
+  "parties": [
+   {
+    "vue": 40,
+    "titre": "La roue des seize figures"
+   }
+  ]
+ },
+ "glanvill-saducismus": {
+  "appui": "ouvrage",
+  "texte": [
+   "L’ouvrage veut prouver que les esprits et les sorcières existent. La première partie en défend la possibilité, contre ceux qui la nient au nom de la raison. La seconde aligne des relations de cas, avec les témoins et les dépositions. La plus connue est celle du tambour de Tedworth, une maison troublée par des bruits. Des lettres de Henry More encadrent le texte. Un récit traduit sur les enfants et les sorcières de Mohra, en Suède, le termine."
+  ],
+  "parties": [
+   {
+    "vue": 270,
+    "titre": "La seconde partie",
+    "texte": "Les relations qui doivent établir les faits."
+   },
+   {
+    "vue": 616,
+    "titre": "Les sorcières de Suède",
+    "texte": "Événements de 1669 et 1670."
+   }
+  ]
+ },
+ "grimoire-magie-naturelle": {
+  "appui": "ouvrage",
+  "texte": [
+   "Malgré son titre, le livre tient surtout du recueil de secrets. Il part des armes d’Achille et se demande comment l’art peut rendre invulnérable. Il passe ensuite aux charmes de guerre. Un « Trésor des héros » enseigne l’artillerie, la poudre et les feux d’artifice. Les dernières pages n’ont plus rien de martial : vins corrigés, rossignols à attraper, farces de table pour faire éternuer ou tousser les convives."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "« Consultation physique » sur les armes d’Achille"
+   },
+   {
+    "vue": 154,
+    "titre": "« Trésor des héros »"
+   },
+   {
+    "vue": 594,
+    "titre": "Recettes de vins"
+   },
+   {
+    "vue": 598,
+    "titre": "Farces de table"
+   }
+  ]
+ },
+ "horoscope-iskandar": {
+  "appui": "notice",
+  "texte": [
+   "L’astrologue de la cour décrit le ciel à la naissance du prince, puis en tire des jugements sur son caractère et son avenir. Calculs, tables et diagrammes occupent la plus grande part du volume. L’horoscope peint résume l’ensemble sur une double page."
+  ],
+  "parties": [
+   {
+    "vue": 12,
+    "titre": "Texte et diagramme"
+   },
+   {
+    "vue": 189,
+    "titre": "L’horoscope peint"
+   }
+  ]
+ },
+ "indagine-chiromancie": {
+  "appui": "ouvrage",
+  "texte": [
+   "Johannes Indagine rassemble plusieurs manières de lire une personne. Il commence par la main : ses parties, ses lignes et les planètes qu’il leur attribue. Il passe au visage, dont chaque trait révélerait une humeur ou un caractère. La dernière partie traite d’astrologie naturelle : effets du soleil et de la lune, maladies, complexions. L’auteur relie sans cesse le corps au ciel, et illustre son propos par des gravures sur bois."
+  ],
+  "parties": [
+   {
+    "vue": 11,
+    "titre": "La chiromancie",
+    "texte": "Le premier chapitre, sur la main."
+   },
+   {
+    "vue": 122,
+    "titre": "La physiognomonie"
+   },
+   {
+    "vue": 179,
+    "titre": "L’astrologie"
+   }
+  ]
+ },
+ "index-1564": {
+  "appui": "ouvrage",
+  "texte": [
+   "Dix règles ouvrent la liste. Elles fixent ce qu’il faut faire des livres hérétiques, des bibles traduites, des livres obscènes et de ceux qu’il suffit de corriger. La neuvième vise la géomancie, l’hydromancie, l’aéromancie, la pyromancie et la nécromancie. La liste elle-même suit l’alphabet. Pour chaque lettre, elle sépare les auteurs entièrement interdits, certains livres d’auteurs connus et les ouvrages anonymes."
+  ],
+  "parties": [
+   {
+    "vue": 22,
+    "titre": "La neuvième règle",
+    "texte": "Les arts divinatoires."
+   }
+  ]
+ },
+ "index-inquisition-espagnole": {
+  "appui": "ouvrage",
+  "texte": [
+   "Carbonero y Sol complète un catalogue publié en 1866, qui ne donnait que les livres condamnés par Rome. Il rassemble ici ceux que l’Inquisition espagnole a interdits jusqu’à son dernier décret, en 1819, puis ceux que les évêques d’Espagne ont condamnés jusqu’à la fin de 1872. Après les approbations de l’Église, la liste suit l’ordre alphabétique. On y suit la censure longtemps après la fin du tribunal."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "Prologue",
+    "texte": "Le but de l’édition."
+   },
+   {
+    "vue": 12,
+    "titre": "Approbations ecclésiastiques"
+   }
+  ]
+ },
+ "justice-criminelle-lorraine": {
+  "appui": "ouvrage",
+  "texte": [
+   "Dumont traite d’abord les crimes, un chapitre pour chacun : vagabondage, blasphème, sorcellerie, hérésie, duel, vol, fausse monnaie, infanticide. Il passe ensuite aux châtiments, de l’amende au bûcher, sans oublier les bourreaux et les prisons. Le chapitre sur la sorcellerie est suivi d’une liste nominative de sorciers. Une procédure en sorcellerie est imprimée à la fin parmi les documents."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "Table des matières"
+   },
+   {
+    "vue": 34,
+    "titre": "Sorcellerie"
+   },
+   {
+    "vue": 412,
+    "titre": "Table alphabétique"
+   }
+  ]
+ },
+ "kabbala-denudata": {
+  "appui": "ouvrage",
+  "texte": [
+   "Christian Knorr von Rosenroth donne au lecteur latin les outils pour lire le *Zohar*. L’essentiel du volume est un dictionnaire de la kabbale : les mots hébreux y sont classés par ordre alphabétique et expliqués par les noms divins et les dix sefirot auxquels ils renvoient. D’autres traités et des échanges avec des savants complètent l’ensemble. La préface nomme les livres d’où viennent les extraits, dont le *Pardes Rimmonim* de Moïse Cordovero."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "Préface de l’éditeur"
+   },
+   {
+    "vue": 12,
+    "titre": "Index latin des matières"
+   },
+   {
+    "vue": 40,
+    "titre": "Les « lieux communs de la kabbale »",
+    "texte": "Début du dictionnaire."
+   }
+  ]
+ },
+ "key-of-solomon-mathers": {
+  "appui": "ouvrage",
+  "texte": [
+   "Mathers compose un texte unique à partir de sept manuscrits du British Museum, et dit avoir écarté ce qui relevait de la magie noire. Un discours de Salomon à son fils Roboam ouvre le livre. La première partie traite des jours, des heures et des conjurations, puis décrit les pentacles rangés par planète. La seconde porte sur la préparation de l’officiant : conduite, jeûnes, vêtements, instruments, encres. L’ensemble ressemble à une liturgie, avec ses prières et ses psaumes."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "Préface de Mathers",
+    "texte": "Les manuscrits employés."
+   },
+   {
+    "vue": 22,
+    "titre": "Livre I",
+    "texte": "Le premier chapitre, sur l’amour de Dieu."
+   },
+   {
+    "vue": 90,
+    "titre": "Les pentacles du Soleil",
+    "texte": "Leur explication."
+   }
+  ]
+ },
+ "kitab-al-bulhan": {
+  "appui": "notice",
+  "texte": [
+   "Le recueil assemble plusieurs savoirs. Une longue partie traite des signes du zodiaque et des planètes. Des images de démons, chacun associé à un mal, voisinent avec des merveilles et des monuments. Suivent les saisons, les climats, des tables de divination et les constellations. Les images portent presque tout le propos, et le texte les accompagne de courtes légendes."
+  ],
+  "parties": [
+   {
+    "vue": 64,
+    "titre": "Un démon à trois têtes"
+   }
+  ]
+ },
+ "lancre-incredulite": {
+  "appui": "ouvrage",
+  "texte": [
+   "Pierre de Lancre veut convaincre les juges qui doutent. Dix traités se succèdent : réalité du sortilège, fascination, toucher, « scopélisme » (le maléfice par des pierres déposées), divination, ligature, apparitions, juifs, apostats et athées, canon *Episcopi*, enfin l’incrédulité des juges. Il renvoie à sa mission en Labourd, qu’il présente comme la preuve vécue de sa thèse. Des arrêts du parlement de Paris, presque tous de mort, ferment le livre. Le traité consacré aux juifs porte l’hostilité de son époque et doit être lu comme tel."
+  ],
+  "parties": [
+   {
+    "vue": 4,
+    "titre": "Adresse au roi"
+   },
+   {
+    "vue": 9,
+    "titre": "Table des dix traités"
+   },
+   {
+    "vue": 10,
+    "titre": "Avertissements",
+    "texte": "Lancre distingue ce livre du précédent."
+   }
+  ]
+ },
+ "lemegeton-sloane": {
+  "appui": "oeuvre",
+  "texte": [
+   "Cinq livres portent le nom de Salomon. La *Goetia* énumère soixante-douze esprits avec leur rang, leur forme et leur sceau. La *Theurgia-Goetia* passe aux esprits des directions. L’*Ars Paulina* traite des anges des heures et des signes, l’*Ars Almadel* de ceux des quatre hauteurs du ciel. L’*Ars Notoria* promet la mémoire et le savoir par la prière."
+  ],
+  "parties": []
+ },
+ "livre-henoch-martin": {
+  "appui": "ouvrage",
+  "texte": [
+   "La traduction de François Martin suit le texte éthiopien et le découpe en cinq livres. Le premier raconte la chute des anges et les voyages d’Hénoch. Le *Livre des paraboles* annonce le jugement et le « Fils de l’homme ». Vient ensuite un traité sur la course du soleil, de la lune et des vents. Le *Livre des songes* repasse l’histoire du monde en images d’animaux. Le dernier livre exhorte les justes et maudit les pécheurs. L’introduction et les notes comparent les manuscrits."
+  ],
+  "parties": [
+   {
+    "vue": 158,
+    "titre": "Chapitre I",
+    "texte": "L’annonce du jugement dernier."
+   },
+   {
+    "vue": 236,
+    "titre": "Livre des paraboles"
+   },
+   {
+    "vue": 320,
+    "titre": "Le changement des luminaires du ciel"
+   },
+   {
+    "vue": 350,
+    "titre": "Livre des songes"
+   },
+   {
+    "vue": 394,
+    "titre": "Exhortation et malédiction"
+   }
+  ]
+ },
+ "magie-naturelle-porta": {
+  "appui": "ouvrage",
+  "texte": [
+   "Della Porta appelle magie l’art de produire des effets étonnants par des causes naturelles. Ses vingt livres vont de la génération des animaux aux plantes, aux métaux, aux pierres imitées, à l’aimant, à la distillation, aux parfums, au feu et à la trempe du fer. D’autres traitent de la cuisine, de la chasse, des écritures invisibles et des miroirs. Le ton est celui de l’atelier : l’auteur dit ce qu’il a essayé. Des croyances anciennes y restent mêlées aux expériences."
+  ],
+  "parties": [
+   {
+    "vue": 0,
+    "titre": "Page de titre",
+    "texte": "Elle énumère les livres."
+   },
+   {
+    "vue": 156,
+    "titre": "Livre VII",
+    "texte": "L’aimant."
+   },
+   {
+    "vue": 278,
+    "titre": "Livre XVII",
+    "texte": "Les images des miroirs."
+   }
+  ]
+ },
+ "mains-charmes-malais": {
+  "appui": "notice",
+  "texte": [
+   "Le dossier réunit des feuilles de charmes en malais, écrites en caractères arabes ou latins, avec des notes anglaises de collecte. Des formules arabes y sont disposées en dessins, dont une figure humaine. La notice parle simplement d’une collection de charmes, sans les décrire un à un."
+  ],
+  "parties": [
+   {
+    "vue": 25,
+    "titre": "Une figure faite d’écriture"
+   }
+  ]
+ },
+ "malleus-maleficarum": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le livre commence par des pièces d’autorité : une apologie, la bulle d’Innocent VIII et une approbation de l’université de Cologne. La première partie soutient, par questions et réponses, que les sorcières existent et qu’il est hérétique de le nier. Elle accuse surtout les femmes, avec une hostilité constante. La deuxième décrit les maléfices et les remèdes de l’Église. La troisième explique au juge comment ouvrir le procès, interroger, faire torturer et condamner."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "L’apologie de l’auteur"
+   },
+   {
+    "vue": 9,
+    "titre": "La bulle d’Innocent VIII"
+   },
+   {
+    "vue": 12,
+    "titre": "L’approbation de Cologne"
+   },
+   {
+    "vue": 16,
+    "titre": "Table des questions"
+   }
+  ]
+ },
+ "manuel-necromancie-munich": {
+  "appui": "oeuvre",
+  "texte": [
+   "Les deux premiers feuillets manquent. Le reste enchaîne des expériences que Richard Kieckhefer range en trois groupes : produire des illusions, comme un banquet ou un château, agir sur la volonté d’autrui, découvrir ce qui est caché. Conjurations et cercles reviennent d’un texte à l’autre. Un catalogue de démons et des passages d’astrologie s’y ajoutent."
+  ],
+  "parties": []
+ },
+ "mather-wonders": {
+  "appui": "ouvrage",
+  "texte": [
+   "Mather se défend d’abord, puis explique à quoi l’on reconnaîtrait une sorcière d’après des théologiens anglais. Un long sermon présente la Nouvelle-Angleterre comme une terre que le diable veut reprendre. Viennent ensuite cinq procès de Salem : George Burroughs, désigné par ses initiales, Bridget Bishop, Susanna Martin, Elizabeth How et Martha Carrier. L’auteur ajoute un procès anglais et l’affaire suédoise de Mohra, qu’il juge semblable. Un dernier texte porte sur les tentations."
+  ],
+  "parties": [],
+  "note": "Résumé établi d’après la transcription du projet Gutenberg, consultée par parties."
+ },
+ "menghi-flagellum": {
+  "appui": "ouvrage",
+  "texte": [
+   "Girolamo Menghi donne d’abord des instructions, puis les exorcismes eux-mêmes. Les instructions décrivent la conduite de l’exorciste : humilité, foi, refus de la curiosité et des remèdes illicites. Elles expliquent aussi pourquoi certains possédés ne sont pas délivrés. Les exorcismes associent évangiles, prières, adjurations et bénédictions. L’imprimeur s’adresse aux exorcistes. La dédicace au cardinal Paleotti déplore que trop de prêtres recourent à des pratiques superstitieuses."
+  ],
+  "parties": [
+   {
+    "vue": 13,
+    "titre": "Dédicace au cardinal Paleotti"
+   },
+   {
+    "vue": 20,
+    "titre": "Index des instructions"
+   },
+   {
+    "vue": 31,
+    "titre": "Index des exorcismes"
+   }
+  ]
+ },
+ "mesmer-memoire": {
+  "appui": "ouvrage",
+  "texte": [
+   "Mesmer raconte sa découverte et ses déboires. Il explique les guérisons de l’exorciste Gassner par un agent naturel que ce prêtre aurait employé sans le savoir. Il s’attarde sur le cas de Mademoiselle Paradis, jeune aveugle qu’il dit avoir guérie, et sur les querelles qui suivirent à Vienne. Vingt-sept propositions résument sa doctrine : un fluide répandu partout relie les astres, la Terre et les corps, et il peut guérir les maladies des nerfs. Aucune expérience ultérieure n’a établi l’existence de ce fluide."
+  ],
+  "parties": [
+   {
+    "vue": 48,
+    "titre": "L’affaire Gassner"
+   },
+   {
+    "vue": 50,
+    "titre": "Mademoiselle Paradis"
+   },
+   {
+    "vue": 85,
+    "titre": "Les propositions",
+    "texte": "Début de la liste."
+   }
+  ]
+ },
+ "monde-primitif": {
+  "appui": "ouvrage",
+  "texte": [
+   "Court de Gébelin mêle dans ce tome histoire ancienne, symboles, blason, couleurs et monnaies. Il cherche partout la trace d’un monde premier, dont les langues et les images garderaient la mémoire. La dissertation sur le tarot est restée célèbre : l’auteur y affirme que le jeu est un livre égyptien. Une étude signée « le comte de M. » la suit et propose d’en tirer des prédictions. Aucun document égyptien n’appuie cette origine."
+  ],
+  "parties": [
+   {
+    "vue": 31,
+    "titre": "Table des matières"
+   },
+   {
+    "vue": 230,
+    "titre": "Les symboles et le blason"
+   },
+   {
+    "vue": 470,
+    "titre": "Du jeu des tarots"
+   },
+   {
+    "vue": 500,
+    "titre": "Recherches sur les tarots, par le comte de M."
+   }
+  ]
+ },
+ "monsieur-oufle-bordelon": {
+  "appui": "ouvrage",
+  "texte": [
+   "Monsieur Oufle croit tout ce qu’il lit. Le roman raconte ses mésaventures : il se prend pour un loup-garou, soupçonne sa femme et la met à l’épreuve par des pratiques superstitieuses, puis tente de se faire aimer par des recettes de livres. Sa famille se divise entre crédules et sceptiques. L’abbé Bordelon multiplie les notes qui renvoient aux ouvrages de magie de son temps. La satire devient ainsi un répertoire de ce qu’elle raille."
+  ],
+  "parties": [
+   {
+    "vue": 14,
+    "titre": "Préface"
+   },
+   {
+    "vue": 19,
+    "titre": "Table de la première partie",
+    "texte": "Les mésaventures, chapitre par chapitre."
+   }
+  ]
+ },
+ "mutus-liber": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le « livre muet » raconte le travail de l’alchimiste en quinze planches, presque sans texte. Un couple recueille la rosée, distille, chauffe, pèse et recommence, entre un ciel peuplé de figures et un fourneau. L’inscription du titre dit que toute la philosophie hermétique y est représentée en figures. Le livre ne donne donc aucune explication : l’ordre des images est le seul fil. Les commentaires qui les traduisent en opérations sont venus plus tard."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Le titre",
+    "texte": "La seule planche où le texte tient une vraie place."
+   }
+  ]
+ },
+ "nesiamun-livre-morts": {
+  "appui": "notice",
+  "texte": [
+   "Le papyrus porte des chapitres du *Livre des morts*. La notice du musée cite les chapitres 23 à 28 et le chapitre 162. Dans l’usage courant, les premiers concernent la bouche, la magie, le nom et le cœur du défunt. Le dernier doit garder la chaleur sous sa tête."
+  ],
+  "parties": []
+ },
+ "oedipus-aegyptiacus-kircher": {
+  "appui": "ouvrage",
+  "texte": [
+   "Ce premier tome porte le sous-titre *Temple d’Isis*. Kircher y décrit l’Égypte ancienne : sa géographie, ses villes, le Nil, ses dynasties et son gouvernement. Il traite ensuite des dieux, Osiris, Isis, Typhon, et soutient que l’idolâtrie des autres peuples en découle. Des éloges de l’empereur Ferdinand III en de nombreuses langues précèdent le texte. L’auteur croit posséder la clef des hiéroglyphes. Leur déchiffrement par Champollion a montré qu’il se trompait."
+  ],
+  "parties": [
+   {
+    "vue": 5,
+    "titre": "Plan de l’ouvrage",
+    "texte": "Les parties du premier tome."
+   },
+   {
+    "vue": 14,
+    "titre": "L’éloge polyglotte de l’empereur"
+   },
+   {
+    "vue": 101,
+    "titre": "Premier traité",
+    "texte": "Le nom et l’origine de l’Égypte."
+   }
+  ]
+ },
+ "ombres-des-idees-bruno": {
+  "appui": "ouvrage",
+  "texte": [
+   "Bruno propose un art de la mémoire fondé sur une idée venue du platonisme : nos pensées sont les ombres d’idées plus hautes. Un dialogue défend d’abord le livre contre ses adversaires. La partie philosophique expose les ombres et les idées en courts paragraphes. L’*Art de la mémoire* passe à la pratique, avec des lieux, des images et des roues de lettres dont les combinaisons aident à retenir les mots. L’ouvrage est dédié au roi Henri III."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Dédicace à Henri III"
+   },
+   {
+    "vue": 12,
+    "titre": "Dialogue d’introduction",
+    "texte": "Hermès, Philothimus et Logifer."
+   },
+   {
+    "vue": 84,
+    "titre": "L’*Art de la mémoire*"
+   }
+  ]
+ },
+ "pandaemonium-bovet": {
+  "appui": "ouvrage",
+  "texte": [
+   "Richard Bovet écrit contre ceux qui ne croient plus aux esprits. La première partie remonte à la chute des anges, voit dans l’idolâtrie le début des pactes avec le diable et s’en prend aux prêtres païens, puis catholiques. Elle énonce ensuite des propositions sur les sorcières. La seconde rassemble des récits d’apparitions présentés comme récents. L’auteur se place dans la lignée du *Saducismus triumphatus* de Glanvill."
+  ],
+  "parties": [
+   {
+    "vue": 1,
+    "titre": "Page de titre"
+   },
+   {
+    "vue": 3,
+    "titre": "Plan des deux parties"
+   },
+   {
+    "vue": 5,
+    "titre": "Dédicace au théologien Henry More"
+   }
+  ]
+ },
+ "papyrus-magiques-berlin": {
+  "appui": "ouvrage",
+  "texte": [
+   "Gustav Parthey publie deux papyrus grecs d’Égypte, avec traduction allemande et notes. Le premier contient surtout un rite pour s’attacher un esprit serviteur, et des formules pour se rendre invisible. Le second s’adresse à Apollon et cherche une révélation en songe. Les invocations mêlent noms grecs, égyptiens et hébreux à de longues suites de voyelles et de sons sans traduction. L’éditeur juge ces textes sévèrement, comme les restes d’une religion en déclin."
+  ],
+  "parties": [
+   {
+    "vue": 8,
+    "titre": "Introduction"
+   },
+   {
+    "vue": 19,
+    "titre": "Premier papyrus",
+    "texte": "Le texte grec."
+   },
+   {
+    "vue": 49,
+    "titre": "Second papyrus",
+    "texte": "Le texte grec."
+   },
+   {
+    "vue": 55,
+    "titre": "Second papyrus",
+    "texte": "La traduction allemande."
+   }
+  ]
+ },
+ "petit-albert": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le livre juxtapose des secrets de toutes sortes, sans véritable plan. On y passe de l’amour et du mariage à la pêche, au vin, aux parfums et aux remèdes. Des chapitres plus étranges traitent des talismans attribués à Paracelse, des peuples des éléments, des trésors cachés, de la mandragore et de la main de gloire, que l’auteur dit employée par des voleurs. Beaucoup de recettes relèvent du ménage ou de la farce. La table finale montre bien ce mélange."
+  ],
+  "parties": [
+   {
+    "vue": 63,
+    "titre": "Les peuples des éléments"
+   },
+   {
+    "vue": 86,
+    "titre": "La main de gloire"
+   },
+   {
+    "vue": 189,
+    "titre": "Table des matières"
+   }
+  ]
+ },
+ "philosophie-occulte-1567": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le volume réunit les trois livres d’Agrippa et des textes venus d’ailleurs. Le *Quatrième livre*, que le titre même dit faux, traite des cérémonies. L’*Heptameron* attribué à Pierre d’Abano donne un rituel par jour de la semaine. S’y joignent des écrits sur la géomancie, sur les espèces de magie et sur les esprits. Le lecteur passe ainsi d’un traité savant à un recueil de pratiques."
+  ],
+  "parties": []
+ },
+ "picatrix-latin-17871": {
+  "appui": "oeuvre",
+  "texte": [
+   "Le traité compte quatre livres. Le premier définit la magie et donne les règles du ciel à connaître. Le deuxième porte sur les figures célestes et les images que l’on en tire. Le troisième traite des planètes : leurs couleurs, leurs matières, les prières qu’on leur adresse. Le quatrième réunit les esprits, les fumées et des recettes attribuées à divers peuples. Philosophie et pratique y alternent sans cesse."
+  ],
+  "parties": []
+ },
+ "pistis-sophia": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le texte copte est suivi d’une traduction latine. Jésus, revenu parmi ses disciples après la résurrection, les enseigne pendant onze ans, puis leur révèle des mystères plus hauts. Il raconte la chute de Pistis Sophia, une puissance céleste trompée par une fausse lumière, ses longues prières de repentir et son salut. Les disciples l’interrogent et commentent ses paroles. Marie-Madeleine parle plus souvent que les autres. La suite décrit les mystères, les fautes et le sort des âmes."
+  ],
+  "parties": [
+   {
+    "vue": 9,
+    "titre": "Le texte copte",
+    "texte": "Page de titre de cette partie."
+   },
+   {
+    "vue": 431,
+    "titre": "La traduction latine",
+    "texte": "Le récit commence ici."
+   }
+  ]
+ },
+ "polygraphia": {
+  "appui": "ouvrage",
+  "texte": [
+   "Trithème enseigne à cacher un message sous un texte innocent. Les premiers livres sont faits de colonnes de mots latins : à chaque lettre correspond un mot, et la suite des mots forme une prière. D’autres livres emploient des mots inventés, puis des tables de lettres décalées. Le dernier rassemble des alphabets anciens ou supposés tels. Un catalogue des œuvres de l’auteur précède le traité, dédié à l’empereur Maximilien."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "Dédicace à Maximilien"
+   },
+   {
+    "vue": 12,
+    "titre": "Catalogue des œuvres de Trithème"
+   },
+   {
+    "vue": 28,
+    "titre": "Livre I"
+   },
+   {
+    "vue": 226,
+    "titre": "Livre II"
+   }
+  ]
+ },
+ "possession-gaufridy-michaelis": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le dominicain Sébastien Michaelis raconte les exorcismes de Madeleine de Demandols et de Louise Capeau à la Sainte-Baume, à la fin de 1610. Un sommaire résume l’affaire du prêtre Louis Gaufridy, brûlé à Aix le 30 avril 1611. Les séances sont ensuite rapportées jour par jour, avec les paroles prêtées aux démons. Un *Discours des esprits* donne la doctrine qui justifie le récit. Le livre défend une procédure où la parole d’une possédée a servi à accuser un homme."
+  ],
+  "parties": [
+   {
+    "vue": 20,
+    "titre": "Sommaire de l’histoire de Gaufridy"
+   },
+   {
+    "vue": 37,
+    "titre": "Les actes du 9 décembre 1610"
+   },
+   {
+    "vue": 502,
+    "titre": "*Discours des esprits*"
+   }
+  ]
+ },
+ "potts-lancashire": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le greffier Thomas Potts rapporte les procès d’août 1612. Il commence par les accusés de la forêt de Pendle : Old Demdike, morte en prison, Chattox, Elizabeth Device et ses enfants James et Alizon, puis Alice Nutter et d’autres. La jeune Jennet Device témoigne contre sa propre famille. Les femmes de Salmesbury sont au contraire acquittées, leur accusatrice ayant été confondue. Le jugement suit, puis le procès de Jennet Preston à York. L’introduction de 1845 est de James Crossley."
+  ],
+  "parties": [],
+  "note": "Résumé établi d’après la transcription du projet Gutenberg, consultée par parties."
+ },
+ "proces-salem-calef": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le marchand Robert Calef réunit des pièces pour contester Cotton Mather. La première partie publie le récit de Mather sur Margaret Rule, une jeune femme dite tourmentée par des démons. Les suivantes donnent des lettres échangées avec lui, puis la querelle des habitants de Salem Village avec leur pasteur Parris. La quatrième oppose Calef à un défenseur des opinions reçues. La cinquième résume les procès de 1692, avec les condamnations, des lettres d’accusés et des rétractations."
+  ],
+  "parties": [
+   {
+    "vue": 4,
+    "titre": "Page de titre et plan"
+   },
+   {
+    "vue": 12,
+    "titre": "Index des pièces"
+   },
+   {
+    "vue": 16,
+    "titre": "Le récit sur Margaret Rule"
+   }
+  ]
+ },
+ "pustaha-toba-batak": {
+  "appui": "notice",
+  "texte": [
+   "Le musée décrit un type de livre plutôt que ce texte précis. Les spécialistes batak y notaient des récits, des calendriers, des soins et des procédés de divination pour les transmettre à leurs élèves. Le contenu de cet exemplaire n’a pas été traduit par la notice."
+  ],
+  "parties": []
+ },
+ "recueil-hermetique-24245": {
+  "appui": "notice",
+  "texte": [
+   "Le catalogue énumère plusieurs livres. Un *Grimoire du pape Honorius le Grand* apparaît deux fois, aux feuillets 1 et 130. Un *Livre de la caballe infernalle* commence au feuillet 55 et un *Livre des esprits* au feuillet 65. Une *Clavicule de Salomon* et une *Clef du petit Albert* complètent l’ensemble."
+  ],
+  "parties": []
+ },
+ "ripley-scroll": {
+  "appui": "notice",
+  "texte": [
+   "Quatre poèmes anglais accompagnent les images. Ils parlent du Soleil et de la Lune, d’une pierre à dissoudre, d’un oiseau qui mange ses ailes et d’un dragon. Ils comptent dix, trente-six, douze et trente-huit vers. Sous ces figures, les alchimistes lisaient les étapes de la préparation de la pierre. Le rouleau se divise en cinq panneaux, de l’alchimiste à l’alambic au philosophe portant un bâton."
+  ],
+  "parties": []
+ },
+ "rouleau-ethiopien-wellcome-20": {
+  "appui": "notice",
+  "texte": [
+   "Cent soixante-dix-sept lignes de prières en guèze occupent le rouleau. La notice en qualifie le caractère de magique, sans les traduire. Des figures s’intercalent dans le texte."
+  ],
+  "parties": []
+ },
+ "rouleau-ethiopien-wellcome-3": {
+  "appui": "notice",
+  "texte": [
+   "Le rouleau porte cent trente-six lignes de prières en guèze, que la notice dit de caractère magique, et trois images peintes. Le détail des prières n’est pas donné."
+  ],
+  "parties": []
+ },
+ "rouleau-talismanique": {
+  "appui": "oeuvre",
+  "texte": [
+   "Les bandes de ce type portent des versets du Coran et des invocations à Dieu, choisis pour protéger leur porteur. Le texte de cet exemplaire n’a pas été lu ici."
+  ],
+  "parties": []
+ },
+ "royale-chymie-croll": {
+  "appui": "ouvrage",
+  "texte": [
+   "Oswald Croll défend la médecine chimique de Paracelse. Une longue préface expose sa philosophie : l’être humain est un petit monde, et le médecin doit connaître la nature comme la grâce. Le corps de l’ouvrage décrit des remèdes tirés des métaux, des sels et des plantes. Le *Traité des signatures* termine le livre. Il soutient que la forme ou la couleur d’une plante indique l’organe qu’elle soigne, idée que la médecine a abandonnée."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Préface admonitoire"
+   },
+   {
+    "vue": 493,
+    "titre": "*Traité des signatures*"
+   },
+   {
+    "vue": 617,
+    "titre": "Index des signatures"
+   }
+  ]
+ },
+ "salem-sarah-good-mandat": {
+  "appui": "notice",
+  "texte": [
+   "La pièce ordonne d’arrêter Sarah Good, accusée de sorcellerie à Salem Village en 1692. L’inventaire la place parmi les autres actes de son dossier : actes d’accusation, liste de témoins et pièce commune avec Tituba. Le texte du mandat n’a pas été lu ici."
+  ],
+  "parties": []
+ },
+ "schicksalsbuch": {
+  "appui": "notice",
+  "texte": [
+   "Le volume tient de l’almanach et du livre de sorts. On y trouve le calendrier de Regiomontanus, les degrés du zodiaque, trente-six constellations, les planètes et les humains nés sous leur influence, les quatre complexions. Suivent un livre des songes, plusieurs méthodes de tirage, un traité sur les noms de Johannes Hartlieb et une géomancie. Un traité de chasse, un livre lunaire et des pronostics le terminent."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "Le calendrier"
+   },
+   {
+    "vue": 175,
+    "titre": "Les trente-six constellations"
+   },
+   {
+    "vue": 227,
+    "titre": "Le livre des songes"
+   },
+   {
+    "vue": 281,
+    "titre": "La géomancie"
+   }
+  ]
+ },
+ "science-des-lettres-arabe-716": {
+  "appui": "notice",
+  "texte": [
+   "Le recueil rassemble des traités et des poèmes sur les sciences occultes de l’islam. La science des lettres y attribue à chaque lettre de l’alphabet une valeur numérique et des correspondances. Des tables et des figures mettent ces rapports en ordre. La notice ne nomme pas les textes un à un."
+  ],
+  "parties": []
+ },
+ "semler-rosenkreuzer": {
+  "appui": "ouvrage",
+  "texte": [
+   "Johann Salomo Semler rassemble des matériaux pour une histoire des rose-croix, et laisse au lecteur le soin d’en juger. Cette deuxième livraison est dédiée à Charlotte Elisabeth Konstantia von der Recke. La dédicace la remercie d’avoir publié ce qu’elle savait de Cagliostro, qu’elle avait connu. La préface défend la richesse historique du recueil face à un critique. Le théologien cherche des documents là où d’autres voulaient des révélations."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Dédicace à Elisa von der Recke"
+   },
+   {
+    "vue": 14,
+    "titre": "Préface"
+   }
+  ]
+ },
+ "sinistrari-demonialite": {
+  "appui": "ouvrage",
+  "texte": [
+   "Sinistrari distingue la « démonialité », commerce charnel avec un incube ou un succube, des autres péchés. Il expose les autorités qui en admettent la réalité, puis avance une thèse singulière : les incubes ne seraient pas des démons. Ce seraient des êtres raisonnables, dotés d’un corps subtil et d’une âme, capables de salut. Des histoires l’appuient, dont celle d’une dame Hieronyma et la rencontre de saint Antoine avec un faune. Le latin et la traduction française se font face."
+  ],
+  "parties": [
+   {
+    "vue": 246,
+    "titre": "Table des matières",
+    "texte": "Elle suit l’argument pas à pas."
+   }
+  ]
+ },
+ "skeat-malay-magic": {
+  "appui": "ouvrage",
+  "texte": [
+   "Walter Skeat décrit les croyances et les rites des Malais de la péninsule, d’après ses enquêtes et celles d’autres auteurs. Il part de la création du monde et de l’âme, puis présente le magicien, les lieux sacrés, les dieux et les esprits. Deux grands chapitres forment le cœur du livre. L’un suit les éléments : vent, bêtes, riz, mines, pêche, feu. L’autre suit la vie humaine, de la naissance aux funérailles. Un appendice donne les textes malais. L’auteur est un fonctionnaire colonial, ce qui oriente son regard."
+  ],
+  "parties": [
+   {
+    "vue": 22,
+    "titre": "Table des matières"
+   },
+   {
+    "vue": 138,
+    "titre": "Les rites liés à la nature"
+   },
+   {
+    "vue": 357,
+    "titre": "Les rites de la vie humaine"
+   },
+   {
+    "vue": 664,
+    "titre": "Appendice",
+    "texte": "Les textes malais."
+   }
+  ]
+ },
+ "sorcieres-molitor": {
+  "appui": "ouvrage",
+  "texte": [
+   "Trois hommes discutent : l’archiduc Sigismond, le magistrat Conrad Schatz et l’auteur, Ulrich Molitor. Ils se demandent si les sorcières peuvent troubler le temps, nuire aux corps, se changer en bêtes, voler au sabbat, avoir des enfants du diable ou prédire l’avenir. Molitor répond le plus souvent que le diable les trompe : le vol et le sabbat sont des illusions. Il conclut pourtant à leur punition, car elles ont renié Dieu en consentant au démon."
+  ],
+  "parties": [
+   {
+    "vue": 2,
+    "titre": "La liste des questions"
+   },
+   {
+    "vue": 6,
+    "titre": "Le dialogue",
+    "texte": "Orages et maladies."
+   },
+   {
+    "vue": 49,
+    "titre": "Les conclusions"
+   }
+  ]
+ },
+ "steganographia": {
+  "appui": "ouvrage",
+  "texte": [
+   "Trithème présente un art d’écrire en secret sous l’apparence d’un traité d’anges. Le premier livre attribue à chaque esprit une direction, des serviteurs et une conjuration : ces formules sont en réalité des messages chiffrés. Le deuxième suit les heures du jour et de la nuit. Le troisième, inachevé, passe aux anges des planètes et à leurs nombres. Il a longtemps été tenu pour purement magique, jusqu’à son déchiffrement dans les années 1990."
+  ],
+  "parties": [
+   {
+    "vue": 1,
+    "titre": "Livre I",
+    "texte": "Dédicace à l’électeur palatin Philippe."
+   },
+   {
+    "vue": 12,
+    "titre": "Table des esprits et des directions"
+   },
+   {
+    "vue": 179,
+    "titre": "Les anges des planètes",
+    "texte": "Orifiel et Saturne."
+   }
+  ]
+ },
+ "stele-magique-metternich": {
+  "appui": "oeuvre",
+  "texte": [
+   "Les textes gravés sont des récits et des formules contre les venins. Le plus long est celui d’Isis. Elle fuit avec sept scorpions, dont l’un pique l’enfant d’une femme qui lui a fermé sa porte, et elle le guérit. Horus est ensuite piqué à son tour. Les cris d’Isis arrêtent la barque du Soleil, et Thot descend le sauver. Le malade est assimilé à Horus : ce qui a guéri le dieu doit le guérir."
+  ],
+  "parties": []
+ },
+ "tableau-inconstance": {
+  "appui": "oeuvre",
+  "texte": [
+   "Les six livres suivent l’enquête menée en Labourd en 1609. De Lancre décrit d’abord le pays basque et soutient que sa population serait portée à la sorcellerie. Il passe ensuite au sabbat : le vol, le banquet, la danse, le pacte, tels que des accusés, souvent des enfants, les ont racontés. Les derniers livres traitent des loups-garous et des prêtres accusés. Le récit donne la voix du juge, presque jamais celle des condamnés."
+  ],
+  "parties": []
+ },
+ "tablette-gula": {
+  "appui": "notice",
+  "texte": [
+   "Le musée y reconnaît une incantation adressée à Gula, déesse de la guérison. Les paroles accompagnaient un soin. La notice n’en donne ni la langue exacte ni la traduction."
+  ],
+  "parties": []
+ },
+ "talisman-chinois": {
+  "appui": "notice",
+  "texte": [
+   "La page vient de la copie d’un recueil de charmes et de formules attribué au « médecin céleste ». Le talisman concerne la grossesse et les suites de couches. Du texte l’accompagne en colonnes. Le recueil entier traite d’un grand nombre de maux."
+  ],
+  "parties": []
+ },
+ "tarot-des-bohemiens": {
+  "appui": "ouvrage",
+  "texte": [
+   "Papus veut donner la clef unique du tarot. La première partie la tire du nom divin de quatre lettres, qu’il applique aux nombres et aux arcanes mineurs. La deuxième explique les vingt-deux arcanes majeurs, chacun rattaché à une lettre hébraïque, et les groupe en séries sur Dieu, l’être humain et l’univers. La troisième passe aux applications : astronomie, initiation, divination, jeu. L’origine égyptienne et bohémienne qu’il suppose n’est pas établie."
+  ],
+  "parties": [
+   {
+    "vue": 26,
+    "titre": "Première partie",
+    "texte": "La clef générale."
+   },
+   {
+    "vue": 88,
+    "titre": "Deuxième partie",
+    "texte": "Le symbolisme."
+   },
+   {
+    "vue": 248,
+    "titre": "Troisième partie",
+    "texte": "Les applications."
+   },
+   {
+    "vue": 382,
+    "titre": "Table des matières"
+   }
+  ]
+ },
+ "the-magus": {
+  "appui": "ouvrage",
+  "texte": [
+   "Francis Barrett compile en anglais des textes plus anciens, surtout Agrippa. Le premier livre traite de magie naturelle, d’alchimie, puis des talismans, des nombres et des images des planètes. Le deuxième passe au magnétisme, à la kabbale, aux anges et aux mauvais esprits, puis à la magie cérémonielle jour par jour. Une traduction de Trithème suit. Le volume se termine par des vies de philosophes et de mages, à commencer par Zoroastre."
+  ],
+  "parties": [
+   {
+    "vue": 22,
+    "titre": "Table des matières"
+   },
+   {
+    "vue": 98,
+    "titre": "La magie talismanique"
+   },
+   {
+    "vue": 216,
+    "titre": "Livre II",
+    "texte": "Le magnétisme."
+   },
+   {
+    "vue": 386,
+    "titre": "*Biographia antiqua*",
+    "texte": "Les vies des mages."
+   }
+  ]
+ },
+ "three-books-1651": {
+  "appui": "ouvrage",
+  "texte": [
+   "C’est la première traduction anglaise complète du traité d’Agrippa. Le premier livre part des quatre éléments et des vertus cachées des choses naturelles. Le deuxième soutient que l’on ne peut rien faire en magie sans les mathématiques : nombres, proportions, harmonie, images des astres. Le troisième traite de la religion, des noms divins, des esprits et de la préparation de l’âme. Le traducteur, qui signe J. F., rend ainsi accessible un livre réservé jusque-là aux lecteurs de latin."
+  ],
+  "parties": [
+   {
+    "vue": 33,
+    "titre": "Les quatre éléments",
+    "texte": "Dans le livre I."
+   },
+   {
+    "vue": 180,
+    "titre": "Livre II",
+    "texte": "La nécessité des mathématiques."
+   },
+   {
+    "vue": 358,
+    "titre": "Livre III",
+    "texte": "La religion."
+   }
+  ]
+ },
+ "true-faithful-relation": {
+  "appui": "ouvrage",
+  "texte": [
+   "Méric Casaubon publie les journaux où John Dee notait ses entretiens avec des esprits. Edward Kelly regarde dans une pierre et dit ce qu’il voit et entend. Dee interroge et écrit. Les séances suivent leurs voyages, de l’Angleterre à la Pologne et à Prague, où Dee tente de convaincre l’empereur Rodolphe II. Les disputes avec Kelly y tiennent une grande place. Casaubon croit à la réalité des esprits, mais les tient pour mauvais : sa préface fait du livre un avertissement."
+  ],
+  "parties": [
+   {
+    "vue": 12,
+    "titre": "Préface de Casaubon"
+   },
+   {
+    "vue": 70,
+    "titre": "Liste des écrits de Dee",
+    "texte": "Dans sa lettre de défense."
+   },
+   {
+    "vue": 76,
+    "titre": "Table des séances",
+    "texte": "Un résumé de chaque entretien."
+   }
+  ]
+ },
+ "utriusque-cosmi": {
+  "appui": "oeuvre",
+  "texte": [
+   "Fludd commence par le macrocosme : la création à partir des ténèbres et de la lumière, les éléments, le ciel et l’harmonie qui les relie comme les cordes d’un instrument. Un second traité présente les arts par lesquels l’être humain imite la nature : arithmétique, musique, géométrie, perspective, peinture, fortification, machines, mesure du temps, cosmographie, astrologie, géomancie. L’ouvrage tient de l’encyclopédie illustrée."
+  ],
+  "parties": []
+ },
+ "voynich": {
+  "appui": "notice",
+  "texte": [
+   "Personne ne sait lire ce texte, et ce résumé ne porte que sur les images. La notice distingue six parties : des plantes, des dessins astronomiques, des figures féminines dans des bassins, des médaillons, des plantes accompagnées de récipients, enfin de courts paragraphes marqués d’étoiles. Le découpage suggère un traité savant. Il ne prouve rien sur son sens."
+  ],
+  "parties": [
+   {
+    "vue": 19,
+    "titre": "Une plante"
+   },
+   {
+    "vue": 140,
+    "titre": "Les bassins"
+   },
+   {
+    "vue": 182,
+    "titre": "Les paragraphes à étoiles"
+   }
+  ]
+ },
+ "newes-from-scotland": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le pamphlet raconte l’affaire de North Berwick. Geillis Duncan, une servante, est soupçonnée par son maître et torturée ; des noms sont arrachés et d’autres arrestations suivent, dont celles d’Agnes Sampson et de John Fian. Les accusés finissent par décrire une assemblée dans l’église de North Berwick et des maléfices contre le navire du roi. Ces aveux, obtenus sous la contrainte, sont rapportés comme vrais par l’auteur anonyme, qui ne réprouve pas les supplices qu’il décrit."
+  ],
+  "parties": [
+   {
+    "vue": 1,
+    "titre": "Le bois gravé",
+    "texte": "Une même planche rassemble un navire dans la tempête, des femmes près d’un chaudron et des hommes sous une voûte."
+   }
+  ]
+ },
+ "hutchinson-essay": {
+  "appui": "ouvrage",
+  "texte": [
+   "Francis Hutchinson, aumônier du roi, reprend les grandes affaires de sorcellerie et demande sur quoi reposaient les condamnations. Son essai vise à éclaircir les textes de l’Écriture et à réfuter ce qu’il appelle les erreurs communes. Il ne rejette pas pour autant tout surnaturel : le volume comprend deux sermons, dont l’un sur les bons et les mauvais anges."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "La page de titre",
+    "texte": "Elle annonce le but du livre et les sermons qui l’accompagnent."
+   }
+  ]
+ },
+ "records-salem": {
+  "appui": "ouvrage",
+  "texte": [
+   "Woodward publie en 1864 des copies des pièces des procès de 1692, classées affaire par affaire. On y lit des voisins et des jeunes femmes jurant avoir vu le « spectre » d’un accusé les tourmenter. Ces dépositions établissent ce qui a été déclaré sous serment, non la réalité de ce qu’elles racontent. Une copie imprimée reste à contrôler sur les manuscrits."
+  ],
+  "parties": [
+   {
+    "vue": 24,
+    "titre": "Le volume 2",
+    "texte": "Page de titre du volume, qui s’ouvre sur les pièces visant John Willard."
+   }
+  ]
+ },
+ "gyosai-hyakki-gadan": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le livre en accordéon commence par une veillée autour d’un brasero, puis une lumière s’éteint et les créatures arrivent en groupes, sur un fond qui s’assombrit. La suite s’achève face au disque rouge du soleil, comme une nuit qui prend fin à l’aube. Des notes anglaises au crayon, ajoutées par un lecteur, résument certaines scènes."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Les squelettes",
+    "texte": "Une troupe de squelettes en armes."
+   },
+   {
+    "vue": 9,
+    "titre": "Les objets vivants",
+    "texte": "Des instruments de musique devenus créatures."
+   },
+   {
+    "vue": 27,
+    "titre": "L’aube",
+    "texte": "Les êtres de la nuit devant le grand disque rouge."
+   }
+  ]
+ }
+}

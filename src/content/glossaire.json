@@ -472,6 +472,98 @@
    "documents/nesiamun-livre-morts"
   ]
  },
+ "armee-furieuse": {
+  "terme": "Armée furieuse",
+  "etymologie": "allemand « wütendes Heer »",
+  "definition": "Troupe nocturne de morts que la croyance fait passer dans le ciel ou les forêts, aussi appelée chasse sauvage. Geiler en prêche à Strasbourg.",
+  "voir": [
+   "documents/geiler-emeis"
+  ]
+ },
+ "canon-episcopi": {
+  "terme": "Canon Episcopi",
+  "definition": "Texte de droit canonique, connu dès le Xe siècle, qui tient pour une illusion diabolique le voyage nocturne de femmes avec la déesse Diane.",
+  "voir": [
+   "documents/molitor-lamiis"
+  ]
+ },
+ "lycanthropie": {
+  "terme": "Lycanthropie",
+  "etymologie": "grec lúkos, loup, et ánthrôpos, homme",
+  "definition": "Métamorphose d’un être humain en loup, réelle pour certains démonologues, illusion ou maladie pour d’autres.",
+  "voir": [
+   "documents/nynauld-lycanthropie"
+  ]
+ },
+ "metoposcopie": {
+  "terme": "Métoposcopie",
+  "etymologie": "grec métôpon, front",
+  "definition": "Art de juger le caractère et le sort d’après les lignes du front.",
+  "voir": [
+   "documents/cardan-metoposcopie"
+  ]
+ },
+ "geomancie-sable": {
+  "terme": "ʿIlm al-raml",
+  "etymologie": "arabe, « science du sable »",
+  "definition": "Nom arabe de la géomancie, divination par seize figures de points.",
+  "voir": [
+   "documents/geomancie-arabe-664"
+  ]
+ },
+ "devata": {
+  "terme": "Devata",
+  "etymologie": "sanskrit devatā",
+  "definition": "Divinité ou être céleste des traditions d’Asie du Sud et du Sud-Est.",
+  "voir": [
+   "documents/manuscrit-thai-divination"
+  ]
+ },
+ "jawi": {
+  "terme": "Jawi",
+  "definition": "Écriture arabe adaptée au malais.",
+  "voir": [
+   "documents/mains-charmes-malais"
+  ]
+ },
+ "fu": {
+  "terme": "Fu",
+  "definition": "Talisman écrit du taoïsme, dont les traits dérivent de l’écriture chinoise sans se lire comme elle.",
+  "voir": [
+   "documents/talisman-chinois"
+  ]
+ },
+ "ketab": {
+  "terme": "Ketab",
+  "etymologie": "guèze ketāb",
+  "definition": "Rouleau protecteur de la tradition chrétienne éthiopienne, composé pour une personne.",
+  "voir": [
+   "documents/rouleau-ethiopien-wellcome-3"
+  ]
+ },
+ "pseudepigraphe": {
+  "terme": "Pseudépigraphe",
+  "etymologie": "grec pseudês, faux, et epigraphê, inscription",
+  "definition": "Texte mis sous le nom d’un auteur qui ne l’a pas écrit.",
+  "voir": [
+   "documents/flamel-figures"
+  ]
+ },
+ "incube": {
+  "terme": "Incube",
+  "etymologie": "latin incubare, se coucher sur",
+  "definition": "Démon ou être que la tradition dit s’unir à des femmes ; le succube est son pendant.",
+  "voir": [
+   "documents/sinistrari-demonialite"
+  ]
+ },
+ "sadduceisme": {
+  "terme": "Sadducéisme",
+  "definition": "Au XVIIe siècle anglais, nom polémique de ceux qui nient les esprits et les sorcières.",
+  "voir": [
+   "documents/glanvill-saducismus"
+  ]
+ },
  "yokai": {
   "terme": "Yōkai",
   "definition": "Mot japonais pour les êtres et les phénomènes étranges : esprits, bêtes métamorphes, objets animés. Aucune traduction française ne le couvre.",

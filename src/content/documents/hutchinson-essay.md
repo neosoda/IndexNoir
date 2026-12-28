@@ -19,7 +19,7 @@ source: "https://archive.org/details/b30500370_0001"
 droits: "Texte de 1718 et numérisation Wellcome, domaine public."
 assertions: [{"statut": "fait", "texte": "Le livre est dédié aux plus hauts magistrats d’Angleterre, nommés en tête."}, {"statut": "interpretation", "texte": "Hutchinson fait de l’histoire une arme contre les « erreurs vulgaires » sur la sorcellerie, sans rompre avec la foi aux anges bons et mauvais."}]
 biblio: ["levack-1987"]
-relations: [{"vers": "documents/saducismus-triumphatus", "nature": "répond à la défense de la croyance"}, {"vers": "documents/hopkins-discovery-witches", "nature": "revient sur les poursuites anglaises"}, {"vers": "documents/mather-wonders", "nature": "revient sur les affaires de Nouvelle-Angleterre"}]
+relations: [{"vers": "documents/glanvill-saducismus", "nature": "répond à la défense de la croyance"}, {"vers": "documents/hopkins-discovery-witches", "nature": "revient sur les poursuites anglaises"}, {"vers": "documents/mather-wonders", "nature": "revient sur les affaires de Nouvelle-Angleterre"}]
 ---
 
 ## Juger les juges

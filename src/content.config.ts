@@ -135,9 +135,21 @@ const passages = defineCollection({
   }),
 });
 
+/** Résumé du contenu des documents dont aucun passage n'est transcrit. La clé est l'identifiant du document. */
+const resumes = defineCollection({
+  loader: file('./src/content/resumes.json'),
+  schema: z.object({
+    /** Ce sur quoi le résumé s'appuie : pages du volume, notice, ou connaissance générale de l'œuvre. */
+    appui: z.enum(['ouvrage', 'notice', 'oeuvre']),
+    note: z.string().optional(),
+    texte: z.array(z.string()).min(1),
+    parties: z.array(z.object({ vue: z.number(), titre: z.string(), texte: z.string().optional() })).default([]),
+  }),
+});
+
 const symboles = defineCollection({
   loader: file('./src/content/symboles.json'),
   schema: z.object({ nom: z.string(), famille: z.enum(['Pentacles et sceaux', 'Cercles', 'Alphabets et chiffres', 'Figures philosophiques']), doc: z.string(), vue: z.number(), image: z.string(), texte: z.string() }),
 });
 
-export const collections = { documents, personnages, entites, dossiers, glossaire, bibliographie, lieux, evenements, passages, symboles };
+export const collections = { documents, personnages, entites, dossiers, glossaire, bibliographie, lieux, evenements, passages, resumes, symboles };

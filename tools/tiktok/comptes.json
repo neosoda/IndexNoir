@@ -1,0 +1,12 @@
+{
+  "comptes": ["therealsilentjill"],
+  "whisper": { "modele": "large-v3", "calcul": "float16", "lot": 16, "langue": "fr" },
+  "lm_studio": {
+    "url": "http://127.0.0.1:1234/v1",
+    "modele": "google/gemma-4-12b-qat",
+    "contexte": 16384,
+    "paralleles": 3,
+    "jetons_max": 4000,
+    "raisonnement": "none"
+  }
+}

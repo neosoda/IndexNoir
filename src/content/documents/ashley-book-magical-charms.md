@@ -18,7 +18,7 @@ source: "https://collections.newberry.org/archive/-2KXJ8ZQ5AZP9.html"
 droits: "« No Copyright – United States » selon la notice Newberry. Numérisation diffusée par CARLI Digital Collections."
 assertions: [{"statut": "fait", "texte": "Le catalogue date le volume de 1612 et l’attribue principalement à Ashley."}, {"statut": "fait", "texte": "La numérisation compte 153 vues, avec des transcriptions participatives."}, {"statut": "legende", "texte": "La lettre de Jésus au roi Abgar, recopiée dans le volume, est un apocryphe ancien."}, {"statut": "hypothese", "texte": "Les différentes mains et les phases de compilation restent à étudier."}]
 biblio: ["kieckhefer-1997"]
-relations: [{"vers": "documents/clm849", "nature": "autre recueil manuscrit de conjurations, deux siècles plus tôt"}, {"vers": "documents/discoverie-of-witchcraft", "nature": "la transcription participative signale un parallèle avec Scot"}, {"vers": "documents/grimoire-magie-naturelle", "nature": "comparaison de recueils de recettes et de magie"}]
+relations: [{"vers": "documents/manuel-necromancie-munich", "nature": "autre recueil manuscrit de conjurations, deux siècles plus tôt"}, {"vers": "documents/discoverie-of-witchcraft", "nature": "la transcription participative signale un parallèle avec Scot"}, {"vers": "documents/grimoire-magie-naturelle", "nature": "comparaison de recueils de recettes et de magie"}]
 iiif: "ashley-book-magical-charms"
 ---
 

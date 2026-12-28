@@ -13,12 +13,12 @@ cote: "50.23.1"
 lieux: ["new-york"]
 provenance: "Purchase, Francis M. Weld Gift, 1950 ; Iran, Qazvin (attribution)."
 resume: "Un feuillet dont l'identification iconographique a été révisée par les spécialistes."
-images: [{"cle": "o/falnama-muhammad", "legende": "Le Prophète, le visage voilé et nimbé de flammes, devant l’enfant malade"}]
+images: [{"cle": "o/falnama-muhammad", "legende": "Le feuillet de la guérison"}]
 source: "https://www.metmuseum.org/art/collection/search/451016"
-droits: "Image Open Access (CC0) du Metropolitan Museum of Art."
-assertions: [{"statut": "fait", "texte": "Le catalogue indique une ancienne identification du sujet comme la résurrection de Lazare."}, {"statut": "interpretation", "texte": "Le sujet est désormais identifié par le musée comme un épisode de la vie de Muhammad."}, {"statut": "croyance", "texte": "Le récit religieux attribue une guérison au Prophète."}]
+droits: "Photographie et notice du Metropolitan Museum of Art, versées au domaine public (CC0)."
+assertions: [{"statut":"fait","texte":"Le catalogue indique une ancienne identification du sujet comme la résurrection de Lazare."},{"statut":"interpretation","texte":"Le sujet est désormais identifié par le musée comme un épisode de la vie de Muhammad."},{"statut":"croyance","texte":"Le récit religieux attribue une guérison au Prophète."}]
 biblio: []
-relations: [{"vers": "documents/falnama-ali", "nature": "autre feuillet du même ensemble catalogué"}]
+relations: [{"vers":"documents/falnama-ali","nature":"autre feuillet du même ensemble catalogué"}]
 ---
 
 ## Une attribution corrigée
@@ -27,4 +27,4 @@ Le musée explique que cette scène a autrefois été interprétée comme la ré
 
 ## Le document
 
-Le feuillet appartient à un livre de présages iranien du XVIe siècle. La notice et ses références sont accessibles ; la photographie du musée, sous licence CC0, est reproduite ici.
+Le feuillet appartient à un livre de présages iranien du XVIe siècle. La photographie montre un personnage au visage voilé, nimbé de flammes, devant un malade étendu.

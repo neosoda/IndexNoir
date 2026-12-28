@@ -13,11 +13,11 @@ TRAITE = json.loads((I / "traitement.json").read_text("utf-8"))
 PISTES = json.loads((I / "pistes.json").read_text("utf-8"))
 # lot d'acquisition -> fiche ou page du site
 INTEGRE = {
-    "clm849": "documents/clm849", "ashley-ms5017": "documents/ashley-book-magical-charms", "survey-scottish-witchcraft": "ecosse",
+    "clm849": "documents/manuel-necromancie-munich", "ashley-ms5017": "documents/ashley-book-magical-charms", "survey-scottish-witchcraft": "ecosse",
     "gazu-hyakki-1": "documents/gazu-hyakki-yagyo", "gyosai-hyakki-gadan": "documents/gyosai-hyakki-gadan",
     "salem-records-woodward-2": "documents/records-salem", "potts-1845": "documents/potts-lancashire", "mather-1693": "documents/mather-wonders",
     "hopkins-1647": "documents/hopkins-discovery-witches", "newes-from-scotland": "documents/newes-from-scotland",
-    "spee-cautio-1631": "documents/cautio-criminalis", "glanvill-saducismus": "documents/saducismus-triumphatus",
+    "spee-cautio-1631": "documents/spee-cautio", "glanvill-saducismus": "documents/glanvill-saducismus",
     "hutchinson-essay-1718": "documents/hutchinson-essay", "met-falnama-muhammad": "documents/falnama-muhammad",
     "met-falnama-ali": "documents/falnama-ali", "met-coran-poche": "documents/coran-portatif-1785", "met-nesiamun": "documents/nesiamun-livre-morts",
     "met-opon-ifa": "documents/opon-ifa", "met-pustaha": "documents/pustaha-toba-batak",

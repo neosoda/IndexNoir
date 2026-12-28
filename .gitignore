@@ -9,3 +9,7 @@ __pycache__/
 .DS_Store
 tools/blender/sources/
 /corpus/
+
+# Pipeline TikTok : audios, métadonnées, transcriptions et analyses restent locaux
+/data/
+.venv/

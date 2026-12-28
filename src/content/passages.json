@@ -651,6 +651,147 @@
   ],
   "note": "Lu sur l’image, dernière page du volume."
  },
+ "geiler-vol": {
+  "doc": "geiler-emeis",
+  "vue": 69,
+  "titre": "Le vol qui n’a pas lieu",
+  "langue": "allemand",
+  "code": "de",
+  "original": [
+   "Nu zů ersten sprich ich, das sie hin und her faren und bleiben doch an einer stat.",
+   "Aber sie wenen sie faren, wan der teuffel kan inen ein schein also in kopff machen und also ein fantasey, das sie nit andere wenen dan sie faren allenthalben,",
+   "und wenen sie geen beieinander, unnd bei andern frauwen und tantzen unnd springen und essen."
+  ],
+  "traduction": [
+   "D’abord je dis qu’elles vont et viennent et restent pourtant en un seul lieu.",
+   "Mais elles croient voyager, car le diable sait leur mettre dans la tête une apparence et une chimère telles qu’elles ne croient rien d’autre que de voyager partout,",
+   "et croient aller ensemble, se trouver avec d’autres femmes, danser, sauter et manger."
+  ],
+  "note": "Transcription établie sur le fac-similé : orthographe conservée, abréviations résolues. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et non relue par un spécialiste."
+ },
+ "geiler-armee": {
+  "doc": "geiler-emeis",
+  "vue": 70,
+  "titre": "L’armée furieuse : « tu en sais plus que moi »",
+  "langue": "allemand",
+  "code": "de",
+  "original": [
+   "Du sprichest was wilt du uns von dem wütischen herr sagenn.",
+   "Ich kan dir nit vil daruon sagen, du weist mee daruon dan ich.",
+   "Also redt der gemein man daruon."
+  ],
+  "traduction": [
+   "Tu dis : que veux-tu nous dire de l’armée furieuse ?",
+   "Je ne peux pas t’en dire beaucoup, tu en sais là-dessus plus que moi.",
+   "Voici donc comment les gens du commun en parlent."
+  ],
+  "note": "Transcription établie sur le fac-similé : orthographe conservée, abréviations résolues. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et non relue par un spécialiste."
+ },
+ "spee-doute": {
+  "doc": "spee-cautio",
+  "vue": 9,
+  "titre": "Sorciers, oui ; tous ceux qu’on a brûlés, non",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "Tot autem esse & eas omnes, quae hactenus in favillas evolarunt: neque credo vel ego, vel multi quoque mecum pii viri,",
+   "neque adeo ut credam facile persuadebit, quisquis mecum non impetu & clamore vel authoritate pertendere, sed judicio & ratione rem examinare volet."
+  ],
+  "traduction": [
+   "Mais qu’il y en ait tant, et que toutes celles qui se sont jusqu’ici envolées en cendres l’aient été, ni moi ni beaucoup d’hommes pieux avec moi ne le croyons,",
+   "et personne ne me le fera croire aisément, s’il veut bien examiner la chose avec moi par le jugement et la raison, non par l’emportement, la clameur ou l’autorité."
+  ],
+  "note": "Transcription établie sur le fac-similé : orthographe conservée, abréviations résolues. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et non relue par un spécialiste."
+ },
+ "nynauld-these": {
+  "doc": "nynauld-lycanthropie",
+  "vue": 4,
+  "titre": "La thèse contre Bodin",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Que les hommes ne peuuent par aucun moyen du Diable estre transformez en bestes,",
+   "Item, que le Diable ne peut separer l’ame du corps des Sorciers, en sorte qu’aprés quelque temps elle retourne en son corps, & viue."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe et ponctuation conservées."
+ },
+ "molitor-date": {
+  "doc": "molitor-lamiis",
+  "vue": 61,
+  "titre": "La date de la dédicace",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "Ex constantia anno domini m.cccc.lxxxix. die decima ianuarii."
+  ],
+  "traduction": [
+   "De Constance, l’an du Seigneur 1489, le dixième jour de janvier."
+  ],
+  "note": "Transcription établie sur le fac-similé : orthographe conservée, abréviations résolues. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et non relue par un spécialiste."
+ },
+ "theatrum-serment": {
+  "doc": "theatrum-chemicum-britannicum",
+  "vue": 33,
+  "titre": "Le serment de l’adepte",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "Accipe donum Dei sub sigillo sacrato.",
+   "Secreta alkymiae secrete servabo."
+  ],
+  "traduction": [
+   "Reçois le don de Dieu sous le sceau sacré.",
+   "Je garderai en secret les secrets de l’alchimie."
+  ],
+  "note": "Lu sur les banderoles de la gravure. Traduction de L’Index Noir, assistée par IA."
+ },
+ "hebreu-garde": {
+  "doc": "amulette-hebraique-peste",
+  "vue": 0,
+  "titre": "Garde et protection",
+  "langue": "hébreu",
+  "code": "he",
+  "original": [
+   "שמירה והגנה למשה דוד בר",
+   "אסתר מדבר וממגפה ומאבן",
+   "נגף מו״ע א״ס"
+  ],
+  "traduction": [
+   "Garde et protection pour Moïse David fils",
+   "d’Esther, contre la peste, le fléau et la pierre",
+   "d’achoppement, dès maintenant et à jamais, amen, sélah."
+  ],
+  "note": "Lu sur l’image de la Wellcome. Le développement des deux abréviations finales est l’usage courant des formules hébraïques, à confirmer par un spécialiste."
+ },
+ "molitor-vol": {
+  "doc": "molitor-lamiis",
+  "vue": 59,
+  "titre": "La quatrième conclusion : elles ne partent pas",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "Quarta determinatio quod huiusmodi male mulieres per multa miliarium spacia in noctis silentio non proficiscuntur, nec mutuo taliter proficiscendo conveniunt.",
+   "Sed dumtaxat ipsis somniantibus vel ymaginatione forti ut premissum est laborantibus, per representationem specierum similitudinariarum a dyabolo eis impressarum, hec et alia ipsis apparent,",
+   "que postea vigilando vere sibi accidisse ut sic illuse credunt."
+  ],
+  "traduction": [
+   "Quatrième conclusion : ces femmes mauvaises ne parcourent pas des milles dans le silence de la nuit, et ne se réunissent pas entre elles en voyageant ainsi.",
+   "C’est seulement pendant qu’elles rêvent, ou qu’elles sont en proie à une forte imagination, comme on l’a dit, que ces choses et d’autres leur apparaissent, par les images trompeuses que le diable imprime en elles ;",
+   "ensuite, éveillées, elles croient, ainsi abusées, qu’elles leur sont vraiment arrivées."
+  ],
+  "note": "Transcription établie sur le fac-similé : orthographe conservée, abréviations résolues. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et non relue par un spécialiste."
+ },
+ "calmet-illusion": {
+  "doc": "apparitions-vampires-calmet",
+  "vue": 204,
+  "titre": "Calmet tranche : une illusion",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Mais en comparant ces histoires avec d’autres qui prouvent qu’elles n’y vont qu’en esprit & en imagination, on peut avancer que tout ce qu’on raconte des sorciers & sorcieres, qui vont ou qui croyent aller au Sabat, n’est qu’illusion de la part du Diable & séduction de la part de ceux & celles qui s’imaginent voler & voyager, quoiqu’ils ne bougent de leurs places."
+  ],
+  "note": "Lu sur le fac-similé, pages 160 et 161 (la phrase passe d’une vue à la suivante) ; le s long est rendu par s."
+ },
  "hopkins-querie-1": {
   "doc": "hopkins-discovery-witches",
   "vue": 2,

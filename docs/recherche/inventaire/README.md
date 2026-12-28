@@ -20,7 +20,7 @@ Les fichiers eux-mêmes sont dans `corpus/`, ignoré par Git. `python tools/coll
 | `art-memory-magic` | Publications sur la magie médiévale | téléchargé | 1 | 0.5 | oui | non |
 | `art-necromancing-theurgic` | Publications sur la magie médiévale | inaccessible | 0 | 0.0 | non | non |
 | `ashley-ms5017` | Manuscrit de Robert Ashley | téléchargé | 306 | 158.2 | oui | documents/ashley-book-magical-charms |
-| `clm849` | Manuel de nigromancie de Munich | téléchargé | 318 | 210.3 | non | documents/clm849 |
+| `clm849` | Manuel de nigromancie de Munich | téléchargé | 318 | 210.3 | non | documents/manuel-necromancie-munich |
 | `fonds-amphitheatrum-khunrath` | Fonds du site | téléchargé | 3 | 33.0 | oui | documents/amphitheatrum-khunrath |
 | `fonds-apologie-naude` | Fonds du site | téléchargé | 3 | 31.8 | oui | documents/apologie-naude |
 | `fonds-ars-notoria` | Fonds du site | partiel | 2 | 81.3 | non | documents/ars-notoria |
@@ -94,7 +94,7 @@ Les fichiers eux-mêmes sont dans `corpus/`, ignoré par Git. `python tools/coll
 | `fonds-utriusque-cosmi` | Fonds du site | partiel | 2 | 271.3 | non | documents/utriusque-cosmi |
 | `gazu-hyakki-1` | Gazu Hyakki Yagyō | téléchargé | 7 | 26.9 | oui | documents/gazu-hyakki-yagyo |
 | `gazu-hyakki-3` | Gazu Hyakki Yagyō | téléchargé | 6 | 13.8 | oui | non |
-| `glanvill-saducismus` | Bibliographie associée : controverse anglaise | téléchargé | 5 | 18.7 | oui | documents/saducismus-triumphatus |
+| `glanvill-saducismus` | Bibliographie associée : controverse anglaise | téléchargé | 5 | 18.7 | oui | documents/glanvill-saducismus |
 | `gyosai-hyakki-gadan` | Folklore japonais | téléchargé | 2 | 9.9 | non | documents/gyosai-hyakki-gadan |
 | `hopkins-1647` | Éditions historiques de Hopkins | téléchargé | 3 | 9.5 | oui | documents/hopkins-discovery-witches |
 | `hutchinson-essay-1718` | Bibliographie associée : critique des procès | téléchargé | 6 | 38.4 | oui | documents/hutchinson-essay |
@@ -110,7 +110,7 @@ Les fichiers eux-mêmes sont dans `corpus/`, ignoré par Git. `python tools/coll
 | `salem-records-woodward-1` | Archives judiciaires de Salem | téléchargé | 3 | 5.5 | oui | non |
 | `salem-records-woodward-2` | Archives judiciaires de Salem | téléchargé | 5 | 15.0 | oui | documents/records-salem |
 | `salem-upham-1867` | Archives judiciaires de Salem | téléchargé | 5 | 26.6 | oui | non |
-| `spee-cautio-1631` | Bibliographie associée : critique des procès | téléchargé | 3 | 50.4 | oui | documents/cautio-criminalis |
+| `spee-cautio-1631` | Bibliographie associée : critique des procès | téléchargé | 3 | 50.4 | oui | documents/spee-cautio |
 | `survey-scottish-witchcraft` | Survey of Scottish Witchcraft | téléchargé | 6 | 13.2 | oui | ecosse |
 
 Un lot « partiel » du fonds du site est le plus souvent un manuscrit ou un volume sans OCR chez la Wellcome : le PDF est là, le texte n'existe pas.

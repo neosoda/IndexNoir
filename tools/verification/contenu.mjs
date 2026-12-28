@@ -43,6 +43,18 @@ for (const [id, d] of docs) {
   for (const r of d.reperes) if (r.vue >= nbVues(d)) err.push(`${id} : repère ${r.vue} hors volume`);
 }
 for (const [k, p] of Object.entries(lire('src/content/passages.json'))) { const d = docs.get(p.doc); if (!d || p.vue >= nbVues(d)) err.push(`passage ${k} : vue ou document invalide`); if (p.traduction && p.traduction.length !== p.original.length) err.push(`passage ${k} : ${p.original.length} lignes, ${p.traduction.length} traduites`); }
+// Tout manuscrit ou imprimé sans passage transcrit a un résumé de son contenu, et aucun document n'a les deux.
+const resumes = lire('src/content/resumes.json');
+const transcrits = new Set(Object.values(lire('src/content/passages.json')).map((p) => p.doc));
+const sansTexte = new Set(['falnama-ali', 'falnama-muhammad', 'manuscrit-thai-divination']); // feuillets peints, décrits par leur fiche
+for (const [id, r] of Object.entries(resumes)) {
+  const d = docs.get(id);
+  if (!d) { err.push(`résumé ${id} : document inconnu`); continue; }
+  if (transcrits.has(id)) err.push(`résumé ${id} : le document a un passage transcrit`);
+  for (const q of r.parties) if (!d.iiif || q.vue >= nbVues(d)) err.push(`résumé ${id} : vue ${q.vue} hors volume`);
+}
+const TEXTE = /^type: "(manuscrit|imprimé)"\r?$/m; // le type n'est pas dans l'index publié : on le lit dans la fiche
+for (const id of docs.keys()) if (TEXTE.test(readFileSync(`src/content/documents/${id}.md`, 'utf8')) && !transcrits.has(id) && !resumes[id] && !sansTexte.has(id)) err.push(`${id} : ni passage transcrit, ni résumé du contenu`);
 for (const [k, s] of Object.entries(lire('src/content/symboles.json'))) { const d = docs.get(s.doc); if (!d || s.vue >= nbVues(d)) err.push(`symbole ${k} : invalide`); }
 const im = lire('src/data/images.json');
 for (const k of Object.keys(im)) for (const s of ['', '-s']) if (!existsSync(`public/img/${k}${s}.webp`)) err.push(`image absente ${k}${s}`);

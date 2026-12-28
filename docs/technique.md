@@ -15,7 +15,7 @@ Site statique, sans serveur applicatif ni base de données.
 ## Arborescence
 
 ```
-src/content/      documents, personnages, dossiers (Markdown) ; entités, lieux, glossaire, passages (JSON)
+src/content/      documents, personnages, dossiers (Markdown) ; entités, lieux, glossaire, passages, résumés (JSON)
 src/data/         collections, statuts, dimensions des images, provenance relevée dans les manifestes
 src/islands/      composants React
 src/scripts/scene/  géométrie des feuillets et composition des pages du grimoire
@@ -30,6 +30,10 @@ tools/            collecte, Blender, identité, vérification
 1. Ajouter la source dans `tools/collecte/sources.json`, puis `python tools/collecte/manifestes.py <id>`. Lancer ensuite `python tools/collecte/liens.py <id>`, qui relève la page de l'établissement et le PDF.
 2. Voir les vues d'un coup d'œil : `python tools/collecte/planche_contact.py <id> planche.jpg`.
 3. Choisir les images dans `tools/collecte/illustrations.json`, puis `python tools/collecte/illustrations.py <id>` (ou `manquantes`). La rubrique `met_details` y découpe un détail dans une vue complémentaire du Met.
+Une pièce Wellcome d'une seule image s'ajoute avec `{"img": ["L0039753"], "titre": ..., "licence": ..., "page": ...}`.
+
+Pour chercher des candidats : `python tools/collecte/moisson.py` (voir [l'inventaire](inventaire/README.md)). Pour garder les originaux en local : `python tools/collecte/telecharger.py`, qui écrit dans `corpus/`, hors Git.
+
 4. Écrire `src/content/documents/<id>.md`. Le schéma est dans `src/content.config.ts`.
 5. `npm run build`, puis `npm run verifier`.
 

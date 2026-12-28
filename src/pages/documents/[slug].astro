@@ -1,5 +1,5 @@
 ---
-import { getCollection, getEntries, render } from 'astro:content';
+import { getCollection, getEntries, getEntry, render } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import Fac from '@/components/Fac.astro';
 import Statut from '@/components/Statut.astro';
@@ -22,6 +22,14 @@ const auteurs = await getEntries(x.auteurs);
 const lieux = await getEntries(x.lieux);
 const biblio = await getEntries(x.biblio);
 const passages = (await getCollection('passages')).filter((q) => q.data.doc === d.id);
+const contenu = (await getEntry('resumes', d.id))?.data;
+/** Les titres d'œuvres sont notés *ainsi* dans les résumés. */
+const ital = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const appuis = {
+  ouvrage: 'Résumé établi d’après les tables, les titres et des pages du volume, qui n’a pas été lu en entier.',
+  notice: 'Résumé établi d’après la notice de l’établissement et les vues examinées pour cette fiche. Le texte n’a pas été lu.',
+  oeuvre: 'Résumé établi d’après ce que l’on sait de l’œuvre par ses éditions et les études. Le texte de cet exemplaire n’a pas été lu.',
+};
 const principale = x.images[0];
 const vueDe = (cle: string) => image(cle).vue;
 const href = principale && x.iiif ? lienLecteur(x.iiif, vueDe(principale.cle) ?? 0) : undefined;
@@ -87,6 +95,25 @@ const jsonld = {
           {x.assertions.length > 0 && <p class="outil"><a href="/methode/#statuts">Que signifient ces signes ?</a></p>}
         </div>
       </div>
+
+      {contenu && (
+        <section class="cadre contenu" aria-labelledby="resume-contenu">
+          <h2 id="resume-contenu">Résumé du contenu</h2>
+          <div class:list={['deroule', { seul: contenu.parties.length === 0 }]}>
+            <div>
+              {contenu.texte.map((t) => <p set:html={ital(t)} />)}
+              <p class="outil discret">{contenu.note ?? appuis[contenu.appui]} Il a été rédigé avec une intelligence artificielle et n’a pas été relu par un spécialiste.</p>
+            </div>
+            {contenu.parties.length > 0 && (
+              <ol class="reperes" aria-label="Repères dans le volume">
+                {contenu.parties.map((q) => (
+                  <li><a href={lienLecteur(x.iiif!, q.vue)}><span class="outil">Vue {q.vue + 1}</span> <span set:html={ital(q.titre)} /></a>{q.texte && <p class="outil" set:html={ital(q.texte)} />}</li>
+                ))}
+              </ol>
+            )}
+          </div>
+        </section>
+      )}
 
       {passages.length > 0 && (
         <section class="cadre passages">
@@ -176,6 +203,15 @@ const jsonld = {
 
   section.cadre { padding-block: 2.4rem; }
   section.cadre > h2, .deux h2 { margin-bottom: 1.1rem; }
+  .contenu { border-top: 1px solid var(--color-filet); }
+  .deroule { display: grid; grid-template-columns: minmax(0, var(--mesure)) minmax(14rem, 24rem); gap: 1.6rem clamp(1.8rem, 5vw, 5rem); }
+  .deroule.seul { grid-template-columns: minmax(0, var(--mesure)); }
+  .deroule .discret { margin-top: 0.9rem; }
+  .reperes { list-style: none; padding: 0; }
+  .reperes li { padding-block: 0.55rem; border-top: 1px solid var(--color-filet); }
+  .reperes a { display: inline-block; padding-block: 0.2rem; }
+  .reperes a .outil { margin-right: 0.5rem; }
+  @media (max-width: 60rem) { .deroule { grid-template-columns: minmax(0, 1fr); } }
   .passages article + article { margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--color-filet); }
   .passages h3 { font-style: italic; margin-bottom: 0.7rem; }
   .regard { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem 3.5rem; max-width: 66rem; margin-bottom: 0.8rem; }

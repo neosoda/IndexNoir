@@ -231,37 +231,53 @@
   "image": "d/dragon-rouge-62",
   "texte": "Un triangle entre deux chandeliers, les lettres JHS à sa base : le signe du Christ protège celui qui appelle le diable."
  },
- "clm849-45": {
-  "nom": "Cercle aux quatre directions",
-  "famille": "Cercles",
-  "doc": "clm849",
-  "vue": 45,
-  "image": "d/clm849-45",
-  "texte": "Couronne divisée en compartiments nommés d’après les points cardinaux, avec la place du maître au centre."
+ "rouleau-ethiopien-wellcome-3-2": {
+  "nom": "L’entrelacs aux yeux",
+  "famille": "Figures philosophiques",
+  "doc": "rouleau-ethiopien-wellcome-3",
+  "vue": 2,
+  "image": "d/rouleau-ethiopien-wellcome-3-2",
+  "texte": "Visage et réseau de bandes ponctuées d’yeux, sur un rouleau protecteur éthiopien."
  },
- "clm849-50": {
-  "nom": "Pentagramme cerné de cercles",
-  "famille": "Cercles",
-  "doc": "clm849",
-  "vue": 50,
-  "image": "d/clm849-50",
-  "texte": "Étoile à cinq branches dans des cercles portant des noms et des signes."
+ "geomancie-arabe-664-33": {
+  "nom": "Les figures géomantiques arabes",
+  "famille": "Alphabets et chiffres",
+  "doc": "geomancie-arabe-664",
+  "vue": 33,
+  "image": "d/geomancie-arabe-664-33",
+  "texte": "Figures de points et de traits associées aux planètes et aux maisons, Wellcome MS Arabic 664."
  },
- "clm849-70": {
-  "nom": "Cercle des noms divins",
-  "famille": "Cercles",
-  "doc": "clm849",
-  "vue": 70,
-  "image": "d/clm849-70",
-  "texte": "Croix, noms d’archanges et noms divins disposés en triangle dans un double cercle."
- },
- "clm849-145": {
-  "nom": "Sceaux des anges planétaires",
+ "talisman-chinois-0": {
+  "nom": "Un caractère talismanique chinois",
   "famille": "Pentacles et sceaux",
-  "doc": "clm849",
-  "vue": 145,
-  "image": "d/clm849-145",
-  "texte": "Signes linéaires à bouts bouclés, attribués par le texte à des anges et à des jours."
+  "doc": "talisman-chinois",
+  "vue": 0,
+  "image": "d/talisman-chinois-0",
+  "texte": "Grand signe tracé d’un seul mouvement apparent, dans un recueil de charmes."
+ },
+ "amulette-tibetaine-0": {
+  "nom": "Le carré des neuf cases sur la tortue",
+  "famille": "Cercles",
+  "doc": "amulette-tibetaine",
+  "vue": 0,
+  "image": "d/amulette-tibetaine-0",
+  "texte": "Carré magique, trigrammes et zodiaque en couronnes concentriques."
+ },
+ "mains-charmes-malais-25": {
+  "nom": "La figure écrite",
+  "famille": "Figures philosophiques",
+  "doc": "mains-charmes-malais",
+  "vue": 25,
+  "image": "d/mains-charmes-malais-25",
+  "texte": "Des lignes en écriture arabe dessinent un corps humain."
+ },
+ "theatrum-chemicum-britannicum-33": {
+  "nom": "La transmission du secret",
+  "famille": "Figures philosophiques",
+  "doc": "theatrum-chemicum-britannicum",
+  "vue": 33,
+  "image": "d/theatrum-chemicum-britannicum-33",
+  "texte": "Maître, disciple, banderoles et colombe : l’alchimie comme don sous serment."
  },
  "ashley-10": {
   "nom": "La figure de Daniel",
@@ -286,5 +302,37 @@
   "vue": 68,
   "image": "d/ashley-book-magical-charms-68",
   "texte": "Cercle inscrit et croix, sous un titre latin qui le destine au mal de tête."
+ },
+ "manuel-necromancie-munich-45": {
+  "nom": "Cercle aux quatre directions",
+  "famille": "Cercles",
+  "doc": "manuel-necromancie-munich",
+  "vue": 45,
+  "image": "d/manuel-necromancie-munich-45",
+  "texte": "Couronne divisée en compartiments nommés d’après les points cardinaux, avec la place du maître au centre."
+ },
+ "manuel-necromancie-munich-50": {
+  "nom": "Pentagramme cerné de cercles",
+  "famille": "Cercles",
+  "doc": "manuel-necromancie-munich",
+  "vue": 50,
+  "image": "d/manuel-necromancie-munich-50",
+  "texte": "Étoile à cinq branches dans des cercles portant des noms et des signes."
+ },
+ "manuel-necromancie-munich-70": {
+  "nom": "Cercle des noms divins",
+  "famille": "Cercles",
+  "doc": "manuel-necromancie-munich",
+  "vue": 70,
+  "image": "d/manuel-necromancie-munich-70",
+  "texte": "Croix, noms d’archanges et noms divins disposés en triangle dans un double cercle."
+ },
+ "manuel-necromancie-munich-145": {
+  "nom": "Sceaux des anges planétaires",
+  "famille": "Pentacles et sceaux",
+  "doc": "manuel-necromancie-munich",
+  "vue": 145,
+  "image": "d/manuel-necromancie-munich-145",
+  "texte": "Signes linéaires à bouts bouclés, attribués par le texte à des anges et à des jours."
  }
 }

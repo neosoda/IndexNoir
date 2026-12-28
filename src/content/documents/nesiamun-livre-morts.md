@@ -13,12 +13,12 @@ cote: "26.2.51"
 lieux: ["new-york"]
 provenance: "Rogers Fund, 1926 ; découverte à Thèbes rapportée avec réserve par le musée."
 resume: "Un papyrus funéraire égyptien qui accompagne le défunt dans l'au-delà."
-images: [{"cle": "o/nesiamun-livre-morts", "legende": "Le rouleau déroulé, avec sa vignette à droite"}]
+images: [{"cle": "o/nesiamun-livre-morts", "legende": "Le papyrus déroulé"}]
 source: "https://www.metmuseum.org/art/collection/search/550820"
-droits: "Image Open Access (CC0) du Metropolitan Museum of Art."
-assertions: [{"statut": "fait", "texte": "Le catalogue date le papyrus de la XXIe dynastie."}, {"statut": "croyance", "texte": "Les formules funéraires devaient préserver certaines facultés du défunt."}, {"statut": "hypothese", "texte": "La provenance précise de la tombe est rapportée, pas assurée."}]
+droits: "Photographie et notice du Metropolitan Museum of Art, versées au domaine public (CC0)."
+assertions: [{"statut":"fait","texte":"Le catalogue date le papyrus de la XXIe dynastie."},{"statut":"croyance","texte":"Les formules funéraires devaient préserver certaines facultés du défunt."},{"statut":"hypothese","texte":"La provenance précise de la tombe est rapportée, pas assurée."}]
 biblio: []
-relations: [{"vers": "documents/stele-magique-metternich", "nature": "autre support de formules dans le contexte égyptien"}]
+relations: [{"vers":"documents/stele-magique-metternich","nature":"autre support de formules dans le contexte égyptien"}]
 ---
 
 ## Un texte destiné à un défunt
@@ -27,4 +27,4 @@ Le Met identifie des chapitres du corpus funéraire connus sous les numéros 23 
 
 ## État de la documentation
 
-La photographie du musée est sous licence CC0. La description matérielle et la datation proviennent de cette notice. Aucune transcription des hiéroglyphes ni légende détaillée n'est proposée avant examen direct.
+La notice du musée est accessible et annonce une image du domaine public. La description matérielle et la datation proviennent de cette notice. Aucune transcription des hiéroglyphes n’est proposée.

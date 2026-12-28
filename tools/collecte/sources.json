@@ -1,83 +1,456 @@
 {
- "clavicules-rabbi-salomon": {"w": "b18417681"},
- "clavicule-colorno": {"w": "b19662853"},
- "clavicules-grand-grimoire": {"w": "b19370209"},
- "clavicules-papus": {"w": "b1930237x"},
- "clavis-inferni": {"w": "b19431132"},
- "compendium-rarissimum": {"w": "b1968583x"},
- "key-of-solomon-mathers": {"w": "b24884431"},
- "goetia-1916": {"ia": "lesserkeyofsolom00dela"},
- "petit-albert": {"w": "b33016306"},
- "ars-notoria": {"w": "b18937135"},
- "de-praestigiis-daemonum": {"ia": "bim_early-english-books-1641-1700_wier-johann_1583"},
- "dictionnaire-infernal": {"ia": "McGillLibrary-104434-147"},
- "demonomanie-des-sorciers": {"ia": "delademonomanied00bodi"},
- "disquisitiones-magicae": {"ia": "bub_gb_W_RhnLdzIzEC"},
- "daemonologie": {"w": "b30333039"},
- "diables-de-loudun": {"w": "b3300075x"},
- "daemonolatreia": {"ia": "bub_gb_G4MxfpUNthwC"},
- "malleus-maleficarum": {"ia": "9413083.nlm.nih.gov"},
- "discours-execrable-des-sorciers": {"ia": "BIUSante_39589"},
- "compendium-maleficarum": {"w": "b33351491"},
- "justice-criminelle-lorraine": {"ia": "justicecriminell02dumouoft"},
- "discoverie-of-witchcraft": {"w": "b21720307"},
- "polygraphia": {"w": "b33552137"},
- "steganographia": {"ia": "bub_gb_8A75sRz4b3gC"},
- "monas-hieroglyphica": {"w": "b33350838"},
- "de-occulta-philosophia": {"ia": "McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978"},
- "philosophie-occulte-1567": {"w": "b11197390"},
- "cryptomenytices": {"w": "b12946308"},
- "fourth-book-heptameron": {"w": "b20458563"},
- "the-magus": {"w": "b22006795"},
- "true-faithful-relation": {"ia": "truefaithfulrela00deej"},
- "ripley-scroll": {"w": "b18968831"},
- "mutus-liber": {"ia": "b14557551_0002"},
- "atalanta-fugiens": {"w": "b1220674x"},
- "amphitheatrum-khunrath": {"ia": "BIUSante_pharma_res005272"},
- "pimander": {"w": "b11533742"},
- "douze-clefs": {"w": "b12981795"},
- "chymische-hochzeit": {"ia": "chymischehochzei00rose"},
- "etteilla-tarot": {"w": "b15848577"},
- "etteilla-tablette": {"w": "b19175334"},
- "geomancie-knodius": {"w": "b19371299"},
- "christian-astrology": {"ia": "b30338724"},
- "utriusque-cosmi": {"w": "b12645163"},
- "monde-primitif": {"ia": "mondeprimitifana08cour"},
- "horoscope-iskandar": {"w": "b14804384"},
- "tarot-des-bohemiens": {"ia": "clefabsoluedelas00papuuoft"},
- "schicksalsbuch": {"m": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg832/manifest.json"},
- "fama-fraternitatis": {"w": "b28759345"},
- "constitutions-anderson": {"ia": "constitutionsoff00anderich"},
- "dogme-et-rituel": {"w": "b24884340"},
- "index-1564": {"ia": "ita-bnc-ald-00000310-001"},
- "index-benoit-xiv": {"w": "b30535554"},
- "astromagia-vatican": {"m": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json"},
- "originalschriften-illuminaten": {"ia": "einigeoriginalsc01duke_0"},
- "proofs-of-a-conspiracy": {"ia": "proofsofconspira00robi"},
- "memoires-jacobinisme": {"ia": "mmoirespours01barr"},
- "requete-cagliostro": {"w": "b28780346"},
- "comte-de-gabalis": {"ia": "lecomtedegabalis01vill"},
- "semler-rosenkreuzer": {"w": "b28774541"},
- "gemma-sapientiae": {"w": "b19294578"},
- "apologie-naude": {"ia": "apologiepovrtovs00naud"},
- "trois-imposteurs": {"ia": "traitdestroisim00arpegoog"},
- "traite-des-superstitions": {"ia": "bub_gb_RScWgf1234AC"},
- "monde-enchante": {"ia": "bub_gb_-xQUfVMRkuAC"},
- "grand-albert": {"w": "b33011497"},
- "art-magique": {"w": "b19370647"},
- "secrets-misterieux-salomon": {"w": "b19145111"},
- "three-books-1651": {"w": "b30335231"},
- "grimoire-magie-naturelle": {"w": "b33000074"},
- "dragon-rouge": {"w": "b33030169"},
- "grimoire-honorius": {"w": "b33028308"},
- "clm849": {"m": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037155/manifest"},
- "gazu-hyakki-yagyo": {"ia": "GazuHyakkiyagyo1Tori"},
- "newes-from-scotland": {"ia": "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591"},
- "cautio-criminalis": {"ia": "bub_gb_DeLxDHqPtmAC"},
- "saducismus-triumphatus": {"ia": "saducismustriump00glan_0"},
- "hutchinson-essay": {"ia": "b30500370_0001"},
- "records-salem": {"ia": "salemwitchcraft02woodrich"},
- "potts-lancashire": {"ia": "pottsdiscoveryof00manc"},
- "mather-wonders": {"ia": "bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4"},
- "hopkins-discovery-witches": {"ia": "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488"}
+ "clavicules-rabbi-salomon": {
+  "w": "b18417681"
+ },
+ "clavicule-colorno": {
+  "w": "b19662853"
+ },
+ "clavicules-grand-grimoire": {
+  "w": "b19370209"
+ },
+ "clavicules-papus": {
+  "w": "b1930237x"
+ },
+ "clavis-inferni": {
+  "w": "b19431132"
+ },
+ "compendium-rarissimum": {
+  "w": "b1968583x"
+ },
+ "key-of-solomon-mathers": {
+  "w": "b24884431"
+ },
+ "goetia-1916": {
+  "ia": "lesserkeyofsolom00dela"
+ },
+ "petit-albert": {
+  "w": "b33016306"
+ },
+ "ars-notoria": {
+  "w": "b18937135"
+ },
+ "de-praestigiis-daemonum": {
+  "ia": "bim_early-english-books-1641-1700_wier-johann_1583"
+ },
+ "dictionnaire-infernal": {
+  "ia": "McGillLibrary-104434-147"
+ },
+ "demonomanie-des-sorciers": {
+  "ia": "delademonomanied00bodi"
+ },
+ "disquisitiones-magicae": {
+  "ia": "bub_gb_W_RhnLdzIzEC"
+ },
+ "daemonologie": {
+  "w": "b30333039"
+ },
+ "diables-de-loudun": {
+  "w": "b3300075x"
+ },
+ "daemonolatreia": {
+  "ia": "bub_gb_G4MxfpUNthwC"
+ },
+ "malleus-maleficarum": {
+  "ia": "9413083.nlm.nih.gov"
+ },
+ "discours-execrable-des-sorciers": {
+  "ia": "BIUSante_39589"
+ },
+ "compendium-maleficarum": {
+  "w": "b33351491"
+ },
+ "justice-criminelle-lorraine": {
+  "ia": "justicecriminell02dumouoft"
+ },
+ "discoverie-of-witchcraft": {
+  "w": "b21720307"
+ },
+ "polygraphia": {
+  "w": "b33552137"
+ },
+ "steganographia": {
+  "ia": "bub_gb_8A75sRz4b3gC"
+ },
+ "monas-hieroglyphica": {
+  "w": "b33350838"
+ },
+ "de-occulta-philosophia": {
+  "ia": "McGillLibrary-osl_henrici-cornelii-agrippae_folioA279o1533-19978"
+ },
+ "philosophie-occulte-1567": {
+  "w": "b11197390"
+ },
+ "cryptomenytices": {
+  "w": "b12946308"
+ },
+ "fourth-book-heptameron": {
+  "w": "b20458563"
+ },
+ "the-magus": {
+  "w": "b22006795"
+ },
+ "true-faithful-relation": {
+  "ia": "truefaithfulrela00deej"
+ },
+ "ripley-scroll": {
+  "w": "b18968831"
+ },
+ "mutus-liber": {
+  "ia": "b14557551_0002"
+ },
+ "atalanta-fugiens": {
+  "w": "b1220674x"
+ },
+ "amphitheatrum-khunrath": {
+  "ia": "BIUSante_pharma_res005272"
+ },
+ "pimander": {
+  "w": "b11533742"
+ },
+ "douze-clefs": {
+  "w": "b12981795"
+ },
+ "chymische-hochzeit": {
+  "ia": "chymischehochzei00rose"
+ },
+ "etteilla-tarot": {
+  "w": "b15848577"
+ },
+ "etteilla-tablette": {
+  "w": "b19175334"
+ },
+ "geomancie-knodius": {
+  "w": "b19371299"
+ },
+ "christian-astrology": {
+  "ia": "b30338724"
+ },
+ "utriusque-cosmi": {
+  "w": "b12645163"
+ },
+ "monde-primitif": {
+  "ia": "mondeprimitifana08cour"
+ },
+ "horoscope-iskandar": {
+  "w": "b14804384"
+ },
+ "tarot-des-bohemiens": {
+  "ia": "clefabsoluedelas00papuuoft"
+ },
+ "schicksalsbuch": {
+  "m": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg832/manifest.json"
+ },
+ "fama-fraternitatis": {
+  "w": "b28759345"
+ },
+ "constitutions-anderson": {
+  "ia": "constitutionsoff00anderich"
+ },
+ "dogme-et-rituel": {
+  "w": "b24884340"
+ },
+ "index-1564": {
+  "ia": "ita-bnc-ald-00000310-001"
+ },
+ "index-benoit-xiv": {
+  "w": "b30535554"
+ },
+ "astromagia-vatican": {
+  "m": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json"
+ },
+ "originalschriften-illuminaten": {
+  "ia": "einigeoriginalsc01duke_0"
+ },
+ "proofs-of-a-conspiracy": {
+  "ia": "proofsofconspira00robi"
+ },
+ "memoires-jacobinisme": {
+  "ia": "mmoirespours01barr"
+ },
+ "requete-cagliostro": {
+  "w": "b28780346"
+ },
+ "comte-de-gabalis": {
+  "ia": "lecomtedegabalis01vill"
+ },
+ "semler-rosenkreuzer": {
+  "w": "b28774541"
+ },
+ "gemma-sapientiae": {
+  "w": "b19294578"
+ },
+ "apologie-naude": {
+  "ia": "apologiepovrtovs00naud"
+ },
+ "trois-imposteurs": {
+  "ia": "traitdestroisim00arpegoog"
+ },
+ "traite-des-superstitions": {
+  "ia": "bub_gb_RScWgf1234AC"
+ },
+ "monde-enchante": {
+  "ia": "bub_gb_-xQUfVMRkuAC"
+ },
+ "grand-albert": {
+  "w": "b33011497"
+ },
+ "art-magique": {
+  "w": "b19370647"
+ },
+ "secrets-misterieux-salomon": {
+  "w": "b19145111"
+ },
+ "three-books-1651": {
+  "w": "b30335231"
+ },
+ "grimoire-magie-naturelle": {
+  "w": "b33000074"
+ },
+ "dragon-rouge": {
+  "w": "b33030169"
+ },
+ "grimoire-honorius": {
+  "w": "b33028308"
+ },
+ "codex-gigas": {
+  "m": "https://www.manuscripta.se/iiif/100500/manifest.json"
+ },
+ "voynich": {
+  "m": "https://collections.library.yale.edu/manifests/2002046"
+ },
+ "manuel-necromancie-munich": {
+  "m": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037155/manifest"
+ },
+ "arts-interdits-hartlieb": {
+  "m": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg478/manifest.json"
+ },
+ "arbatel-1575": {
+  "m": "https://www.e-rara.ch/i3f/v20/2475456/manifest"
+ },
+ "enchiridion-leon-1633": {
+  "ia": "hin-wel-all-00002245-001"
+ },
+ "clavicula-italienne-4668": {
+  "w": "b19262243"
+ },
+ "de-arte-cabalistica": {
+  "ia": "b13135004_0001"
+ },
+ "kabbala-denudata": {
+  "ia": "bub_gb_oDUgg6Xh8LgC"
+ },
+ "amulette-hebraique-esther": {
+  "w": "b32274737"
+ },
+ "ombres-des-idees-bruno": {
+  "ia": "gri_iordanusbrun00brun"
+ },
+ "sorcieres-molitor": {
+  "ia": "per_witchcraft-in-europe-and-america_molitor-ulrich_1489_673"
+ },
+ "directorium-inquisitorum": {
+  "ia": "bub_gb_RJQY6qZZ95sC"
+ },
+ "flagellum-daemonum": {
+  "ia": "bub_gb_LD86AFlxC2YC"
+ },
+ "possession-gaufridy-michaelis": {
+  "ia": "per_witchcraft-in-europe-and-america_michaelis-sebastie_1613_664"
+ },
+ "autodafe-logrono-1610": {
+  "w": "b30363755"
+ },
+ "cautio-criminalis-spee": {
+  "m": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10393952/manifest"
+ },
+ "hopkins-discovery-witches": {
+  "ia": "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488"
+ },
+ "archives-bastille-poisons": {
+  "ia": "archivesbastille06rava"
+ },
+ "proces-salem-calef": {
+  "ia": "morewondersofinv00cale_1"
+ },
+ "index-inquisition-espagnole": {
+  "ia": "A020201"
+ },
+ "aurora-consurgens": {
+  "m": "https://www.e-codices.unifr.ch/metadata/iiif/zbz-Ms-Rh-0172/manifest.json"
+ },
+ "astronomia-magna-paracelse": {
+  "ia": "b11147957_0002"
+ },
+ "magie-naturelle-porta": {
+  "ia": "bub_gb_tJjiSRaYziMC"
+ },
+ "royale-chymie-croll": {
+  "ia": "BIUSante_pharma_res011147"
+ },
+ "oedipus-aegyptiacus-kircher": {
+  "ia": "A027084"
+ },
+ "figures-secretes-rose-croix": {
+  "ia": "Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788"
+ },
+ "papyrus-magiques-berlin": {
+  "w": "b24855972"
+ },
+ "livre-henoch-martin": {
+  "ia": "lelivredhnoch00mart"
+ },
+ "monsieur-oufle-bordelon": {
+  "ia": "lhistoiredesima01bordgoog"
+ },
+ "apparitions-vampires-calmet": {
+  "ia": "dissertationssu00conggoog"
+ },
+ "diable-xixe-siecle-taxil": {
+  "ia": "1894-nov-bataille-le-diable-au-xixe-siecle-volume-2"
+ },
+ "kitab-al-bulhan": {
+  "m": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/5c9da286-6a02-406c-b990-0896b8ddbbb0.json"
+ },
+ "science-des-lettres-arabe-716": {
+  "w": "b2029847x"
+ },
+ "codex-borgia": {
+  "m": "https://digi.vatlib.it/iiif/MSS_Borg.mess.1/manifest.json"
+ },
+ "divination-liuren-1621": {
+  "ia": "q_134_liuren_v07_0001"
+ },
+ "rouleau-ethiopien-wellcome-20": {
+  "w": "b24724488"
+ },
+ "molitor-lamiis": {
+  "ia": "delamiisetphiton00moli"
+ },
+ "geiler-emeis": {
+  "ia": "per_witchcraft-in-europe-and-america_geiler-johannes-v_1517_371"
+ },
+ "indagine-chiromancie": {
+  "ia": "hin-wel-all-00001272-001"
+ },
+ "spee-cautio": {
+  "ia": "per_witchcraft-in-europe-and-america_spee-friedrich-von_1631"
+ },
+ "nynauld-lycanthropie": {
+  "ia": "BIUSante_31380"
+ },
+ "lancre-incredulite": {
+  "ia": "bub_gb__hdsU7lWjXoC"
+ },
+ "pandaemonium-bovet": {
+  "ia": "bim_early-english-books-1641-1700_pandmonium-or-the-devi_bovet-richard_1684"
+ },
+ "glanvill-saducismus": {
+  "ia": "2354009R.nlm.nih.gov"
+ },
+ "menghi-flagellum": {
+  "ia": "hin-wel-all-00002388-001"
+ },
+ "sinistrari-demonialite": {
+  "ia": "deladmonialite00sini"
+ },
+ "cardan-metoposcopie": {
+  "ia": "BIUSante_00438"
+ },
+ "theatrum-chemicum-britannicum": {
+  "ia": "theatrumchemicum00ashm"
+ },
+ "flamel-figures": {
+  "ia": "troistraitezdela00arna"
+ },
+ "mesmer-memoire": {
+  "ia": "mmoiresurlad00mesm"
+ },
+ "skeat-malay-magic": {
+  "ia": "malaymagicbeingi00skeauoft"
+ },
+ "dore-superstitions": {
+  "ia": "recherchessurles14dore"
+ },
+ "pistis-sophia": {
+  "ia": "pistissophiaopu00petegoog"
+ },
+ "enoch-laurence": {
+  "ia": "bookenochprophe00laurgoog"
+ },
+ "budge-egyptian-magic": {
+  "ia": "egyptianmagic1899budg"
+ },
+ "evangiles-quenouilles": {
+  "ia": "lesvangilesdes00fouq"
+ },
+ "rouleau-ethiopien-wellcome-3": {
+  "w": "b23978090"
+ },
+ "geomancie-arabe-664": {
+  "w": "b20298286"
+ },
+ "mains-charmes-malais": {
+  "w": "b14850047"
+ },
+ "bandelette-justice": {
+  "w": "b24738815"
+ },
+ "amulette-tibetaine": {
+  "img": [
+   "V0018642"
+  ],
+  "titre": "Tibetan cosmological amulet for protection against diseases",
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page": "https://wellcomecollection.org/works/spbbawjf"
+ },
+ "talisman-chinois": {
+  "img": [
+   "L0039753"
+  ],
+  "titre": "Medical talisman for gestation and puerperium (Chinese MS)",
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page": "https://wellcomecollection.org/works/eptge8s5"
+ },
+ "manuscrit-thai-divination": {
+  "img": [
+   "L0023329"
+  ],
+  "titre": "Thai manuscript 7, Divination",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://wellcomecollection.org/works/p4v7h7je"
+ },
+ "amulette-hebraique-peste": {
+  "img": [
+   "L0043621"
+  ],
+  "titre": "Hebrew manuscript amulet for protection from the plague",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://wellcomecollection.org/works/bbwjxdj5"
+ },
+ "demon-singhalais": {
+  "img": [
+   "V0045858"
+  ],
+  "titre": "A Sinhalese demon, Coomar",
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page": "https://wellcomecollection.org/works/ddgszwrs"
+ },
+ "gazu-hyakki-yagyo": {
+  "ia": "GazuHyakkiyagyo1Tori"
+ },
+ "newes-from-scotland": {
+  "ia": "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591"
+ },
+ "hutchinson-essay": {
+  "ia": "b30500370_0001"
+ },
+ "records-salem": {
+  "ia": "salemwitchcraft02woodrich"
+ },
+ "potts-lancashire": {
+  "ia": "pottsdiscoveryof00manc"
+ },
+ "mather-wonders": {
+  "ia": "bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4"
+ }
 }
