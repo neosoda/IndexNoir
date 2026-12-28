@@ -40,7 +40,7 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 
 Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest, CC BY), elle est affichée depuis son serveur ou seulement liée.
 
-Une exception de fait existe, à trancher : des numérisations d'ouvrages anciens déposées sur l'Internet Archive sans licence déclarée (microfilms, bibliothèques universitaires) ont des vues copiées dans le dépôt. Leur fiche le dit : « sans licence déclarée ».
+Exception admise (décision du 28/12/2026) : les vues d'ouvrages anciens numérisés sur l'Internet Archive sans licence déclarée (microfilms, bibliothèques universitaires) peuvent être copiées dans le dépôt. La fiche le dit : « sans licence déclarée ». Elle ne s'étend ni aux licences restrictives ni à la Vaticane ou à ProQuest.
 
 ## Se méfier du titre et de la date
 
