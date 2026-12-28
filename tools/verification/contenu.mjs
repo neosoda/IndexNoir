@@ -43,6 +43,22 @@ for (const [id, d] of docs) {
   for (const r of d.reperes) if (r.vue >= nbVues(d)) err.push(`${id} : repère ${r.vue} hors volume`);
 }
 for (const [k, p] of Object.entries(lire('src/content/passages.json'))) { const d = docs.get(p.doc); if (!d || p.vue >= nbVues(d)) err.push(`passage ${k} : vue ou document invalide`); if (p.traduction && p.traduction.length !== p.original.length) err.push(`passage ${k} : ${p.original.length} lignes, ${p.traduction.length} traduites`); }
+// Entités : preuves documentaires, anciennes notices et couverture de la Goetia.
+const entites = lire('src/content/entites.json');
+const numeros = [];
+for (const [id, e] of Object.entries(entites)) {
+  if (!e.sources?.length || !e.categorie || !e.traditions?.length || !e.periodes?.length) err.push(`entité ${id} : classification ou source absente`);
+  if ((e.notice === undefined) !== (e.vue === undefined)) err.push(`entité ${id} : notice/vue incomplète`);
+  if (e.gravure && e.vue === undefined) err.push(`entité ${id} : gravure sans vue`);
+  if (e.goetia) numeros.push(e.goetia.numero);
+  for (const s of e.sources ?? []) {
+    const d = docs.get(s.doc);
+    if (!d || (s.vue !== undefined && (s.vue < 0 || s.vue >= nbVues(d)))) err.push(`entité ${id} : référence ${s.doc} invalide`);
+    if (s.url && !s.url.startsWith('https://')) err.push(`entité ${id} : URL de source non HTTPS`);
+  }
+}
+numeros.sort((a,b) => a-b);
+if (numeros.length !== 72 || numeros.some((n,i) => n !== i+1)) err.push('Goetia : numéros manquants ou en double');
 // Tout manuscrit ou imprimé sans passage transcrit a un résumé de son contenu, et aucun document n'a les deux.
 const resumes = lire('src/content/resumes.json');
 const transcrits = new Set(Object.values(lire('src/content/passages.json')).map((p) => p.doc));

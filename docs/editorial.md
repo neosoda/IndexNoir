@@ -90,3 +90,7 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.
+
+## Entités : attestations multisources (28/12/2026)
+
+Les 34 fiches antérieures conservent leurs identifiants, notices et vues. Les nouvelles notices reposent sur des transcriptions d’éditions historiques consultées (Goetia 1916, Arbatel 1575, 1 Hénoch dans la traduction Martin de 1906), et non sur une nouvelle inspection des fac-similés. Une référence héritée reste identifiée comme telle. La période désigne la tradition textuelle ou l’édition citée, pas nécessairement la première attestation. Les formes et les fonctions sont des mots-clés documentaires, non des pouvoirs établis. Les variantes incertaines d’Hénoch restent à confronter, notamment Asaël/Azazel et Ramiel/Remeiel. Aucun visuel inédit n’est déclaré vérifié. La liste n’est pas un catalogue exhaustif des traditions.

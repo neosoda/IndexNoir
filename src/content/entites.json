@@ -1,650 +1,4373 @@
 {
- "bael": {
-  "nom": "Baël",
-  "variantes": [
-   "Bael",
-   "Baal"
-  ],
-  "nature": "Roi, dans la tradition démonologique",
-  "gravure": true,
-  "weyer": true,
-  "notice": "démon cité dans le Grand Grimoire, en tête des puissances infernales. C’est aussi par lui que Wiérus commence l’inventaire de sa fameuse Pseudomonarchia dæmonum. Il appelle Baël le premier roi de l’enfer ; ses États sont dans la partie orientale. Il se montre avec trois têtes, dont l’une a la figure d’un crapaud, l’autre celle d’un homme, la troisième celle d’un chat. Sa voix est rauque ; mais il se bat très-bien. Il rend ceux qui l’invoquent fins et rusés, et leur apprend le moyen d’être invisibles au besoin. Soixante-six légions lui obéissent.",
-  "vue": 84,
-  "commentaire": "Le nom vient du titre ouest-sémitique ba’al, « seigneur », porté par plusieurs dieux du Levant. Weyer lui donne trois têtes ; la Goetia comprend qu’il prend tantôt une forme, tantôt une autre. Le corps d’araignée n’existe que dans la gravure de 1863.",
-  "aspects": [
-   "chat",
-   "crapaud",
-   "humain",
-   "araignée"
-  ],
-  "goetia": {
-   "numero": 1,
-   "rang": "roi",
-   "legions": 66
+  "bael": {
+    "nom": "Baël",
+    "variantes": [
+      "Bael",
+      "Baal"
+    ],
+    "nature": "Roi, dans la tradition démonologique",
+    "gravure": true,
+    "weyer": true,
+    "notice": "démon cité dans le Grand Grimoire, en tête des puissances infernales. C’est aussi par lui que Wiérus commence l’inventaire de sa fameuse Pseudomonarchia dæmonum. Il appelle Baël le premier roi de l’enfer ; ses États sont dans la partie orientale. Il se montre avec trois têtes, dont l’une a la figure d’un crapaud, l’autre celle d’un homme, la troisième celle d’un chat. Sa voix est rauque ; mais il se bat très-bien. Il rend ceux qui l’invoquent fins et rusés, et leur apprend le moyen d’être invisibles au besoin. Soixante-six légions lui obéissent.",
+    "vue": 84,
+    "commentaire": "Le nom vient du titre ouest-sémitique ba’al, « seigneur », porté par plusieurs dieux du Levant. Weyer lui donne trois têtes ; la Goetia comprend qu’il prend tantôt une forme, tantôt une autre. Le corps d’araignée n’existe que dans la gravure de 1863.",
+    "aspects": [
+      "chat",
+      "crapaud",
+      "humain",
+      "araignée"
+    ],
+    "goetia": {
+      "numero": 1,
+      "rang": "roi",
+      "legions": 66
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 85",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 84,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 1",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "abigor": {
+    "nom": "Abigor",
+    "variantes": [
+      "Eligos",
+      "Abigar"
+    ],
+    "nature": "Grand-duc",
+    "gravure": true,
+    "weyer": true,
+    "notice": "démon d’un ordre supérieur, grand-duc dans la monarchie infernale. Soixante légions marchent sous ses ordres. Il se montre sous la figure d’un beau cavalier portant la lance, l’étendard ou le sceptre ; il répond habilement sur tout ce qui concerne les secrets de la guerre, sait l’avenir, et enseigne aux chefs les moyens de se faire aimer des soldats.",
+    "vue": 16,
+    "commentaire": "Weyer donne les deux noms, Eligor et Abigor. La Goetia ne garde qu’Eligos. La gravure ajoute un cheval ailé et décharné.",
+    "aspects": [
+      "cavalier"
+    ],
+    "goetia": {
+      "numero": 15,
+      "rang": "duc",
+      "legions": 60
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 17",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 16,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 15",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "adramelech": {
+    "nom": "Adramelech",
+    "variantes": [],
+    "nature": "Dieu étranger devenu démon",
+    "gravure": true,
+    "weyer": false,
+    "notice": "grand chancelier des enfers, intendant de la garde-robe du souverain des démons, président du haut conseil des diables. Il était adoré à Sépharvaïm, ville des Assyriens, qui brûlaient des enfants sur ses autels. Les rabbins disent qu’il se montre sous la figure d’un mulet, et quelquefois sous celle d’un paon.",
+    "vue": 21,
+    "commentaire": "Le nom vient du deuxième livre des Rois (17, 31), où les gens de Sépharvaïm lui sacrifient. La charge d’intendant de la garde-robe est une plaisanterie du XIXe siècle.",
+    "aspects": [
+      "mulet",
+      "paon"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 22",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 21,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "alocer": {
+    "nom": "Alocer",
+    "variantes": [
+      "Alloces",
+      "Allocer"
+    ],
+    "nature": "Grand-duc",
+    "gravure": true,
+    "weyer": true,
+    "notice": "puissant démon, grand-duc aux enfers ; il se montre vêtu en chevalier, monté sur un cheval énorme ; sa figure rappelle les traits du lion ; il a le teint enflammé, les yeux ardents ; il parle avec gravité ; il enseigne les secrets de l’astronomie et des arts libéraux ; il domine trente-six légions.",
+    "vue": 35,
+    "commentaire": "Le portrait passe presque sans changement de Weyer à la Goetia, puis au Dictionnaire infernal.",
+    "aspects": [
+      "cavalier",
+      "lion"
+    ],
+    "goetia": {
+      "numero": 52,
+      "rang": "duc",
+      "legions": 36
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 36",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 35,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 52",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "amduscias": {
+    "nom": "Amduscias",
+    "variantes": [
+      "Amdusias",
+      "Amdukias"
+    ],
+    "nature": "Grand-duc",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand-duc aux enfers. Il a la forme d’une licorne ; mais lorsqu’il est évoqué, il se montre sous une figure humaine. Il donne des concerts, si on les lui commande ; on entend alors, sans rien voir, le son des trompettes et des autres instruments de musique. Les arbres s’inclinent à sa voix. Il commande vingt-neuf légions.",
+    "vue": 37,
+    "commentaire": "La licorne est bien dans Weyer. Le dessinateur l’a mise debout, en musicien.",
+    "aspects": [
+      "licorne",
+      "humain"
+    ],
+    "goetia": {
+      "numero": 67,
+      "rang": "duc",
+      "legions": 29
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 38",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 37,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 67",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "amon": {
+    "nom": "Amon",
+    "variantes": [
+      "Aamon"
+    ],
+    "nature": "Grand marquis",
+    "gravure": true,
+    "weyer": true,
+    "notice": "ou Aamon, grand et puissant marquis de l’empire infernal. Il a la figure d’un loup, avec une queue de serpent ; il vomit de la flamme ; lorsqu’il prend la forme humaine, il n’a de l’homme que le corps ; sa tête ressemble à celle d’un hibou. […] C’est le plus solide des princes des démons. Il sait le passé et l’avenir, et réconcilie, quand il le veut, les amis brouillés. Il commande à quarante légions.",
+    "vue": 41,
+    "commentaire": "Le rapprochement avec le dieu égyptien Amon est tentant par le nom. Aucun des catalogues ne l’explique ainsi.",
+    "aspects": [
+      "loup",
+      "serpent",
+      "hibou"
+    ],
+    "goetia": {
+      "numero": 7,
+      "rang": "marquis",
+      "legions": 40
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 42",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 41,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 7",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "andras": {
+    "nom": "Andras",
+    "variantes": [],
+    "nature": "Grand marquis",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand marquis aux enfers. On le voit avec le corps d’un ange, la tête d’un chat-huant, à cheval sur un loup noir et portant à la main un sabre pointu. Il apprend à ceux qu’il favorise à tuer leurs ennemis, maîtres et serviteurs ; c’est lui qui élève les discordes et les querelles ; il commande trente légions.",
+    "vue": 45,
+    "commentaire": "L’un des rares articles où le conseil donné est directement homicide.",
+    "aspects": [
+      "ange",
+      "hibou",
+      "cavalier",
+      "loup"
+    ],
+    "goetia": {
+      "numero": 63,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 46",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 45,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 63",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "asmodee": {
+    "nom": "Asmodée",
+    "variantes": [
+      "Asmoday",
+      "Asmodaeus",
+      "Ashmedaï"
+    ],
+    "nature": "Démon biblique",
+    "gravure": true,
+    "weyer": true,
+    "notice": "démon destructeur, le même que Samaël, suivant quelques rabbins. Il est surintendant des maisons de jeu. Il sème la dissipation et l’erreur.",
+    "vue": 68,
+    "commentaire": "Il apparaît dans le livre de Tobie, où il tue les sept maris de Sara. Son nom est généralement rapproché de l’avestique aēšma-daēva, « démon de la colère ». Le Talmud le montre maçon malgré lui du Temple de Salomon.",
+    "aspects": [
+      "taureau",
+      "bélier",
+      "humain",
+      "cavalier"
+    ],
+    "goetia": {
+      "numero": 32,
+      "rang": "roi",
+      "legions": 72
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 69",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 68,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 32",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "astaroth": {
+    "nom": "Astaroth",
+    "variantes": [
+      "Ashtart",
+      "Astarté"
+    ],
+    "nature": "Déesse devenue grand-duc",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand-duc très-puissant aux enfers. Il a la figure d’un ange fort laid, et se montre chevauchant sur un dragon infernal ; il tient à la main gauche une vipère. […] Il est, dit-on, grand trésorier aux enfers.",
+    "vue": 69,
+    "commentaire": "Le nom vient d’Astarté, grande déesse du Levant, par le pluriel biblique ’Ashtarot. La démonologie en a changé le sexe et le rang.",
+    "aspects": [
+      "ange",
+      "dragon",
+      "serpent",
+      "cavalier"
+    ],
+    "goetia": {
+      "numero": 29,
+      "rang": "duc",
+      "legions": 40
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 70",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 69,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 29",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "barbatos": {
+    "nom": "Barbatos",
+    "variantes": [],
+    "nature": "Comte et duc",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand et puissant démon, comte-duc aux enfers, type de Robin des Bois ; il se montre sous la figure d’un archer ou d’un chasseur ; on le rencontre dans les forêts. Quatre rois sonnent du cor devant lui. […] réduit aujourd’hui à commander trente légions infernales.",
+    "vue": 92,
+    "commentaire": "Le latin de Weyer dit « in signo Sagittarii silvestris » : dans le signe du Sagittaire, ou en archer des bois. Le Dictionnaire en tire Robin des Bois.",
+    "aspects": [
+      "chasseur"
+    ],
+    "goetia": {
+      "numero": 8,
+      "rang": "duc",
+      "legions": 30
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 93",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 92,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 8",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "behemoth": {
+    "nom": "Béhémoth",
+    "variantes": [],
+    "nature": "Animal biblique",
+    "gravure": true,
+    "weyer": false,
+    "notice": "démon lourd et stupide, malgré ses dignités. Sa force est dans ses reins ; ses domaines sont la gourmandise et les plaisirs du ventre.",
+    "vue": 99,
+    "commentaire": "Dans le livre de Job (40, 15-24), Béhémoth est une bête immense qui montre la puissance du Créateur. Il n’a rien d’un démon dans le texte.",
+    "aspects": [
+      "éléphant"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 100",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 99,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "belial": {
+    "nom": "Bélial",
+    "variantes": [
+      "Beliar"
+    ],
+    "nature": "Nom hébreu devenu démon",
+    "gravure": false,
+    "weyer": true,
+    "notice": "démon adoré des Sidoniens. L’enfer n’a pas reçu d’esprit plus dissolu, plus crapuleux, plus épris du vice pour le vice même. Si son âme est hideuse et vile, son extérieur est séduisant.",
+    "vue": 100,
+    "commentaire": "L’hébreu beliyya’al signifie à peu près « sans valeur ». Les textes de Qumrân en font le chef des forces des ténèbres. Le Dictionnaire de 1863 ne lui consacre pas de gravure.",
+    "aspects": [
+      "ange"
+    ],
+    "goetia": {
+      "numero": 68,
+      "rang": "roi",
+      "legions": 50
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 101",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 100,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 68",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "belphegor": {
+    "nom": "Belphégor",
+    "variantes": [
+      "Baal-Peor"
+    ],
+    "nature": "Dieu étranger devenu démon",
+    "gravure": true,
+    "weyer": false,
+    "notice": "démon des découvertes et des inventions ingénieuses. Il prend souvent un corps de jeune femme. Il donne des richesses. Les Moabites, qui l’appelaient Baalphégor, l’adoraient sur le mont Phégor.",
+    "vue": 102,
+    "commentaire": "Baal de Peor figure au livre des Nombres (25). Machiavel en a fait un démon venu essayer le mariage sur terre. La gravure le montre sur une chaise percée.",
+    "aspects": [
+      "humain"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 103",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 102,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "belzebuth": {
+    "nom": "Belzébuth",
+    "variantes": [
+      "Béelzéboul",
+      "Baal-Zeboub"
+    ],
+    "nature": "Prince des démons",
+    "gravure": true,
+    "weyer": false,
+    "notice": "prince des démons, selon les Écritures ; le premier en pouvoir et en crime après Satan, selon Milton ; chef suprême de l’empire infernal, selon la plupart des démonographes. Son nom signifie seigneur des mouches.",
+    "vue": 102,
+    "commentaire": "Dieu d’Eqrôn au deuxième livre des Rois, prince des démons dans les Évangiles. « Seigneur des mouches » est peut-être une déformation injurieuse d’un nom signifiant « Baal le prince ».",
+    "aspects": [
+      "mouche"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 103",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 102,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "buer": {
+    "nom": "Buer",
+    "variantes": [],
+    "nature": "Grand président",
+    "gravure": true,
+    "weyer": true,
+    "notice": "démon de seconde classe, président aux enfers ; il a la forme d’une étoile ou d’une roue à cinq branches, et s’avance en roulant sur lui-même. Il enseigne la philosophie, la logique et les vertus des herbes médicinales. […] Il commande cinquante légions.",
+    "vue": 136,
+    "commentaire": "Weyer écrit « conspicitur in signo * » et imprime un astérisque. Le Dictionnaire en fait une étoile, puis une roue. La gravure fait le reste. La Goetia préfère le Sagittaire.",
+    "aspects": [
+      "étoile",
+      "lion",
+      "bouc"
+    ],
+    "goetia": {
+      "numero": 10,
+      "rang": "président",
+      "legions": 50
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 137",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 136,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 10",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "caacrinolaas": {
+    "nom": "Caacrinolaas",
+    "variantes": [
+      "Glasya-Labolas",
+      "Caassimolar"
+    ],
+    "nature": "Grand président",
+    "gravure": true,
+    "weyer": true,
+    "notice": "nommé aussi Caassimolar et Glassialabolas, grand président aux enfers. Il se présente sous la forme d’un chien, et il en a la démarche, avec des ailes de griffon. Il donne la connaissance des arts libéraux, et, par un bizarre contraste, il inspire les homicides. […] commande trente-six légions.",
+    "vue": 139,
+    "commentaire": "Trois noms pour une seule notice : l’instabilité des graphies trahit la copie manuscrite.",
+    "aspects": [
+      "chien",
+      "griffon"
+    ],
+    "goetia": {
+      "numero": 25,
+      "rang": "président et comte",
+      "legions": 36
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 140",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 139,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 25",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "caym": {
+    "nom": "Caym",
+    "variantes": [
+      "Camio",
+      "Caim"
+    ],
+    "nature": "Grand président",
+    "gravure": true,
+    "weyer": true,
+    "notice": "démon de classe supérieure, grand président aux enfers ; il se montre habituellement sous la figure d’un merle. Lorsqu’il paraît en forme humaine, il répond du milieu d’un brasier ardent ; il porte à la main un sabre effilé. C’est, dit-on, le plus habile sophiste de l’enfer.",
+    "vue": 160,
+    "commentaire": "Il comprend le langage des oiseaux et des chiens. La gravure lui donne l’allure d’un élégant, sabre au côté.",
+    "aspects": [
+      "merle",
+      "humain"
+    ],
+    "goetia": {
+      "numero": 53,
+      "rang": "président",
+      "legions": 30
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 161",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 160,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 53",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "deumus": {
+    "nom": "Deumus",
+    "variantes": [
+      "Deumo"
+    ],
+    "nature": "Divinité indienne défigurée",
+    "gravure": true,
+    "weyer": false,
+    "notice": "divinité des habitants de Calicut au Malabar. Cette divinité, qui n’est qu’un diable adoré sous le nom de Deumus, a une couronne, quatre cornes à la tête et quatre dents crochues à la bouche.",
+    "vue": 222,
+    "commentaire": "L’image remonte aux récits de voyage du XVIe siècle, qui décrivent un temple de Calicut à travers l’iconographie chrétienne du diable. L’article documente un regard européen, pas une religion indienne.",
+    "aspects": [
+      "humain",
+      "coq"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 223",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 222,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "flauros": {
+    "nom": "Flauros",
+    "variantes": [
+      "Haures",
+      "Hauras"
+    ],
+    "nature": "Grand général",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand général aux enfers. Il se fait voir sous la figure d’un terrible léopard. […] commande vingt légions.",
+    "vue": 291,
+    "commentaire": "Le nombre de légions change d’un livre à l’autre : vingt ici, trente-six dans la Goetia.",
+    "aspects": [
+      "léopard"
+    ],
+    "goetia": {
+      "numero": 64,
+      "rang": "duc",
+      "legions": 36
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 292",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 291,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 64",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "furfur": {
+    "nom": "Furfur",
+    "variantes": [],
+    "nature": "Comte",
+    "gravure": true,
+    "weyer": true,
+    "notice": "comte aux enfers. Il se fait voir sous la forme d’un cerf avec une queue enflammée ; il ne dit que des mensonges, à moins qu’il ne soit enfermé dans un triangle. […] Vingt-six légions sont sous ses ordres.",
+    "vue": 303,
+    "commentaire": "Le latin furfur signifie « son de blé ». Certains y voient une altération de furcifer, « vaurien ». L’explication reste une conjecture.",
+    "aspects": [
+      "cerf"
+    ],
+    "goetia": {
+      "numero": 34,
+      "rang": "comte",
+      "legions": 26
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 304",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 303,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 34",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "ipes": {
+    "nom": "Ipès",
+    "variantes": [
+      "Ipos",
+      "Ayperos"
+    ],
+    "nature": "Prince et comte",
+    "gravure": true,
+    "weyer": true,
+    "notice": "ou Ayperos, prince et comte de l’enfer ; il apparaît sous la forme d’un ange, quelquefois sous celle d’un lion, avec la tête et les pattes d’une oie et une queue de lièvre, ce qui est un peu court ; il connaît le passé et l’avenir, donne du génie et de l’audace aux hommes, et commande trente-six légions.",
+    "vue": 379,
+    "commentaire": "« Ce qui est un peu court » : la remarque sur la queue de lièvre est de Collin de Plancy.",
+    "aspects": [
+      "ange",
+      "lion",
+      "oie",
+      "lièvre"
+    ],
+    "goetia": {
+      "numero": 22,
+      "rang": "comte et prince",
+      "legions": 36
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 380",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 379,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 22",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "leonard": {
+    "nom": "Léonard",
+    "variantes": [
+      "Maître Léonard"
+    ],
+    "nature": "Président du sabbat",
+    "gravure": true,
+    "weyer": false,
+    "notice": "démon des premiers ordres, grand maître des sabbats, chef des démons subalternes, inspecteur général de la sorcellerie, de la magie noire et des sorciers. […] Il préside au sabbat sous la figure d’un bouc de haute taille ; il a trois cornes sur la tête.",
+    "vue": 417,
+    "commentaire": "Le bouc qui préside appartient aux récits de sabbat du Pays basque, vulgarisés d’après Pierre de Lancre. Il est absent des listes de Weyer.",
+    "aspects": [
+      "bouc"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 418",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 417,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "malphas": {
+    "nom": "Malphas",
+    "variantes": [],
+    "nature": "Grand président",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand président des enfers, qui apparaît sous la forme d’un corbeau. Quand il se montre avec la figure humaine, le son de sa voix est rauque ; il bâtit des citadelles et des tours inexpugnables, renverse les remparts ennemis, fait trouver de bons ouvriers, donne des esprits familiers, reçoit des sacrifices et trompe les sacrificateurs : quarante légions lui obéissent.",
+    "vue": 452,
+    "commentaire": "Les démons bâtisseurs prolongent la légende du Temple construit par des esprits sous la contrainte de Salomon.",
+    "aspects": [
+      "corbeau"
+    ],
+    "goetia": {
+      "numero": 39,
+      "rang": "président",
+      "legions": 40
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 453",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 452,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 39",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "mammon": {
+    "nom": "Mammon",
+    "variantes": [],
+    "nature": "Mot araméen devenu démon",
+    "gravure": true,
+    "weyer": false,
+    "notice": "démon de l’avarice : c’est lui, dit Milton, qui, le premier, apprit aux hommes à déchirer le sein de la terre pour en arracher les trésors.",
+    "vue": 452,
+    "commentaire": "L’araméen mamona désigne la richesse. Le personnage naît de la phrase « Vous ne pouvez servir Dieu et Mammon » (Matthieu 6, 24), lue comme un nom propre.",
+    "aspects": [
+      "humain"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 453",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 452,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "moloch": {
+    "nom": "Moloch",
+    "variantes": [
+      "Molek"
+    ],
+    "nature": "Culte biblique",
+    "gravure": true,
+    "weyer": false,
+    "notice": "prince du pays des larmes, membre du conseil infernal. Il était adoré par les Ammonites sous la figure d’une statue de bronze assise dans un trône de même métal, ayant une tête de veau surmontée d’une couronne royale.",
+    "vue": 483,
+    "commentaire": "Les spécialistes se demandent si l’hébreu molek désigne un dieu ou un type de sacrifice. La statue de bronze creuse vient de textes tardifs, juifs et grecs.",
+    "aspects": [
+      "taureau"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 484",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 483,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "nybbas": {
+    "nom": "Nybbas",
+    "variantes": [
+      "Nibhaz"
+    ],
+    "nature": "Dieu étranger devenu démon",
+    "gravure": true,
+    "weyer": false,
+    "notice": "démon d’un ordre inférieur, grand paradiste de la cour infernale. Il a aussi l’intendance des visions et des songes. On le traite avec assez peu d’égards, le regardant comme bateleur et charlatan.",
+    "vue": 509,
+    "commentaire": "Nibhaz est cité une seule fois dans la Bible (2 Rois 17, 31) comme dieu des Avvites.",
+    "aspects": [
+      "humain"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 510",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 509,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "orobas": {
+    "nom": "Orobas",
+    "variantes": [],
+    "nature": "Grand prince",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand prince du sombre empire. On le voit sous la forme d’un beau cheval. […] Il découvre le mensonge, accorde des dignités et des emplois, réconcilie les ennemis, et a sous ses ordres vingt légions.",
+    "vue": 523,
+    "commentaire": "Weyer et la Goetia insistent sur sa loyauté : il ne laisse pas tenter celui qui l’appelle.",
+    "aspects": [
+      "cheval"
+    ],
+    "goetia": {
+      "numero": 55,
+      "rang": "prince",
+      "legions": 20
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 524",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 523,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 55",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "ronwe": {
+    "nom": "Ronwe",
+    "variantes": [
+      "Ronove"
+    ],
+    "nature": "Marquis et comte",
+    "gravure": true,
+    "weyer": true,
+    "notice": "marquis et comte de l’enfer, qui apparaît sous la forme d’un monstre ; il donne à ses adeptes la connaissance des langues et la bienveillance de tout le monde. Dix-neuf cohortes infernales sont sous ses ordres.",
+    "vue": 597,
+    "commentaire": "Aucun catalogue ne précise l’apparence du « monstre ». Le dessinateur a donc inventé.",
+    "aspects": [
+      "monstre"
+    ],
+    "goetia": {
+      "numero": 27,
+      "rang": "marquis et comte",
+      "legions": 19
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 598",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 597,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 27",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "scox": {
+    "nom": "Scox",
+    "variantes": [
+      "Shax",
+      "Chax"
+    ],
+    "nature": "Duc et marquis",
+    "gravure": true,
+    "weyer": true,
+    "notice": "ou Chax, duc et grand marquis des enfers. Il a la voix rauque, l’esprit porté au mensonge ; il se présente sous la forme d’une cigogne. Il vole l’argent dans les maisons qui en possèdent et ne restitue qu’au bout de douze cents ans.",
+    "vue": 614,
+    "commentaire": "La restitution après douze cents ans figure déjà chez Weyer.",
+    "aspects": [
+      "cigogne"
+    ],
+    "goetia": {
+      "numero": 44,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 615",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 614,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 44",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "stolas": {
+    "nom": "Stolas",
+    "variantes": [
+      "Stolos"
+    ],
+    "nature": "Grand prince",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand prince des enfers, qui apparaît sous la forme d’un hibou ; lorsqu’il prend celle d’un homme et qu’il se montre devant l’exorciste, il enseigne l’astronomie, ainsi que les propriétés des plantes et la valeur des pierres précieuses. Vingt-six légions le reconnaissent pour général.",
+    "vue": 648,
+    "commentaire": "Weyer parle d’un nycticorax, oiseau de nuit mal identifié : hibou ou corbeau de nuit. La couronne et les longues pattes viennent de la gravure.",
+    "aspects": [
+      "hibou",
+      "humain"
+    ],
+    "goetia": {
+      "numero": 36,
+      "rang": "prince",
+      "legions": 26
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 649",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 648,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 36",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "ukobach": {
+    "nom": "Ukobach",
+    "variantes": [],
+    "nature": "Démon subalterne",
+    "gravure": true,
+    "weyer": false,
+    "notice": "démon d’un ordre inférieur. Il se montre toujours avec un corps enflammé ; on le dit inventeur des fritures et des feux d’artifice. Il est chargé par Belzébuth d’entretenir l’huile dans les chaudières infernales.",
+    "vue": 685,
+    "commentaire": "Il est inconnu de Weyer et de la Goetia. L’article relève de la satire.",
+    "aspects": [
+      "feu"
+    ],
+    "categorie": "Figures du Dictionnaire infernal",
+    "traditions": [
+      "Démonologie européenne (réception)"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 686",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 685,
+        "verification": "hérité",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "volac": {
+    "nom": "Volac",
+    "variantes": [
+      "Valac",
+      "Ualac"
+    ],
+    "nature": "Grand président",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand président aux enfers ; il apparaît sous la forme d’un enfant avec des ailes d’ange, monté sur un dragon à deux têtes. Il connaît la demeure des planètes et la retraite des serpents. Trente légions lui obéissent.",
+    "vue": 709,
+    "commentaire": "Trente légions ici, trente-huit dans la Goetia. L’image de l’enfant ailé est ancienne et stable.",
+    "aspects": [
+      "enfant",
+      "ange",
+      "dragon"
+    ],
+    "goetia": {
+      "numero": 62,
+      "rang": "président",
+      "legions": 38
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 710",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 709,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 62",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "wall": {
+    "nom": "Wall",
+    "variantes": [
+      "Uvall",
+      "Vual"
+    ],
+    "nature": "Grand-duc",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand et puissant duc du sombre empire ; il a la forme d’un dromadaire haut et terrible ; s’il prend figure humaine, il parle égyptien ; il connaît le présent, le passé et l’avenir ; il était de l’ordre des puissances. Trente-six légions sont sous ses ordres.",
+    "vue": 713,
+    "commentaire": "La Goetia précise qu’il parle l’égyptien, « mais pas parfaitement ».",
+    "aspects": [
+      "dromadaire"
+    ],
+    "goetia": {
+      "numero": 47,
+      "rang": "duc",
+      "legions": 37
+    },
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 714",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 713,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 47",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ]
+  },
+  "zaebos": {
+    "nom": "Zaebos",
+    "variantes": [
+      "Zaleos",
+      "Sallos",
+      "Saleos"
+    ],
+    "nature": "Grand comte",
+    "gravure": true,
+    "weyer": true,
+    "notice": "grand comte des enfers. Il a la figure d’un beau soldat monté sur un crocodile ; sa tête est ornée d’une couronne ducale. Il est doux de caractère.",
+    "vue": 724,
+    "commentaire": "Il reprend le Zaleos ou Saleos de Weyer et de la Goetia, dont les copistes ont brouillé l’initiale. Le Dictionnaire le qualifie de comte ; la notice 19 de la Goetia de 1916 lui donne le rang de duc et trente légions. Les deux textes décrivent un soldat couronné monté sur un crocodile.",
+    "aspects": [
+      "soldat",
+      "crocodile",
+      "cavalier"
+    ],
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Démonologie européenne (réception)",
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XIXe siècle (édition)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "dictionnaire-infernal",
+        "repere": "Vue 725",
+        "edition": "Collin de Plancy, 1863",
+        "vue": 724,
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "de-praestigiis-daemonum",
+        "repere": "Pseudomonarchia daemonum",
+        "edition": "Weyer, 1577",
+        "verification": "hérité",
+        "statut": "croyance"
+      },
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 19",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "goetia": {
+      "numero": 19,
+      "rang": "duc",
+      "legions": 30
+    }
+  },
+  "agares": {
+    "nom": "Agares",
+    "variantes": [
+      "Agreas"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 2,
+      "rang": "duc",
+      "legions": 31
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 2",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "vieillard",
+      "crocodile",
+      "rapace"
+    ],
+    "attributs": [
+      "langues",
+      "séismes"
+    ],
+    "commentaire": "La notice 2 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "vassago": {
+    "nom": "Vassago",
+    "variantes": [],
+    "nature": "Prince, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 3,
+      "rang": "prince",
+      "legions": 26
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 3",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "divination",
+      "objets perdus"
+    ],
+    "commentaire": "La notice 3 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "samigina": {
+    "nom": "Samigina",
+    "variantes": [
+      "Gamigin"
+    ],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 4,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 4",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "cheval",
+      "âne",
+      "humain"
+    ],
+    "attributs": [
+      "arts libéraux",
+      "âmes des morts"
+    ],
+    "commentaire": "La notice 4 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "marbas": {
+    "nom": "Marbas",
+    "variantes": [],
+    "nature": "Président, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 5,
+      "rang": "président",
+      "legions": 36
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 5",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "lion",
+      "humain"
+    ],
+    "attributs": [
+      "arts mécaniques",
+      "maladies"
+    ],
+    "commentaire": "La notice 5 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "valefor": {
+    "nom": "Valefor",
+    "variantes": [],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 6,
+      "rang": "duc",
+      "legions": 10
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 6",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "lion",
+      "âne"
+    ],
+    "attributs": [
+      "familier",
+      "vol"
+    ],
+    "commentaire": "La notice 6 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "paimon": {
+    "nom": "Paimon",
+    "variantes": [],
+    "nature": "Roi, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 9,
+      "rang": "roi",
+      "legions": 200
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 9",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "dromadaire",
+      "couronne"
+    ],
+    "attributs": [
+      "arts",
+      "sciences",
+      "dignités"
+    ],
+    "commentaire": "La notice 9 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "gusion": {
+    "nom": "Gusion",
+    "variantes": [],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 11,
+      "rang": "duc",
+      "legions": 40
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 11",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "Xenopilus"
+    ],
+    "attributs": [
+      "divination",
+      "réconciliation"
+    ],
+    "commentaire": "La notice 11 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "sitri": {
+    "nom": "Sitri",
+    "variantes": [],
+    "nature": "Prince, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 12,
+      "rang": "prince",
+      "legions": 60
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 12",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "léopard",
+      "griffon",
+      "humain"
+    ],
+    "attributs": [
+      "amour"
+    ],
+    "commentaire": "La notice 12 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "beleth": {
+    "nom": "Beleth",
+    "variantes": [
+      "Bileth",
+      "Bilet"
+    ],
+    "nature": "Roi, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 13,
+      "rang": "roi",
+      "legions": 85
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 13",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "cavalier",
+      "cheval"
+    ],
+    "attributs": [
+      "amour"
+    ],
+    "commentaire": "La notice 13 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "leraje": {
+    "nom": "Leraje",
+    "variantes": [
+      "Leraikha",
+      "Leraie"
+    ],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 14,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 14",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "archer"
+    ],
+    "attributs": [
+      "guerres",
+      "blessures"
+    ],
+    "commentaire": "La notice 14 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "zepar": {
+    "nom": "Zepar",
+    "variantes": [],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 16,
+      "rang": "duc",
+      "legions": 26
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 16",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "soldat"
+    ],
+    "attributs": [
+      "amour",
+      "stérilité"
+    ],
+    "commentaire": "La notice 16 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "botis": {
+    "nom": "Botis",
+    "variantes": [],
+    "nature": "Président et comte, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 17,
+      "rang": "président et comte",
+      "legions": 60
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 17",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "vipère",
+      "humain",
+      "cornes"
+    ],
+    "attributs": [
+      "divination",
+      "réconciliation"
+    ],
+    "commentaire": "La notice 17 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "bathin": {
+    "nom": "Bathin",
+    "variantes": [],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 18,
+      "rang": "duc",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 18",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "serpent",
+      "cheval"
+    ],
+    "attributs": [
+      "plantes",
+      "pierres",
+      "déplacements"
+    ],
+    "commentaire": "La notice 18 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "purson": {
+    "nom": "Purson",
+    "variantes": [],
+    "nature": "Roi, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 20,
+      "rang": "roi",
+      "legions": 22
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 20",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "lion",
+      "ours",
+      "vipère"
+    ],
+    "attributs": [
+      "divination",
+      "trésors"
+    ],
+    "commentaire": "La notice 20 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "marax": {
+    "nom": "Marax",
+    "variantes": [],
+    "nature": "Comte et président, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 21,
+      "rang": "comte et président",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 21",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "taureau",
+      "humain"
+    ],
+    "attributs": [
+      "astronomie",
+      "arts libéraux"
+    ],
+    "commentaire": "La notice 21 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "aim": {
+    "nom": "Aim",
+    "variantes": [],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 23,
+      "rang": "duc",
+      "legions": 26
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 23",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "serpent",
+      "veau"
+    ],
+    "attributs": [
+      "incendies",
+      "secrets"
+    ],
+    "commentaire": "La notice 23 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "naberius": {
+    "nom": "Naberius",
+    "variantes": [],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 24,
+      "rang": "marquis",
+      "legions": 19
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 24",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "grue"
+    ],
+    "attributs": [
+      "rhétorique",
+      "honneurs"
+    ],
+    "commentaire": "La notice 24 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "bune": {
+    "nom": "Buné",
+    "variantes": [
+      "Bimé",
+      "Bim"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 26,
+      "rang": "duc",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 26",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "dragon",
+      "chien",
+      "griffon",
+      "humain"
+    ],
+    "attributs": [
+      "sépultures",
+      "richesses",
+      "éloquence"
+    ],
+    "commentaire": "La notice 26 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "berith": {
+    "nom": "Berith",
+    "variantes": [
+      "Beale",
+      "Beal",
+      "Bofry",
+      "Bolfry"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 28,
+      "rang": "duc",
+      "legions": 26
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 28",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "soldat",
+      "cheval",
+      "couronne"
+    ],
+    "attributs": [
+      "divination",
+      "transmutation"
+    ],
+    "commentaire": "La notice 28 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "forneus": {
+    "nom": "Forneus",
+    "variantes": [],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 30,
+      "rang": "marquis",
+      "legions": 29
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 30",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "monstre marin"
+    ],
+    "attributs": [
+      "rhétorique",
+      "langues"
+    ],
+    "commentaire": "La notice 30 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "foras": {
+    "nom": "Foras",
+    "variantes": [],
+    "nature": "Président, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 31,
+      "rang": "président",
+      "legions": 29
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 31",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain"
+    ],
+    "attributs": [
+      "logique",
+      "éthique",
+      "plantes",
+      "pierres"
+    ],
+    "commentaire": "La notice 31 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "gaap": {
+    "nom": "Gaap",
+    "variantes": [
+      "Gäap"
+    ],
+    "nature": "Président et prince, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 33,
+      "rang": "président et prince",
+      "legions": 66
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 33",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain"
+    ],
+    "attributs": [
+      "philosophie",
+      "arts libéraux",
+      "déplacements"
+    ],
+    "commentaire": "La notice 33 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "marchosias": {
+    "nom": "Marchosias",
+    "variantes": [],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 35,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 35",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "loup",
+      "griffon",
+      "serpent",
+      "humain"
+    ],
+    "attributs": [
+      "combat"
+    ],
+    "commentaire": "La notice 35 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "phenex": {
+    "nom": "Phenex",
+    "variantes": [
+      "Pheynix"
+    ],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 37,
+      "rang": "marquis",
+      "legions": 20
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 37",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "phénix",
+      "humain"
+    ],
+    "attributs": [
+      "poésie",
+      "sciences"
+    ],
+    "commentaire": "La notice 37 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "halphas": {
+    "nom": "Halphas",
+    "variantes": [
+      "Malthus",
+      "Malthous",
+      "Malthas"
+    ],
+    "nature": "Comte, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 38,
+      "rang": "comte",
+      "legions": 26
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 38",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "pigeon"
+    ],
+    "attributs": [
+      "fortifications"
+    ],
+    "commentaire": "La notice 38 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "raum": {
+    "nom": "Raum",
+    "variantes": [
+      "Räum"
+    ],
+    "nature": "Comte, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 40,
+      "rang": "comte",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 40",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "corbeau",
+      "humain"
+    ],
+    "attributs": [
+      "trésors",
+      "divination"
+    ],
+    "commentaire": "La notice 40 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "focalor": {
+    "nom": "Focalor",
+    "variantes": [
+      "Forcalor",
+      "Furcalor"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 41,
+      "rang": "duc",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 41",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "griffon"
+    ],
+    "attributs": [
+      "vents",
+      "mers"
+    ],
+    "commentaire": "La notice 41 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "vepar": {
+    "nom": "Vepar",
+    "variantes": [
+      "Vephar"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 42,
+      "rang": "duc",
+      "legions": 29
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 42",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "sirène"
+    ],
+    "attributs": [
+      "eaux",
+      "navigation"
+    ],
+    "commentaire": "La notice 42 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "sabnock": {
+    "nom": "Sabnock",
+    "variantes": [
+      "Savnok"
+    ],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 43,
+      "rang": "marquis",
+      "legions": 50
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 43",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "soldat",
+      "lion",
+      "cheval"
+    ],
+    "attributs": [
+      "fortifications",
+      "blessures"
+    ],
+    "commentaire": "La notice 43 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "vine": {
+    "nom": "Viné",
+    "variantes": [
+      "Vinea"
+    ],
+    "nature": "Roi et comte, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 45,
+      "rang": "roi et comte",
+      "legions": 36
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 45",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "lion",
+      "cheval",
+      "vipère"
+    ],
+    "attributs": [
+      "divination",
+      "fortifications"
+    ],
+    "commentaire": "La notice 45 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "bifrons": {
+    "nom": "Bifrons",
+    "variantes": [
+      "Bifröus",
+      "Bifrovs"
+    ],
+    "nature": "Comte, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 46,
+      "rang": "comte",
+      "legions": 6
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 46",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "monstre",
+      "humain"
+    ],
+    "attributs": [
+      "astrologie",
+      "géométrie",
+      "sépultures"
+    ],
+    "commentaire": "La notice 46 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "haagenti": {
+    "nom": "Haagenti",
+    "variantes": [],
+    "nature": "Président, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 48,
+      "rang": "président",
+      "legions": 33
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 48",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "taureau",
+      "griffon",
+      "humain"
+    ],
+    "attributs": [
+      "transmutation",
+      "savoirs"
+    ],
+    "commentaire": "La notice 48 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "crocell": {
+    "nom": "Crocell",
+    "variantes": [
+      "Crokel"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 49,
+      "rang": "duc",
+      "legions": 48
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 49",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "ange"
+    ],
+    "attributs": [
+      "géométrie",
+      "eaux"
+    ],
+    "commentaire": "La notice 49 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "furcas": {
+    "nom": "Furcas",
+    "variantes": [],
+    "nature": "Chevalier, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 50,
+      "rang": "chevalier",
+      "legions": 20
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 50",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "vieillard",
+      "cheval"
+    ],
+    "attributs": [
+      "philosophie",
+      "rhétorique",
+      "astrologie"
+    ],
+    "commentaire": "La notice 50 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "balam": {
+    "nom": "Balam",
+    "variantes": [
+      "Balaam"
+    ],
+    "nature": "Roi, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 51,
+      "rang": "roi",
+      "legions": 40
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 51",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "taureau",
+      "humain",
+      "bélier",
+      "ours",
+      "serpent"
+    ],
+    "attributs": [
+      "divination",
+      "invisibilité"
+    ],
+    "commentaire": "La notice 51 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "murmur": {
+    "nom": "Murmur",
+    "variantes": [
+      "Murmus",
+      "Murmux"
+    ],
+    "nature": "Duc et comte, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 54,
+      "rang": "duc et comte",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 54",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "guerrier",
+      "griffon"
+    ],
+    "attributs": [
+      "philosophie",
+      "âmes des morts"
+    ],
+    "commentaire": "La notice 54 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "gremory": {
+    "nom": "Gremory",
+    "variantes": [
+      "Gamori"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 56,
+      "rang": "duc",
+      "legions": 26
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 56",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "femme",
+      "chameau",
+      "couronne"
+    ],
+    "attributs": [
+      "divination",
+      "trésors"
+    ],
+    "commentaire": "La notice 56 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "ose": {
+    "nom": "Osé",
+    "variantes": [
+      "Oso",
+      "Voso"
+    ],
+    "nature": "Président, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 57,
+      "rang": "président",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 57",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "léopard",
+      "humain"
+    ],
+    "attributs": [
+      "arts libéraux",
+      "métamorphoses"
+    ],
+    "commentaire": "La notice 57 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "amy": {
+    "nom": "Amy",
+    "variantes": [
+      "Avnas"
+    ],
+    "nature": "Président, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 58,
+      "rang": "président",
+      "legions": 36
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 58",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "feu",
+      "humain"
+    ],
+    "attributs": [
+      "astrologie",
+      "arts libéraux"
+    ],
+    "commentaire": "La notice 58 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "oriax": {
+    "nom": "Oriax",
+    "variantes": [
+      "Orias"
+    ],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 59,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 59",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "lion",
+      "cheval",
+      "serpent"
+    ],
+    "attributs": [
+      "astrologie",
+      "métamorphoses"
+    ],
+    "commentaire": "La notice 59 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "vapula": {
+    "nom": "Vapula",
+    "variantes": [
+      "Naphula"
+    ],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 60,
+      "rang": "duc",
+      "legions": 36
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 60",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "lion",
+      "griffon"
+    ],
+    "attributs": [
+      "métiers",
+      "philosophie"
+    ],
+    "commentaire": "La notice 60 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "zagan": {
+    "nom": "Zagan",
+    "variantes": [],
+    "nature": "Roi et président, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 61,
+      "rang": "roi et président",
+      "legions": 33
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 61",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "taureau",
+      "griffon",
+      "humain"
+    ],
+    "attributs": [
+      "transmutation"
+    ],
+    "commentaire": "La notice 61 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "andrealphus": {
+    "nom": "Andrealphus",
+    "variantes": [],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 65,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 65",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "paon",
+      "humain"
+    ],
+    "attributs": [
+      "géométrie",
+      "astronomie"
+    ],
+    "commentaire": "La notice 65 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "cimejes": {
+    "nom": "Cimejes",
+    "variantes": [
+      "Cimeies",
+      "Kimaris"
+    ],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 66,
+      "rang": "marquis",
+      "legions": 20
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 66",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "guerrier",
+      "cheval"
+    ],
+    "attributs": [
+      "grammaire",
+      "logique",
+      "rhétorique"
+    ],
+    "commentaire": "La notice 66 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "decarabia": {
+    "nom": "Decarabia",
+    "variantes": [],
+    "nature": "Marquis, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 69,
+      "rang": "marquis",
+      "legions": 30
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 69",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "étoile",
+      "pentacle",
+      "humain"
+    ],
+    "attributs": [
+      "oiseaux",
+      "pierres"
+    ],
+    "commentaire": "La notice 69 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "seere": {
+    "nom": "Seere",
+    "variantes": [
+      "Sear",
+      "Seir"
+    ],
+    "nature": "Prince, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 70,
+      "rang": "prince",
+      "legions": 26
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 70",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "cheval ailé"
+    ],
+    "attributs": [
+      "déplacements",
+      "trésors"
+    ],
+    "commentaire": "La notice 70 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "dantalion": {
+    "nom": "Dantalion",
+    "variantes": [],
+    "nature": "Duc, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 71,
+      "rang": "duc",
+      "legions": 36
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 71",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "visages multiples",
+      "livre"
+    ],
+    "attributs": [
+      "arts",
+      "pensées",
+      "visions"
+    ],
+    "commentaire": "La notice 71 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "andromalius": {
+    "nom": "Andromalius",
+    "variantes": [],
+    "nature": "Comte, dans la Goetia",
+    "categorie": "Esprits des grimoires",
+    "traditions": [
+      "Magie salomonienne"
+    ],
+    "periodes": [
+      "XXe siècle (édition)"
+    ],
+    "goetia": {
+      "numero": 72,
+      "rang": "comte",
+      "legions": 36
+    },
+    "sources": [
+      {
+        "doc": "goetia-1916",
+        "repere": "Catalogue Shemhamphorash, notice n° 72",
+        "url": "https://www.gutenberg.org/files/72679/72679-h/72679-h.htm",
+        "edition": "De Laurence, Chicago, 1916",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [
+      "humain",
+      "serpent"
+    ],
+    "attributs": [
+      "vols",
+      "trésors"
+    ],
+    "commentaire": "La notice 72 de la Goetia de 1916 atteste ce nom et lui associe un rang, des légions et des fonctions imaginées par la tradition du grimoire. Les autres témoins restent à comparer."
+  },
+  "aratron": {
+    "nom": "Aratron",
+    "variantes": [
+      "Arathron"
+    ],
+    "nature": "Gouverneur olympique de Saturne",
+    "categorie": "Esprits olympiques",
+    "traditions": [
+      "Magie savante de la Renaissance"
+    ],
+    "periodes": [
+      "XVIe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "arbatel-1575",
+        "repere": "Aphorismes XV à XVII",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm",
+        "edition": "Bâle, 1575 ; transcription latine et traduction de Turner (1655)",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "alchimie",
+      "médecine",
+      "pétrification"
+    ],
+    "commentaire": "L’Arbatel associe Aratron à Saturne. Il appartient à un groupe de sept gouverneurs célestes dont l’action est subordonnée à Dieu dans la cosmologie chrétienne de cet ouvrage. Le texte le distingue des démons infernaux."
+  },
+  "bethor": {
+    "nom": "Bethor",
+    "variantes": [
+      "Bether"
+    ],
+    "nature": "Gouverneur olympique de Jupiter",
+    "categorie": "Esprits olympiques",
+    "traditions": [
+      "Magie savante de la Renaissance"
+    ],
+    "periodes": [
+      "XVIe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "arbatel-1575",
+        "repere": "Aphorismes XV à XVII",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm",
+        "edition": "Bâle, 1575 ; transcription latine et traduction de Turner (1655)",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "dignités",
+      "trésors",
+      "esprits aériens"
+    ],
+    "commentaire": "L’Arbatel associe Bethor à Jupiter. Il appartient à un groupe de sept gouverneurs célestes dont l’action est subordonnée à Dieu dans la cosmologie chrétienne de cet ouvrage. Le texte le distingue des démons infernaux."
+  },
+  "phaleg": {
+    "nom": "Phaleg",
+    "variantes": [
+      "Phalec"
+    ],
+    "nature": "Gouverneur olympique de Mars",
+    "categorie": "Esprits olympiques",
+    "traditions": [
+      "Magie savante de la Renaissance"
+    ],
+    "periodes": [
+      "XVIe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "arbatel-1575",
+        "repere": "Aphorismes XV à XVII",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm",
+        "edition": "Bâle, 1575 ; transcription latine et traduction de Turner (1655)",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "paix",
+      "honneurs militaires"
+    ],
+    "commentaire": "L’Arbatel associe Phaleg à Mars. Il appartient à un groupe de sept gouverneurs célestes dont l’action est subordonnée à Dieu dans la cosmologie chrétienne de cet ouvrage. Le texte le distingue des démons infernaux."
+  },
+  "och": {
+    "nom": "Och",
+    "variantes": [],
+    "nature": "Gouverneur olympique de Soleil",
+    "categorie": "Esprits olympiques",
+    "traditions": [
+      "Magie savante de la Renaissance"
+    ],
+    "periodes": [
+      "XVIe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "arbatel-1575",
+        "repere": "Aphorismes XV à XVII",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm",
+        "edition": "Bâle, 1575 ; transcription latine et traduction de Turner (1655)",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "sagesse",
+      "médecine",
+      "or"
+    ],
+    "commentaire": "L’Arbatel associe Och à Soleil. Il appartient à un groupe de sept gouverneurs célestes dont l’action est subordonnée à Dieu dans la cosmologie chrétienne de cet ouvrage. Le texte le distingue des démons infernaux."
+  },
+  "hagith": {
+    "nom": "Hagith",
+    "variantes": [],
+    "nature": "Gouverneur olympique de Vénus",
+    "categorie": "Esprits olympiques",
+    "traditions": [
+      "Magie savante de la Renaissance"
+    ],
+    "periodes": [
+      "XVIe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "arbatel-1575",
+        "repere": "Aphorismes XV à XVII",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm",
+        "edition": "Bâle, 1575 ; transcription latine et traduction de Turner (1655)",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "beauté",
+      "transmutation"
+    ],
+    "commentaire": "L’Arbatel associe Hagith à Vénus. Il appartient à un groupe de sept gouverneurs célestes dont l’action est subordonnée à Dieu dans la cosmologie chrétienne de cet ouvrage. Le texte le distingue des démons infernaux."
+  },
+  "ophiel": {
+    "nom": "Ophiel",
+    "variantes": [],
+    "nature": "Gouverneur olympique de Mercure",
+    "categorie": "Esprits olympiques",
+    "traditions": [
+      "Magie savante de la Renaissance"
+    ],
+    "periodes": [
+      "XVIe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "arbatel-1575",
+        "repere": "Aphorismes XV à XVII",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm",
+        "edition": "Bâle, 1575 ; transcription latine et traduction de Turner (1655)",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "arts",
+      "alchimie"
+    ],
+    "commentaire": "L’Arbatel associe Ophiel à Mercure. Il appartient à un groupe de sept gouverneurs célestes dont l’action est subordonnée à Dieu dans la cosmologie chrétienne de cet ouvrage. Le texte le distingue des démons infernaux."
+  },
+  "phul": {
+    "nom": "Phul",
+    "variantes": [
+      "Phvl"
+    ],
+    "nature": "Gouverneur olympique de Lune",
+    "categorie": "Esprits olympiques",
+    "traditions": [
+      "Magie savante de la Renaissance"
+    ],
+    "periodes": [
+      "XVIe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "arbatel-1575",
+        "repere": "Aphorismes XV à XVII",
+        "url": "https://www.esotericarchives.com/solomon/arbatel.htm",
+        "edition": "Bâle, 1575 ; transcription latine et traduction de Turner (1655)",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "argent",
+      "esprits aquatiques"
+    ],
+    "commentaire": "L’Arbatel associe Phul à Lune. Il appartient à un groupe de sept gouverneurs célestes dont l’action est subordonnée à Dieu dans la cosmologie chrétienne de cet ouvrage. Le texte le distingue des démons infernaux."
+  },
+  "henoch-semyaza": {
+    "nom": "Semyaza",
+    "variantes": [
+      "Semjâzâ",
+      "Samîazâz"
+    ],
+    "nature": "Chef des veilleurs rebelles",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le chapitre VI présente Semyaza comme le chef des anges qui descendent sur le mont Hermon. Le chapitre X raconte son châtiment. Les formes de son nom varient selon les témoins."
+  },
+  "henoch-arakib": {
+    "nom": "Arakib",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-aramiel": {
+    "nom": "Aramiel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-kokabiel": {
+    "nom": "Kôkabiel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-tamiel": {
+    "nom": "Tamiel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-ramiel": {
+    "nom": "Ramiel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-daniel": {
+    "nom": "Daniel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-ezeqiel": {
+    "nom": "Ezéqiel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-baraqiel": {
+    "nom": "Baraqiel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-asael": {
+    "nom": "Asaël",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-annaros": {
+    "nom": "Annaros",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-batariel": {
+    "nom": "Batariel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-ananiel": {
+    "nom": "Ananiel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-zaqile": {
+    "nom": "Zaqilê",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-samsapeel": {
+    "nom": "Samsapeel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-satariel": {
+    "nom": "Satariel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-touriel": {
+    "nom": "Touriel",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-yomeyal": {
+    "nom": "Yomeyal",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-arazeyal": {
+    "nom": "Arazeyal",
+    "variantes": [],
+    "nature": "Veilleur nommé dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VI, 7–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
+  },
+  "henoch-azazel": {
+    "nom": "Azazel",
+    "variantes": [],
+    "nature": "Ange rebelle dans 1 Hénoch",
+    "categorie": "Anges déchus",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch VIII, 1 ; IX, 6 ; X, 4–8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "métallurgie",
+      "parures"
+    ],
+    "commentaire": "Le récit attribue à Azazel la transmission de techniques interdites aux humains. La relation avec Asaël et avec le nom du Lévitique est une question d’histoire textuelle : elle n’est pas assimilée ici sans examen des témoins."
+  },
+  "henoch-uriel": {
+    "nom": "Uriel",
+    "variantes": [],
+    "nature": "Saint ange dans 1 Hénoch",
+    "categorie": "Anges et archanges",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch XX, 2",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "monde et Tartare"
+    ],
+    "commentaire": "Le chapitre XX le compte parmi les saints anges et lui attribue une fonction dans la cosmologie du récit. La fiche se limite ici à cette attestation, sans extrapoler aux autres traditions."
+  },
+  "henoch-raphael": {
+    "nom": "Raphaël",
+    "variantes": [
+      "Raphael"
+    ],
+    "nature": "Saint ange dans 1 Hénoch",
+    "categorie": "Anges et archanges",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch XX, 3",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "âmes humaines"
+    ],
+    "commentaire": "Le chapitre XX le compte parmi les saints anges et lui attribue une fonction dans la cosmologie du récit. La fiche se limite ici à cette attestation, sans extrapoler aux autres traditions."
+  },
+  "henoch-raguel": {
+    "nom": "Raguel",
+    "variantes": [],
+    "nature": "Saint ange dans 1 Hénoch",
+    "categorie": "Anges et archanges",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch XX, 4",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "luminaires célestes"
+    ],
+    "commentaire": "Le chapitre XX le compte parmi les saints anges et lui attribue une fonction dans la cosmologie du récit. La fiche se limite ici à cette attestation, sans extrapoler aux autres traditions."
+  },
+  "henoch-michael": {
+    "nom": "Michaël",
+    "variantes": [
+      "Michael",
+      "Michel"
+    ],
+    "nature": "Saint ange dans 1 Hénoch",
+    "categorie": "Anges et archanges",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch XX, 5",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "garde du peuple"
+    ],
+    "commentaire": "Le chapitre XX le compte parmi les saints anges et lui attribue une fonction dans la cosmologie du récit. La fiche se limite ici à cette attestation, sans extrapoler aux autres traditions."
+  },
+  "henoch-saraqiel": {
+    "nom": "Saraqiel",
+    "variantes": [
+      "Saraqâêl"
+    ],
+    "nature": "Saint ange dans 1 Hénoch",
+    "categorie": "Anges et archanges",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch XX, 6",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "esprits fautifs"
+    ],
+    "commentaire": "Le chapitre XX le compte parmi les saints anges et lui attribue une fonction dans la cosmologie du récit. L’identité avec les formes Sariel ou Sériel d’autres témoins reste à étudier."
+  },
+  "henoch-gabriel": {
+    "nom": "Gabriel",
+    "variantes": [],
+    "nature": "Saint ange dans 1 Hénoch",
+    "categorie": "Anges et archanges",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch XX, 7",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "paradis et chérubins"
+    ],
+    "commentaire": "Le chapitre XX le compte parmi les saints anges et lui attribue une fonction dans la cosmologie du récit. La fiche se limite ici à cette attestation, sans extrapoler aux autres traditions."
+  },
+  "henoch-remeiel": {
+    "nom": "Remeiel",
+    "variantes": [
+      "Remiel"
+    ],
+    "nature": "Saint ange dans 1 Hénoch",
+    "categorie": "Anges et archanges",
+    "traditions": [
+      "Apocalyptique juive ancienne (1 Hénoch)"
+    ],
+    "periodes": [
+      "Antiquité (tradition textuelle)",
+      "XXe siècle (édition)"
+    ],
+    "sources": [
+      {
+        "doc": "livre-henoch-martin",
+        "repere": "1 Hénoch XX, 8",
+        "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch",
+        "edition": "François Martin et collaborateurs, Paris, 1906",
+        "verification": "transcription",
+        "statut": "croyance"
+      }
+    ],
+    "aspects": [],
+    "attributs": [
+      "résurrection"
+    ],
+    "commentaire": "Le chapitre XX le compte parmi les saints anges et lui attribue une fonction dans la cosmologie du récit. Le verset 8 est placé entre chevrons dans l’édition Martin ; ne pas assimiler sans examen ce nom au Ramiel du chapitre VI."
   }
- },
- "abigor": {
-  "nom": "Abigor",
-  "variantes": [
-   "Eligos",
-   "Abigar"
-  ],
-  "nature": "Grand-duc",
-  "gravure": true,
-  "weyer": true,
-  "notice": "démon d’un ordre supérieur, grand-duc dans la monarchie infernale. Soixante légions marchent sous ses ordres. Il se montre sous la figure d’un beau cavalier portant la lance, l’étendard ou le sceptre ; il répond habilement sur tout ce qui concerne les secrets de la guerre, sait l’avenir, et enseigne aux chefs les moyens de se faire aimer des soldats.",
-  "vue": 16,
-  "commentaire": "Weyer donne les deux noms, Eligor et Abigor. La Goetia ne garde qu’Eligos. La gravure ajoute un cheval ailé et décharné.",
-  "aspects": [
-   "cavalier"
-  ],
-  "goetia": {
-   "numero": 15,
-   "rang": "duc",
-   "legions": 60
-  }
- },
- "adramelech": {
-  "nom": "Adramelech",
-  "variantes": [],
-  "nature": "Dieu étranger devenu démon",
-  "gravure": true,
-  "weyer": false,
-  "notice": "grand chancelier des enfers, intendant de la garde-robe du souverain des démons, président du haut conseil des diables. Il était adoré à Sépharvaïm, ville des Assyriens, qui brûlaient des enfants sur ses autels. Les rabbins disent qu’il se montre sous la figure d’un mulet, et quelquefois sous celle d’un paon.",
-  "vue": 21,
-  "commentaire": "Le nom vient du deuxième livre des Rois (17, 31), où les gens de Sépharvaïm lui sacrifient. La charge d’intendant de la garde-robe est une plaisanterie du XIXe siècle.",
-  "aspects": [
-   "mulet",
-   "paon"
-  ]
- },
- "alocer": {
-  "nom": "Alocer",
-  "variantes": [
-   "Alloces",
-   "Allocer"
-  ],
-  "nature": "Grand-duc",
-  "gravure": true,
-  "weyer": true,
-  "notice": "puissant démon, grand-duc aux enfers ; il se montre vêtu en chevalier, monté sur un cheval énorme ; sa figure rappelle les traits du lion ; il a le teint enflammé, les yeux ardents ; il parle avec gravité ; il enseigne les secrets de l’astronomie et des arts libéraux ; il domine trente-six légions.",
-  "vue": 35,
-  "commentaire": "Le portrait passe presque sans changement de Weyer à la Goetia, puis au Dictionnaire infernal.",
-  "aspects": [
-   "cavalier",
-   "lion"
-  ],
-  "goetia": {
-   "numero": 52,
-   "rang": "duc",
-   "legions": 36
-  }
- },
- "amduscias": {
-  "nom": "Amduscias",
-  "variantes": [
-   "Amdusias",
-   "Amdukias"
-  ],
-  "nature": "Grand-duc",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand-duc aux enfers. Il a la forme d’une licorne ; mais lorsqu’il est évoqué, il se montre sous une figure humaine. Il donne des concerts, si on les lui commande ; on entend alors, sans rien voir, le son des trompettes et des autres instruments de musique. Les arbres s’inclinent à sa voix. Il commande vingt-neuf légions.",
-  "vue": 37,
-  "commentaire": "La licorne est bien dans Weyer. Le dessinateur l’a mise debout, en musicien.",
-  "aspects": [
-   "licorne",
-   "humain"
-  ],
-  "goetia": {
-   "numero": 67,
-   "rang": "duc",
-   "legions": 29
-  }
- },
- "amon": {
-  "nom": "Amon",
-  "variantes": [
-   "Aamon"
-  ],
-  "nature": "Grand marquis",
-  "gravure": true,
-  "weyer": true,
-  "notice": "ou Aamon, grand et puissant marquis de l’empire infernal. Il a la figure d’un loup, avec une queue de serpent ; il vomit de la flamme ; lorsqu’il prend la forme humaine, il n’a de l’homme que le corps ; sa tête ressemble à celle d’un hibou. […] C’est le plus solide des princes des démons. Il sait le passé et l’avenir, et réconcilie, quand il le veut, les amis brouillés. Il commande à quarante légions.",
-  "vue": 41,
-  "commentaire": "Le rapprochement avec le dieu égyptien Amon est tentant par le nom. Aucun des catalogues ne l’explique ainsi.",
-  "aspects": [
-   "loup",
-   "serpent",
-   "hibou"
-  ],
-  "goetia": {
-   "numero": 7,
-   "rang": "marquis",
-   "legions": 40
-  }
- },
- "andras": {
-  "nom": "Andras",
-  "variantes": [],
-  "nature": "Grand marquis",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand marquis aux enfers. On le voit avec le corps d’un ange, la tête d’un chat-huant, à cheval sur un loup noir et portant à la main un sabre pointu. Il apprend à ceux qu’il favorise à tuer leurs ennemis, maîtres et serviteurs ; c’est lui qui élève les discordes et les querelles ; il commande trente légions.",
-  "vue": 45,
-  "commentaire": "L’un des rares articles où le conseil donné est directement homicide.",
-  "aspects": [
-   "ange",
-   "hibou",
-   "cavalier",
-   "loup"
-  ],
-  "goetia": {
-   "numero": 63,
-   "rang": "marquis",
-   "legions": 30
-  }
- },
- "asmodee": {
-  "nom": "Asmodée",
-  "variantes": [
-   "Asmoday",
-   "Asmodaeus",
-   "Ashmedaï"
-  ],
-  "nature": "Démon biblique",
-  "gravure": true,
-  "weyer": true,
-  "notice": "démon destructeur, le même que Samaël, suivant quelques rabbins. Il est surintendant des maisons de jeu. Il sème la dissipation et l’erreur.",
-  "vue": 68,
-  "commentaire": "Il apparaît dans le livre de Tobie, où il tue les sept maris de Sara. Son nom est généralement rapproché de l’avestique aēšma-daēva, « démon de la colère ». Le Talmud le montre maçon malgré lui du Temple de Salomon.",
-  "aspects": [
-   "taureau",
-   "bélier",
-   "humain",
-   "cavalier"
-  ],
-  "goetia": {
-   "numero": 32,
-   "rang": "roi",
-   "legions": 72
-  }
- },
- "astaroth": {
-  "nom": "Astaroth",
-  "variantes": [
-   "Ashtart",
-   "Astarté"
-  ],
-  "nature": "Déesse devenue grand-duc",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand-duc très-puissant aux enfers. Il a la figure d’un ange fort laid, et se montre chevauchant sur un dragon infernal ; il tient à la main gauche une vipère. […] Il est, dit-on, grand trésorier aux enfers.",
-  "vue": 69,
-  "commentaire": "Le nom vient d’Astarté, grande déesse du Levant, par le pluriel biblique ’Ashtarot. La démonologie en a changé le sexe et le rang.",
-  "aspects": [
-   "ange",
-   "dragon",
-   "serpent",
-   "cavalier"
-  ],
-  "goetia": {
-   "numero": 29,
-   "rang": "duc",
-   "legions": 40
-  }
- },
- "barbatos": {
-  "nom": "Barbatos",
-  "variantes": [],
-  "nature": "Comte et duc",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand et puissant démon, comte-duc aux enfers, type de Robin des Bois ; il se montre sous la figure d’un archer ou d’un chasseur ; on le rencontre dans les forêts. Quatre rois sonnent du cor devant lui. […] réduit aujourd’hui à commander trente légions infernales.",
-  "vue": 92,
-  "commentaire": "Le latin de Weyer dit « in signo Sagittarii silvestris » : dans le signe du Sagittaire, ou en archer des bois. Le Dictionnaire en tire Robin des Bois.",
-  "aspects": [
-   "chasseur"
-  ],
-  "goetia": {
-   "numero": 8,
-   "rang": "duc",
-   "legions": 30
-  }
- },
- "behemoth": {
-  "nom": "Béhémoth",
-  "variantes": [],
-  "nature": "Animal biblique",
-  "gravure": true,
-  "weyer": false,
-  "notice": "démon lourd et stupide, malgré ses dignités. Sa force est dans ses reins ; ses domaines sont la gourmandise et les plaisirs du ventre.",
-  "vue": 99,
-  "commentaire": "Dans le livre de Job (40, 15-24), Béhémoth est une bête immense qui montre la puissance du Créateur. Il n’a rien d’un démon dans le texte.",
-  "aspects": [
-   "éléphant"
-  ]
- },
- "belial": {
-  "nom": "Bélial",
-  "variantes": [
-   "Beliar"
-  ],
-  "nature": "Nom hébreu devenu démon",
-  "gravure": false,
-  "weyer": true,
-  "notice": "démon adoré des Sidoniens. L’enfer n’a pas reçu d’esprit plus dissolu, plus crapuleux, plus épris du vice pour le vice même. Si son âme est hideuse et vile, son extérieur est séduisant.",
-  "vue": 100,
-  "commentaire": "L’hébreu beliyya’al signifie à peu près « sans valeur ». Les textes de Qumrân en font le chef des forces des ténèbres. Le Dictionnaire de 1863 ne lui consacre pas de gravure.",
-  "aspects": [
-   "ange"
-  ],
-  "goetia": {
-   "numero": 68,
-   "rang": "roi",
-   "legions": 50
-  }
- },
- "belphegor": {
-  "nom": "Belphégor",
-  "variantes": [
-   "Baal-Peor"
-  ],
-  "nature": "Dieu étranger devenu démon",
-  "gravure": true,
-  "weyer": false,
-  "notice": "démon des découvertes et des inventions ingénieuses. Il prend souvent un corps de jeune femme. Il donne des richesses. Les Moabites, qui l’appelaient Baalphégor, l’adoraient sur le mont Phégor.",
-  "vue": 102,
-  "commentaire": "Baal de Peor figure au livre des Nombres (25). Machiavel en a fait un démon venu essayer le mariage sur terre. La gravure le montre sur une chaise percée.",
-  "aspects": [
-   "humain"
-  ]
- },
- "belzebuth": {
-  "nom": "Belzébuth",
-  "variantes": [
-   "Béelzéboul",
-   "Baal-Zeboub"
-  ],
-  "nature": "Prince des démons",
-  "gravure": true,
-  "weyer": false,
-  "notice": "prince des démons, selon les Écritures ; le premier en pouvoir et en crime après Satan, selon Milton ; chef suprême de l’empire infernal, selon la plupart des démonographes. Son nom signifie seigneur des mouches.",
-  "vue": 102,
-  "commentaire": "Dieu d’Eqrôn au deuxième livre des Rois, prince des démons dans les Évangiles. « Seigneur des mouches » est peut-être une déformation injurieuse d’un nom signifiant « Baal le prince ».",
-  "aspects": [
-   "mouche"
-  ]
- },
- "buer": {
-  "nom": "Buer",
-  "variantes": [],
-  "nature": "Grand président",
-  "gravure": true,
-  "weyer": true,
-  "notice": "démon de seconde classe, président aux enfers ; il a la forme d’une étoile ou d’une roue à cinq branches, et s’avance en roulant sur lui-même. Il enseigne la philosophie, la logique et les vertus des herbes médicinales. […] Il commande cinquante légions.",
-  "vue": 136,
-  "commentaire": "Weyer écrit « conspicitur in signo * » et imprime un astérisque. Le Dictionnaire en fait une étoile, puis une roue. La gravure fait le reste. La Goetia préfère le Sagittaire.",
-  "aspects": [
-   "étoile",
-   "lion",
-   "bouc"
-  ],
-  "goetia": {
-   "numero": 10,
-   "rang": "président",
-   "legions": 50
-  }
- },
- "caacrinolaas": {
-  "nom": "Caacrinolaas",
-  "variantes": [
-   "Glasya-Labolas",
-   "Caassimolar"
-  ],
-  "nature": "Grand président",
-  "gravure": true,
-  "weyer": true,
-  "notice": "nommé aussi Caassimolar et Glassialabolas, grand président aux enfers. Il se présente sous la forme d’un chien, et il en a la démarche, avec des ailes de griffon. Il donne la connaissance des arts libéraux, et, par un bizarre contraste, il inspire les homicides. […] commande trente-six légions.",
-  "vue": 139,
-  "commentaire": "Trois noms pour une seule notice : l’instabilité des graphies trahit la copie manuscrite.",
-  "aspects": [
-   "chien",
-   "griffon"
-  ],
-  "goetia": {
-   "numero": 25,
-   "rang": "président et comte",
-   "legions": 36
-  }
- },
- "caym": {
-  "nom": "Caym",
-  "variantes": [
-   "Camio",
-   "Caim"
-  ],
-  "nature": "Grand président",
-  "gravure": true,
-  "weyer": true,
-  "notice": "démon de classe supérieure, grand président aux enfers ; il se montre habituellement sous la figure d’un merle. Lorsqu’il paraît en forme humaine, il répond du milieu d’un brasier ardent ; il porte à la main un sabre effilé. C’est, dit-on, le plus habile sophiste de l’enfer.",
-  "vue": 160,
-  "commentaire": "Il comprend le langage des oiseaux et des chiens. La gravure lui donne l’allure d’un élégant, sabre au côté.",
-  "aspects": [
-   "merle",
-   "humain"
-  ],
-  "goetia": {
-   "numero": 53,
-   "rang": "président",
-   "legions": 30
-  }
- },
- "deumus": {
-  "nom": "Deumus",
-  "variantes": [
-   "Deumo"
-  ],
-  "nature": "Divinité indienne défigurée",
-  "gravure": true,
-  "weyer": false,
-  "notice": "divinité des habitants de Calicut au Malabar. Cette divinité, qui n’est qu’un diable adoré sous le nom de Deumus, a une couronne, quatre cornes à la tête et quatre dents crochues à la bouche.",
-  "vue": 222,
-  "commentaire": "L’image remonte aux récits de voyage du XVIe siècle, qui décrivent un temple de Calicut à travers l’iconographie chrétienne du diable. L’article documente un regard européen, pas une religion indienne.",
-  "aspects": [
-   "humain",
-   "coq"
-  ]
- },
- "flauros": {
-  "nom": "Flauros",
-  "variantes": [
-   "Haures",
-   "Hauras"
-  ],
-  "nature": "Grand général",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand général aux enfers. Il se fait voir sous la figure d’un terrible léopard. […] commande vingt légions.",
-  "vue": 291,
-  "commentaire": "Le nombre de légions change d’un livre à l’autre : vingt ici, trente-six dans la Goetia.",
-  "aspects": [
-   "léopard"
-  ],
-  "goetia": {
-   "numero": 64,
-   "rang": "duc",
-   "legions": 36
-  }
- },
- "furfur": {
-  "nom": "Furfur",
-  "variantes": [],
-  "nature": "Comte",
-  "gravure": true,
-  "weyer": true,
-  "notice": "comte aux enfers. Il se fait voir sous la forme d’un cerf avec une queue enflammée ; il ne dit que des mensonges, à moins qu’il ne soit enfermé dans un triangle. […] Vingt-six légions sont sous ses ordres.",
-  "vue": 303,
-  "commentaire": "Le latin furfur signifie « son de blé ». Certains y voient une altération de furcifer, « vaurien ». L’explication reste une conjecture.",
-  "aspects": [
-   "cerf"
-  ],
-  "goetia": {
-   "numero": 34,
-   "rang": "comte",
-   "legions": 26
-  }
- },
- "ipes": {
-  "nom": "Ipès",
-  "variantes": [
-   "Ipos",
-   "Ayperos"
-  ],
-  "nature": "Prince et comte",
-  "gravure": true,
-  "weyer": true,
-  "notice": "ou Ayperos, prince et comte de l’enfer ; il apparaît sous la forme d’un ange, quelquefois sous celle d’un lion, avec la tête et les pattes d’une oie et une queue de lièvre, ce qui est un peu court ; il connaît le passé et l’avenir, donne du génie et de l’audace aux hommes, et commande trente-six légions.",
-  "vue": 379,
-  "commentaire": "« Ce qui est un peu court » : la remarque sur la queue de lièvre est de Collin de Plancy.",
-  "aspects": [
-   "ange",
-   "lion",
-   "oie",
-   "lièvre"
-  ],
-  "goetia": {
-   "numero": 22,
-   "rang": "comte et prince",
-   "legions": 36
-  }
- },
- "leonard": {
-  "nom": "Léonard",
-  "variantes": [
-   "Maître Léonard"
-  ],
-  "nature": "Président du sabbat",
-  "gravure": true,
-  "weyer": false,
-  "notice": "démon des premiers ordres, grand maître des sabbats, chef des démons subalternes, inspecteur général de la sorcellerie, de la magie noire et des sorciers. […] Il préside au sabbat sous la figure d’un bouc de haute taille ; il a trois cornes sur la tête.",
-  "vue": 417,
-  "commentaire": "Le bouc qui préside appartient aux récits de sabbat du Pays basque, vulgarisés d’après Pierre de Lancre. Il est absent des listes de Weyer.",
-  "aspects": [
-   "bouc"
-  ]
- },
- "malphas": {
-  "nom": "Malphas",
-  "variantes": [],
-  "nature": "Grand président",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand président des enfers, qui apparaît sous la forme d’un corbeau. Quand il se montre avec la figure humaine, le son de sa voix est rauque ; il bâtit des citadelles et des tours inexpugnables, renverse les remparts ennemis, fait trouver de bons ouvriers, donne des esprits familiers, reçoit des sacrifices et trompe les sacrificateurs : quarante légions lui obéissent.",
-  "vue": 452,
-  "commentaire": "Les démons bâtisseurs prolongent la légende du Temple construit par des esprits sous la contrainte de Salomon.",
-  "aspects": [
-   "corbeau"
-  ],
-  "goetia": {
-   "numero": 39,
-   "rang": "président",
-   "legions": 40
-  }
- },
- "mammon": {
-  "nom": "Mammon",
-  "variantes": [],
-  "nature": "Mot araméen devenu démon",
-  "gravure": true,
-  "weyer": false,
-  "notice": "démon de l’avarice : c’est lui, dit Milton, qui, le premier, apprit aux hommes à déchirer le sein de la terre pour en arracher les trésors.",
-  "vue": 452,
-  "commentaire": "L’araméen mamona désigne la richesse. Le personnage naît de la phrase « Vous ne pouvez servir Dieu et Mammon » (Matthieu 6, 24), lue comme un nom propre.",
-  "aspects": [
-   "humain"
-  ]
- },
- "moloch": {
-  "nom": "Moloch",
-  "variantes": [
-   "Molek"
-  ],
-  "nature": "Culte biblique",
-  "gravure": true,
-  "weyer": false,
-  "notice": "prince du pays des larmes, membre du conseil infernal. Il était adoré par les Ammonites sous la figure d’une statue de bronze assise dans un trône de même métal, ayant une tête de veau surmontée d’une couronne royale.",
-  "vue": 483,
-  "commentaire": "Les spécialistes se demandent si l’hébreu molek désigne un dieu ou un type de sacrifice. La statue de bronze creuse vient de textes tardifs, juifs et grecs.",
-  "aspects": [
-   "taureau"
-  ]
- },
- "nybbas": {
-  "nom": "Nybbas",
-  "variantes": [
-   "Nibhaz"
-  ],
-  "nature": "Dieu étranger devenu démon",
-  "gravure": true,
-  "weyer": false,
-  "notice": "démon d’un ordre inférieur, grand paradiste de la cour infernale. Il a aussi l’intendance des visions et des songes. On le traite avec assez peu d’égards, le regardant comme bateleur et charlatan.",
-  "vue": 509,
-  "commentaire": "Nibhaz est cité une seule fois dans la Bible (2 Rois 17, 31) comme dieu des Avvites.",
-  "aspects": [
-   "humain"
-  ]
- },
- "orobas": {
-  "nom": "Orobas",
-  "variantes": [],
-  "nature": "Grand prince",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand prince du sombre empire. On le voit sous la forme d’un beau cheval. […] Il découvre le mensonge, accorde des dignités et des emplois, réconcilie les ennemis, et a sous ses ordres vingt légions.",
-  "vue": 523,
-  "commentaire": "Weyer et la Goetia insistent sur sa loyauté : il ne laisse pas tenter celui qui l’appelle.",
-  "aspects": [
-   "cheval"
-  ],
-  "goetia": {
-   "numero": 55,
-   "rang": "prince",
-   "legions": 20
-  }
- },
- "ronwe": {
-  "nom": "Ronwe",
-  "variantes": [
-   "Ronove"
-  ],
-  "nature": "Marquis et comte",
-  "gravure": true,
-  "weyer": true,
-  "notice": "marquis et comte de l’enfer, qui apparaît sous la forme d’un monstre ; il donne à ses adeptes la connaissance des langues et la bienveillance de tout le monde. Dix-neuf cohortes infernales sont sous ses ordres.",
-  "vue": 597,
-  "commentaire": "Aucun catalogue ne précise l’apparence du « monstre ». Le dessinateur a donc inventé.",
-  "aspects": [
-   "monstre"
-  ],
-  "goetia": {
-   "numero": 27,
-   "rang": "marquis et comte",
-   "legions": 19
-  }
- },
- "scox": {
-  "nom": "Scox",
-  "variantes": [
-   "Shax",
-   "Chax"
-  ],
-  "nature": "Duc et marquis",
-  "gravure": true,
-  "weyer": true,
-  "notice": "ou Chax, duc et grand marquis des enfers. Il a la voix rauque, l’esprit porté au mensonge ; il se présente sous la forme d’une cigogne. Il vole l’argent dans les maisons qui en possèdent et ne restitue qu’au bout de douze cents ans.",
-  "vue": 614,
-  "commentaire": "La restitution après douze cents ans figure déjà chez Weyer.",
-  "aspects": [
-   "cigogne"
-  ],
-  "goetia": {
-   "numero": 44,
-   "rang": "marquis",
-   "legions": 30
-  }
- },
- "stolas": {
-  "nom": "Stolas",
-  "variantes": [
-   "Stolos"
-  ],
-  "nature": "Grand prince",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand prince des enfers, qui apparaît sous la forme d’un hibou ; lorsqu’il prend celle d’un homme et qu’il se montre devant l’exorciste, il enseigne l’astronomie, ainsi que les propriétés des plantes et la valeur des pierres précieuses. Vingt-six légions le reconnaissent pour général.",
-  "vue": 648,
-  "commentaire": "Weyer parle d’un nycticorax, oiseau de nuit mal identifié : hibou ou corbeau de nuit. La couronne et les longues pattes viennent de la gravure.",
-  "aspects": [
-   "hibou",
-   "humain"
-  ],
-  "goetia": {
-   "numero": 36,
-   "rang": "prince",
-   "legions": 26
-  }
- },
- "ukobach": {
-  "nom": "Ukobach",
-  "variantes": [],
-  "nature": "Démon subalterne",
-  "gravure": true,
-  "weyer": false,
-  "notice": "démon d’un ordre inférieur. Il se montre toujours avec un corps enflammé ; on le dit inventeur des fritures et des feux d’artifice. Il est chargé par Belzébuth d’entretenir l’huile dans les chaudières infernales.",
-  "vue": 685,
-  "commentaire": "Il est inconnu de Weyer et de la Goetia. L’article relève de la satire.",
-  "aspects": [
-   "feu"
-  ]
- },
- "volac": {
-  "nom": "Volac",
-  "variantes": [
-   "Valac",
-   "Ualac"
-  ],
-  "nature": "Grand président",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand président aux enfers ; il apparaît sous la forme d’un enfant avec des ailes d’ange, monté sur un dragon à deux têtes. Il connaît la demeure des planètes et la retraite des serpents. Trente légions lui obéissent.",
-  "vue": 709,
-  "commentaire": "Trente légions ici, trente-huit dans la Goetia. L’image de l’enfant ailé est ancienne et stable.",
-  "aspects": [
-   "enfant",
-   "ange",
-   "dragon"
-  ],
-  "goetia": {
-   "numero": 62,
-   "rang": "président",
-   "legions": 38
-  }
- },
- "wall": {
-  "nom": "Wall",
-  "variantes": [
-   "Uvall",
-   "Vual"
-  ],
-  "nature": "Grand-duc",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand et puissant duc du sombre empire ; il a la forme d’un dromadaire haut et terrible ; s’il prend figure humaine, il parle égyptien ; il connaît le présent, le passé et l’avenir ; il était de l’ordre des puissances. Trente-six légions sont sous ses ordres.",
-  "vue": 713,
-  "commentaire": "La Goetia précise qu’il parle l’égyptien, « mais pas parfaitement ».",
-  "aspects": [
-   "dromadaire"
-  ],
-  "goetia": {
-   "numero": 47,
-   "rang": "duc",
-   "legions": 37
-  }
- },
- "zaebos": {
-  "nom": "Zaebos",
-  "variantes": [],
-  "nature": "Grand comte",
-  "gravure": true,
-  "weyer": true,
-  "notice": "grand comte des enfers. Il a la figure d’un beau soldat monté sur un crocodile ; sa tête est ornée d’une couronne ducale. Il est doux de caractère.",
-  "vue": 724,
-  "commentaire": "Il reprend le Zaleos ou Saleos de Weyer et de la Goetia, dont les copistes ont brouillé l’initiale.",
-  "aspects": [
-   "soldat",
-   "crocodile",
-   "cavalier"
-  ]
- }
 }

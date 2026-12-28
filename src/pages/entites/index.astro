@@ -4,31 +4,41 @@ import Base from '@/layouts/Base.astro';
 import { image } from '@/lib/images';
 import { alphabetique } from '@/lib/donnees';
 const e = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
+const familles = [...new Set(e.map((x) => x.data.categorie))].sort(alphabetique);
+const traditions = [...new Set(e.flatMap((x) => x.data.traditions))].sort(alphabetique);
+const periodes = [...new Set(e.flatMap((x) => x.data.periodes))].sort(alphabetique);
+const idsSources = [...new Set(e.flatMap((x) => x.data.sources.map((s) => s.doc)))];
+const docs = (await getCollection('documents')).filter((d) => idsSources.includes(d.id)).sort((a,b) => alphabetique(a.data.titre,b.data.titre));
+const initiales = [...new Set(e.map((x) => x.data.nom.normalize('NFD').replace(/\p{M}/gu, '').charAt(0).toUpperCase()))].sort(alphabetique);
 const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.filter((x) => x.data.aspects.includes(a)).length > 1).sort(alphabetique);
 ---
-<Base titre="Encyclopédie des entités" description="Les démons du Dictionnaire infernal, de la Pseudomonarchia de Weyer et de la Goetia, avec leurs notices sourcées et les gravures de 1863.">
+<Base titre="Encyclopédie des entités" description="Entités de la démonologie, de l’angélologie et des grimoires : attestations et sources historiques.">
   <div class="feuille">
     <div class="cadre">
       <header>
         <h1>Encyclopédie des entités</h1>
         <div>
-          <p>{e.length} noms tirés de trois livres : l’inventaire de Johann Weyer, la <i>Goetia</i> anglaise et le <i>Dictionnaire infernal</i> de 1863, dont voici les gravures. Aucun de ces êtres n’est présenté comme réel. Ce qui l’est, c’est l’histoire de leurs noms.</p>
+          <p>{e.length} entités issues de {docs.length} documents référencés. Les traditions et les éditions sont distinguées ; aucune existence surnaturelle n’est tenue pour établie. Ce qui est documenté, c’est l’histoire des noms, des récits et des croyances.</p>
           <p class="outil"><a href="/dossiers/le-visage-de-bael/">Comment ces visages ont été inventés</a></p>
         </div>
       </header>
       <form class="filtres" aria-label="Filtrer les entités">
         <label class="outil"><span>Nom</span><input class="champ" type="search" name="nom" placeholder="Stolas, Eligos…" autocomplete="off" /></label>
-        <label class="outil"><span>Source</span><select class="champ" name="source"><option value="">Toutes</option><option value="weyer">Citées par Weyer</option><option value="goetia">Dans la Goetia</option><option value="seul">Absentes des deux</option></select></label>
+        <label class="outil"><span>Source</span><select class="champ" name="source"><option value="">Toutes</option>{docs.map((d) => <option value={d.id}>{d.data.titre}</option>)}</select></label>
         <label class="outil"><span>Aspect</span><select class="champ" name="aspect"><option value="">Tous</option>{aspects.map((a) => <option>{a}</option>)}</select></label>
+        <label class="outil"><span>Famille</span><select class="champ" name="famille"><option value="">Toutes</option>{familles.map((x) => <option>{x}</option>)}</select></label>
+        <label class="outil"><span>Tradition</span><select class="champ" name="tradition"><option value="">Toutes</option>{traditions.map((x) => <option>{x}</option>)}</select></label>
+        <label class="outil"><span>Période</span><select class="champ" name="periode"><option value="">Toutes</option>{periodes.map((x) => <option>{x}</option>)}</select></label>
+        <label class="outil"><span>Initiale</span><select class="champ" name="initiale"><option value="">Toutes</option>{initiales.map((x) => <option>{x}</option>)}</select></label>
         <button class="bouton" type="reset">Effacer</button>
         <p class="outil" role="status">{e.length} entités</p>
       </form>
       <ul class="planche">
         {e.map((x) => {
           const i = x.data.gravure ? image(`e/${x.id}`) : undefined;
-          return <li data-nom={[x.data.nom, ...x.data.variantes].join(' ').toLowerCase()} data-weyer={x.data.weyer ? 1 : ''} data-goetia={x.data.goetia ? 1 : ''} data-aspect={x.data.aspects.join('|')}>
+          return <li data-nom={[x.data.nom, ...x.data.variantes].join(' ').toLowerCase()} data-sources={x.data.sources.map((s) => s.doc).join('|')} data-famille={x.data.categorie} data-traditions={x.data.traditions.join('|')} data-periodes={x.data.periodes.join('|')} data-initiale={x.data.nom.normalize('NFD').replace(/\p{M}/gu, '').charAt(0).toUpperCase()} data-aspect={x.data.aspects.join('|')}>
             <a href={`/entites/${x.id}/`}>
-              <span class="g">{i ? <img src={i.petite} width={i.ls} height={i.hs} alt={`Gravure de ${x.data.nom}, 1863`} loading="lazy" /> : <span class="sans outil">Sans gravure dans l’édition de 1863</span>}</span>
+              <span class="g">{i ? <img src={i.petite} width={i.ls} height={i.hs} alt={`Gravure de ${x.data.nom}, 1863`} loading="lazy" /> : <span class="sans outil">Sans illustration vérifiée</span>}</span>
               <span class="n">{x.data.nom}</span>
               <span class="outil d">{x.data.nature}</span>
             </a></li>;
@@ -46,8 +56,8 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
     const d = new FormData(f), q = nu(String(d.get('nom') ?? '').trim()), s = d.get('source'), a = String(d.get('aspect') ?? '');
     let n = 0;
     for (const l of li) {
-      const w = l.dataset.weyer, g = l.dataset.goetia;
-      const ok = nu(l.dataset.nom!).includes(q) && (!s || (s === 'weyer' && w) || (s === 'goetia' && g) || (s === 'seul' && !w && !g)) && (!a || l.dataset.aspect!.split('|').includes(a));
+      const match = (key: string, value: string | undefined) => !d.get(key) || (value ?? '').split('|').includes(String(d.get(key)));
+      const ok = nu(l.dataset.nom!).includes(q) && (!s || l.dataset.sources!.split('|').includes(String(s))) && (!a || l.dataset.aspect!.split('|').includes(a)) && match('famille',l.dataset.famille) && match('tradition',l.dataset.traditions) && match('periode',l.dataset.periodes) && match('initiale',l.dataset.initiale);
       l.hidden = !ok; if (ok) n++;
     }
     f.querySelector('[role=status]')!.textContent = `${n} ${n > 1 ? 'entités' : 'entité'}`;

@@ -10,34 +10,42 @@ export async function getStaticPaths() {
 }
 const { e, avant, apres } = Astro.props;
 const x = e.data;
-const im = x.gravure ? image(`e/${e.id}`) : undefined;
+const im = x.gravure && x.vue !== undefined ? image(`e/${e.id}`) : undefined;
 const latin = (await getCollection('passages')).find((p) => p.id === `weyer-${e.id}`);
 const anglais = (await getCollection('passages')).find((p) => p.id === `goetia-${e.id}`);
 ---
-<Base titre={x.nom} description={`${x.nom}, ${x.nature.toLowerCase()} : notice du Dictionnaire infernal de 1863, gravure, sources et histoire du nom.`} image={im?.grande}>
+<Base titre={x.nom} description={`${x.nom}, ${x.nature.toLowerCase()} : attestations, sources et contexte historique.`} image={im?.grande}>
   <div class="feuille">
     <article class="cadre" data-pagefind-body data-pagefind-filter="rubrique:Entités">
       <div class="double">
-        <div class="image">{im ? <a href={lienLecteur('dictionnaire-infernal', x.vue)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure de 1863 d’après Louis Le Breton`} fetchpriority="high" /></a> : <p class="outil sans">Cette entité n’a pas de gravure dans l’édition de 1863.</p>}</div>
+        <div class="image">{im ? <a href={lienLecteur('dictionnaire-infernal', x.vue!)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure de 1863 d’après Louis Le Breton`} fetchpriority="high" /></a> : <p class="outil sans">Aucune illustration patrimoniale vérifiée n’est proposée pour cette fiche.</p>}</div>
         <div class="mots">
           <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
           <h1 data-pagefind-meta="title">{x.nom}</h1>
           <p class="nature">{x.nature}{x.variantes.length > 0 && <>, aussi écrit {x.variantes.join(', ')}</>}</p>
-          <figure>
+          <p class="outil">{x.categorie} · {x.traditions.join(' · ')} · {x.periodes.join(' · ')}</p>
+          {x.notice !== undefined && x.vue !== undefined && <figure>
             <blockquote><p>« {x.nom}, {x.notice.replace(/ \[…\] /g, ' […] ')} »</p></blockquote>
             <figcaption class="outil"><a href={lienLecteur('dictionnaire-infernal', x.vue)}>Collin de Plancy, <i>Dictionnaire infernal</i>, 1863, vue {x.vue + 1}</a>. Croyance rapportée, citée d’après l’original.</figcaption>
-          </figure>
+          </figure>}
           <h2>Ce que l’on peut en dire</h2>
           <p class="com">{x.commentaire}</p>
+          {x.aspects.length > 0 && <p><strong>Aspects rapportés :</strong> {x.aspects.join(', ')}.</p>}
+          {x.attributs.length > 0 && <p><strong>Attributions du texte :</strong> {x.attributs.join(', ')}.</p>}
+          {(x.weyer !== undefined || x.goetia || x.notice) && <>
           <h2>Présence dans les catalogues</h2>
           <table class="outil">
             <thead><tr><th scope="col">Source</th><th scope="col">Rang</th><th scope="col">Légions</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><a href="/documents/de-praestigiis-daemonum/">Weyer, Pseudomonarchia, 1577</a></th>{x.weyer ? <><td>présent</td><td>{latin ? 'voir le passage' : 'à lire dans le fac-similé'}</td></> : <td colspan="2">absent</td>}</tr>
-              <tr><th scope="row"><a href="/documents/goetia-1916/">Goetia, éd. 1904</a></th>{x.goetia ? <><td>{x.goetia.rang}, no {x.goetia.numero}</td><td>{x.goetia.legions}</td></> : <td colspan="2">absent</td>}</tr>
-              <tr><th scope="row"><a href="/documents/dictionnaire-infernal/">Dictionnaire infernal, 1863</a></th><td>{x.nature.toLowerCase()}</td><td>{(x.notice.match(/([A-ZÀ-Ü]?[a-zà-ü-]+(?:-[a-zà-ü]+)*) (?:légions|cohortes)/)?.[1] ?? 'non précisé').toLowerCase()}</td></tr>
+              <tr><th scope="row"><a href="/documents/de-praestigiis-daemonum/">Weyer, Pseudomonarchia, 1577</a></th>{x.weyer ? <><td>présent</td><td>{latin ? 'voir le passage' : 'à lire dans le fac-similé'}</td></> : <td colspan="2">{x.weyer === false ? 'non signalé dans le catalogue historique' : 'non vérifié'}</td>}</tr>
+              <tr><th scope="row"><a href="/documents/goetia-1916/">Goetia, réimpr. 1916</a></th>{x.goetia ? <><td>{x.goetia.rang}, no {x.goetia.numero}</td><td>{x.goetia.legions ?? 'non précisé'}</td></> : <td colspan="2">non vérifié</td>}</tr>
+              {x.notice && <tr><th scope="row"><a href="/documents/dictionnaire-infernal/">Dictionnaire infernal, 1863</a></th><td>{x.nature.toLowerCase()}</td><td>{(x.notice.match(/([A-ZÀ-Ü]?[a-zà-ü-]+(?:-[a-zà-ü]+)*) (?:légions|cohortes)/)?.[1] ?? 'non précisé').toLowerCase()}</td></tr>}
             </tbody>
-          </table>
+          </table></>}
+          <h2>Sources documentaires</h2>
+          <ul class="sources">
+            {x.sources.map((s) => <li><a href={`/documents/${s.doc}/`}>{s.edition}</a>, {s.repere}. <span class="outil">{s.verification === 'hérité' ? 'Référence reprise du catalogue antérieur' : s.verification === 'transcription' ? 'Transcription consultée ; fac-similé non revérifié' : 'Fac-similé vérifié'}. {s.statut === 'croyance' ? 'Croyance rapportée.' : ''}</span>{s.url && <> <a href={s.url}>Consulter le texte</a>.</>}{s.vue !== undefined && <> <a href={lienLecteur(s.doc, s.vue)}>Voir le fac-similé</a>.</>}</li>)}
+          </ul>
         </div>
       </div>
       {[latin, anglais].filter((p) => p !== undefined).map((p) => (
@@ -64,6 +72,7 @@ const anglais = (await getCollection('passages')).find((p) => p.id === `goetia-$
   figcaption { margin-top: 0.8rem; }
   h2 { font-size: 1.55rem; margin-block: 2rem 0.5rem; }
   .com { max-width: var(--mesure); }
+  .sources { padding-left: 1.2rem; } .sources li + li { margin-top: 0.6rem; }
   table { width: 100%; border-collapse: collapse; }
   th, td { text-align: left; padding: 0.6rem 0.8rem 0.6rem 0; border-bottom: 1px solid var(--color-filet); font-weight: 450; vertical-align: top; }
   thead th { font-weight: 620; }

@@ -67,12 +67,22 @@ const entites = defineCollection({
     gravure: z.boolean().default(false),
     /** Rang et légions dans la Goetia éditée en 1904 (réimpression 1916). */
     goetia: z.object({ numero: z.number(), rang: z.string(), legions: z.number().nullable() }).optional(),
-    weyer: z.boolean().default(false),
+    weyer: z.boolean().optional(),
     /** Notice du Dictionnaire infernal de 1863, citée d'après le fac-similé. */
-    notice: z.string(),
-    vue: z.number(),
+    notice: z.string().optional(),
+    vue: z.number().int().nonnegative().optional(),
     commentaire: z.string(),
     aspects: z.array(z.string()).default([]),
+    attributs: z.array(z.string()).default([]),
+    categorie: z.string(),
+    traditions: z.array(z.string()).min(1),
+    periodes: z.array(z.string()).min(1),
+    sources: z.array(z.object({
+      doc: z.string(), repere: z.string(), edition: z.string(),
+      url: z.string().url().optional(), vue: z.number().int().nonnegative().optional(),
+      verification: z.enum(['fac-simile', 'transcription', 'hérité']), statut,
+    })).min(1),
+    relations: z.array(relation).default([]),
   }),
 });
 
