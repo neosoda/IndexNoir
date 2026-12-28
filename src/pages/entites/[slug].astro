@@ -2,7 +2,8 @@
 import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import Favori from '@/components/Favori.astro';
-import { image } from '@/lib/images';
+import { illustrationsEntite } from '@/lib/iconographie';
+import IllustrationEntite from '@/components/IllustrationEntite.astro';
 import { alphabetique, lienLecteur } from '@/lib/donnees';
 export async function getStaticPaths() {
   const l = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
@@ -10,7 +11,8 @@ export async function getStaticPaths() {
 }
 const { e, avant, apres } = Astro.props;
 const x = e.data;
-const im = x.gravure && x.vue !== undefined ? image(`e/${e.id}`) : undefined;
+const illustrations = illustrationsEntite(e);
+const im = illustrations[0];
 const latin = (await getCollection('passages')).find((p) => p.id === `weyer-${e.id}`);
 const anglais = (await getCollection('passages')).find((p) => p.id === `goetia-${e.id}`);
 const autres = await getCollection('entites');
@@ -20,7 +22,7 @@ const liees = autres.flatMap((p) => [...(x.relations ?? []).filter((r) => r.vers
   <div class="feuille">
     <article class="cadre" data-pagefind-body data-pagefind-filter="rubrique:Entités">
       <div class="double">
-        <div class="image">{im ? <a href={lienLecteur('dictionnaire-infernal', x.vue!)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure de 1863 d’après Louis Le Breton`} fetchpriority="high" /></a> : <p class="outil sans">Aucune illustration patrimoniale vérifiée n’est proposée pour cette fiche.</p>}</div>
+        <div class="image">{im ? <IllustrationEntite illustration={im} prioritaire /> : <div class="sans"><span class="initiale" aria-hidden="true">{x.nom.charAt(0)}</span><p class="outil">Aucune représentation ou source iconographique exploitable n’a encore été identifiée pour cette fiche.</p></div>}</div>
         <div class="mots">
           <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
           <h1 data-pagefind-meta="title">{x.nom}</h1>
@@ -57,6 +59,10 @@ const liees = autres.flatMap((p) => [...(x.relations ?? []).filter((r) => r.vers
           <p class="outil">{p.data.note} <a href={lienLecteur(p.data.doc, p.data.vue)}>Lire sur le fac-similé</a></p>
         </section>
       ))}
+      {illustrations.length > 1 && <section class="passage" aria-label="Iconographie historique">
+        <h2>Iconographie et documents</h2>
+        <div class="galerie">{illustrations.slice(1).map((i) => <IllustrationEntite illustration={i} />)}</div>
+      </section>}
       {liees.length > 0 && <section class="passage">
         <h2>Entités liées</h2>
         <ul class="sources">{liees.map(({ p, nature }) => <li><a href={`/entites/${p.id}/`}>{p.data.nom}</a> <span class="outil">({nature})</span></li>)}</ul>
@@ -70,7 +76,9 @@ const liees = autres.flatMap((p) => [...(x.relations ?? []).filter((r) => r.vers
   .double { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(1.5rem, 6vw, 6rem); padding-block: clamp(1.8rem, 4vw, 3.6rem); align-items: start; }
   .image { position: sticky; top: calc(var(--h-entete) + 1.5rem); }
   .image img { width: 100%; max-height: 78vh; object-fit: contain; }
-  .sans { padding: 4rem 0; }
+  .sans { padding: 2rem; text-align: center; border: 1px solid var(--color-filet); }
+  .initiale { display: block; font-family: var(--font-titre); font-size: 7rem; line-height: 1.1; color: var(--color-brun); }
+  .galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 2rem; }
   h1 { font-size: clamp(3rem, 7vw, 6rem); margin-block: 0.3rem 0.4rem; }
   .nature { font-size: 1.2rem; }
   figure { margin: 1.8rem 0 0; }
