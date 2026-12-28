@@ -1,5 +1,5 @@
 import brut from '@/data/images.json';
-export interface Image { l: number; h: number; ls: number; hs: number; doc?: string; vue?: number; source?: string; credit?: string }
+export interface Image { l: number; h: number; ls: number; hs: number; doc?: string; vue?: number; source?: string; credit?: string; mot?: number[] }
 const images = brut as Record<string, Image>;
 
 export function image(cle: string) {

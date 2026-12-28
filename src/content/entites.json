@@ -4486,8 +4486,10 @@
     "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée."
   },
   "henoch-annaros": {
-    "nom": "Annaros",
-    "variantes": [],
+    "nom": "Armaros",
+    "variantes": [
+      "Annaros"
+    ],
     "nature": "Veilleur nommé dans 1 Hénoch",
     "categorie": "Anges déchus",
     "traditions": [

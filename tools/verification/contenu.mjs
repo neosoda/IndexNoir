@@ -71,7 +71,7 @@ for (const [id, pieces] of Object.entries(iconographie)) {
     if (p.fichier && !/\.(png|jpe?g)$/i.test(p.fichier)) err.push(`iconographie : titre Commons invalide ${id}`);
   }
 }
-for (const [id,e] of Object.entries(entites)) if (e.goetia && !(iconographie[id] ?? []).some(p => p.type === 'sceau')) err.push(`Goetia : sceau absent ${id}`);
+for (const [id,e] of Object.entries(entites)) if (e.goetia && imagesEntites[`e/${id}`]?.doc !== 'goetia-1916' && !(iconographie[id] ?? []).some(p => p.type === 'sceau')) err.push(`Goetia : sceau absent ${id}`);
 numeros.sort((a,b) => a-b);
 if (numeros.length !== 72 || numeros.some((n,i) => n !== i+1)) err.push('Goetia : numéros manquants ou en double');
 // Tout manuscrit ou imprimé sans passage transcrit a un résumé de son contenu, et aucun document n'a les deux.
@@ -88,7 +88,11 @@ const TEXTE = /^type: "(manuscrit|imprimé)"\r?$/m; // le type n'est pas dans l'
 for (const id of docs.keys()) if (TEXTE.test(readFileSync(`src/content/documents/${id}.md`, 'utf8')) && !transcrits.has(id) && !resumes[id] && !sansTexte.has(id)) err.push(`${id} : ni passage transcrit, ni résumé du contenu`);
 for (const [k, s] of Object.entries(lire('src/content/symboles.json'))) { const d = docs.get(s.doc); if (!d || s.vue >= nbVues(d)) err.push(`symbole ${k} : invalide`); }
 const im = lire('src/data/images.json');
-for (const id of Object.keys(entites)) if (!im[`e/${id}`] && !im[`x/${id}`]) err.push(`entité ${id} : sans illustration`);
+const choix = lire('tools/collecte/illustrations.json');
+for (const [section, prefixe] of [['sceaux', 'e'], ['caracteres', 'e'], ['extraits', 'x']]) for (const id of Object.keys(choix[section])) {
+  if (!entites[id]) err.push(`découpe ${section} : entité inconnue ${id}`);
+  if (!im[`${prefixe}/${id}`]) err.push(`entité ${id} : découpe absente`);
+}
 for (const k of Object.keys(im)) for (const s of ['', '-s']) if (!existsSync(`public/img/${k}${s}.webp`)) err.push(`image absente ${k}${s}`);
 
 console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length} images contrôlés.`);

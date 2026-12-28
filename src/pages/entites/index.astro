@@ -6,7 +6,8 @@ import { alphabetique } from '@/lib/donnees';
 const e = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
 const iconographie = new Map(e.map((x) => [x.id, illustrationsEntite(x)]));
 const avecVisuel = e.filter((x) => iconographie.get(x.id)!.length).length;
-const avecIndividuel = e.filter((x) => iconographie.get(x.id)!.some((i) => i.type !== 'contexte')).length;
+const avecIndividuel = e.filter((x) => iconographie.get(x.id)!.some((i) => i.type === 'representation' || i.type === 'sceau')).length;
+const avecMention = e.filter((x) => iconographie.get(x.id)!.length && iconographie.get(x.id)!.every((i) => i.type === 'mention')).length;
 const familles = [...new Set(e.map((x) => x.data.categorie))].sort(alphabetique);
 const traditions = [...new Set(e.flatMap((x) => x.data.traditions))].sort(alphabetique);
 const periodes = [...new Set(e.flatMap((x) => x.data.periodes))].sort(alphabetique);
@@ -22,7 +23,7 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
         <h1>Encyclopédie des entités</h1>
         <div>
           <p>{e.length} entités issues de {docs.length} documents référencés. Les traditions et les éditions sont distinguées ; aucune existence surnaturelle n’est tenue pour établie. Ce qui est documenté, c’est l’histoire des noms, des récits et des croyances.</p>
-          <p class="outil">{avecIndividuel} fiches avec une représentation ou un sceau individuel ; {avecVisuel - avecIndividuel} avec un document de contexte seulement.</p>
+          <p class="outil">{avecIndividuel} fiches avec une représentation ou un sceau individuel ; {avecMention} avec la seule mention imprimée du nom ; {avecVisuel - avecIndividuel - avecMention} avec un document de contexte ; {e.length - avecVisuel} sans image.</p>
           <p class="outil"><a href="/dossiers/le-visage-de-bael/">Comment ces visages ont été inventés</a></p>
         </div>
       </header>
@@ -34,7 +35,7 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
         <label class="outil"><span>Tradition</span><select class="champ" name="tradition"><option value="">Toutes</option>{traditions.map((x) => <option>{x}</option>)}</select></label>
         <label class="outil"><span>Période</span><select class="champ" name="periode"><option value="">Toutes</option>{periodes.map((x) => <option>{x}</option>)}</select></label>
         <label class="outil"><span>Initiale</span><select class="champ" name="initiale"><option value="">Toutes</option>{initiales.map((x) => <option>{x}</option>)}</select></label>
-        <label class="outil"><span>Iconographie</span><select class="champ" name="iconographie"><option value="">Toutes</option><option value="representation">Représentation</option><option value="sceau">Sceau</option><option value="contexte">Document de contexte</option><option value="aucune">Sans image</option></select></label>
+        <label class="outil"><span>Iconographie</span><select class="champ" name="iconographie"><option value="">Toutes</option><option value="representation">Représentation</option><option value="sceau">Sceau ou caractère</option><option value="mention">Mention du nom</option><option value="contexte">Document de contexte</option><option value="aucune">Sans image</option></select></label>
         <button class="bouton" type="reset">Effacer</button>
         <p class="outil" role="status">{e.length} entités</p>
       </form>
@@ -44,7 +45,7 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
           const i = visuels[0];
           return <li data-iconographie={visuels.length ? [...new Set(visuels.map((v) => v.type))].join('|') : 'aucune'} data-nom={[x.data.nom, ...x.data.variantes].join(' ').toLowerCase()} data-sources={x.data.sources.map((s) => s.doc).join('|')} data-famille={x.data.categorie} data-traditions={x.data.traditions.join('|')} data-periodes={x.data.periodes.join('|')} data-initiale={x.data.nom.normalize('NFD').replace(/\p{M}/gu, '').charAt(0).toUpperCase()} data-aspect={x.data.aspects.join('|')}>
             <a href={`/entites/${x.id}/`}>
-              <span class:list={['g', i?.type]}>{i ? <><img src={i.petite} width={i.largeur} height={i.hauteur} alt={i.legende} loading="lazy" decoding="async" referrerpolicy={i.distante ? 'no-referrer' : undefined} data-illustration /><span class="sans outil" hidden>Image indisponible</span></> : <span class="monogramme" aria-hidden="true">{x.data.nom.charAt(0)}</span>}</span>
+              <span class:list={['g', i?.type]}>{i ? <><img src={i.petite} width={i.largeurPetite} height={i.hauteurPetite} alt={i.legende} loading="lazy" decoding="async" referrerpolicy={i.distante ? 'no-referrer' : undefined} data-illustration /><span class="sans outil" hidden>Image indisponible</span></> : <span class="monogramme" aria-hidden="true">{x.data.nom.charAt(0)}</span>}</span>
               <span class="n">{x.data.nom}</span>
               <span class="outil d">{x.data.nature}</span><span class="outil etiquette">{i ? typeIllustration(i.type) : "Pas d’illustration identifiée"}</span>
             </a></li>;
@@ -94,6 +95,7 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
   .g img[hidden], .sans[hidden] { display: none; }
   .g.sceau { place-items: center; } .g.sceau img { max-height: 10rem; }
   .g.contexte img { max-height: 11rem; }
+  .g.mention { place-items: center; } .g.mention img { max-height: 6rem; }
   .monogramme { align-self: center; display: grid; place-items: center; width: 6rem; height: 7rem; border: 1px solid var(--color-filet); font-family: var(--font-titre); font-size: 4.5rem; color: var(--color-brun); }
   .etiquette { font-size: .75rem; margin-top: .35rem; }
   .sans { max-width: 9rem; align-self: center; color: var(--color-brun); }
