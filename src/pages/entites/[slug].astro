@@ -2,65 +2,114 @@
 import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import Favori from '@/components/Favori.astro';
+import { statuts } from '@/data/statuts';
 import { image } from '@/lib/images';
-import { alphabetique, lienLecteur } from '@/lib/donnees';
+import { lienLecteur } from '@/lib/donnees';
+import { lesEntites, lesSources, CATEGORIES, TRADITIONS, DOCUMENTATION, LECTURE, type Entite } from '@/lib/entites';
 export async function getStaticPaths() {
-  const l = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
-  return l.map((e, i) => ({ params: { slug: e.id }, props: { e, avant: l[(i - 1 + l.length) % l.length], apres: l[(i + 1) % l.length] } }));
+  const l = await lesEntites();
+  const sources = await lesSources();
+  const passages = new Map((await getCollection('passages')).map((p) => [p.id, p]));
+  const nom = new Map(l.map((x) => [x.id, x.data.nom]));
+  const retours = new Map<string, { de: string; nature: string; statut: Entite['data']['relations'][number]['statut'] }[]>();
+  for (const x of l) for (const r of x.data.relations) retours.set(r.vers, [...(retours.get(r.vers) ?? []), { de: x.id, nature: r.nature, statut: r.statut }]);
+  return l.map((e, i) => ({
+    params: { slug: e.id },
+    props: {
+      e, sources, avant: l[(i - 1 + l.length) % l.length], apres: l[(i + 1) % l.length],
+      latin: passages.get(`weyer-${e.id}`), anglais: passages.get(`goetia-${e.id}`),
+      liees: [
+        ...e.data.relations.map((r) => ({ id: r.vers, texte: r.nature, statut: r.statut })),
+        ...(retours.get(e.id) ?? []).map((r) => ({ id: r.de, texte: r.nature.startsWith('sert sous') ? r.nature.replace('sert sous', 'a sous ses ordres') : r.nature, statut: r.statut })),
+      ].filter((r, k, t) => t.findIndex((o) => o.id === r.id && o.texte === r.texte) === k).map((r) => ({ ...r, nom: nom.get(r.id)! })),
+    },
+  }));
 }
-const { e, avant, apres } = Astro.props;
+const { e, avant, apres, sources, latin, anglais, liees } = Astro.props;
 const x = e.data;
-const im = x.gravure && x.vue !== undefined ? image(`e/${e.id}`) : undefined;
-const latin = (await getCollection('passages')).find((p) => p.id === `weyer-${e.id}`);
-const anglais = (await getCollection('passages')).find((p) => p.id === `goetia-${e.id}`);
-const autres = await getCollection('entites');
-const liees = autres.flatMap((p) => [...(x.relations ?? []).filter((r) => r.vers === `entites/${p.id}`).map((r) => ({ p, nature: r.nature })), ...(p.data.relations ?? []).filter((r) => r.vers === `entites/${e.id}` && !(x.relations ?? []).some((q) => q.vers === `entites/${p.id}`)).map((r) => ({ p, nature: r.nature + ' (relation entrante)' }))]);
+const im = x.gravure ? image(`e/${e.id}`) : undefined;
+const src = (id: string) => sources.get(id)!.data;
+const att = x.attestations;
+const chiffres = att.filter((a) => a.rang || a.legions != null);
+const LANGUES: Record<string, string> = { français: 'fr', latin: 'la', anglais: 'en' };
+const titreH = (a: (typeof att)[number]) => `${src(a.source.id).court}${a.nom && a.nom !== x.nom ? `, sous le nom de ${a.nom}` : ''}`;
+const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
 ---
-<Base titre={x.nom} description={`${x.nom}, ${x.nature.toLowerCase()} : attestations, sources et contexte historique.`} image={im?.grande}>
+<Base titre={x.nom} description={`${x.nom}, ${x.nature.toLowerCase()} : ce que les textes en disent, avec leurs références.`} image={im?.grande}>
   <div class="feuille">
     <article class="cadre" data-pagefind-body data-pagefind-filter="rubrique:Entités">
-      <div class="double">
-        <div class="image">{im ? <a href={lienLecteur('dictionnaire-infernal', x.vue!)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure de 1863 d’après Louis Le Breton`} fetchpriority="high" /></a> : <p class="outil sans">Aucune illustration patrimoniale vérifiée n’est proposée pour cette fiche.</p>}</div>
+      <div class:list={['double', !im && 'seule']}>
+        {im && <div class="image"><a href={lienLecteur('dictionnaire-infernal', im.vue)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure du Dictionnaire infernal de 1863`} fetchpriority="high" /></a></div>}
         <div class="mots">
           <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
           <h1 data-pagefind-meta="title">{x.nom}</h1>
           <p class="nature">{x.nature}{x.variantes.length > 0 && <>, aussi écrit {x.variantes.join(', ')}</>}</p>
-          <p class="outil">{x.categorie} · {x.traditions.join(' · ')} · {x.periodes.join(' · ')}</p>
-          {x.notice !== undefined && x.vue !== undefined && <figure>
-            <blockquote><p>« {x.nom}, {x.notice.replace(/ \[…\] /g, ' […] ')} »</p></blockquote>
-            <figcaption class="outil"><a href={lienLecteur('dictionnaire-infernal', x.vue)}>Collin de Plancy, <i>Dictionnaire infernal</i>, 1863, vue {x.vue + 1}</a>. Croyance rapportée, citée d’après l’original.</figcaption>
-          </figure>}
-          <h2>Ce que l’on peut en dire</h2>
-          <p class="com">{x.commentaire}</p>
+          <dl class="outil">
+            <div><dt>Catégorie</dt><dd><a href={`/entites/?cat=${x.categorie}`}>{CATEGORIES[x.categorie]}</a></dd></div>
+            <div><dt>Traditions</dt><dd>{x.traditions.map((t, k) => <>{k > 0 && ', '}<a href={`/entites/?trad=${t}`}>{TRADITIONS[t] ?? t}</a></>)}</dd></div>
+            <div><dt>Plus ancien texte relevé ici</dt><dd>{src(att[0].source.id).court}, {src(att[0].source.id).date}</dd></div>
+            <div><dt>Fiche</dt><dd>{DOCUMENTATION[x.documentation]}{x.documentation === 'mention' && ' : la source ne donne guère plus que le nom'}</dd></div>
+          </dl>
           {x.aspects.length > 0 && <p><strong>Aspects rapportés :</strong> {x.aspects.join(', ')}.</p>}
           {x.attributs.length > 0 && <p><strong>Attributions du texte :</strong> {x.attributs.join(', ')}.</p>}
-          {(x.weyer !== undefined || x.goetia || x.notice) && <>
-          <h2>Présence dans les catalogues</h2>
-          <table class="outil">
-            <thead><tr><th scope="col">Source</th><th scope="col">Rang</th><th scope="col">Légions</th></tr></thead>
-            <tbody>
-              <tr><th scope="row"><a href="/documents/de-praestigiis-daemonum/">Weyer, Pseudomonarchia, 1577</a></th>{x.weyer ? <><td>présent</td><td>{latin ? 'voir le passage' : 'à lire dans le fac-similé'}</td></> : <td colspan="2">{x.weyer === false ? 'non signalé dans le catalogue historique' : 'non vérifié'}</td>}</tr>
-              <tr><th scope="row"><a href="/documents/goetia-1916/">Goetia, réimpr. 1916</a></th>{x.goetia ? <><td>{x.goetia.rang}, no {x.goetia.numero}</td><td>{x.goetia.legions ?? 'non précisé'}</td></> : <td colspan="2">non vérifié</td>}</tr>
-              {x.notice && <tr><th scope="row"><a href="/documents/dictionnaire-infernal/">Dictionnaire infernal, 1863</a></th><td>{x.nature.toLowerCase()}</td><td>{(x.notice.match(/([A-ZÀ-Ü]?[a-zà-ü-]+(?:-[a-zà-ü]+)*) (?:légions|cohortes)/)?.[1] ?? 'non précisé').toLowerCase()}</td></tr>}
-            </tbody>
-          </table></>}
-          <h2>Sources documentaires</h2>
-          <ul class="sources">
-            {x.sources.map((s) => <li><a href={`/documents/${s.doc}/`}>{s.edition}</a>, {s.repere}. <span class="outil">{s.verification === 'hérité' ? 'Référence reprise du catalogue antérieur' : s.verification === 'transcription' ? 'Transcription consultée ; fac-similé non revérifié' : 'Fac-similé vérifié'}. {s.statut === 'croyance' ? 'Croyance rapportée.' : ''}</span>{s.url && <> <a href={s.url}>Consulter le texte</a>.</>}{s.vue !== undefined && <> <a href={lienLecteur(s.doc, s.vue)}>Voir le fac-similé</a>.</>}</li>)}
-          </ul>
+          {x.commentaire && <><h2>Ce que l’on peut en dire</h2><p class="com">{x.commentaire}</p></>}
+          {!im && <p class="outil">Aucune gravure associée à ce nom dans les ouvrages dépouillés.</p>}
         </div>
       </div>
+
+      {chiffres.length > 1 && (
+        <section>
+          <h2>Rang et légions selon les sources</h2>
+          <table class="outil">
+            <thead><tr><th scope="col">Source</th><th scope="col">Rang</th><th scope="col">Légions</th></tr></thead>
+            <tbody>{chiffres.map((a) => <tr><th scope="row"><a href={`/entites/corpus/${a.source.id}/`}>{src(a.source.id).court}</a></th><td>{a.rang ?? 'non précisé'}</td><td>{a.legions ?? 'non précisé'}</td></tr>)}</tbody>
+          </table>
+        </section>
+      )}
+
+      <section class="textes">
+        <h2>Ce que les textes en disent</h2>
+        {att.map((a) => (
+          <div class="att">
+            <h3>{titreH(a)}</h3>
+            <p class="outil ref">{[src(a.source.id).date, a.repere, a.rang && `rang : ${a.rang}`, a.legions != null && `${a.legions} légions`, a.vue != null && `vue ${a.vue + 1}`].filter(Boolean).join(' · ')}</p>
+            {a.resume && <p>{a.resume}</p>}
+            {a.apparence && <p><b>Apparence.</b> {a.apparence}</p>}
+            {a.pouvoirs && <p><b>Pouvoirs prêtés.</b> {a.pouvoirs}</p>}
+            {a.texte && !(a.source.id === 'weyer' && latin) && <blockquote lang={LANGUES[a.langue ?? ''] ?? undefined}><p>« {coupe(a.texte)} »</p></blockquote>}
+            <p class="outil note">
+              {a.source.id === 'weyer' && latin ? 'Texte latin et traduction ci-dessous. ' : a.lecture && a.texte ? `${LECTURE[a.lecture]} ` : a.lecture ? 'Référence relevée dans une transcription éditée ; description résumée par le site. ' : 'Résumé rédigé par le site d’après la source. '}
+              {a.source.id === 'dico' && a.vue != null ? <a href={lienLecteur('dictionnaire-infernal', a.vue)}>Voir la page</a> : <a href={src(a.source.id).url}>Consulter la source</a>}
+              {' · '}<a href={`/entites/corpus/${a.source.id}/`}>Autres noms de cet ouvrage</a>
+            </p>
+            {a.renvois.length > 0 && <ul class="outil note">{a.renvois.map((r) => <li>{r.edition}, {r.repere}.{r.url && <> <a href={r.url}>Consulter le texte</a></>}</li>)}</ul>}
+          </div>
+        ))}
+      </section>
+
       {[latin, anglais].filter((p) => p !== undefined).map((p) => (
         <section class="passage">
-          <h2>{p.data.doc === 'goetia-1916' ? 'Dans la Goetia' : 'Chez Weyer'}</h2>
+          <h2>{p.data.doc === 'goetia-1916' ? 'Passage de la Goetia' : 'Passage de Weyer'}</h2>
           <div class="regard"><div lang={p.data.code}>{p.data.original.map((t) => <p>{t}</p>)}</div><div>{p.data.traduction?.map((t) => <p><i>{t}</i></p>)}</div></div>
           <p class="outil">{p.data.note} <a href={lienLecteur(p.data.doc, p.data.vue)}>Lire sur le fac-similé</a></p>
         </section>
       ))}
-      {liees.length > 0 && <section class="passage">
-        <h2>Entités liées</h2>
-        <ul class="sources">{liees.map(({ p, nature }) => <li><a href={`/entites/${p.id}/`}>{p.data.nom}</a> <span class="outil">({nature})</span></li>)}</ul>
-      </section>}
+
+      {x.subordonnes.map((s) => (
+        <section>
+          <h2>Troupe nommée par {src(s.source.id).court}</h2>
+          <p class="outil">{s.noms.length} noms. Le texte les cite sans les décrire, ils n’ont donc pas de fiche propre.</p>
+          <p class="troupe">{s.noms.join(', ')}.</p>
+        </section>
+      ))}
+
+      {liees.length > 0 && (
+        <section>
+          <h2>Liens avec d’autres noms</h2>
+          <ul class="liens">{liees.map((r) => <li><span class="outil">{r.texte}</span><a href={`/entites/${r.id}/`}>{r.nom}</a> <span class="outil">({statuts[r.statut].nom.toLowerCase()})</span></li>)}</ul>
+        </section>
+      )}
+
       <Favori reference={`entites/${e.id}`} titre={x.nom} href={`/entites/${e.id}/`} detail={x.nature} image={im?.petite} />
       <nav class="tourner" aria-label="Entités voisines"><a href={`/entites/${avant.id}/`} rel="prev">Page précédente : {avant.data.nom}</a><a href={`/entites/${apres.id}/`} rel="next">Page suivante : {apres.data.nom}</a></nav>
     </article>
@@ -68,25 +117,28 @@ const liees = autres.flatMap((p) => [...(x.relations ?? []).filter((r) => r.vers
 </Base>
 <style>
   .double { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(1.5rem, 6vw, 6rem); padding-block: clamp(1.8rem, 4vw, 3.6rem); align-items: start; }
+  .double.seule { grid-template-columns: minmax(0, 46rem); }
   .image { position: sticky; top: calc(var(--h-entete) + 1.5rem); }
   .image img { width: 100%; max-height: 78vh; object-fit: contain; }
-  .sans { padding: 4rem 0; }
-  h1 { font-size: clamp(3rem, 7vw, 6rem); margin-block: 0.3rem 0.4rem; }
+  h1 { font-size: clamp(3rem, 7vw, 6rem); margin-block: 0.3rem 0.4rem; overflow-wrap: anywhere; }
   .nature { font-size: 1.2rem; }
-  figure { margin: 1.8rem 0 0; }
-  blockquote { font-size: 1.24rem; line-height: 1.5; font-style: italic; }
-  figcaption { margin-top: 0.8rem; }
+  dl { margin-top: 1.4rem; } dl div { display: grid; grid-template-columns: minmax(0, 14rem) 1fr; gap: 0 1rem; padding-block: 0.4rem; border-bottom: 1px solid var(--color-filet); } dt { color: var(--color-brun); } dd { margin: 0; }
   h2 { font-size: 1.55rem; margin-block: 2rem 0.5rem; }
   .com { max-width: var(--mesure); }
-  .sources { padding-left: 1.2rem; } .sources li + li { margin-top: 0.6rem; }
-  table { width: 100%; border-collapse: collapse; }
+  section { border-top: 1px solid var(--color-filet); padding-bottom: 1.6rem; }
+  .att { padding-top: 1.4rem; max-width: 46rem; } .att h3 { font-size: 1.3rem; } .att p { margin-top: 0.4rem; }
+  .ref, .note { color: var(--color-brun); }
+  .att ul { list-style: none; padding: 0; margin-top: 0.4rem; overflow-wrap: anywhere; }
+  blockquote { font-size: 1.16rem; line-height: 1.55; font-style: italic; margin-top: 0.6rem; overflow-wrap: anywhere; }
+  .troupe { max-width: var(--mesure); margin-top: 0.6rem; overflow-wrap: anywhere; }
+  .liens { list-style: none; padding: 0; } .liens li { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; align-items: baseline; padding-block: 0.4rem; } .liens a { font-family: var(--font-titre); font-size: 1.25rem; }
+  table { width: 100%; max-width: 46rem; border-collapse: collapse; }
   th, td { text-align: left; padding: 0.6rem 0.8rem 0.6rem 0; border-bottom: 1px solid var(--color-filet); font-weight: 450; vertical-align: top; }
   thead th { font-weight: 620; }
-  .passage { border-top: 1px solid var(--color-filet); padding-bottom: 2rem; }
   .regard { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 3.5rem; margin-bottom: 0.8rem; }
   .regard p + p { margin-top: 0.5em; }
   .tourner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding-block: 2rem 3rem; font-family: var(--font-titre); font-size: 1.25rem; }
   .tourner a { display: inline-flex; min-height: 2.75rem; align-items: center; }
-  @media (max-width: 56rem) { .double, .regard { grid-template-columns: minmax(0, 1fr); } .image { position: static; } .image img { max-height: 46vh; } }
-  @media (max-width: 26rem) { th, td { padding-right: 0.5rem; overflow-wrap: anywhere; hyphens: auto; } }
+  @media (max-width: 56rem) { .double, .double.seule, .regard { grid-template-columns: minmax(0, 1fr); } .image { position: static; } .image img { max-height: 46vh; } }
+  @media (max-width: 30rem) { dl div { grid-template-columns: 1fr; } th, td { padding-right: 0.5rem; overflow-wrap: anywhere; hyphens: auto; } }
 </style>

@@ -2359,6 +2359,22 @@
   "doc": "dictionnaire-infernal",
   "vue": 21
  },
+ "e/agares": {
+  "l": 760,
+  "h": 801,
+  "ls": 560,
+  "hs": 590,
+  "doc": "dictionnaire-infernal",
+  "vue": 23
+ },
+ "e/alastor": {
+  "l": 723,
+  "h": 840,
+  "ls": 560,
+  "hs": 651,
+  "doc": "dictionnaire-infernal",
+  "vue": 26
+ },
  "e/alocer": {
   "l": 756,
   "h": 840,
@@ -2391,6 +2407,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 45
  },
+ "e/anges": {
+  "l": 722,
+  "h": 840,
+  "ls": 560,
+  "hs": 652,
+  "doc": "dictionnaire-infernal",
+  "vue": 47
+ },
  "e/asmodee": {
   "l": 747,
   "h": 825,
@@ -2398,6 +2422,14 @@
   "hs": 530,
   "doc": "dictionnaire-infernal",
   "vue": 68
+ },
+ "e/asrafil": {
+  "l": 579,
+  "h": 840,
+  "ls": 524,
+  "hs": 760,
+  "doc": "dictionnaire-infernal",
+  "vue": 69
  },
  "e/astaroth": {
   "l": 729,
@@ -2407,6 +2439,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 69
  },
+ "e/azazel": {
+  "l": 741,
+  "h": 840,
+  "ls": 560,
+  "hs": 635,
+  "doc": "dictionnaire-infernal",
+  "vue": 81
+ },
  "e/bael": {
   "l": 760,
   "h": 825,
@@ -2414,6 +2454,14 @@
   "hs": 521,
   "doc": "dictionnaire-infernal",
   "vue": 84
+ },
+ "e/banshee": {
+  "l": 687,
+  "h": 840,
+  "ls": 560,
+  "hs": 685,
+  "doc": "dictionnaire-infernal",
+  "vue": 91
  },
  "e/barbatos": {
   "l": 724,
@@ -2447,6 +2495,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 102
  },
+ "e/beyrevra": {
+  "l": 760,
+  "h": 836,
+  "ls": 560,
+  "hs": 616,
+  "doc": "dictionnaire-infernal",
+  "vue": 110
+ },
  "e/buer": {
   "l": 756,
   "h": 840,
@@ -2455,6 +2511,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 136
  },
+ "e/beleth": {
+  "l": 527,
+  "h": 840,
+  "ls": 477,
+  "hs": 760,
+  "doc": "dictionnaire-infernal",
+  "vue": 138
+ },
  "e/caacrinolaas": {
   "l": 760,
   "h": 840,
@@ -2462,6 +2526,22 @@
   "hs": 531,
   "doc": "dictionnaire-infernal",
   "vue": 139
+ },
+ "e/cali": {
+  "l": 760,
+  "h": 802,
+  "ls": 560,
+  "hs": 591,
+  "doc": "dictionnaire-infernal",
+  "vue": 144
+ },
+ "e/catteri": {
+  "l": 760,
+  "h": 434,
+  "ls": 560,
+  "hs": 320,
+  "doc": "dictionnaire-infernal",
+  "vue": 158
  },
  "e/caym": {
   "l": 735,
@@ -2479,6 +2559,22 @@
   "doc": "dictionnaire-infernal",
   "vue": 222
  },
+ "e/erlik": {
+  "l": 760,
+  "h": 541,
+  "ls": 560,
+  "hs": 399,
+  "doc": "dictionnaire-infernal",
+  "vue": 256
+ },
+ "e/flaga": {
+  "l": 744,
+  "h": 840,
+  "ls": 560,
+  "hs": 632,
+  "doc": "dictionnaire-infernal",
+  "vue": 288
+ },
  "e/flauros": {
   "l": 684,
   "h": 840,
@@ -2486,6 +2582,14 @@
   "hs": 589,
   "doc": "dictionnaire-infernal",
   "vue": 291
+ },
+ "e/foras": {
+  "l": 760,
+  "h": 812,
+  "ls": 560,
+  "hs": 598,
+  "doc": "dictionnaire-infernal",
+  "vue": 293
  },
  "e/furfur": {
   "l": 733,
@@ -2495,6 +2599,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 303
  },
+ "e/gremory": {
+  "l": 698,
+  "h": 840,
+  "ls": 560,
+  "hs": 674,
+  "doc": "dictionnaire-infernal",
+  "vue": 320
+ },
  "e/ipes": {
   "l": 692,
   "h": 822,
@@ -2503,6 +2615,38 @@
   "doc": "dictionnaire-infernal",
   "vue": 379
  },
+ "e/jenounes": {
+  "l": 760,
+  "h": 410,
+  "ls": 560,
+  "hs": 302,
+  "doc": "dictionnaire-infernal",
+  "vue": 390
+ },
+ "e/jormungandur": {
+  "l": 760,
+  "h": 615,
+  "ls": 560,
+  "hs": 453,
+  "doc": "dictionnaire-infernal",
+  "vue": 391
+ },
+ "e/kleudde": {
+  "l": 760,
+  "h": 691,
+  "ls": 560,
+  "hs": 509,
+  "doc": "dictionnaire-infernal",
+  "vue": 404
+ },
+ "e/lamies": {
+  "l": 747,
+  "h": 840,
+  "ls": 560,
+  "hs": 630,
+  "doc": "dictionnaire-infernal",
+  "vue": 410
+ },
  "e/leonard": {
   "l": 668,
   "h": 840,
@@ -2510,6 +2654,22 @@
   "hs": 604,
   "doc": "dictionnaire-infernal",
   "vue": 417
+ },
+ "e/lucifer": {
+  "l": 716,
+  "h": 840,
+  "ls": 560,
+  "hs": 657,
+  "doc": "dictionnaire-infernal",
+  "vue": 430
+ },
+ "e/ludlam": {
+  "l": 576,
+  "h": 609,
+  "ls": 560,
+  "hs": 592,
+  "doc": "dictionnaire-infernal",
+  "vue": 431
  },
  "e/malphas": {
   "l": 722,
@@ -2551,6 +2711,38 @@
   "doc": "dictionnaire-infernal",
   "vue": 523
  },
+ "e/picollus": {
+  "l": 729,
+  "h": 840,
+  "ls": 560,
+  "hs": 645,
+  "doc": "dictionnaire-infernal",
+  "vue": 552
+ },
+ "e/pruflas": {
+  "l": 760,
+  "h": 793,
+  "ls": 560,
+  "hs": 584,
+  "doc": "dictionnaire-infernal",
+  "vue": 575
+ },
+ "e/rahouart": {
+  "l": 711,
+  "h": 840,
+  "ls": 560,
+  "hs": 662,
+  "doc": "dictionnaire-infernal",
+  "vue": 582
+ },
+ "e/ribesal": {
+  "l": 729,
+  "h": 840,
+  "ls": 560,
+  "hs": 645,
+  "doc": "dictionnaire-infernal",
+  "vue": 595
+ },
  "e/ronwe": {
   "l": 747,
   "h": 840,
@@ -2558,6 +2750,14 @@
   "hs": 540,
   "doc": "dictionnaire-infernal",
   "vue": 597
+ },
+ "e/sakimouni": {
+  "l": 746,
+  "h": 840,
+  "ls": 560,
+  "hs": 631,
+  "doc": "dictionnaire-infernal",
+  "vue": 605
  },
  "e/scox": {
   "l": 760,
@@ -2567,6 +2767,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 614
  },
+ "e/servants": {
+  "l": 760,
+  "h": 392,
+  "ls": 560,
+  "hs": 289,
+  "doc": "dictionnaire-infernal",
+  "vue": 622
+ },
  "e/stolas": {
   "l": 719,
   "h": 833,
@@ -2574,6 +2782,14 @@
   "hs": 556,
   "doc": "dictionnaire-infernal",
   "vue": 648
+ },
+ "e/torngarsuk": {
+  "l": 730,
+  "h": 840,
+  "ls": 560,
+  "hs": 644,
+  "doc": "dictionnaire-infernal",
+  "vue": 674
  },
  "e/ukobach": {
   "l": 760,
@@ -2598,6 +2814,14 @@
   "hs": 596,
   "doc": "dictionnaire-infernal",
   "vue": 713
+ },
+ "e/yan-gant-y-tan": {
+  "l": 725,
+  "h": 840,
+  "ls": 560,
+  "hs": 649,
+  "doc": "dictionnaire-infernal",
+  "vue": 720
  },
  "e/zaebos": {
   "l": 760,

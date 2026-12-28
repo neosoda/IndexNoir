@@ -1,5 +1,7 @@
 # Inventaire des pistes
 
+Les noms et les ouvrages de l'encyclopédie ont leur [inventaire propre](entites.md).
+
 État au 28/12/2026.
 
 `pistes.jsonl` contient 665 notices relevées automatiquement dans le catalogue de la Wellcome Collection (384) et dans l'Internet Archive (281). **Une piste n'est pas une source vérifiée** : aucune n'a été ouverte vue par vue, et la recherche par mots ramène du bruit. Rien n'en entre dans l'Index sans la procédure de [docs/editorial.md](../editorial.md).

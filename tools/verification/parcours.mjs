@@ -94,7 +94,8 @@ essai('filtres de collection', { ...BUREAU, ...CALME }, async (p) => {
 essai('filtres des entités', { ...BUREAU, ...CALME }, async (p) => {
   await p.goto(SITE + '/entites/'); const n = () => p.evaluate(() => [...document.querySelectorAll('main li')].filter((e) => e.offsetParent && e.querySelector('a[href^="/entites/"]')).length);
   const t = await n(); await p.fill('[name=nom]', 'stolas'); await p.waitForTimeout(200); vrai(await n() === 1, 'nom'); await p.fill('[name=nom]', 'zzz'); await p.waitForTimeout(200); vrai(await n() === 0 && /aucun/i.test(await p.locator('main').innerText()), 'état vide');
-  await p.click('main button[type=reset]'); await p.waitForTimeout(200); vrai(await n() === t, 'effacer'); await p.selectOption('[name=source]', { index: 1 }); vrai(await n() <= t, 'source');
+  await p.click('main button[type=reset]'); await p.waitForTimeout(200); vrai(await n() === t, 'effacer'); await p.selectOption('[name=source]', { index: 1 }); vrai(await n() < t, 'source');
+  await p.goto(SITE + '/entites/?source=arbatel'); await p.waitForTimeout(200); vrai(await n() === 7, 'filtre par adresse');
 });
 essai('lecteur IIIF', BUREAU, async (p) => {
   const r = guetter(p);
@@ -169,7 +170,7 @@ essai('carnet et export', { ...BUREAU, ...CALME, acceptDownloads: true, permissi
 essai('page absente', { ...BUREAU, ...CALME }, async (p, x) => { x.tolere = true; const r = await p.goto(SITE + '/nulle-part/'); vrai(r.status() === 404 && await p.locator('main a').count() > 0, 'pas de page 404'); });
 
 /** Chaque gabarit, aux deux largeurs : débordement, cibles tactiles et contraste des textes. */
-const GABARITS = ['/', '/collections/', '/collections/alchimie-hermetisme/', '/documents/malleus-maleficarum/', '/documents/index-1564/', '/personnages/', '/personnages/weyer/', '/entites/', '/entites/bael/', '/symboles/', '/glossaire/', '/dossiers/', '/dossiers/les-diables-de-loudun/', '/lecteur/', '/comparer/', '/atlas/', '/chronologie/', '/relations/', '/recherche/', '/carnet/', '/methode/', '/credits/'];
+const GABARITS = ['/', '/collections/', '/collections/alchimie-hermetisme/', '/documents/malleus-maleficarum/', '/documents/index-1564/', '/personnages/', '/personnages/weyer/', '/entites/', '/entites/bael/', '/entites/erlik/', '/entites/corpus/', '/entites/corpus/goetia/', '/entites/galerie/', '/symboles/', '/glossaire/', '/dossiers/', '/dossiers/les-diables-de-loudun/', '/lecteur/', '/comparer/', '/atlas/', '/chronologie/', '/relations/', '/recherche/', '/carnet/', '/methode/', '/credits/'];
 for (const [nom, o] of [['ordinateur', BUREAU], ['téléphone', TELEPHONE], ['petit téléphone', { ...TELEPHONE, viewport: { width: 320, height: 640 } }], ['tablette', { ...TELEPHONE, viewport: { width: 820, height: 1180 } }]])
   essai(`gabarits, ${nom}`, { ...o, ...CALME }, async (p, x) => {
     const fautes = [];

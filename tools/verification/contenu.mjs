@@ -43,25 +43,6 @@ for (const [id, d] of docs) {
   for (const r of d.reperes) if (r.vue >= nbVues(d)) err.push(`${id} : repère ${r.vue} hors volume`);
 }
 for (const [k, p] of Object.entries(lire('src/content/passages.json'))) { const d = docs.get(p.doc); if (!d || p.vue >= nbVues(d)) err.push(`passage ${k} : vue ou document invalide`); if (p.traduction && p.traduction.length !== p.original.length) err.push(`passage ${k} : ${p.original.length} lignes, ${p.traduction.length} traduites`); }
-// Entités : preuves documentaires, anciennes notices et couverture de la Goetia.
-const entites = lire('src/content/entites.json');
-const numeros = [];
-for (const [id, e] of Object.entries(entites)) {
-  if (!e.sources?.length || !e.categorie || !e.traditions?.length || !e.periodes?.length) err.push(`entité ${id} : classification ou source absente`);
-  if ((e.notice === undefined) !== (e.vue === undefined)) err.push(`entité ${id} : notice/vue incomplète`);
-  if (e.gravure && e.vue === undefined) err.push(`entité ${id} : gravure sans vue`);
-  if (e.goetia) numeros.push(e.goetia.numero);
-  for (const s of e.sources ?? []) {
-    const d = docs.get(s.doc);
-    if (!d || (s.vue !== undefined && (s.vue < 0 || s.vue >= nbVues(d)))) err.push(`entité ${id} : référence ${s.doc} invalide`);
-    if (s.url && !s.url.startsWith('https://')) err.push(`entité ${id} : URL de source non HTTPS`);
-  }
-}
-const weyerNumeros = Object.values(entites).flatMap(e => (e.sources ?? []).filter(s => s.doc === 'de-praestigiis-daemonum' && /^Pseudomonarchia daemonum, § \d+$/.test(s.repere)).map(s => Number(s.repere.split('§ ')[1]))).sort((a,b) => a-b);
-if (weyerNumeros.length !== 69 || weyerNumeros.some((n,i) => n !== i+1)) err.push('Weyer : références manquantes ou en double');
-for (const [id,e] of Object.entries(entites)) for (const r of e.relations ?? []) if (r.vers.startsWith('entites/') && !entites[r.vers.slice(8)]) err.push(`entité ${id} : cible inexistante ${r.vers}`);
-numeros.sort((a,b) => a-b);
-if (numeros.length !== 72 || numeros.some((n,i) => n !== i+1)) err.push('Goetia : numéros manquants ou en double');
 // Tout manuscrit ou imprimé sans passage transcrit a un résumé de son contenu, et aucun document n'a les deux.
 const resumes = lire('src/content/resumes.json');
 const transcrits = new Set(Object.values(lire('src/content/passages.json')).map((p) => p.doc));
@@ -78,6 +59,27 @@ for (const [k, s] of Object.entries(lire('src/content/symboles.json'))) { const 
 const im = lire('src/data/images.json');
 for (const k of Object.keys(im)) for (const s of ['', '-s']) if (!existsSync(`public/img/${k}${s}.webp`)) err.push(`image absente ${k}${s}`);
 
+// Entités : relations et sources existantes, gravures présentes, aucune graphie attribuée deux fois sans lien déclaré.
+const entites = lire('src/content/entites.json');
+const sources = lire('src/content/sources.json');
+const noms = new Map();
+for (const [id, e] of Object.entries(entites)) {
+  for (const a of e.attestations) if (!sources[a.source]) err.push(`entité ${id} : source inconnue ${a.source}`);
+  for (const r of e.relations ?? []) if (!entites[r.vers]) err.push(`entité ${id} : relation vers ${r.vers}, inexistante`);
+  if (e.gravure && !im[`e/${id}`]) err.push(`entité ${id} : gravure absente`);
+  const n = e.nom.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  noms.set(n, [...(noms.get(n) ?? []), id]);
+}
+for (const [n, l] of noms) {
+  if (l.length > 1 && !l.every((a) => l.some((b) => a !== b && [...(entites[a].relations ?? []), ...(entites[b].relations ?? [])].some((r) => r.vers === a || r.vers === b)))) err.push(`nom « ${n} » porté par ${l.join(', ')} sans lien déclaré`);
+}
+
+// Couverture des deux catalogues numérotés : les 72 esprits de la Goetia et les 69 paragraphes de Weyer.
+const attestations = Object.values(entites).flatMap((e) => e.attestations);
+const couvre = (l, n, quoi) => { l.sort((a, b) => a - b); if (l.length !== n || l.some((v, i) => v !== i + 1)) err.push(`${quoi} : numéros manquants ou en double`); };
+couvre(attestations.filter((a) => a.source === 'goetia').map((a) => a.numero), 72, 'Goetia');
+couvre(attestations.filter((a) => a.source === 'weyer').flatMap((a) => (a.repere?.match(/§ (\d+)$/) ? [Number(a.repere.split('§ ')[1])] : [])), 69, 'Weyer');
+console.log(`${Object.keys(entites).length} entités contrôlées.`);
 console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length} images contrôlés.`);
 if (err.length) { console.error(`${err.length} défauts :\n${[...new Set(err)].slice(0, 60).join('\n')}`); process.exit(1); }
 console.log('Aucune référence cassée.');

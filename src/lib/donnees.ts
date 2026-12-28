@@ -25,7 +25,8 @@ export async function cible(ref: string) {
 export interface Lien { de: string; vers: string; nature: string }
 /** Toutes les relations déclarées dans les fiches, plus « auteur de » et les catalogues d'entités. */
 export async function liens(): Promise<Lien[]> {
-  const [docs, pers, ent] = await Promise.all([getCollection('documents'), getCollection('personnages'), getCollection('entites')]);
+  const [docs, pers, ent, sources] = await Promise.all([getCollection('documents'), getCollection('personnages'), getCollection('entites'), getCollection('sources')]);
+  const document = new Map(sources.flatMap((s) => (s.data.document ? [[s.id, s.data.document.id] as const] : [])));
   const l: Lien[] = [];
   for (const d of docs) {
     for (const a of d.data.auteurs) l.push({ de: `personnages/${a.id}`, vers: `documents/${d.id}`, nature: a.id === 'salomon' || a.id === 'hermes' || a.id === 'cyprien' ? 'auteur prétendu de' : 'auteur ou éditeur de' });
@@ -33,8 +34,8 @@ export async function liens(): Promise<Lien[]> {
   }
   for (const p of pers) for (const r of p.data.relations) l.push({ de: `personnages/${p.id}`, vers: r.vers, nature: r.nature });
   for (const e of ent) {
-    for (const doc of new Set(e.data.sources.map((s) => s.doc))) l.push({ de: `documents/${doc}`, vers: `entites/${e.id}`, nature: 'décrit' });
-    for (const r of e.data.relations) l.push({ de: `entites/${e.id}`, vers: r.vers, nature: r.nature });
+    for (const d of new Set(e.data.attestations.flatMap((a) => document.get(a.source.id) ?? []))) l.push({ de: `documents/${d}`, vers: `entites/${e.id}`, nature: 'décrit' });
+    for (const r of e.data.relations) l.push({ de: `entites/${e.id}`, vers: `entites/${r.vers}`, nature: r.nature });
   }
   return l;
 }
