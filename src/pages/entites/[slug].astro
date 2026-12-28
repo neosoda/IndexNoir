@@ -2,6 +2,8 @@
 import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import Favori from '@/components/Favori.astro';
+import IllustrationEntite from '@/components/IllustrationEntite.astro';
+import { illustrationsEntite } from '@/lib/iconographie';
 import { statuts } from '@/data/statuts';
 import { image } from '@/lib/images';
 import { lienLecteur } from '@/lib/donnees';
@@ -28,6 +30,10 @@ export async function getStaticPaths() {
 const { e, avant, apres, sources, latin, anglais, liees } = Astro.props;
 const x = e.data;
 const im = x.gravure ? image(`e/${e.id}`) : undefined;
+const autres = illustrationsEntite(e);
+// Sans gravure, la première pièce prend sa place en tête de fiche.
+const tete = im ? undefined : autres[0];
+const suite = tete ? autres.slice(1) : autres;
 const src = (id: string) => sources.get(id)!.data;
 const att = x.attestations;
 const chiffres = att.filter((a) => a.rang || a.legions != null);
@@ -38,8 +44,9 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
 <Base titre={x.nom} description={`${x.nom}, ${x.nature.toLowerCase()} : ce que les textes en disent, avec leurs références.`} image={im?.grande}>
   <div class="feuille">
     <article class="cadre" data-pagefind-body data-pagefind-filter="rubrique:Entités">
-      <div class:list={['double', !im && 'seule']}>
+      <div class:list={['double', !im && !tete && 'seule']}>
         {im && <div class="image"><a href={lienLecteur('dictionnaire-infernal', im.vue)} aria-label={`Voir la page de ${x.nom} dans le fac-similé`}><img src={im.grande} width={im.l} height={im.h} alt={`${x.nom}, gravure du Dictionnaire infernal de 1863`} fetchpriority="high" /></a></div>}
+        {tete && <div class="image"><IllustrationEntite illustration={tete} prioritaire /></div>}
         <div class="mots">
           <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
           <h1 data-pagefind-meta="title">{x.nom}</h1>
@@ -53,9 +60,16 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
           {x.aspects.length > 0 && <p><strong>Aspects rapportés :</strong> {x.aspects.join(', ')}.</p>}
           {x.attributs.length > 0 && <p><strong>Attributions du texte :</strong> {x.attributs.join(', ')}.</p>}
           {x.commentaire && <><h2>Ce que l’on peut en dire</h2><p class="com">{x.commentaire}</p></>}
-          {!im && <p class="outil">Aucune gravure associée à ce nom dans les ouvrages dépouillés.</p>}
+          {!im && !tete && <p class="outil">Aucune illustration associée à ce nom dans les ouvrages dépouillés.</p>}
         </div>
       </div>
+
+      {suite.length > 0 && (
+        <section aria-label="Iconographie historique">
+          <h2>Iconographie et documents</h2>
+          <div class="galerie">{suite.map((i) => <IllustrationEntite illustration={i} />)}</div>
+        </section>
+      )}
 
       {chiffres.length > 1 && (
         <section>
@@ -110,7 +124,7 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
         </section>
       )}
 
-      <Favori reference={`entites/${e.id}`} titre={x.nom} href={`/entites/${e.id}/`} detail={x.nature} image={im?.petite} />
+      <Favori reference={`entites/${e.id}`} titre={x.nom} href={`/entites/${e.id}/`} detail={x.nature} image={im?.petite ?? tete?.petite} />
       <nav class="tourner" aria-label="Entités voisines"><a href={`/entites/${avant.id}/`} rel="prev">Page précédente : {avant.data.nom}</a><a href={`/entites/${apres.id}/`} rel="next">Page suivante : {apres.data.nom}</a></nav>
     </article>
   </div>
@@ -119,7 +133,8 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
   .double { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(1.5rem, 6vw, 6rem); padding-block: clamp(1.8rem, 4vw, 3.6rem); align-items: start; }
   .double.seule { grid-template-columns: minmax(0, 46rem); }
   .image { position: sticky; top: calc(var(--h-entete) + 1.5rem); }
-  .image img { width: 100%; max-height: 78vh; object-fit: contain; }
+  .image > a img { width: 100%; max-height: 78vh; object-fit: contain; }
+  .galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: 2rem; margin-top: 0.8rem; }
   h1 { font-size: clamp(3rem, 7vw, 6rem); margin-block: 0.3rem 0.4rem; overflow-wrap: anywhere; }
   .nature { font-size: 1.2rem; }
   dl { margin-top: 1.4rem; } dl div { display: grid; grid-template-columns: minmax(0, 14rem) 1fr; gap: 0 1rem; padding-block: 0.4rem; border-bottom: 1px solid var(--color-filet); } dt { color: var(--color-brun); } dd { margin: 0; }

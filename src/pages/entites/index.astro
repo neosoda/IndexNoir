@@ -1,6 +1,7 @@
 ---
 import Base from '@/layouts/Base.astro';
 import { alphabetique } from '@/lib/donnees';
+import { illustrationsEntite } from '@/lib/iconographie';
 import { lesEntites, lesSources, initiale, sourcesDe, motsCles, CATEGORIES, TRADITIONS, DOCUMENTATION } from '@/lib/entites';
 const e = await lesEntites();
 const sources = [...(await lesSources()).values()].sort((a, b) => a.data.annee - b.data.annee);
@@ -8,6 +9,8 @@ const compte = (f: (x: (typeof e)[number]) => string[]) => { const m = new Map<s
 const cats = compte((x) => [x.data.categorie]), trads = compte((x) => x.data.traditions), srcs = compte(sourcesDe), aspects = compte((x) => x.data.aspects);
 const lettres = [...new Set(e.map((x) => initiale(x.data.nom)))];
 const gravures = e.filter((x) => x.data.gravure).length;
+const icono = new Map(e.map((x) => [x.id, [...new Set([...(x.data.gravure ? ['representation'] : []), ...illustrationsEntite(x).map((i) => i.type)])]]));
+const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', aucune: 'Sans image' };
 const attestations = e.reduce((n, x) => n + x.data.attestations.length, 0);
 /** Époque du plus ancien texte relevé ici, pas de la croyance elle-même. */
 const epoque = (a: number) => (a < 500 ? 'antique' : a < 1500 ? 'medieval' : a < 1800 ? 'moderne' : 'contemporain');
@@ -31,7 +34,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
         <label class="outil"><span>Plus ancien texte relevé</span><select class="champ" name="epoque"><option value="">Toutes époques</option><option value="antique">Antiquité</option><option value="medieval">Moyen Âge</option><option value="moderne">XVIe au XVIIIe siècle</option><option value="contemporain">XIXe et XXe siècles</option></select></label>
         <label class="outil"><span>Fiche</span><select class="champ" name="doc"><option value="">Toutes</option>{Object.entries(DOCUMENTATION).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
         <label class="outil"><span>Aspect</span><select class="champ" name="aspect"><option value="">Tous</option>{[...aspects.keys()].filter((a) => aspects.get(a)! > 1).sort(alphabetique).map((a) => <option>{a}</option>)}</select></label>
-        <label class="coche outil"><input type="checkbox" name="gravure" /> Avec gravure</label>
+        <label class="outil"><span>Illustration</span><select class="champ" name="image"><option value="">Toutes</option>{Object.entries(NATURES).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
         <button class="bouton" type="reset">Effacer</button>
         <p class="outil" role="status">{e.length} entités</p>
       </form>
@@ -41,7 +44,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
           <h2>{l}</h2>
           <ul>
             {e.filter((x) => initiale(x.data.nom) === l).map((x) => (
-              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-gravure={x.data.gravure ? 1 : ''}>
+              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={icono.get(x.id)!.join(' ') || 'aucune'}>
                 <a href={`/entites/${x.id}/`}>{x.data.nom}</a> <span class="outil">{x.data.nature}</span>
               </li>
             ))}
@@ -57,14 +60,14 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
   const li = [...document.querySelectorAll<HTMLElement>('.lettre li')];
   const lettres = [...document.querySelectorAll<HTMLElement>('.lettre')];
   const nu = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
-  const noms = ['nom', 'cat', 'trad', 'source', 'epoque', 'doc', 'aspect', 'gravure'];
+  const noms = ['nom', 'cat', 'trad', 'source', 'epoque', 'doc', 'aspect', 'image'];
   const go = () => {
     const d = new FormData(f), v = Object.fromEntries(noms.map((k) => [k, String(d.get(k) ?? '').trim()]));
     const q = nu(v.nom);
     let n = 0;
     for (const l of li) {
       const x = l.dataset;
-      const ok = x.mots!.includes(q) && (!v.cat || x.cat === v.cat) && (!v.trad || x.trad!.split(' ').includes(v.trad)) && (!v.source || x.source!.split(' ').includes(v.source)) && (!v.epoque || x.epoque === v.epoque) && (!v.doc || x.doc === v.doc) && (!v.aspect || x.aspect!.split('|').includes(v.aspect)) && (!v.gravure || x.gravure === '1');
+      const ok = x.mots!.includes(q) && (!v.cat || x.cat === v.cat) && (!v.trad || x.trad!.split(' ').includes(v.trad)) && (!v.source || x.source!.split(' ').includes(v.source)) && (!v.epoque || x.epoque === v.epoque) && (!v.doc || x.doc === v.doc) && (!v.aspect || x.aspect!.split('|').includes(v.aspect)) && (!v.image || x.image!.split(' ').includes(v.image));
       l.hidden = !ok; if (ok) n++;
     }
     for (const s of lettres) {
@@ -80,7 +83,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
   for (const [k, v] of new URLSearchParams(location.search)) {
     const c = f.elements.namedItem(k) as HTMLInputElement | null;
     if (!c) continue;
-    if (c.type === 'checkbox') c.checked = true; else c.value = v;
+    c.value = v;
   }
   if (location.search) go();
   f.addEventListener('input', go); f.addEventListener('reset', () => setTimeout(go)); f.addEventListener('submit', (e) => e.preventDefault());
@@ -91,8 +94,6 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
   header p { font-size: 1.12rem; } header p + p { margin-top: 0.7rem; font-size: 1rem; }
   .filtres { display: flex; flex-wrap: wrap; gap: 0.9rem 1.1rem; align-items: end; padding-block: 1.2rem; border-block: 1px solid var(--color-filet); }
   .filtres label { display: grid; gap: 0.25rem; flex: 0 1 13rem; min-width: 0; }
-  .filtres .coche { display: flex; align-items: center; gap: 0.5rem; flex: 0 0 auto; min-height: 2.75rem; }
-  .coche input { width: 1.25rem; height: 1.25rem; accent-color: var(--color-bordeaux); }
   .filtres [role=status] { margin-left: auto; align-self: center; }
   .champ { background: #efe6d2; color: var(--color-encre); border-color: var(--color-brun); max-width: 100%; }
   .champ::placeholder { color: #5b4d3e; }

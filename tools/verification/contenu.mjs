@@ -74,6 +74,25 @@ for (const [n, l] of noms) {
   if (l.length > 1 && !l.every((a) => l.some((b) => a !== b && [...(entites[a].relations ?? []), ...(entites[b].relations ?? [])].some((r) => r.vers === a || r.vers === b)))) err.push(`nom « ${n} » porté par ${l.join(', ')} sans lien déclaré`);
 }
 
+// Découpes locales et pièces d'iconographie : entités connues, images présentes.
+const choix = lire('tools/collecte/illustrations.json');
+for (const [section, prefixe] of [['sceaux', 'e'], ['caracteres', 'e'], ['extraits', 'x']]) for (const id of Object.keys(choix[section])) {
+  if (!entites[id]) err.push(`découpe ${section} : entité inconnue ${id}`);
+  else if (prefixe === 'e' && entites[id].gravure) err.push(`découpe ${section} : ${id} a une gravure, la clé e/ lui revient`);
+  if (!im[`${prefixe}/${id}`]) err.push(`entité ${id} : découpe absente`);
+}
+for (const cle of Object.keys(choix.sceaux_complements)) {
+  if (!entites[cle.slice(2).replace(/-2$/, '')]) err.push(`sceau ${cle} : entité inconnue`);
+  if (!im[cle]) err.push(`sceau ${cle} : découpe absente`);
+}
+for (const [id, pieces] of Object.entries(lire('src/data/entites-iconographie.json'))) {
+  if (!entites[id]) err.push(`iconographie : entité inconnue ${id}`);
+  for (const p of pieces) {
+    if (!['representation','sceau','contexte'].includes(p.type) || !p.legende || !p.credit || !p.droits || Boolean(p.cle) === Boolean(p.fichier)) err.push(`iconographie : pièce invalide ${id}`);
+    if (p.cle && (!im[p.cle] || im[p.cle].doc !== p.doc || im[p.cle].vue !== p.vue)) err.push(`iconographie : provenance locale incorrecte ${id} / ${p.cle}`);
+  }
+}
+
 // Couverture des deux catalogues numérotés : les 72 esprits de la Goetia et les 69 paragraphes de Weyer.
 const attestations = Object.values(entites).flatMap((e) => e.attestations);
 const couvre = (l, n, quoi) => { l.sort((a, b) => a - b); if (l.length !== n || l.some((v, i) => v !== i + 1)) err.push(`${quoi} : numéros manquants ou en double`); };

@@ -1,0 +1,945 @@
+{
+  "paimon": [
+    {
+      "fichier": "Paimon.jpg",
+      "type": "representation",
+      "legende": "Paimon, gravure du Dictionnaire infernal (1863).",
+      "credit": "Louis Le Breton ; Wikimedia Commons",
+      "droits": "Domaine public (notice Commons)"
+    }
+  ],
+  "balam": [
+    {
+      "fichier": "Balan (Demon).png",
+      "type": "representation",
+      "legende": "Balan, nom donné à la figure dans le Dictionnaire infernal (1863).",
+      "credit": "Louis Le Breton ; Wikimedia Commons",
+      "droits": "Domaine public (notice Commons)"
+    }
+  ],
+  "henoch-azazel": [
+    {
+      "fichier": "Azazel (DI).png",
+      "type": "representation",
+      "legende": "Azazel dans le Dictionnaire infernal : réception démonologique tardive, non illustration antique de 1 Hénoch.",
+      "credit": "Louis Le Breton (attribution de la notice) ; Wikimedia Commons",
+      "droits": "Domaine public (notice Commons)"
+    }
+  ],
+  "henoch-michael": [
+    {
+      "fichier": "Faras Archangel Michael.jpg",
+      "type": "representation",
+      "legende": "L’archange Michel, peinture murale de Faras : iconographie chrétienne postérieure à 1 Hénoch.",
+      "credit": "Cathédrale de Faras ; Musée national de Varsovie ; Wikimedia Commons",
+      "droits": "Domaine public (notice Commons)"
+    }
+  ],
+  "henoch-gabriel": [
+    {
+      "fichier": "Erzengel Michael und Gabriel.jpg",
+      "type": "representation",
+      "legende": "Michel et Gabriel sur une icône du XIIe siècle : iconographie chrétienne, non illustration du manuscrit d’Hénoch.",
+      "credit": "Monastère Sainte-Catherine du Sinaï ; Wikimedia Commons",
+      "droits": "Domaine public (notice Commons)"
+    }
+  ],
+  "henoch-raphael": [
+    {
+      "fichier": "The Archangel Raphael and Tobias MET DP318247.jpg",
+      "type": "representation",
+      "legende": "Raphaël et Tobie : réception chrétienne dans une peinture de l’atelier de Neri di Bicci.",
+      "credit": "Metropolitan Museum of Art, 1975.1.71 ; Wikimedia Commons",
+      "droits": "CC0 1.0 (notice Commons)"
+    }
+  ],
+  "henoch-uriel": [
+    {
+      "fichier": "Warriorangel.jpg",
+      "type": "representation",
+      "legende": "Uriel, peinture de l’école de Cuzco du XVIIIe siècle : iconographie chrétienne postérieure à 1 Hénoch.",
+      "credit": "École de Cuzco ; Wikimedia Commons",
+      "droits": "Domaine public (notice Commons)"
+    }
+  ],
+  "pruflas": [
+    {
+      "cle": "d/de-praestigiis-daemonum-0",
+      "type": "contexte",
+      "legende": "Page de titre de l’ouvrage de Weyer (1583) ; document source, pas un portrait.",
+      "doc": "de-praestigiis-daemonum",
+      "vue": 0,
+      "credit": "Numérisation du microfilm, Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-carnesiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-caspiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-amenadiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-demoriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-pamersiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-padiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-camuel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-aseliel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-barmiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-gediel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-asyriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-maseriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-malgaras": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-dorochiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-usiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-cabariel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-raysiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-symiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-armadiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-baruchas": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-geradiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-buriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-hydriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-pirichiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-emoniel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-icosiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-soleviel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-menadiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-macariel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-uriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-bidiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-myrezyn": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-ornich": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-zabriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-bucafas": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-benoham": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-arifiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-cumeriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-vadriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-armany": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-capriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-bedary": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-laphor": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-ursiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-chariel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-maras": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-femol": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-budarim": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-camory": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-larmol": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-aridiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-geriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-ambri": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-camor": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-oriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-vadros": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-camiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-luziel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-musiriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-rapsiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-lamael": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-zoeniel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-curifas": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-almesiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-codriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-balsur": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-nadroc": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-arnibiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-cabarim": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-menador": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-burisiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-doriel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-mador": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-carnel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-dubilon": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-medar": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-churibal": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-dabrinos": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ],
+  "theurgia-chamiel": [
+    {
+      "cle": "d/steganographia-11",
+      "type": "contexte",
+      "legende": "Roue des esprits dans la Stéganographie (1608), source historique de la Theurgia Goetia ; aucun sceau individuel n’est identifié sur cette image.",
+      "doc": "steganographia",
+      "vue": 11,
+      "credit": "Biblioteca nazionale centrale, Rome ; Internet Archive",
+      "droits": "Droits précisés sur la fiche du document"
+    }
+  ]
+}

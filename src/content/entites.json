@@ -2007,35 +2007,6 @@
   "gravure": false,
   "documentation": "breve"
  },
- "henoch-annaros": {
-  "nom": "Annaros",
-  "nature": "Veilleur nommé dans 1 Hénoch",
-  "categorie": "ange-dechu",
-  "traditions": [
-   "juive-apocryphe"
-  ],
-  "attestations": [
-   {
-    "source": "henoch-martin",
-    "repere": "1 Hénoch VI, 7–8",
-    "lecture": "transcription",
-    "renvois": [
-     {
-      "edition": "François Martin et collaborateurs, Paris, 1906",
-      "repere": "1 Hénoch VI, 7–8",
-      "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch"
-     }
-    ]
-   }
-  ],
-  "gravure": false,
-  "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée.",
-  "periodes": [
-   "Antiquité (tradition textuelle)",
-   "XXe siècle (édition)"
-  ],
-  "documentation": "mention"
- },
  "anneberg": {
   "nom": "Ânneberg",
   "nature": "Démon",
@@ -2611,6 +2582,45 @@
   ],
   "documentation": "mention"
  },
+ "henoch-annaros": {
+  "nom": "Armaros",
+  "variantes": [
+   "Annaros"
+  ],
+  "nature": "Veilleur nommé dans 1 Hénoch",
+  "categorie": "ange-dechu",
+  "traditions": [
+   "juive-apocryphe"
+  ],
+  "attestations": [
+   {
+    "source": "henoch-martin",
+    "repere": "1 Hénoch VI, 7–8",
+    "lecture": "transcription",
+    "renvois": [
+     {
+      "edition": "François Martin et collaborateurs, Paris, 1906",
+      "repere": "1 Hénoch VI, 7–8",
+      "url": "https://fr.wikisource.org/wiki/Livre_d%E2%80%99H%C3%A9noch_(%C3%A9thiopien)/Livre_d%E2%80%99H%C3%A9noch"
+     }
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "vers": "armaros",
+    "nature": "homonyme ou variante, identité non établie",
+    "statut": "hypothese"
+   }
+  ],
+  "gravure": false,
+  "commentaire": "Le nom est attesté dans la liste des chefs de dizaine des veilleurs, au chapitre VI de 1 Hénoch dans la traduction de Martin. Les listes parallèles divergent ; aucune identification avec un homonyme d’une autre tradition n’est affirmée.",
+  "periodes": [
+   "Antiquité (tradition textuelle)",
+   "XXe siècle (édition)"
+  ],
+  "documentation": "mention"
+ },
  "armaros": {
   "nom": "Armaros",
   "nature": "Veilleur",
@@ -2623,6 +2633,13 @@
     "source": "henoch",
     "repere": "chap. VI, VIII",
     "resume": "Enseigne à dénouer les enchantements."
+   }
+  ],
+  "relations": [
+   {
+    "vers": "henoch-annaros",
+    "nature": "homonyme ou variante, identité non établie",
+    "statut": "hypothese"
    }
   ],
   "gravure": false,
