@@ -5,15 +5,16 @@ import manicule from '@/data/manicule.json';
 export interface Entree { t: string; d: string; href: string }
 export interface Salle { nom: string; href: string; intro: string; image: { src: string; l: number; h: number; href: string }; legende: string; entrees: Entree[]; total: string }
 export interface Zone { x: number; y: number; w: number; h: number; texte: string; href?: string; aller?: number }
-export interface Page { texture: THREE.CanvasTexture; zones: Zone[]; designer(z: number): void }
+export interface Page { texture: THREE.CanvasTexture; zones: Zone[]; designer(z: number): void; /** Résolue quand le papier et la gravure sont peints. */ prete: Promise<unknown> }
 
 const L = 1024, HT = 1566, ENCRE = '#241810', ROUGE = '#6a1f28', BRUN = '#5b4633';
 const TITRE = '"IM Fell Double Pica"', TEXTE = '"EB Garamond Variable"';
 const main = new Path2D(manicule.d);
 
-const images = new Map<string, Promise<HTMLImageElement>>();
+// Décodées hors du fil principal : dessiner une gravure ne doit pas retenir une image de l'animation.
+const images = new Map<string, Promise<ImageBitmap>>();
 const charger = (src: string) => {
-  if (!images.has(src)) images.set(src, new Promise((ok, ko) => { const i = new Image(); i.decoding = 'async'; i.onload = () => ok(i); i.onerror = ko; i.src = src; }));
+  if (!images.has(src)) images.set(src, fetch(src).then((r) => { if (!r.ok) throw new Error(src); return r.blob(); }).then((b) => createImageBitmap(b)));
   return images.get(src)!;
 };
 export const preparer = () => Promise.all([charger('/scene/papier.webp'), document.fonts.load(`60px ${TITRE}`), document.fonts.load(`italic 60px ${TITRE}`), document.fonts.load(`36px ${TEXTE}`)]);
@@ -42,6 +43,8 @@ export class Atelier {
     while (this.cache.size > 10) { const [vieux, q] = this.cache.entries().next().value!; q.texture.dispose(); this.cache.delete(vieux); }
     return p;
   }
+  /** Charge les gravures d'avance : aucune ne doit apparaître en plein tour de page. */
+  prevoir() { for (const s of this.salles) charger(s.image.src).catch(() => {}); }
   liberer() { this.cache.forEach((p) => p.texture.dispose()); this.cache.clear(); }
 
   private composer(k: number, cote: 'g' | 'd'): Page {
@@ -51,7 +54,7 @@ export class Atelier {
     const texture = new THREE.CanvasTexture(toile);
     texture.colorSpace = THREE.SRGBColorSpace; texture.anisotropy = this.anisotropie;
     const zones: Zone[] = [];
-    let designee = -1, papier: HTMLImageElement | undefined, planche: HTMLImageElement | undefined;
+    let designee = -1, papier: ImageBitmap | undefined, planche: ImageBitmap | undefined;
     const peindre = () => {
       zones.length = 0;
       c.setTransform(e, 0, 0, e, 0, 0);
@@ -72,9 +75,9 @@ export class Atelier {
       texture.needsUpdate = true;
     };
     peindre();
-    charger('/scene/papier.webp').then((i) => { papier = i; peindre(); });
-    if (k > 0 && cote === 'g') charger(this.salles[k - 1].image.src).then((i) => { planche = i; peindre(); }, () => {});
-    return { texture, zones, designer: (n) => { if (n !== designee) { designee = n; peindre(); } } };
+    const image = k > 0 && cote === 'g' ? charger(this.salles[k - 1].image.src).catch(() => undefined) : undefined;
+    const prete = Promise.all([charger('/scene/papier.webp').then((i) => { papier = i; peindre(); }), image?.then((i) => { planche = i; if (i) peindre(); })]);
+    return { texture, zones, prete, designer: (n) => { if (n !== designee) { designee = n; peindre(); } } };
   }
 
   private titre(c: CanvasRenderingContext2D) {
@@ -104,7 +107,7 @@ export class Atelier {
     });
   }
 
-  private planche(c: CanvasRenderingContext2D, k: number, zones: Zone[], im?: HTMLImageElement) {
+  private planche(c: CanvasRenderingContext2D, k: number, zones: Zone[], im?: ImageBitmap) {
     const s = this.salles[k - 1], X = 105, Y = 170, l = 700, h = 1100;
     const r = Math.min(l / s.image.l, h / s.image.h), w = s.image.l * r, t = s.image.h * r, x = X + (l - w) / 2, y = Y + (h - t) / 2;
     if (im) { c.globalAlpha = 0.94; c.drawImage(im, x, y, w, t); c.globalAlpha = 1; }

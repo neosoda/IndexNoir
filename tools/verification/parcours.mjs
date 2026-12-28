@@ -43,6 +43,14 @@ essai('grimoire, clic dans la page', BUREAU, async (p) => {
   await p.waitForFunction(() => document.querySelector('.pupitre select').value !== '0', null, { timeout: 6000 });
   await p.waitForTimeout(2300); await p.click('.pupitre .bouton-plein'); await p.waitForURL('**/collections/**');
 });
+essai('grimoire, gestes pressés', BUREAU, async (p) => {
+  await p.goto(SITE + '/'); await etat(p, 'clos'); await p.click('[data-ouvrir]'); await etat(p, 'ouvert');
+  vrai(await p.evaluate(() => document.activeElement?.matches('[data-suivante]')), 'le focus ne suit pas le livre');
+  const suivante = p.locator('[data-suivante]'); for (let i = 0; i < 3; i++) { await suivante.click(); await p.waitForTimeout(120); }
+  await p.waitForFunction(() => document.querySelector('.pupitre select').value === '3'); await p.waitForTimeout(1800);
+  await suivante.click(); await p.waitForTimeout(250); await p.click('.pupitre >> text=Refermer'); await etat(p, 'clos');
+  await p.click('[data-ouvrir]'); await etat(p, 'ouvert'); vrai(await p.locator('.pupitre select').inputValue() === '0', 'le livre ne rouvre pas à la table');
+});
 essai('grimoire, clavier', BUREAU, async (p) => {
   await p.goto(SITE + '/'); await etat(p, 'clos');
   await p.keyboard.press('Tab'); vrai(/contenu/i.test(await p.evaluate(() => document.activeElement.textContent)), 'le premier arrêt n’est pas le lien d’évitement');

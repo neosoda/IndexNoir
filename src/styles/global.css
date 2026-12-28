@@ -94,15 +94,15 @@
   .prose blockquote footer, .prose blockquote cite { font-style: normal; font-size: 0.85em; display: block; margin-top: 0.4em; }
 
   .bouton { display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 2.75rem; padding: 0.45rem 1.15rem; font-family: var(--font-outil); font-weight: 520; font-size: 0.98rem; line-height: 1.2; border: 1px solid var(--color-bronze); background: transparent; color: inherit; text-decoration: none; transition: background-color 0.2s, color 0.2s; text-align: center; }
-  .bouton:hover { background: var(--color-parchemin); color: var(--color-encre); border-color: var(--color-parchemin); }
+  @media (hover: hover) { .bouton:hover { background: var(--color-parchemin); color: var(--color-encre); border-color: var(--color-parchemin); } }
   .bouton[aria-pressed='true'] { background: var(--color-bronze); color: var(--color-encre); }
   .bouton:disabled { opacity: 0.45; cursor: not-allowed; background: none; color: inherit; }
   .feuille .bouton { border-color: var(--color-bordeaux); }
-  .feuille .bouton:hover { background: var(--color-bordeaux); color: var(--color-parchemin); border-color: var(--color-bordeaux); }
+  @media (hover: hover) { .feuille .bouton:hover { background: var(--color-bordeaux); color: var(--color-parchemin); border-color: var(--color-bordeaux); } }
   .bouton-plein { background: var(--color-parchemin); color: var(--color-encre); border-color: var(--color-parchemin); }
-  .bouton-plein:hover { background: var(--color-bronze-clair); border-color: var(--color-bronze-clair); }
+  @media (hover: hover) { .bouton-plein:hover { background: var(--color-bronze-clair); border-color: var(--color-bronze-clair); } }
   .feuille .bouton-plein { background: var(--color-bordeaux); color: var(--color-parchemin); }
-  .feuille .bouton-plein:hover { background: var(--color-encre); border-color: var(--color-encre); }
+  @media (hover: hover) { .feuille .bouton-plein:hover { background: var(--color-encre); border-color: var(--color-encre); } }
   .lien-outil { display: inline-flex; align-items: center; min-height: 2.75rem; font-family: var(--font-outil); font-weight: 520; }
 
   .champ { min-height: 2.75rem; width: 100%; padding: 0.4rem 0.75rem; background: var(--color-charbon); border: 1px solid #6d6350; font-family: var(--font-outil); font-size: 1rem; color: var(--color-parchemin); border-radius: 0; }

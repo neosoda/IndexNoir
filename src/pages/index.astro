@@ -120,7 +120,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: "L'
   #grimoire .tenue { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--color-encre); }
   #grimoire .repli { display: none; }
   #grimoire astro-island, #grimoire .scene { position: absolute; inset: 0; display: block; }
-  #grimoire canvas { touch-action: pan-y; }
+  #grimoire canvas { touch-action: pan-y; transition: opacity 1.4s; } #grimoire[data-etat='charge'] canvas { opacity: 0; }
   #grimoire .titre { position: absolute; inset: auto 0 0; padding-bottom: clamp(2.2rem, 9vh, 6rem); pointer-events: none; transition: opacity 0.7s, visibility 0.7s; opacity: calc(1 - var(--p) * 2.2); }
   #grimoire .titre > * { pointer-events: auto; width: fit-content; }
   #grimoire h1 { font-size: clamp(4.2rem, min(13vw, 23vh), 12rem); line-height: 0.82; letter-spacing: -0.03em; margin-left: -0.04em; text-shadow: 0 0 2rem rgb(12 13 14 / 0.7); }

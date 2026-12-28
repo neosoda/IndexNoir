@@ -1,7 +1,7 @@
 import { Canvas, useFrame, useLoader, useThree, type ThreeEvent } from '@react-three/fiber';
 import { Environment, Lightformer, PerformanceMonitor } from '@react-three/drei';
 import gsap from 'gsap';
-import { Component, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
+import { Component, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
@@ -16,10 +16,10 @@ interface Tour { de: number; vers: number }
 const PI = Math.PI;
 const LAMPE = new THREE.Vector3(-2.1, 3.1, -1.9);
 
-function Livre({ etat, leger, atelier, planche, tour, surPage, surOuvrir, pret }: { etat: RefObject<Etat>; leger: boolean; atelier: Atelier; planche: number; tour: Tour | null; surPage: (p: { href?: string; aller?: number; texte: string } | null, clic: boolean) => void; surOuvrir: () => void; pret: () => void }) {
+function Livre({ etat, leger, atelier, planche, tour, surPage, surOuvrir, chauffer, pret }: { etat: RefObject<Etat>; leger: boolean; atelier: Atelier; planche: number; tour: Tour | null; surPage: (p: { href?: string; aller?: number; texte: string } | null, clic: boolean) => void; surOuvrir: () => void; chauffer: () => void; pret: () => void }) {
   const gltf = useLoader(GLTFLoader, leger ? '/scene/grimoire-leger.glb' : '/scene/grimoire.glb', (l) => l.setMeshoptDecoder(MeshoptDecoder));
   const [tranche, trancheN, papier, papierN, fond] = useLoader(THREE.TextureLoader, ['/scene/tranche.webp', '/scene/tranche-normale.webp', '/scene/papier.webp', '/scene/papier-normale.webp', leger ? '/scene/fond-leger.webp' : '/scene/fond.webp']);
-  const { gl, invalidate } = useThree();
+  const { gl, scene, camera, invalidate } = useThree();
   const o = useMemo(() => {
     const s = gltf.scene, n = (x: string) => s.getObjectByName(x)!;
     s.traverse((m) => { if ((m as THREE.Mesh).isMesh) { const k = m as THREE.Mesh; k.castShadow = k.receiveShadow = true; const mt = k.material as THREE.MeshStandardMaterial; for (const t of [mt.map, mt.normalMap, mt.roughnessMap]) if (t) t.anisotropy = 8; mt.envMapIntensity = 0.55; } });
@@ -38,10 +38,12 @@ function Livre({ etat, leger, atelier, planche, tour, surPage, surOuvrir, pret }
   const m = useMemo(() => {
     for (const t of [tranche, papier, fond]) { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; }
     for (const t of [tranche, trancheN]) t.wrapS = t.wrapT = THREE.RepeatWrapping;
-    const page = (side: THREE.Side) => new THREE.MeshStandardMaterial({ map: papier, normalMap: papierN, normalScale: new THREE.Vector2(0.5, 0.5), roughness: 0.92, side, shadowSide: THREE.DoubleSide, envMapIntensity: 0.4 });
+    // Le verso d'une feuille vierge se lit en miroir, comme le papier des pages de gauche.
+    const miroir = papier.clone(); miroir.wrapS = THREE.RepeatWrapping; miroir.repeat.x = -1; miroir.offset.x = 1;
+    const page = (map: THREE.Texture) => new THREE.MeshStandardMaterial({ map, normalMap: papierN, normalScale: new THREE.Vector2(0.5, 0.5), roughness: 0.92, shadowSide: THREE.DoubleSide, envMapIntensity: 0.4 });
     return {
       bloc: new THREE.MeshStandardMaterial({ map: tranche, normalMap: trancheN, roughness: 0.95, side: THREE.DoubleSide, envMapIntensity: 0.3 }),
-      droite: page(THREE.FrontSide), gauche: page(THREE.FrontSide), recto: page(THREE.FrontSide), verso: page(THREE.FrontSide), vierge: page(THREE.DoubleSide),
+      droite: page(papier), gauche: page(miroir), recto: page(papier), verso: page(miroir), vierge: page(papier), viergeV: page(miroir),
     };
   }, [tranche, trancheN, papier, papierN, fond]);
   const g = useMemo(() => ({ bg: new DemiBloc(true), bd: new DemiBloc(false), pd: new Feuille(), pg: new Feuille(), vol: new Feuille(), libres: Array.from({ length: 5 }, () => new Feuille()) }), []);
@@ -51,25 +53,43 @@ function Livre({ etat, leger, atelier, planche, tour, surPage, surOuvrir, pret }
   const cible = useMemo(() => { const c = new THREE.Object3D(); c.position.set(0.42, 0, 0.05); return c; }, []);
 
   // Textures : pendant un tour, la feuille volante porte le recto quitté et le verso découvert.
-  useEffect(() => {
+  // Textures et feuille volante changent dans la même tâche : aucune image intermédiaire n'est visible.
+  useLayoutEffect(() => {
     const mettre = (mat: THREE.MeshStandardMaterial, p: Page) => { mat.map = p.texture; mat.needsUpdate = true; };
     if (tour) {
       const [a, b] = tour.vers > tour.de ? [tour.de, tour.vers] : [tour.vers, tour.de];
       mettre(m.recto, atelier.page(a, 'd')); mettre(m.verso, atelier.page(b, 'g'));
       mettre(m.gauche, atelier.page(a, 'g')); mettre(m.droite, atelier.page(b, 'd'));
       courantes.current = {};
+      etat.current.tourne = tour.vers > tour.de ? 0 : 1;
     } else {
       const p = { g: atelier.page(planche, 'g'), d: atelier.page(planche, 'd') };
       mettre(m.gauche, p.g); mettre(m.droite, p.d);
       courantes.current = p;
-      const suite = setTimeout(() => { if (planche + 1 < atelier.nombre) { atelier.page(planche + 1, 'g'); atelier.page(planche + 1, 'd'); } }, 300);
-      return () => clearTimeout(suite);
+      etat.current.tourne = -1;
+      // Les pages voisines sont composées et envoyées à la carte graphique pendant que le lecteur lit.
+      let fini = false;
+      const suite = setTimeout(async () => { for (const k of [planche + 1, planche - 1]) for (const c of ['g', 'd'] as const) if (!fini && k >= 0 && k < atelier.nombre) { const q = atelier.page(k, c); await q.prete; if (!fini) gl.initTexture(q.texture); await new Promise((f) => setTimeout(f, 60)); } }, etat.current.ouvert > 0 ? 300 : 4200);
+      return () => { fini = true; clearTimeout(suite); };
     }
-  }, [planche, tour, atelier, m]);
+  }, [planche, tour, atelier, m, etat, gl]);
 
-  useEffect(() => { gl.shadowMap.autoUpdate = false; gl.shadowMap.needsUpdate = true; pret(); invalidate(); }, [gl, pret, invalidate]);
+  // Ombrages compilés et textures envoyées d'avance, puis quelques images rendues derrière le noir : le livre n'apparaît qu'une fois la scène fluide.
+  const chauffe = useRef(0);
+  useEffect(() => {
+    let fini = false;
+    gl.shadowMap.autoUpdate = false; gl.shadowMap.needsUpdate = true;
+    const p = [atelier.page(0, 'g'), atelier.page(0, 'd')];
+    Promise.all([gl.compileAsync(scene, camera), ...p.map((x) => x.prete)]).catch(() => {}).then(() => {
+      if (fini) return;
+      for (const x of p) gl.initTexture(x.texture);
+      chauffer(); invalidate();
+    });
+    return () => { fini = true; };
+  }, [gl, scene, camera, atelier, chauffer, invalidate]);
 
   useFrame(() => {
+    if (chauffe.current < 6 && ++chauffe.current === 6) pret();
     const e = etat.current, d = dernier.current;
     const vole = e.tourne >= 0, libre = e.bloc > 0 && e.feuilles.some((t) => t > 0 && t < 1);
     const somme = e.bloc + e.plat * 10 + e.fermoirs * 100;
@@ -84,12 +104,15 @@ function Livre({ etat, leger, atelier, planche, tour, surPage, surOuvrir, pret }
       o.fermoirs.forEach((f, i) => (f.rotation.z = e.fermoirs * 0.95 + (e.plat / PI) * 0.62 + i * 0.03 * e.fermoirs));
       g.bg.poser(e.bloc); g.bd.poser(e.bloc);
       g.pd.poser(0, e.bloc); g.pg.poser(1, e.bloc);
-      g.libres.forEach((f, i) => { const t = e.feuilles[i], v = t > 0 && t < 1; refs.libres.current!.children[i].visible = v; if (v) f.poser(t, e.bloc, 0.003 + i * 0.001, i * 1.9); });
+      g.libres.forEach((f, i) => { const t = e.feuilles[i], v = t > 0 && t < 1; refs.libres.current!.children[i].visible = v; if (v) f.poser(t, e.bloc, 0.0018 + (4 - i) * 0.0006, 0.0018 + i * 0.0006, i * 1.9); });
+      // Tant que les feuillets défilent, les deux piles montrent du papier vierge ; le dernier feuillet découvre la table et porte le titre.
+      refs.pd.current!.material = e.feuilles[4] > 0 ? m.droite : m.vierge;
+      refs.pg.current!.material = e.feuilles[4] < 1 ? m.viergeV : m.gauche;
       gl.shadowMap.needsUpdate = true;
       d.bloc = somme;
     }
     const v = refs.vr.current!.visible = refs.vv.current!.visible = vole;
-    if (v) { g.vol.poser(e.tourne, e.bloc, 0.003, 2.4); gl.shadowMap.needsUpdate = true; }
+    if (v) { g.vol.poser(e.tourne, e.bloc, 0.0018, 0.0018, 2.4); gl.shadowMap.needsUpdate = true; }
     else if (d.tourne >= 0) gl.shadowMap.needsUpdate = true;
     d.tourne = e.tourne;
     refs.pd.current!.visible = refs.pg.current!.visible = e.bloc > 0.02;
@@ -117,11 +140,17 @@ function Livre({ etat, leger, atelier, planche, tour, surPage, surOuvrir, pret }
       <primitive object={o.s} onClick={ouvrir} onPointerOver={() => { if (etat.current.ouvert === 0) document.body.style.cursor = 'pointer'; }} onPointerOut={() => { document.body.style.cursor = ''; }} />
       <mesh geometry={g.bd.geometrie} material={m.bloc} castShadow receiveShadow onClick={ouvrir} />
       <mesh geometry={g.bg.geometrie} material={m.bloc} castShadow receiveShadow onClick={ouvrir} />
+      <mesh geometry={g.bg.garde} material={m.vierge} castShadow receiveShadow raycast={() => null} />
       <mesh ref={refs.pd} geometry={g.pd.recto} material={m.droite} receiveShadow castShadow onPointerMove={(e) => viser(e, 'd', false)} onPointerOut={quitter} onClick={(e) => viser(e, 'd', true)} />
       <mesh ref={refs.pg} geometry={g.pg.verso} material={m.gauche} receiveShadow castShadow onPointerMove={(e) => viser(e, 'g', false)} onPointerOut={quitter} onClick={(e) => viser(e, 'g', true)} />
       <mesh ref={refs.vr} geometry={g.vol.recto} material={m.recto} castShadow receiveShadow visible={false} raycast={() => null} />
       <mesh ref={refs.vv} geometry={g.vol.verso} material={m.verso} receiveShadow visible={false} raycast={() => null} />
-      <group ref={refs.libres}>{g.libres.map((f, i) => <mesh key={i} geometry={f.recto} material={m.vierge} castShadow receiveShadow visible={false} raycast={() => null} />)}</group>
+      <group ref={refs.libres}>{g.libres.map((f, i) => (
+        <group key={i} visible={false}>
+          <mesh geometry={f.recto} material={m.vierge} castShadow receiveShadow raycast={() => null} />
+          <mesh geometry={f.verso} material={i === 4 ? m.gauche : m.viergeV} receiveShadow raycast={() => null} />
+        </group>
+      ))}</group>
       <mesh position={[0.4, 1.5, -5.2]}><planeGeometry args={[15, 7.5]} /><meshBasicMaterial map={fond} color="#8d8478" fog={false} /></mesh>
     </>
   );
@@ -174,6 +203,9 @@ function Regard({ etat }: { etat: RefObject<Etat> }) {
     const xo = etroit ? THREE.MathUtils.lerp(-0.68, 0.44, (e.cote + 1) / 2) : -0.12;
     const plat = cadrer(v(xo, 0.06, etroit ? 0.2 : 0.07), v(0, 1, 0.42), etroit ? 1.08 : 2.62, etroit ? 1.75 : 1.92);
     const p = loin.p.lerp(clos.p, e.entree).lerp(plat.p, e.ouvert), c = loin.c.lerp(clos.c, e.entree).lerp(plat.c, e.ouvert);
+    // Pendant l'ouverture, un léger recul garde la couverture dressée dans le cadre.
+    const dresse = Math.sin(PI * e.ouvert);
+    p.addScaledVector(p.clone().sub(c).normalize(), dresse * (etroit ? 0.7 : 1.05)); c.y += dresse * 0.2; c.z -= dresse * 0.12;
     // Au défilement, la caméra recule au-dessus de la table, vers les rayonnages.
     p.add(v(0.1 * e.defile, 1.1 * e.defile, 0.9 * e.defile)); c.add(v(0, 0.9 * e.defile, -1.2 * e.defile));
     const k = 1 - Math.exp(-dt * 2.4), amp = 1 - e.ouvert * 0.75;
@@ -201,10 +233,15 @@ export default function Grimoire({ salles, total }: { salles: Salle[]; total: nu
   const [tour, setTour] = useState<Tour | null>(null);
   const [cote, setCote] = useState<-1 | 1>(1);
   const [vu, setVu] = useState(true);
+  const [chaud, setChaud] = useState(false);
+  const chauffer = useCallback(() => setChaud(true), []);
   const [dpr, setDpr] = useState(1);
   const [sous, setSous] = useState('');
   const etat = useRef<Etat>(neuf());
   const ligne = useRef<gsap.core.Timeline | null>(null);
+  const envol = useRef<gsap.core.Tween | null>(null);
+  /** Geste reçu pendant un tour de page : la page finit plus vite, puis il est exécuté. */
+  const suivant = useRef<{ fermer?: boolean; pas?: number; aller?: number; arrivee?: -1 | 1 } | null>(null);
   const section = useRef<HTMLElement | null>(null);
   const racine = useRef<HTMLDivElement>(null);
   const etroit = () => innerWidth / innerHeight < 0.95;
@@ -243,27 +280,53 @@ export default function Grimoire({ salles, total }: { salles: Salle[]; total: nu
     e.feuilles.forEach((_, i) => t.to(e.feuilles, { [i]: 1, duration: 1.15, ease: 'sine.inOut' }, 1.75 + i * 0.26));
     ligne.current = t;
   }, []);
+  const patienter = (quoi: typeof suivant.current) => { suivant.current = quoi; envol.current?.timeScale(2.4); };
   const fermer = useCallback(() => {
     if (phase !== 'ouvert') return;
+    if (tour) return patienter({ fermer: true });
     setPhase('mouvement'); setSous(''); document.body.style.cursor = '';
     ligne.current?.eventCallback('onReverseComplete', () => { setPhase('clos'); setPlanche(0); document.querySelector<HTMLElement>('[data-ouvrir]')?.focus({ preventScroll: true }); }).timeScale(1.5).reverse();
-  }, [phase]);
+  }, [phase, tour]);
 
   const aller = useCallback((k: number, arrivee: -1 | 1 = 1) => {
-    if (phase !== 'ouvert' || tour || k < 0 || k >= atelier.nombre || k === planche) return;
-    const e = etat.current, avant = k > planche;
+    if (phase !== 'ouvert' || k < 0 || k >= atelier.nombre) return;
+    if (tour) return patienter({ aller: k, arrivee });
+    if (k === planche) return;
     setSous(''); document.body.style.cursor = '';
-    e.tourne = avant ? 0.0001 : 0.9999;
     setTour({ de: planche, vers: k });
-    if (etroit()) gsap.to(e, { cote: arrivee, duration: 1.1, ease: 'power2.inOut' });
+    if (etroit()) gsap.to(etat.current, { cote: arrivee, duration: 1.1, ease: 'power2.inOut' });
     setCote(arrivee);
-    gsap.to(e, { tourne: avant ? 1 : 0, duration: 1.25, ease: 'sine.inOut', delay: 0.05, onComplete: () => { setPlanche(k); setTour(null); requestAnimationFrame(() => (e.tourne = -1)); } });
   }, [phase, tour, planche, atelier]);
+  // La feuille ne se lève qu'une fois les deux pages d'arrivée peintes (au plus une demi-seconde d'attente).
+  useEffect(() => {
+    if (!tour) return;
+    let fini = false;
+    const { de, vers } = tour, avant = vers > de;
+    Promise.race([Promise.all([atelier.page(vers, 'g').prete, atelier.page(vers, 'd').prete]), new Promise((f) => setTimeout(f, 500))]).then(() => {
+      if (fini) return;
+      envol.current = gsap.fromTo(etat.current, { tourne: avant ? 0 : 1 }, { tourne: avant ? 1 : 0, duration: 1.25, ease: 'sine.inOut', delay: 0.05, immediateRender: false, onComplete: () => { envol.current = null; setPlanche(vers); setTour(null); } });
+      if (suivant.current) envol.current.timeScale(2.4);
+    });
+    return () => { fini = true; };
+  }, [tour, atelier]);
   // Sur téléphone on lit une page à la fois : on passe d'abord en regard, puis on tourne.
   const pas = useCallback((s: -1 | 1) => {
+    if (tour) return patienter({ pas: (suivant.current?.pas ?? 0) + s });
     if (etroit() && cote !== s) { setCote(s); gsap.to(etat.current, { cote: s, duration: 0.8, ease: 'power2.inOut' }); return; }
     aller(planche + s, etroit() ? (-s as -1 | 1) : 1);
-  }, [aller, cote, planche]);
+  }, [aller, cote, planche, tour]);
+  useEffect(() => {
+    const s = suivant.current;
+    if (tour || phase !== 'ouvert' || !s) return;
+    suivant.current = null;
+    if (s.fermer) fermer(); else if (s.pas) { if (etroit() || Math.abs(s.pas) === 1) pas(s.pas > 0 ? 1 : -1); else aller(Math.min(atelier.nombre - 1, Math.max(0, planche + s.pas))); } else if (s.aller !== undefined) aller(s.aller, s.arrivee);
+  }, [tour, phase, fermer, pas, aller, planche, atelier]);
+  // Le clavier suit le livre : le bouton d'ouverture disparaît, le suivant prend sa place.
+  useEffect(() => {
+    if (phase !== 'ouvert') return;
+    atelier.prevoir();
+    if (document.activeElement === document.body || document.activeElement?.closest('.titre')) racine.current?.querySelector<HTMLElement>('[data-suivante]')?.focus({ preventScroll: true });
+  }, [phase, atelier]);
 
   useEffect(() => {
     const b = document.querySelector<HTMLButtonElement>('[data-ouvrir]');
@@ -303,18 +366,19 @@ export default function Grimoire({ salles, total }: { salles: Salle[]; total: nu
   }, [aller]);
 
   if (mode === 'attente' || mode === 'image') return null;
-  const s = planche > 0 ? salles[planche - 1] : undefined;
-  const bout = planche === atelier.nombre - 1 && (!etroit() || cote === 1), debut = planche === 0 && (!etroit() || cote === -1);
+  // Les commandes suivent la page d'arrivée dès le début du tour.
+  const page = tour?.vers ?? planche, s = page > 0 ? salles[page - 1] : undefined;
+  const bout = page === atelier.nombre - 1 && (!etroit() || cote === 1), debut = page === 0 && (!etroit() || cote === -1);
   return (
     <div ref={racine} className="scene" onPointerDown={(e) => { doigt.current = { x: e.clientX, y: e.clientY }; glisse.current = false; }} onPointerUp={(e) => { const d = doigt.current; doigt.current = null; if (d && phase === 'ouvert' && e.pointerType !== 'mouse' && Math.abs(e.clientX - d.x) > 45 && Math.abs(e.clientX - d.x) > 1.6 * Math.abs(e.clientY - d.y)) { glisse.current = true; pas(e.clientX < d.x ? 1 : -1); } }}>
       <Filet panne={image}>
-        <Canvas shadows="percentage" dpr={dpr} frameloop={vu ? 'always' : 'never'} camera={{ fov: 27, near: 0.1, far: 30, position: [1, 2, 4] }} gl={{ antialias: true, powerPreference: 'high-performance', toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05 }} aria-hidden="true" tabIndex={-1} onCreated={({ gl }) => gl.domElement.addEventListener('webglcontextlost', (ev) => { ev.preventDefault(); image(); })}>
+        <Canvas shadows="percentage" dpr={dpr} frameloop={vu && chaud ? 'always' : 'never'} camera={{ fov: 27, near: 0.1, far: 30, position: [1, 2, 4] }} gl={{ antialias: true, powerPreference: 'high-performance', toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05 }} aria-hidden="true" tabIndex={-1} onCreated={({ gl }) => gl.domElement.addEventListener('webglcontextlost', (ev) => { ev.preventDefault(); image(); })}>
           <color attach="background" args={['#0c0d0e']} />
           <fog attach="fog" args={['#0c0d0e', 4.6, 9]} />
           <PerformanceMonitor onDecline={() => setDpr((d) => Math.max(0.75, d * 0.8))} flipflops={3} />
           <Regard etat={etat} />
           <Suspense fallback={null}>
-            <Livre etat={etat} leger={mode === 'leger'} atelier={atelier} planche={planche} tour={tour} surPage={surPage} surOuvrir={ouvrir} pret={pret} />
+            <Livre etat={etat} leger={mode === 'leger'} atelier={atelier} planche={planche} tour={tour} surPage={surPage} surOuvrir={ouvrir} chauffer={chauffer} pret={pret} />
           </Suspense>
           <directionalLight position={[3.4, 1.6, -2.6]} intensity={0.16} color="#9db7ff" />
           <directionalLight position={[0.9, 1.1, 3.6]} intensity={0.5} color="#ffc98a" />
@@ -329,11 +393,11 @@ export default function Grimoire({ salles, total }: { salles: Salle[]; total: nu
       </Filet>
       {phase === 'ouvert' && (
         <div className="pupitre">
-          <p className="outil sous" aria-live="polite">{sous || (planche === 0 ? 'Choisissez une salle dans la table, ou tournez la page.' : '')}</p>
+          <p className="outil sous" aria-live="polite">{sous || (page === 0 ? 'Choisissez une salle dans la table, ou tournez la page.' : '')}</p>
           <nav className="outil" aria-label="Pages du grimoire">
-            <button type="button" className="bouton" disabled={debut || !!tour} onClick={() => pas(-1)}>Précédente</button>
-            <label><span className="sr">Aller à une salle</span><select className="champ" value={planche} onChange={(e) => aller(Number(e.target.value), etroit() ? -1 : 1)}><option value={0}>Table</option>{salles.map((x, i) => <option key={x.href} value={i + 1}>{x.nom}</option>)}</select></label>
-            <button type="button" className="bouton" disabled={bout || !!tour} onClick={() => pas(1)}>Suivante</button>
+            <button type="button" className="bouton" disabled={debut} onClick={() => pas(-1)}>Précédente</button>
+            <label><span className="sr">Aller à une salle</span><select className="champ" value={page} onChange={(e) => aller(Number(e.target.value), etroit() ? -1 : 1)}><option value={0}>Table</option>{salles.map((x, i) => <option key={x.href} value={i + 1}>{x.nom}</option>)}</select></label>
+            <button type="button" className="bouton" disabled={bout} data-suivante onClick={() => pas(1)}>Suivante</button>
             <button type="button" className="bouton fermer" onClick={fermer}>Refermer</button>
             {s && <a className="bouton bouton-plein" href={s.href}>Entrer<span className="long">dans la salle</span></a>}
           </nav>

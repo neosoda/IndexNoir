@@ -39,6 +39,8 @@ Attention aux numéros : `vue` compte à partir de 0 dans les données, à parti
 
 `tools/blender/grimoire.py` construit la reliure, les fermoirs, la table et les objets avec le module `bpy`, sans interface. Le livre s'ouvre par une cinématique : chaque feuillet suit un arc centré sur la charnière, puis une droite, à longueur constante. La formule est la même dans Blender et dans `src/scripts/scene/feuillets.ts`, ce qui permet d'animer l'ouverture en direct.
 
+Posée, une feuille en vol épouse exactement la page de repos : elle se pose sans saut et sans la traverser. Pendant l'ouverture, les deux piles montrent du papier vierge, et le dernier feuillet porte la page de titre. La scène rend ses premières images derrière le noir, le temps de préparer ombrages et textures. Un geste fait pendant un tour de page l'accélère, puis s'exécute.
+
 Les pages sont composées dans un canevas par `pages.ts`, à partir des vraies fiches. Leurs zones cliquables sont doublées par une liste accessible au clavier.
 
 Reconstruire le modèle (Python 3.11 ou suivant, module `bpy`, Pillow, NumPy) :
@@ -57,6 +59,7 @@ Adaptation : modèle léger et moins de poussières sur petit écran, résolutio
 ```
 npm run check      types
 npm run verifier   liens, ancres, vues, données et images du site construit
+npm run feuillets  géométrie du livre : aucune feuille ne traverse une page posée
 npm run parcours   actionne chaque commande dans Chrome, aux quatre largeurs
 npm run captures   refait docs/captures
 ```

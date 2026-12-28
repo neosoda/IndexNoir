@@ -33,8 +33,15 @@ const alea = (n: number) => { const x = Math.sin(n * 127.1) * 43758.5453; return
 export class DemiBloc {
   static NU = 34;
   geometrie = new THREE.BufferGeometry();
+  /** Face extérieure du demi-bloc gauche : sans elle, on verrait à travers les pages quand la couverture se lève. */
+  garde = new THREE.BufferGeometry();
   private pos: THREE.BufferAttribute;
-  constructor(private gauche: boolean) {
+  private gauche: boolean;
+  constructor(gauche: boolean) {
+    this.gauche = gauche;
+    this.garde.setAttribute('position', new THREE.BufferAttribute(new Float32Array(12), 3).setUsage(THREE.DynamicDrawUsage));
+    this.garde.setAttribute('uv', new THREE.Float32BufferAttribute([0, 0, 1, 0, 0, 1, 1, 1], 2));
+    this.garde.setIndex([0, 1, 2, 1, 3, 2]);
     const nu = DemiBloc.NU, uv: number[] = [], idx: number[] = [];
     let base = 0;
     const grille = (cols: number, fu: (j: number) => number, envers: boolean) => {
@@ -68,6 +75,12 @@ export class DemiBloc {
     this.pos.needsUpdate = true;
     this.geometrie.computeVertexNormals();
     this.geometrie.computeBoundingSphere();
+    if (!this.gauche) return;
+    const q = this.garde.getAttribute('position') as THREE.BufferAttribute, z = H / 2 - dz(nu);
+    for (const [n, s, zz] of [[0, 0, z], [1, long(nu), z], [2, 0, -z], [3, long(nu), -z]]) { point(T, s, g, alpha, p); q.setXYZ(n, p.x, p.y, zz); }
+    q.needsUpdate = true;
+    this.garde.computeVertexNormals();
+    this.garde.computeBoundingSphere();
   }
 }
 
@@ -91,25 +104,24 @@ export class Feuille {
       g.setAttribute('position', this.pos); g.setAttribute('normal', normales); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex([...faces]);
     }
   }
-  poser(t: number, alpha: number, hauteur = 0.0012, graine = 0) {
+  /** `hd` et `hg` : hauteur au-dessus de la pile de droite et de celle de gauche. Posée, la feuille épouse exactement la page de repos. */
+  poser(t: number, alpha: number, hd = 0.0012, hg = hd, graine = 0) {
     const g = gammaDe(alpha), d0 = g - Math.PI / 2, ds = W / NS, retard = 0.42;
     let x = R * Math.cos(g), y = R * Math.sin(g);
-    const vol = Math.sin(Math.PI * Math.min(1, Math.max(0, t)));
     for (let i = 0; i <= NS; i++) {
       const s = i * ds;
-      const phi = (q: number) => {
-        const droite = Math.max(0, d0 - q / R), gauche = Math.min(alpha, d0 + q / R);
-        const k = Math.min(1, Math.max(0, t * (1 + retard) - retard * q)), e = k * k * (3 - 2 * k);
-        return droite + (gauche - droite) * e;
-      };
+      const avance = (q: number) => { const k = Math.min(1, Math.max(0, t * (1 + retard) - retard * q)); return k * k * (3 - 2 * k); };
+      const phi = (q: number) => { const droite = Math.max(0, d0 - q / R), gauche = Math.min(alpha, d0 + q / R); return droite + (gauche - droite) * avance(q); };
       if (i) { const m = phi(s - ds / 2); x += ds * Math.cos(m); y += ds * Math.sin(m); }
-      const a = phi(s), nx = -Math.sin(a), ny = Math.cos(a), cote = t < 0.5 ? 1 : -1;
+      const a = phi(s), nx = -Math.sin(a), ny = Math.cos(a), e = avance(s);
+      // Le côté visible change peu à peu, et la feuille n'ondule que là où elle a quitté sa pile : elle ne traverse jamais la page posée.
+      const cote = 1 - 2 * e, souple = 4 * e * (1 - e), hauteur = hd + (hg - hd) * e;
       for (let j = 0; j <= NZ; j++) {
         const z = (j / NZ - 0.5) * H;
         // Papier chiffon : ondulation lente, coins qui se relèvent un peu.
         const coin = Math.pow(s, 6) * Math.pow(Math.abs(z / (H / 2)), 4) * 0.022;
-        const onde = (0.004 + 0.004 * Math.sin(z * 4.1 + s * 5 + graine * vol)) * Math.min(1, s * 3) + coin;
-        const h = cote * (hauteur + onde * (1 - vol * 0.4)) + vol * 0.012 * Math.sin(z * 2.2 + graine) * s;
+        const onde = (0.004 + 0.004 * Math.sin(z * 4.1 + s * 5)) * Math.min(1, s * 3) + coin;
+        const h = cote * (hauteur + onde) + souple * 0.012 * Math.sin(z * 2.2 + graine) * s;
         const k = j * (NS + 1) + i;
         this.pos.setXYZ(k, x + nx * h, y + ny * h, z * (1 - 0.002));
       }

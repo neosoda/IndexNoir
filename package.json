@@ -13,6 +13,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "verifier": "node tools/verification/contenu.mjs",
+    "feuillets": "node tools/verification/feuillets.mjs",
     "parcours": "node tools/verification/parcours.mjs",
     "captures": "node tools/verification/captures.mjs"
   },

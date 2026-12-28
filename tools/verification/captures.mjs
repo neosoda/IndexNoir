@@ -10,7 +10,7 @@ const etat = (p, e) => p.waitForFunction((v) => document.querySelector('#grimoir
 const page = async (o) => (await nav.newContext(o)).newPage();
 const livre = async (o, s) => {
   const p = await page(o); await p.goto(SITE + '/'); await etat(p, 'clos'); await p.waitForTimeout(6500); await prendre(p, `accueil-clos-${s}`);
-  await p.click('[data-ouvrir]'); await p.waitForTimeout(2200); await prendre(p, `accueil-ouverture-${s}`); await etat(p, 'ouvert'); await p.waitForTimeout(1500); await prendre(p, `accueil-table-${s}`);
+  await (s === 'telephone' ? p.tap('[data-ouvrir]') : p.click('[data-ouvrir]')); await p.waitForTimeout(2200); await prendre(p, `accueil-ouverture-${s}`); await etat(p, 'ouvert'); await p.waitForTimeout(1500); await prendre(p, `accueil-table-${s}`);
   await p.locator('.pupitre select').selectOption('6'); await p.waitForTimeout(3200); await p.mouse.move(5, 5); await prendre(p, `accueil-salle-${s}`);
 };
 const vues = [['bibliotheque', '/#collections'], ['collection', '/collections/alchimie-hermetisme/'], ['fiche', '/documents/clavis-inferni/'], ['dossier', '/dossiers/les-diables-de-loudun/'], ['entites', '/entites/'], ['entite', '/entites/bael/'], ['lecteur', '/lecteur/?doc=de-praestigiis-daemonum&vue=465'], ['comparer', '/comparer/?a=de-occulta-philosophia&va=166&b=the-magus&vb=175'], ['atlas', '/atlas/?lieu=loudun'], ['chronologie', '/chronologie/'], ['relations', '/relations/'], ['recherche', '/recherche/?q=pentacle'], ['symboles', '/symboles/'], ['carnet', '/carnet/']];
