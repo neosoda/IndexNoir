@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/BIUSante_pharma_res005272/manifest.json",
+ "pdf": "https://archive.org/download/BIUSante_pharma_res005272/BIUSante_pharma_res005272.pdf",
+ "notice": "https://archive.org/details/BIUSante_pharma_res005272",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "BIUSante_pharma_res005272_djvu.txt": {
+   "url": "https://archive.org/download/BIUSante_pharma_res005272/BIUSante_pharma_res005272_djvu.txt",
+   "octets": 778434,
+   "sha256": "bc2f720c12b8c1002e6093954899150b90e40d3eef7ad8975f9ad627c5eb515a",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/BIUSante_pharma_res005272/BIUSante_pharma_res005272.pdf",
+   "octets": 31834154,
+   "sha256": "7bf8885b1a1ebfc28fd4ae2e80b0913a22ccb17d0052c8de7950b48df00bcd58",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/BIUSante_pharma_res005272/manifest.json",
+   "octets": 376550,
+   "sha256": "bba4aa226a3a6e7b17f8807a9e79cf9b4b28ddf4dbb8a2b003b4eea546d9e940",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

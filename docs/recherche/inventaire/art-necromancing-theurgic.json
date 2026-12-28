@@ -1,0 +1,18 @@
+{
+ "type": "url",
+ "piste": "Publications sur la magie médiévale",
+ "url": "https://repository.ubn.ru.nl//bitstream/handle/2066/151128/151128.pdf",
+ "nom": "art-necromancing-theurgic.pdf",
+ "titre": "Necromancing Theurgic Magic (Liber iuratus)",
+ "date": "2015",
+ "institution": "Radboud University",
+ "cote": "Necromancing Theurgic Magic (Liber iuratus)",
+ "licence": "Archive ouverte Radboud ; pas de licence de réutilisation déclarée",
+ "notice": "https://repository.ubn.ru.nl//bitstream/handle/2066/151128/151128.pdf",
+ "licence_declaree": "",
+ "statut": "inaccessible",
+ "echecs": {
+  "art-necromancing-theurgic.pdf": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ "fichiers": {}
+}

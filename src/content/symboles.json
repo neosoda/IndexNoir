@@ -230,5 +230,61 @@
   "vue": 62,
   "image": "d/dragon-rouge-62",
   "texte": "Un triangle entre deux chandeliers, les lettres JHS à sa base : le signe du Christ protège celui qui appelle le diable."
+ },
+ "clm849-45": {
+  "nom": "Cercle aux quatre directions",
+  "famille": "Cercles",
+  "doc": "clm849",
+  "vue": 45,
+  "image": "d/clm849-45",
+  "texte": "Couronne divisée en compartiments nommés d’après les points cardinaux, avec la place du maître au centre."
+ },
+ "clm849-50": {
+  "nom": "Pentagramme cerné de cercles",
+  "famille": "Cercles",
+  "doc": "clm849",
+  "vue": 50,
+  "image": "d/clm849-50",
+  "texte": "Étoile à cinq branches dans des cercles portant des noms et des signes."
+ },
+ "clm849-70": {
+  "nom": "Cercle des noms divins",
+  "famille": "Cercles",
+  "doc": "clm849",
+  "vue": 70,
+  "image": "d/clm849-70",
+  "texte": "Croix, noms d’archanges et noms divins disposés en triangle dans un double cercle."
+ },
+ "clm849-145": {
+  "nom": "Sceaux des anges planétaires",
+  "famille": "Pentacles et sceaux",
+  "doc": "clm849",
+  "vue": 145,
+  "image": "d/clm849-145",
+  "texte": "Signes linéaires à bouts bouclés, attribués par le texte à des anges et à des jours."
+ },
+ "ashley-10": {
+  "nom": "La figure de Daniel",
+  "famille": "Pentacles et sceaux",
+  "doc": "ashley-book-magical-charms",
+  "vue": 10,
+  "image": "d/ashley-book-magical-charms-10",
+  "texte": "Croix à plusieurs traverses dans un cadre, avec une légende latine protectrice."
+ },
+ "ashley-64": {
+  "nom": "Caractères copiés par Ashley",
+  "famille": "Alphabets et chiffres",
+  "doc": "ashley-book-magical-charms",
+  "vue": 64,
+  "image": "d/ashley-book-magical-charms-64",
+  "texte": "Plusieurs séries de signes anguleux présentés comme des caractères, avec des variantes."
+ },
+ "ashley-68": {
+  "nom": "Cercle contre le mal de tête",
+  "famille": "Cercles",
+  "doc": "ashley-book-magical-charms",
+  "vue": 68,
+  "image": "d/ashley-book-magical-charms-68",
+  "texte": "Cercle inscrit et croix, sous un titre latin qui le destine au mal de tête."
  }
 }

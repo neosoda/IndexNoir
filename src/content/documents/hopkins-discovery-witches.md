@@ -6,7 +6,7 @@ auteurs: ["hopkins"]
 date: "1647"
 annee: 1647
 type: "imprimé"
-collections: ["sorcellerie-proces","demonologie-angelologie"]
+collections: ["sorcellerie-proces", "demonologie-angelologie"]
 langues: ["anglais"]
 institution: "British Library (exemplaire signalé par Wellcome)"
 cote: "Thomason E.388[2] ; Wing H2751"
@@ -15,10 +15,12 @@ provenance: "Londres, R. Royston. Reproduction EEBO cataloguée par Wellcome."
 resume: "Un chasseur de sorcières défend publiquement ses méthodes."
 images: []
 source: "https://www.gutenberg.org/ebooks/14015"
-droits: "Texte ancien libre de droits ; édition électronique Project Gutenberg avec sa licence intégrale. Reproduction EEBO non copiée."
-assertions: [{"statut":"fait","texte":"Le texte est publié à Londres en 1647."},{"statut":"interpretation","texte":"Le pamphlet est une défense intéressée, non un compte rendu judiciaire impartial."}]
+droits: "Texte de 1647 dans le domaine public. La numérisation vient d’un microfilm aux droits non précisés : image affichée depuis le serveur d’origine."
+assertions: [{"statut": "fait", "texte": "Le texte est publié à Londres en 1647."}, {"statut": "interpretation", "texte": "Le pamphlet est une défense intéressée, non un compte rendu judiciaire impartial."}]
 biblio: ["levack-1987"]
-relations: [{"vers":"documents/discoverie-of-witchcraft","nature":"à confronter au scepticisme de"},{"vers":"documents/potts-lancashire","nature":"autre récit anglais de poursuites"}]
+relations: [{"vers": "documents/discoverie-of-witchcraft", "nature": "à confronter au scepticisme de"}, {"vers": "documents/potts-lancashire", "nature": "autre récit anglais de poursuites"}]
+iiif: "hopkins-discovery-witches"
+image_distante: {"vue": 0, "legende": "Page de titre, Londres, R. Royston, 1647"}
 ---
 
 ## Contexte

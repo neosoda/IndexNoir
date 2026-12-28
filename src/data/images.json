@@ -79,6 +79,54 @@
   "doc": "art-magique",
   "vue": 81
  },
+ "d/ashley-book-magical-charms-10": {
+  "l": 1111,
+  "h": 1900,
+  "ls": 444,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 10
+ },
+ "d/ashley-book-magical-charms-116": {
+  "l": 1239,
+  "h": 1900,
+  "ls": 496,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 116
+ },
+ "d/ashley-book-magical-charms-16": {
+  "l": 1112,
+  "h": 1900,
+  "ls": 445,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 16
+ },
+ "d/ashley-book-magical-charms-4": {
+  "l": 1227,
+  "h": 1900,
+  "ls": 491,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 4
+ },
+ "d/ashley-book-magical-charms-64": {
+  "l": 1067,
+  "h": 1900,
+  "ls": 427,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 64
+ },
+ "d/ashley-book-magical-charms-68": {
+  "l": 1041,
+  "h": 1900,
+  "ls": 416,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 68
+ },
  "d/atalanta-fugiens-100": {
   "l": 1387,
   "h": 1800,
@@ -110,6 +158,14 @@
   "hs": 703,
   "doc": "atalanta-fugiens",
   "vue": 8
+ },
+ "d/cautio-criminalis-6": {
+  "l": 1090,
+  "h": 1900,
+  "ls": 436,
+  "hs": 760,
+  "doc": "cautio-criminalis",
+  "vue": 6
  },
  "d/christian-astrology-11": {
   "l": 1298,
@@ -294,6 +350,38 @@
   "hs": 389,
   "doc": "clavis-inferni",
   "vue": 7
+ },
+ "d/clm849-145": {
+  "l": 1248,
+  "h": 1900,
+  "ls": 499,
+  "hs": 760,
+  "doc": "clm849",
+  "vue": 145
+ },
+ "d/clm849-45": {
+  "l": 1264,
+  "h": 1900,
+  "ls": 506,
+  "hs": 760,
+  "doc": "clm849",
+  "vue": 45
+ },
+ "d/clm849-50": {
+  "l": 1282,
+  "h": 1900,
+  "ls": 513,
+  "hs": 760,
+  "doc": "clm849",
+  "vue": 50
+ },
+ "d/clm849-70": {
+  "l": 1265,
+  "h": 1900,
+  "ls": 506,
+  "hs": 760,
+  "doc": "clm849",
+  "vue": 70
  },
  "d/compendium-maleficarum-104": {
   "l": 1292,
@@ -671,6 +759,54 @@
   "doc": "fourth-book-heptameron",
   "vue": 96
  },
+ "d/gazu-hyakki-yagyo-0": {
+  "l": 1360,
+  "h": 1900,
+  "ls": 544,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 0
+ },
+ "d/gazu-hyakki-yagyo-11": {
+  "l": 1244,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 11
+ },
+ "d/gazu-hyakki-yagyo-16": {
+  "l": 1236,
+  "h": 1900,
+  "ls": 494,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 16
+ },
+ "d/gazu-hyakki-yagyo-17": {
+  "l": 1261,
+  "h": 1900,
+  "ls": 504,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 17
+ },
+ "d/gazu-hyakki-yagyo-23": {
+  "l": 1253,
+  "h": 1900,
+  "ls": 501,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 23
+ },
+ "d/gazu-hyakki-yagyo-9": {
+  "l": 1251,
+  "h": 1900,
+  "ls": 500,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 9
+ },
  "d/gemma-sapientiae-26": {
   "l": 1254,
   "h": 1900,
@@ -823,6 +959,38 @@
   "doc": "grimoire-magie-naturelle",
   "vue": 8
  },
+ "d/gyosai-hyakki-gadan-0": {
+  "l": 1159,
+  "h": 1900,
+  "ls": 464,
+  "hs": 760,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 0
+ },
+ "d/gyosai-hyakki-gadan-27": {
+  "l": 1500,
+  "h": 1318,
+  "ls": 560,
+  "hs": 492,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 27
+ },
+ "d/gyosai-hyakki-gadan-6": {
+  "l": 1500,
+  "h": 1325,
+  "ls": 560,
+  "hs": 495,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 6
+ },
+ "d/gyosai-hyakki-gadan-9": {
+  "l": 1500,
+  "h": 1327,
+  "ls": 560,
+  "hs": 495,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 9
+ },
  "d/horoscope-iskandar-12": {
   "l": 1199,
   "h": 1800,
@@ -838,6 +1006,14 @@
   "hs": 436,
   "doc": "horoscope-iskandar",
   "vue": 189
+ },
+ "d/hutchinson-essay-10": {
+  "l": 1052,
+  "h": 1900,
+  "ls": 421,
+  "hs": 760,
+  "doc": "hutchinson-essay",
+  "vue": 10
  },
  "d/index-benoit-xiv-6": {
   "l": 1065,
@@ -1615,6 +1791,30 @@
   "doc": "chemise-talismanique",
   "source": "https://www.metmuseum.org/art/collection/search/453498"
  },
+ "o/coran-portatif-1785": {
+  "l": 1421,
+  "h": 1900,
+  "ls": 560,
+  "hs": 749,
+  "doc": "coran-portatif-1785",
+  "source": "https://www.metmuseum.org/art/collection/search/458905"
+ },
+ "o/falnama-ali": {
+  "l": 1438,
+  "h": 1900,
+  "ls": 560,
+  "hs": 740,
+  "doc": "falnama-ali",
+  "source": "https://www.metmuseum.org/art/collection/search/451017"
+ },
+ "o/falnama-muhammad": {
+  "l": 1470,
+  "h": 1900,
+  "ls": 560,
+  "hs": 724,
+  "doc": "falnama-muhammad",
+  "source": "https://www.metmuseum.org/art/collection/search/451016"
+ },
  "o/faust-rembrandt": {
   "l": 1400,
   "h": 1799,
@@ -1630,6 +1830,14 @@
   "hs": 452,
   "doc": "intaille-incantation",
   "source": "https://www.metmuseum.org/art/collection/search/249035"
+ },
+ "o/nesiamun-livre-morts": {
+  "l": 1500,
+  "h": 337,
+  "ls": 560,
+  "hs": 126,
+  "doc": "nesiamun-livre-morts",
+  "source": "https://www.metmuseum.org/art/collection/search/550820"
  },
  "o/pendentif-pazuzu": {
   "l": 1400,

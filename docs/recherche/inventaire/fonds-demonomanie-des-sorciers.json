@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/delademonomanied00bodi/manifest.json",
+ "pdf": "https://archive.org/download/delademonomanied00bodi/delademonomanied00bodi.pdf",
+ "notice": "https://archive.org/details/delademonomanied00bodi",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "delademonomanied00bodi_djvu.txt": {
+   "url": "https://archive.org/download/delademonomanied00bodi/delademonomanied00bodi_djvu.txt",
+   "octets": 1070391,
+   "sha256": "e74ecc246001440db0a5626bab121fe633cdeea0dc39611654116f6779890c5a",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/delademonomanied00bodi/delademonomanied00bodi.pdf",
+   "octets": 36806312,
+   "sha256": "27a030919356d49e90aabed51334fbdaebcba5977277d22e2158e1dc8ac41838",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/delademonomanied00bodi/manifest.json",
+   "octets": 605553,
+   "sha256": "db58718bf9d8cb0e10446c831a40c9ca0c3f0265dbc11f91cb4103abfaf9cd98",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

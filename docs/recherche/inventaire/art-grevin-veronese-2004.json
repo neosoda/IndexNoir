@@ -1,0 +1,18 @@
+{
+ "type": "url",
+ "piste": "Publications sur la magie médiévale",
+ "url": "https://www.persee.fr/docAsPDF/bec_0373-6237_2004_num_162_2_463454.pdf",
+ "nom": "art-grevin-veronese-2004.pdf",
+ "titre": "Grévin et Véronèse, Les « caractères » magiques au Moyen Âge",
+ "date": "2004",
+ "institution": "Persée",
+ "cote": "Grévin et Véronèse, Les « caractères » magiques au Moyen Âge",
+ "licence": "Accès libre sur Persée ; conservation privée, pas de redistribution",
+ "notice": "https://www.persee.fr/doc/bec_0373-6237_2004_num_162_2_463454",
+ "licence_declaree": "",
+ "statut": "inaccessible",
+ "echecs": {
+  "art-grevin-veronese-2004.pdf": "HTTPError: HTTP Error 403: 403"
+ },
+ "fichiers": {}
+}

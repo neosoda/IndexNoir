@@ -1,0 +1,462 @@
+{
+ "source": {
+  "titre": "The Survey of Scottish Witchcraft, 1563-1736",
+  "doi": "https://doi.org/10.7488/ds/100",
+  "auteurs": "Julian Goodare, Lauren Martin, Joyce Miller, Louise Yeoman",
+  "licence": "CC BY 4.0"
+ },
+ "totaux": {
+  "personnes": 3219,
+  "affaires": 3413,
+  "proces": 3211,
+  "femmes": 2702,
+  "hommes": 468,
+  "issue_inconnue": 2803,
+  "execution_notee": 249,
+  "affaires_sans_date": 14
+ },
+ "decennies": [
+  [
+   1560,
+   50
+  ],
+  [
+   1570,
+   38
+  ],
+  [
+   1580,
+   33
+  ],
+  [
+   1590,
+   283
+  ],
+  [
+   1600,
+   52
+  ],
+  [
+   1610,
+   111
+  ],
+  [
+   1620,
+   398
+  ],
+  [
+   1630,
+   255
+  ],
+  [
+   1640,
+   649
+  ],
+  [
+   1650,
+   420
+  ],
+  [
+   1660,
+   690
+  ],
+  [
+   1670,
+   187
+  ],
+  [
+   1680,
+   35
+  ],
+  [
+   1690,
+   91
+  ],
+  [
+   1700,
+   88
+  ],
+  [
+   1710,
+   12
+  ],
+  [
+   1720,
+   7
+  ]
+ ],
+ "comtes": [
+  {
+   "nom": "Haddington",
+   "n": 543,
+   "centre": [
+    55.9463,
+    -2.9608
+   ],
+   "localises": 42
+  },
+  {
+   "nom": "Fife",
+   "n": 382,
+   "centre": [
+    56.0694,
+    -3.3963
+   ],
+   "localises": 111
+  },
+  {
+   "nom": "Edinburgh",
+   "n": 374,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Aberdeen",
+   "n": 175,
+   "centre": [
+    57.6768,
+    -4.0292
+   ],
+   "localises": 2
+  },
+  {
+   "nom": "Ayr",
+   "n": 153,
+   "centre": [
+    55.2939,
+    -5.078
+   ],
+   "localises": 1
+  },
+  {
+   "nom": "Berwick",
+   "n": 126,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Renfrew",
+   "n": 124,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Linlithgow",
+   "n": 114,
+   "centre": [
+    56.6402,
+    -2.6522
+   ],
+   "localises": 2
+  },
+  {
+   "nom": "Perth",
+   "n": 109,
+   "centre": [
+    56.3518,
+    -3.3238
+   ],
+   "localises": 13
+  },
+  {
+   "nom": "Peebles",
+   "n": 91,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Forfar",
+   "n": 82,
+   "centre": [
+    56.6928,
+    -2.8281
+   ],
+   "localises": 6
+  },
+  {
+   "nom": "Dumfries",
+   "n": 78,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Lanark",
+   "n": 77,
+   "centre": [
+    55.3256,
+    -3.8127
+   ],
+   "localises": 1
+  },
+  {
+   "nom": "Ross",
+   "n": 74,
+   "centre": [
+    57.8112,
+    -4.3522
+   ],
+   "localises": 11
+  },
+  {
+   "nom": "Orkney",
+   "n": 72,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Roxburgh",
+   "n": 60,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Nairn",
+   "n": 55,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Bute",
+   "n": 54,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Stirling",
+   "n": 53,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Caithness",
+   "n": 52,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Inverness",
+   "n": 45,
+   "centre": [
+    57.4378,
+    -4.4792
+   ],
+   "localises": 12
+  },
+  {
+   "nom": "Kirkcudbright",
+   "n": 35,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Elgin",
+   "n": 28,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Shetland",
+   "n": 28,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Dunbarton",
+   "n": 25,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Selkirk",
+   "n": 21,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Clackmannan",
+   "n": 18,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Wigtown",
+   "n": 15,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Sutherland",
+   "n": 15,
+   "centre": [
+    57.8112,
+    -4.0553
+   ],
+   "localises": 6
+  },
+  {
+   "nom": "Banff",
+   "n": 9,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Kinross",
+   "n": 7,
+   "centre": [
+    56.2192,
+    -3.3757
+   ],
+   "localises": 1
+  },
+  {
+   "nom": "Argyll",
+   "n": 6,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Kincardine",
+   "n": 2,
+   "centre": null,
+   "localises": 0
+  },
+  {
+   "nom": "Cromarty",
+   "n": 2,
+   "centre": null,
+   "localises": 0
+  }
+ ],
+ "themes": [
+  [
+   "Dénoncé par une autre personne",
+   948
+  ],
+  [
+   "Éléments démoniaques",
+   528
+  ],
+  [
+   "Maléfice (dommage causé)",
+   414
+  ],
+  [
+   "Guérison populaire",
+   141
+  ],
+  [
+   "Querelle de voisinage",
+   120
+  ],
+  [
+   "Fées",
+   113
+  ],
+  [
+   "Pratique religieuse non conforme",
+   85
+  ],
+  [
+   "Consultation d’un praticien",
+   46
+  ],
+  [
+   "Métier de sage-femme",
+   10
+  ]
+ ],
+ "tortures": [
+  [
+   "Sleep Deprivation",
+   23
+  ],
+  [
+   "Burning feet",
+   14
+  ],
+  [
+   "Bound with ropes",
+   12
+  ],
+  [
+   "Whip",
+   12
+  ],
+  [
+   "Hanging by thumbs",
+   12
+  ],
+  [
+   "Stocks",
+   9
+  ],
+  [
+   "Irons",
+   3
+  ],
+  [
+   "Various",
+   1
+  ]
+ ],
+ "epreuves": [
+  [
+   "Pricking",
+   107
+  ],
+  [
+   "Searching",
+   20
+  ],
+  [
+   "Bierricht (corpse bleeds)",
+   6
+  ],
+  [
+   "Ducking",
+   1
+  ]
+ ],
+ "metamorphoses": [
+  [
+   "cat",
+   6
+  ],
+  [
+   "cats",
+   2
+  ],
+  [
+   "Cat",
+   2
+  ],
+  [
+   "Bummie Bee",
+   2
+  ],
+  [
+   "Corbie",
+   2
+  ],
+  [
+   "dog (tyke)",
+   1
+  ],
+  [
+   "as herself",
+   1
+  ],
+  [
+   "Dog",
+   1
+  ],
+  [
+   "as herself or a devil in her likeness",
+   1
+  ],
+  [
+   "hares",
+   1
+  ]
+ ]
+}

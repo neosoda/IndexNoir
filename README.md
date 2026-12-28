@@ -10,8 +10,8 @@ On entre par un grimoire en trois dimensions, posé sur une table. Ses pages mè
 
 ## Contenu
 
-- 93 documents, 43 personnages, 34 entités, 29 sceaux et symboles, 58 entrées de glossaire
-- 4 dossiers d'enquête, 62 dates, 44 lieux
+- 112 documents, 54 personnages, 34 entités, 36 sceaux et symboles, 70 entrées de glossaire
+- 4 dossiers d’enquête, 77 dates, 48 lieux, et les 3 219 accusés du Survey of Scottish Witchcraft
 - lecteur IIIF avec transcription et traduction en regard, comparateur, atlas, graphe des relations, recherche intégrale
 - carnet de recherche conservé dans le navigateur, export BibTeX et RIS
 

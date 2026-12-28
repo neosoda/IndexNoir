@@ -1,0 +1,53 @@
+{
+ "type": "ia",
+ "piste": "Bibliographie associée : critique des procès",
+ "ia": "b30500370_0001",
+ "institution": "Wellcome Collection (Internet Archive)",
+ "cote": "b30500370",
+ "date": "1718",
+ "licence": "Domaine public",
+ "titre": "An historical essay concerning witchcraft. With observations upon matters of fact; tending to clear the texts of the sacred Scriptures, and confute the vulgar errors about that point, and also two sermons. One in proof of the Christian religion; the other concerning the good and evil angels",
+ "auteur": "Hutchinson, Francis, 1661-1739",
+ "notice": "https://archive.org/details/b30500370_0001",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "b30500370_0001.epub": {
+   "url": "https://archive.org/download/b30500370_0001/b30500370_0001.epub",
+   "octets": 6927722,
+   "sha256": "2ccc85ea883f6640b50aacdc0c898b3e63bb8bfb04ca127a05a00aa56db9b59d",
+   "collecte_le": "2026-12-28"
+  },
+  "b30500370_0001.pdf": {
+   "url": "https://archive.org/download/b30500370_0001/b30500370_0001.pdf",
+   "octets": 30813615,
+   "sha256": "029a1fcd7bedff07d1c65e1c79bcb0470373445c7919d44ab3a079cc8a1af03c",
+   "collecte_le": "2026-12-28"
+  },
+  "b30500370_0001_dc.xml": {
+   "url": "https://archive.org/download/b30500370_0001/b30500370_0001_dc.xml",
+   "octets": 1550,
+   "sha256": "fa2e9e892895a1b37d0a977986bcafab092c310369c78914844bdd6b8e65c7e9",
+   "collecte_le": "2026-12-28"
+  },
+  "b30500370_0001_djvu.txt": {
+   "url": "https://archive.org/download/b30500370_0001/b30500370_0001_djvu.txt",
+   "octets": 603498,
+   "sha256": "6be022e075302fac09a146eacbec2c06214aa22932bc2bbcec17f02282cb1ae4",
+   "collecte_le": "2026-12-28"
+  },
+  "b30500370_0001_marc.xml": {
+   "url": "https://archive.org/download/b30500370_0001/b30500370_0001_marc.xml",
+   "octets": 4231,
+   "sha256": "b2010f129040950e05d5fcc177cbbf9a6ac690e0bb57b78a1e3a070be99547d2",
+   "collecte_le": "2026-12-28"
+  },
+  "metadata.json": {
+   "url": "https://archive.org/metadata/b30500370_0001",
+   "octets": 62808,
+   "sha256": "7b54709942d4387ca3f67120f3011b1222e0e54b1e65a415fa1d761c6c5f6b67",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

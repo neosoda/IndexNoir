@@ -1,0 +1,47 @@
+{
+ "type": "ia",
+ "piste": "Archives judiciaires de Salem",
+ "ia": "salemwitchcraftw0000upha_d7p8",
+ "institution": "Internet Archive",
+ "cote": "C. W. Upham, Salem Witchcraft",
+ "date": "1867",
+ "licence": "Domaine public (édition de 1867)",
+ "titre": "Salem witchcraft : with an account of Salem village, and a history of opinions on witchcraft and kindred subjects",
+ "auteur": "Upham, Charles Wentworth, 1802-1875, author",
+ "notice": "https://archive.org/details/salemwitchcraftw0000upha_d7p8",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "metadata.json": {
+   "url": "https://archive.org/metadata/salemwitchcraftw0000upha_d7p8",
+   "octets": 108434,
+   "sha256": "ca5e3a942a58b4a46727673e1833e13b96eb7209411bf7b82d453336cf0476a8",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraftw0000upha_d7p8.pdf": {
+   "url": "https://archive.org/download/salemwitchcraftw0000upha_d7p8/salemwitchcraftw0000upha_d7p8.pdf",
+   "octets": 25413294,
+   "sha256": "4498290bd4e0fce61f82e2c4ab85caf0b7f3dc134e625097e085b6cd7af39c70",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraftw0000upha_d7p8_dc.xml": {
+   "url": "https://archive.org/download/salemwitchcraftw0000upha_d7p8/salemwitchcraftw0000upha_d7p8_dc.xml",
+   "octets": 1981,
+   "sha256": "00378da82800e023d5c1c822a450ecbd85e67b6578aa74a518fe7c61b21c5e14",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraftw0000upha_d7p8_djvu.txt": {
+   "url": "https://archive.org/download/salemwitchcraftw0000upha_d7p8/salemwitchcraftw0000upha_d7p8_djvu.txt",
+   "octets": 1026867,
+   "sha256": "01ac686ab762091431b20c8e3bed9dd3fac6272117502c614c72db7366fc5314",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraftw0000upha_d7p8_marc.xml": {
+   "url": "https://archive.org/download/salemwitchcraftw0000upha_d7p8/salemwitchcraftw0000upha_d7p8_marc.xml",
+   "octets": 8348,
+   "sha256": "a5dd0ef605840a5890431b3eb34e8f75d7e9ec12c9c087b432defa1edda18d12",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

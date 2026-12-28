@@ -299,6 +299,40 @@
    9,
    44,
    93
+  ],
+  "clm849": [
+   45,
+   50,
+   70,
+   145
+  ],
+  "ashley-book-magical-charms": [
+   4,
+   10,
+   16,
+   64,
+   68,
+   116
+  ],
+  "gazu-hyakki-yagyo": [
+   0,
+   9,
+   11,
+   16,
+   17,
+   23
+  ],
+  "gyosai-hyakki-gadan": [
+   0,
+   6,
+   9,
+   27
+  ],
+  "cautio-criminalis": [
+   6
+  ],
+  "hutchinson-essay": [
+   10
   ]
  },
  "gravures_dictionnaire_infernal": {
@@ -617,7 +651,11 @@
   "rouleau-ethiopien": 320962,
   "intaille-incantation": 249035,
   "tablette-gula": 321719,
-  "amulette-bes": 243741
+  "amulette-bes": 243741,
+  "falnama-muhammad": 451016,
+  "falnama-ali": 451017,
+  "coran-portatif-1785": 458905,
+  "nesiamun-livre-morts": 550820
  },
  "wellcome": {
   "portrait-dee": "V0001506",

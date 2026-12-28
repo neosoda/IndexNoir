@@ -6,7 +6,7 @@ auteurs: []
 date: "XIXe-début du XXe siècle"
 annee: 1900
 type: "manuscrit"
-collections: ["artefacts-objets","divination-astrologie"]
+collections: ["artefacts-objets", "divination-astrologie"]
 langues: []
 institution: "Metropolitan Museum of Art, New York"
 cote: "1988.143.133"
@@ -15,8 +15,8 @@ provenance: "Gift of Fred and Rita Richman, 1988 ; Sumatra, Indonésie."
 resume: "Un livre plié contenant des savoirs transmis par les spécialistes rituels batak."
 images: []
 source: "https://www.metmuseum.org/art/collection/search/315441"
-droits: "Notice du musée consultée ; aucune image copiée ; contrôler les droits et sensibilités culturelles avant reproduction."
-assertions: [{"statut":"fait","texte":"Le musée identifie le livre comme une production Toba Batak de Sumatra."},{"statut":"fait","texte":"Le support est composé notamment de bois, fibres végétales et encre de résine."},{"statut":"interpretation","texte":"Le livre doit être étudié dans l'histoire des spécialistes datu, non comme un grimoire salomonien."}]
+droits: "Le Met ne place pas les images de cet objet en Open Access : aucune reproduction. Vérifié par l’API du musée."
+assertions: [{"statut": "fait", "texte": "Le musée identifie le livre comme une production Toba Batak de Sumatra."}, {"statut": "fait", "texte": "Le support est composé notamment de bois, fibres végétales et encre de résine."}, {"statut": "interpretation", "texte": "Le livre doit être étudié dans l'histoire des spécialistes datu, non comme un grimoire salomonien."}]
 biblio: []
 relations: []
 ---

@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/chymischehochzei00rose/manifest.json",
+ "pdf": "https://archive.org/download/chymischehochzei00rose/chymischehochzei00rose.pdf",
+ "notice": "https://archive.org/details/chymischehochzei00rose",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "chymischehochzei00rose_djvu.txt": {
+   "url": "https://archive.org/download/chymischehochzei00rose/chymischehochzei00rose_djvu.txt",
+   "octets": 228402,
+   "sha256": "b949ea69bfd66eff165f26b770f3fdff163b3ca3527218067d19587e617bc50d",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/chymischehochzei00rose/chymischehochzei00rose.pdf",
+   "octets": 11604749,
+   "sha256": "7567bd36a463668352cc092fdf15f7d7b5c942753d8d244b6a390dd2b449ae4c",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/chymischehochzei00rose/manifest.json",
+   "octets": 170640,
+   "sha256": "87532f5dd27547c917199ca7d92c52d3a8ef6be675b29f913f3e846f090a010d",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

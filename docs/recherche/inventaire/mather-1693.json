@@ -1,0 +1,35 @@
+{
+ "type": "ia",
+ "piste": "Éditions historiques de Mather",
+ "ia": "bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4",
+ "institution": "Internet Archive (Early English Books)",
+ "cote": "Londres, 1693",
+ "date": "1693",
+ "licence": "Texte de 1693 dans le domaine public ; numérisation issue d'un microfilm, réutilisation des images à vérifier",
+ "titre": "The wonders of the invisible world, ...  1693",
+ "auteur": "Mather, Cotton.",
+ "notice": "https://archive.org/details/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4.pdf": {
+   "url": "https://archive.org/download/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4.pdf",
+   "octets": 87012614,
+   "sha256": "7545594253fc68f7223bc959564bdc9848203535c07cc0fd105b5ce759e13370",
+   "collecte_le": "2026-12-28"
+  },
+  "bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4_djvu.txt": {
+   "url": "https://archive.org/download/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4_djvu.txt",
+   "octets": 329577,
+   "sha256": "f7b1d2ee061b0af9d2540ca5cdbab08709a48bb139b920bc8c5c2d721ffc3f70",
+   "collecte_le": "2026-12-28"
+  },
+  "metadata.json": {
+   "url": "https://archive.org/metadata/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4",
+   "octets": 42048,
+   "sha256": "6d74cc5b515d8bfc334a28125e5ebd4dbf0db45ab118ea9229253468470fbc9d",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/9413083.nlm.nih.gov/manifest.json",
+ "pdf": "https://archive.org/download/9413083.nlm.nih.gov/9413083.pdf",
+ "notice": "https://archive.org/details/9413083.nlm.nih.gov",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "9413083_djvu.txt": {
+   "url": "https://archive.org/download/9413083.nlm.nih.gov/9413083_djvu.txt",
+   "octets": 1088986,
+   "sha256": "96dcaa3e408ab6d46e9bd3bf3646077ff215c0a7f8d3abb1c7370f0e89c19ce7",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/9413083.nlm.nih.gov/9413083.pdf",
+   "octets": 29826014,
+   "sha256": "c61c39f3816cef4b802a01d8583b21fa7e741c1e329c0595fa938d64e44e4a2e",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/9413083.nlm.nih.gov/manifest.json",
+   "octets": 294498,
+   "sha256": "f6092f8f764662fbea6b611f425d949d3cdcf49d13e31e211495c0145aefaba4",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

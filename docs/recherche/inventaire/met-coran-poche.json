@@ -1,0 +1,39 @@
+{
+ "type": "met",
+ "piste": "Divination islamique",
+ "objet": 458905,
+ "cote": "2013.987",
+ "titre": "Pocket Qur'an",
+ "date": "dated 1200 AH/1785 CE",
+ "institution": "Metropolitan Museum of Art, New York",
+ "licence_declaree": "CC0 (Open Access)",
+ "notice": "https://www.metmuseum.org/art/collection/search/458905",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "objet.json": {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/458905",
+   "octets": 2222,
+   "sha256": "55ddcf8d94831458112aa96f2acf4884641b4dc67269be871dd53af7fa1ec7f6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/01.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/DP345130.jpg",
+   "octets": 2640671,
+   "sha256": "e38b0918215893df19ad30e31e81d11ac77a979f6c7ecc7019dd7ef0ac49abef",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/02.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/TR.284.2.2013%20-%20%20p.2.jpg",
+   "octets": 962535,
+   "sha256": "b90ea7915b734643470a460f058b7a807622f01db1303d9829543effa692088b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/03.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/DP365597.jpg",
+   "octets": 3531892,
+   "sha256": "541db9236dd6f89205e336dd95c76e520116906d3704d798c32030fe13843eb0",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

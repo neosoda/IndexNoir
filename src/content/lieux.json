@@ -449,5 +449,46 @@
    "impression"
   ],
   "texte": "Offray aîné y imprime le Grand Grimoire, vendu sous le nom du pape Honorius."
+ },
+ "north-berwick": {
+  "nom": "North Berwick",
+  "pays": "Royaume-Uni",
+  "lat": 56.058,
+  "lon": -2.719,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Les accusés de 1590-1591 situent dans son église l’assemblée où se serait tramée la perte du roi."
+ },
+ "salem": {
+  "nom": "Salem",
+  "pays": "États-Unis",
+  "lat": 42.519,
+  "lon": -70.896,
+  "nature": [
+   "proces"
+  ],
+  "texte": "En 1692, les accusations de Salem Village mènent à une vague de procès et d’exécutions dans le Massachusetts."
+ },
+ "francfort": {
+  "nom": "Francfort",
+  "pays": "Allemagne",
+  "lat": 50.111,
+  "lon": 8.682,
+  "nature": [
+   "impression"
+  ],
+  "texte": "La deuxième édition de la Cautio criminalis y paraît en 1632."
+ },
+ "tokyo": {
+  "nom": "Edo, aujourd’hui Tokyo",
+  "pays": "Japon",
+  "lat": 35.69,
+  "lon": 139.692,
+  "nature": [
+   "impression",
+   "savoir"
+  ],
+  "texte": "Sekien y publie ses yōkai au XVIIIe siècle, Gyōsai ses démons à l’ère Meiji."
  }
 }

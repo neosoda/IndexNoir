@@ -1,0 +1,120 @@
+---
+import Base from '@/layouts/Base.astro';
+import 'leaflet/dist/leaflet.css';
+import d from '@/data/ecosse.json';
+const t = d.totaux;
+const nf = (n: number) => n.toLocaleString('fr-FR');
+const max = Math.max(...d.decennies.map((x) => x[1]));
+const maxComte = d.comtes[0].n;
+const fr: Record<string, string> = { 'Sleep Deprivation': 'Privation de sommeil', 'Burning feet': 'Brûlure des pieds', 'Bound with ropes': 'Liens de cordes', Whip: 'Fouet', 'Hanging by thumbs': 'Suspension par les pouces', Stocks: 'Ceps', Irons: 'Fers', Various: 'Divers', Pricking: 'Piqûre (recherche de la marque)', Searching: 'Fouille du corps', 'Bierricht (corpse bleeds)': 'Épreuve du cadavre qui saigne', Ducking: 'Immersion' };
+const sansCarte = d.comtes.filter((c) => !c.centre);
+---
+<Base titre="Les accusés d’Écosse" description="Les personnes accusées de sorcellerie en Écosse entre 1563 et 1736, d’après la base de l’université d’Édimbourg : dates, comtés, motifs et issues connues.">
+  <div class="tete cadre">
+    <h1>Les accusés d’Écosse</h1>
+    <p>De la loi de 1563 à son abrogation en 1736. {nf(t.personnes)} personnes ou groupes enregistrés, {nf(t.affaires)} affaires, {nf(t.proces)} procédures. Femmes : {nf(t.femmes)}. Hommes : {nf(t.hommes)}.</p>
+  </div>
+  <div class="feuille">
+    <div class="cadre corps">
+      <p class="avis"><strong>L’issue est inconnue pour {nf(t.issue_inconnue)} personnes sur {nf(t.personnes)}.</strong> Une exécution est notée pour {nf(t.execution_notee)} d’entre elles. Ce second nombre est un minimum, pas un bilan : une case vide de la base signifie que les archives consultées ne disent rien.</p>
+
+      <h2>Les vagues d’accusation</h2>
+      <p>Affaires par décennie. {nf(t.affaires_sans_date)} affaires sans date ne figurent pas.</p>
+      <ol class="colonnes outil" aria-label="Affaires par décennie">
+        {d.decennies.map(([an, n]) => <li><b>{n}</b><i style={`--h:${(n / max).toFixed(3)}`}></i><span>{an}</span></li>)}
+      </ol>
+
+      <div class="deux">
+        <section>
+          <h2>Ce que disent les affaires</h2>
+          <p>Une affaire peut porter plusieurs caractères. Le classement est celui des historiens de l’enquête.</p>
+          <table><thead><tr><th scope="col">Caractère relevé</th><th scope="col">Affaires</th></tr></thead><tbody>{d.themes.map(([n, v]) => <tr><th scope="row">{n}</th><td>{nf(v as number)}</td></tr>)}</tbody></table>
+        </section>
+        <section>
+          <h2>Contraintes et épreuves</h2>
+          <p>Mentions explicites dans les sources. Leur rareté ne prouve pas que la contrainte fut rare.</p>
+          <table><thead><tr><th scope="col">Mention</th><th scope="col">Procédures</th></tr></thead><tbody>{[...d.tortures, ...d.epreuves].map(([n, v]) => <tr><th scope="row">{fr[n as string] ?? n}</th><td>{v}</td></tr>)}</tbody></table>
+        </section>
+      </div>
+
+      <h2>Où vivaient les accusés</h2>
+      <p>Comté de résidence. Chaque marque de la carte est placée à la position médiane des résidences dont la base donne les coordonnées. Sans coordonnées, donc absents de la carte : {sansCarte.map((c) => `${c.nom} (${c.n})`).join(', ')}.</p>
+      <div class="geo">
+        <div id="carte-ecosse" role="region" aria-label="Carte des comtés"></div>
+        <table class="comtes"><thead><tr><th scope="col">Comté</th><th scope="col">Personnes</th></tr></thead><tbody>{d.comtes.map((c) => <tr><th scope="row"><button type="button" data-comte={c.nom}>{c.nom}</button></th><td><i style={`--l:${(c.n / maxComte).toFixed(3)}`}></i>{c.n}</td></tr>)}</tbody></table>
+      </div>
+
+      <h2 id="noms">Les noms</h2>
+      <p>Orthographe normalisée par la base. L’année est celle de la première affaire datée.</p>
+      <div class="filtres outil">
+        <label>Nom ou paroisse <input type="search" id="q" autocomplete="off" /></label>
+        <label>Comté <select id="comte"><option value="">Tous</option>{[...d.comtes].sort((a, b) => a.nom.localeCompare(b.nom)).map((c) => <option>{c.nom}</option>)}</select></label>
+        <p role="status" id="compte">Chargement des noms…</p>
+      </div>
+      <div class="defile"><table id="noms-table"><thead><tr><th scope="col">Nom</th><th scope="col">Sexe</th><th scope="col">Paroisse</th><th scope="col">Comté</th><th scope="col">Année</th><th scope="col">Issue connue</th><th scope="col">Référence</th></tr></thead><tbody></tbody></table></div>
+      <button type="button" class="bouton" id="suite" hidden>Afficher la suite</button>
+
+      <h2>Source et droits</h2>
+      <p>{d.source.auteurs}, <cite>{d.source.titre}</cite>, université d’Édimbourg, <a href={d.source.doi}>DOI 10.7488/ds/100</a>. Licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr">{d.source.licence}</a>. Les tables ont été agrégées et traduites pour cette page, sans correction des données. <a href="/donnees/ecosse-accuses.json" download>Télécharger la liste (JSON)</a>.</p>
+    </div>
+  </div>
+</Base>
+<script>
+  import L from 'leaflet';
+  import d from '@/data/ecosse.json';
+  type Ligne = [string, string, string, string, string, number | null, string];
+  const q = document.querySelector<HTMLInputElement>('#q')!, choix = document.querySelector<HTMLSelectElement>('#comte')!;
+  const corps = document.querySelector<HTMLTableSectionElement>('#noms-table tbody')!, compte = document.querySelector('#compte')!, suite = document.querySelector<HTMLButtonElement>('#suite')!;
+  const net = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  let toutes: Ligne[] = [], vues: Ligne[] = [], montrees = 0;
+  const ajouter = () => {
+    for (const l of vues.slice(montrees, montrees + 100)) {
+      const tr = corps.insertRow();
+      for (const v of [l[1] || 'Nom inconnu', l[2] === 'f' ? 'F' : l[2] === 'm' ? 'H' : '', l[3], l[4], l[5] ?? '', l[6], l[0]]) tr.insertCell().textContent = String(v);
+    }
+    montrees = Math.min(montrees + 100, vues.length);
+    suite.hidden = montrees >= vues.length;
+    compte.textContent = `${vues.length.toLocaleString('fr-FR')} résultats, ${montrees.toLocaleString('fr-FR')} affichés`;
+  };
+  const filtrer = () => {
+    const m = net(q.value.trim()), c = choix.value;
+    vues = toutes.filter((l) => (!c || l[4] === c) && (!m || net(`${l[1]} ${l[3]}`).includes(m)));
+    montrees = 0; corps.replaceChildren(); ajouter();
+  };
+  fetch('/donnees/ecosse-accuses.json').then((r) => { if (!r.ok) throw 0; return r.json(); }).then((x: Ligne[]) => { toutes = x; filtrer(); })
+    .catch(() => { compte.textContent = 'La liste des noms n’a pas pu être chargée.'; });
+  q.addEventListener('input', filtrer); choix.addEventListener('change', filtrer); suite.addEventListener('click', ajouter);
+  document.querySelectorAll<HTMLButtonElement>('[data-comte]').forEach((b) => b.addEventListener('click', () => { choix.value = b.dataset.comte!; filtrer(); document.querySelector('#noms')!.scrollIntoView(); }));
+
+  const carte = L.map('carte-ecosse', { center: [57, -3.6], zoom: 6, minZoom: 5, maxZoom: 9, attributionControl: false, scrollWheelZoom: false });
+  L.control.attribution({ prefix: false }).addAttribution('Fond : Natural Earth, domaine public').addTo(carte);
+  fetch('/atlas/monde.json').then((r) => r.json()).then((m) => {
+    L.geoJSON(m.terres, { interactive: false, style: { color: '#a68b5b', weight: 0.8, fillColor: '#1d1a16', fillOpacity: 1 } } as L.GeoJSONOptions).addTo(carte).bringToBack();
+  });
+  const max = d.comtes[0].n;
+  for (const c of d.comtes) if (c.centre) L.circleMarker(c.centre as [number, number], { radius: 4 + 20 * Math.sqrt(c.n / max), color: '#e4d8c0', weight: 1, fillColor: '#8a3b47', fillOpacity: 0.65 })
+    .bindTooltip(`${c.nom} : ${c.n}`).on('click', () => { choix.value = c.nom; filtrer(); }).addTo(carte);
+</script>
+<style>
+  .tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.8rem 4rem; align-items: end; padding-block: 2.4rem 1.2rem; } .tete p { max-width: 36rem; }
+  .corps { padding-block: 2.4rem 3rem; } h2 { margin-top: 2.6rem; margin-bottom: 0.6rem; }
+  .avis { border: 3px double var(--color-bordeaux); padding: 1rem 1.2rem; max-width: 48rem; }
+  .colonnes { display: flex; align-items: end; gap: 0.3rem; list-style: none; padding: 0; margin-top: 1rem; }
+  .colonnes li { flex: 1; min-width: 0; text-align: center; }
+  .colonnes i { display: block; height: calc(var(--h) * 14rem); min-height: 2px; background: var(--color-bordeaux); }
+  .colonnes b, .colonnes span { display: block; font-size: 0.85rem; font-weight: 400; }
+  .deux { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0 3rem; align-items: start; }
+  table { width: 100%; border-collapse: collapse; margin-top: 0.8rem; }
+  th, td { text-align: left; font-weight: 400; padding: 0.35rem 0.6rem 0.35rem 0; border-bottom: 1px solid var(--color-filet); }
+  thead th { font-style: italic; }
+  .geo { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 2rem; margin-top: 1rem; }
+  #carte-ecosse { height: 36rem; background: #0c0d0e; isolation: isolate; }
+  .comtes { display: block; max-height: 36rem; overflow-y: auto; margin-top: 0; }
+  .comtes i { display: inline-block; width: calc(var(--l) * 7rem); height: 0.5rem; background: var(--color-bordeaux); margin-right: 0.5rem; }
+  .comtes button { background: none; border: 0; padding: 0; min-height: 1.6rem; text-decoration: underline; font: inherit; }
+  .filtres { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; margin-top: 1rem; }
+  .filtres label { display: grid; gap: 0.2rem; } .filtres input, .filtres select { min-height: 2.75rem; padding: 0.3rem 0.6rem; border: 1px solid var(--color-brun); background: transparent; font: inherit; }
+  .defile { overflow-x: auto; } #noms-table { min-width: 44rem; }
+  #suite { margin-top: 1rem; }
+  @media (max-width: 60rem) { .geo { grid-template-columns: 1fr; } #carte-ecosse { height: 26rem; } .colonnes span, .colonnes b { writing-mode: vertical-rl; margin-inline: auto; } }
+</style>

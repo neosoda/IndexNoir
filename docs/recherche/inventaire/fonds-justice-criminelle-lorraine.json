@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/justicecriminell02dumouoft/manifest.json",
+ "pdf": "https://archive.org/download/justicecriminell02dumouoft/justicecriminell02dumouoft.pdf",
+ "notice": "https://archive.org/details/justicecriminell02dumouoft",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/justicecriminell02dumouoft/justicecriminell02dumouoft.pdf",
+   "octets": 19487948,
+   "sha256": "06c606a80e801e1724c9881b5ff74b69608c1c612499df52db5121de3bfa4adf",
+   "collecte_le": "2026-12-28"
+  },
+  "justicecriminell02dumouoft_djvu.txt": {
+   "url": "https://archive.org/download/justicecriminell02dumouoft/justicecriminell02dumouoft_djvu.txt",
+   "octets": 665424,
+   "sha256": "6ec2c60dc727c0379ace02db637a52420dc31aca822079a34014232461e53a76",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/justicecriminell02dumouoft/manifest.json",
+   "octets": 481545,
+   "sha256": "4f8f74664ed6b8c9b40d1737fc6ca82e8539180d9d348f4c54ca2dc87b889aa1",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -1,0 +1,1024 @@
+{
+ "art-characters-picatrix": {
+  "source_du_texte": "couche texte du PDF",
+  "pages_de_texte": 9,
+  "caracteres": 24374,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "lieux/paris"
+  ],
+  "relu": false
+ },
+ "art-entangled-magic": {
+  "source_du_texte": "couche texte du PDF",
+  "pages_de_texte": 21,
+  "caracteres": 75738,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 7,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/munich",
+   "entites/astaroth",
+   "lieux/new-york",
+   "lieux/amsterdam",
+   "lieux/strasbourg",
+   "lieux/rome"
+  ],
+  "relu": false
+ },
+ "art-magic-for-the-dead": {
+  "source_du_texte": "couche texte du PDF",
+  "pages_de_texte": 43,
+  "caracteres": 115897,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 3,
+  "principales_mentions": [
+   "lieux/new-york",
+   "lieux/rome",
+   "lieux/munich"
+  ],
+  "relu": false
+ },
+ "art-memory-magic": {
+  "source_du_texte": "couche texte du PDF",
+  "pages_de_texte": 22,
+  "caracteres": 78280,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 3,
+  "principales_mentions": [
+   "lieux/paris",
+   "personnages/salomon",
+   "personnages/weyer"
+  ],
+  "relu": false
+ },
+ "ashley-ms5017": {
+  "source_du_texte": "transcription participative",
+  "pages_de_texte": 153,
+  "caracteres": 101103,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 4,
+  "principales_mentions": [
+   "personnages/salomon",
+   "personnages/scot",
+   "lieux/paris",
+   "lieux/prague"
+  ],
+  "relu": false
+ },
+ "fonds-amphitheatrum-khunrath": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 774241,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 2,
+  "principales_mentions": [
+   "entites/ipes",
+   "personnages/salomon"
+  ],
+  "relu": false
+ },
+ "fonds-apologie-naude": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 701194,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 11,
+  "principales_mentions": [
+   "lieux/rome",
+   "lieux/paris",
+   "personnages/salomon",
+   "lieux/tolede",
+   "lieux/lyon",
+   "lieux/cologne",
+   "lieux/milan",
+   "lieux/bale"
+  ],
+  "relu": false
+ },
+ "fonds-atalanta-fugiens": {
+  "source_du_texte": "OCR Tesseract local",
+  "pages_de_texte": 233,
+  "caracteres": 147306,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "lieux/rome"
+  ],
+  "relu": false
+ },
+ "fonds-christian-astrology": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1993207,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 6,
+  "principales_mentions": [
+   "lieux/lyon",
+   "entites/wall",
+   "lieux/paris",
+   "lieux/rome",
+   "lieux/prague",
+   "lieux/bale"
+  ],
+  "relu": false
+ },
+ "fonds-chymische-hochzeit": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 217209,
+  "langue_estimee": "allemand",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "entites/wall"
+  ],
+  "relu": false
+ },
+ "fonds-compendium-maleficarum": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 874492,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 6,
+  "principales_mentions": [
+   "lieux/rome",
+   "entites/barbatos",
+   "lieux/paris",
+   "entites/bael",
+   "entites/amon",
+   "entites/belial"
+  ],
+  "relu": false
+ },
+ "fonds-comte-de-gabalis": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 316868,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "lieux/paris",
+   "personnages/salomon",
+   "entites/buer",
+   "lieux/lyon",
+   "lieux/londres",
+   "lieux/rome",
+   "lieux/cologne",
+   "lieux/salem"
+  ],
+  "relu": false
+ },
+ "fonds-constitutions-anderson": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 206088,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 4,
+  "principales_mentions": [
+   "lieux/rome",
+   "entites/bael",
+   "entites/wall",
+   "lieux/salem"
+  ],
+  "relu": false
+ },
+ "fonds-daemonolatreia": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 749944,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "entites/caym"
+  ],
+  "relu": false
+ },
+ "fonds-daemonologie": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 122682,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "lieux/paris"
+  ],
+  "relu": false
+ },
+ "fonds-de-occulta-philosophia": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1088290,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 3,
+  "principales_mentions": [
+   "personnages/salomon",
+   "entites/belial",
+   "entites/bael"
+  ],
+  "relu": false
+ },
+ "fonds-de-praestigiis-daemonum": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1825107,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 29,
+  "principales_mentions": [
+   "lieux/rome",
+   "entites/belial",
+   "lieux/memphis",
+   "personnages/salomon",
+   "entites/bael",
+   "entites/behemoth",
+   "entites/caym",
+   "entites/amon"
+  ],
+  "relu": false
+ },
+ "fonds-demonomanie-des-sorciers": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1054595,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 11,
+  "principales_mentions": [
+   "lieux/paris",
+   "personnages/salomon",
+   "lieux/rome",
+   "lieux/lyon",
+   "lieux/tolede",
+   "lieux/milan",
+   "entites/behemoth",
+   "entites/moloch"
+  ],
+  "relu": false
+ },
+ "fonds-diables-de-loudun": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 604852,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 7,
+  "principales_mentions": [
+   "lieux/loudun",
+   "lieux/paris",
+   "personnages/grandier",
+   "lieux/avignon",
+   "lieux/rome",
+   "lieux/bale",
+   "lieux/londres"
+  ],
+  "relu": false
+ },
+ "fonds-dictionnaire-infernal": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 3848971,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 69,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/rome",
+   "personnages/salomon",
+   "lieux/lyon",
+   "lieux/londres",
+   "entites/belzebuth",
+   "lieux/rouen",
+   "lieux/loudun"
+  ],
+  "relu": false
+ },
+ "fonds-discours-execrable-des-sorciers": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 413334,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 7,
+  "principales_mentions": [
+   "lieux/rome",
+   "lieux/lyon",
+   "lieux/paris",
+   "entites/behemoth",
+   "entites/bael",
+   "entites/ipes",
+   "entites/belzebuth"
+  ],
+  "relu": false
+ },
+ "fonds-discoverie-of-witchcraft": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1720362,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 40,
+  "principales_mentions": [
+   "personnages/salomon",
+   "lieux/rome",
+   "personnages/scot",
+   "entites/wall",
+   "entites/astaroth",
+   "lieux/paris",
+   "entites/moloch",
+   "entites/scox"
+  ],
+  "relu": false
+ },
+ "fonds-disquisitiones-magicae": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 4424601,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 10,
+  "principales_mentions": [
+   "lieux/paris",
+   "personnages/salomon",
+   "entites/leonard",
+   "entites/mammon",
+   "entites/moloch",
+   "entites/amon",
+   "entites/deumus",
+   "entites/ipes"
+  ],
+  "relu": false
+ },
+ "fonds-dogme-et-rituel": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 424884,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 10,
+  "principales_mentions": [
+   "personnages/salomon",
+   "lieux/rome",
+   "personnages/grandier",
+   "lieux/paris",
+   "lieux/loudun",
+   "personnages/hermes",
+   "lieux/londres",
+   "entites/moloch"
+  ],
+  "relu": false
+ },
+ "fonds-douze-clefs": {
+  "source_du_texte": "OCR Tesseract local",
+  "pages_de_texte": 408,
+  "caracteres": 271129,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 6,
+  "principales_mentions": [
+   "lieux/lyon",
+   "lieux/rome",
+   "lieux/paris",
+   "personnages/salomon",
+   "entites/amon",
+   "entites/mammon"
+  ],
+  "relu": false
+ },
+ "fonds-dragon-rouge": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 67792,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "personnages/salomon",
+   "entites/barbatos",
+   "entites/bael",
+   "lieux/lyon",
+   "lieux/paris",
+   "entites/buer",
+   "entites/astaroth",
+   "entites/ipes"
+  ],
+  "relu": false
+ },
+ "fonds-etteilla-tarot": {
+  "source_du_texte": "OCR Tesseract local",
+  "pages_de_texte": 6,
+  "caracteres": 800,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 2,
+  "principales_mentions": [
+   "lieux/memphis",
+   "lieux/paris"
+  ],
+  "relu": false
+ },
+ "fonds-fama-fraternitatis": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 217539,
+  "langue_estimee": "indéterminée",
+  "fiches_mentionnees": 2,
+  "principales_mentions": [
+   "lieux/oppenheim",
+   "entites/belial"
+  ],
+  "relu": false
+ },
+ "fonds-fourth-book-heptameron": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 369341,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 7,
+  "principales_mentions": [
+   "lieux/bale",
+   "lieux/rome",
+   "entites/bael",
+   "entites/wall",
+   "personnages/salomon",
+   "entites/mammon",
+   "entites/behemoth"
+  ],
+  "relu": false
+ },
+ "fonds-goetia-1916": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 142979,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 24,
+  "principales_mentions": [
+   "entites/flauros",
+   "entites/belial",
+   "entites/asmodee",
+   "entites/stolas",
+   "entites/wall",
+   "entites/amduscias",
+   "entites/bael",
+   "entites/caacrinolaas"
+  ],
+  "relu": false
+ },
+ "fonds-grand-albert": {
+  "source_du_texte": "OCR Tesseract local",
+  "pages_de_texte": 353,
+  "caracteres": 1474,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "fonds-grimoire-honorius": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 59203,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "personnages/salomon",
+   "entites/abigor",
+   "entites/barbatos",
+   "entites/ipes",
+   "entites/amon",
+   "entites/buer",
+   "entites/bael",
+   "lieux/rome"
+  ],
+  "relu": false
+ },
+ "fonds-grimoire-magie-naturelle": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 512874,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "lieux/bale",
+   "lieux/prague",
+   "lieux/nuremberg",
+   "lieux/milan",
+   "lieux/strasbourg",
+   "lieux/francfort",
+   "lieux/paris",
+   "lieux/cologne"
+  ],
+  "relu": false
+ },
+ "fonds-index-1564": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 78227,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "fonds-index-benoit-xiv": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 637771,
+  "langue_estimee": "indéterminée",
+  "fiches_mentionnees": 7,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/rome",
+   "personnages/salomon",
+   "entites/belial",
+   "entites/amon",
+   "entites/furfur",
+   "lieux/avignon"
+  ],
+  "relu": false
+ },
+ "fonds-justice-criminelle-lorraine": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 647956,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 5,
+  "principales_mentions": [
+   "lieux/nancy",
+   "lieux/paris",
+   "lieux/rome",
+   "lieux/treves",
+   "lieux/strasbourg"
+  ],
+  "relu": false
+ },
+ "fonds-key-of-solomon-mathers": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 271507,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 12,
+  "principales_mentions": [
+   "entites/bael",
+   "entites/moloch",
+   "entites/belphegor",
+   "entites/adramelech",
+   "lieux/paris",
+   "personnages/salomon",
+   "personnages/colorno",
+   "entites/astaroth"
+  ],
+  "relu": false
+ },
+ "fonds-malleus-maleficarum": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1083424,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 3,
+  "principales_mentions": [
+   "entites/ipes",
+   "lieux/rome",
+   "entites/belial"
+  ],
+  "relu": false
+ },
+ "fonds-memoires-jacobinisme": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 730395,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 10,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/londres",
+   "lieux/rome",
+   "lieux/rouen",
+   "personnages/salomon",
+   "lieux/cassel",
+   "lieux/francfort",
+   "lieux/hambourg"
+  ],
+  "relu": false
+ },
+ "fonds-monas-hieroglyphica": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 73370,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "fonds-monde-enchante": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 810354,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 7,
+  "principales_mentions": [
+   "lieux/rome",
+   "lieux/loudun",
+   "personnages/salomon",
+   "lieux/paris",
+   "lieux/cologne",
+   "lieux/londres",
+   "lieux/milan"
+  ],
+  "relu": false
+ },
+ "fonds-monde-primitif": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1737067,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 20,
+  "principales_mentions": [
+   "lieux/rome",
+   "lieux/paris",
+   "personnages/salomon",
+   "lieux/memphis",
+   "lieux/lyon",
+   "lieux/milan",
+   "entites/astaroth",
+   "lieux/avignon"
+  ],
+  "relu": false
+ },
+ "fonds-mutus-liber": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 8601,
+  "langue_estimee": "indéterminée",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "lieux/paris"
+  ],
+  "relu": false
+ },
+ "fonds-originalschriften-illuminaten": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 474619,
+  "langue_estimee": "allemand",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "lieux/heidelberg"
+  ],
+  "relu": false
+ },
+ "fonds-petit-albert": {
+  "source_du_texte": "OCR Tesseract local",
+  "pages_de_texte": 199,
+  "caracteres": 1134,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "lieux/lyon"
+  ],
+  "relu": false
+ },
+ "fonds-pimander": {
+  "source_du_texte": "OCR Tesseract local",
+  "pages_de_texte": 99,
+  "caracteres": 112525,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "fonds-polygraphia": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 309268,
+  "langue_estimee": "indéterminée",
+  "fiches_mentionnees": 4,
+  "principales_mentions": [
+   "entites/belial",
+   "entites/andras",
+   "entites/bael",
+   "lieux/lyon"
+  ],
+  "relu": false
+ },
+ "fonds-proofs-of-a-conspiracy": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 866015,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 10,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/leipzig",
+   "lieux/munich",
+   "lieux/rome",
+   "lieux/cologne",
+   "lieux/treves",
+   "entites/wall",
+   "lieux/bale"
+  ],
+  "relu": false
+ },
+ "fonds-requete-cagliostro": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 534634,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 12,
+  "principales_mentions": [
+   "lieux/londres",
+   "lieux/paris",
+   "lieux/hambourg",
+   "lieux/rome",
+   "lieux/lyon",
+   "lieux/strasbourg",
+   "lieux/nancy",
+   "lieux/rouen"
+  ],
+  "relu": false
+ },
+ "fonds-semler-rosenkreuzer": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 247456,
+  "langue_estimee": "indéterminée",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "fonds-steganographia": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 336464,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "personnages/salomon"
+  ],
+  "relu": false
+ },
+ "fonds-tarot-des-bohemiens": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 450670,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/londres",
+   "lieux/venise",
+   "personnages/salomon",
+   "lieux/milan",
+   "lieux/rome",
+   "lieux/francfort",
+   "lieux/edimbourg"
+  ],
+  "relu": false
+ },
+ "fonds-the-magus": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 761999,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 12,
+  "principales_mentions": [
+   "lieux/rome",
+   "lieux/paris",
+   "lieux/cologne",
+   "personnages/barrett",
+   "personnages/naude",
+   "entites/belial",
+   "entites/mammon",
+   "entites/wall"
+  ],
+  "relu": false
+ },
+ "fonds-three-books-1651": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1025313,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "lieux/rome",
+   "lieux/lyon",
+   "entites/wall",
+   "lieux/paris",
+   "lieux/memphis",
+   "personnages/salomon",
+   "entites/mammon",
+   "entites/belial"
+  ],
+  "relu": false
+ },
+ "fonds-traite-des-superstitions": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 996144,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 15,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/rome",
+   "lieux/milan",
+   "lieux/rouen",
+   "lieux/lyon",
+   "lieux/londres",
+   "lieux/cologne",
+   "lieux/treves"
+  ],
+  "relu": false
+ },
+ "fonds-trois-imposteurs": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 160762,
+  "langue_estimee": "français",
+  "fiches_mentionnees": 8,
+  "principales_mentions": [
+   "lieux/paris",
+   "lieux/rome",
+   "lieux/nuremberg",
+   "lieux/lyon",
+   "lieux/londres",
+   "lieux/rouen",
+   "lieux/francfort",
+   "lieux/munich"
+  ],
+  "relu": false
+ },
+ "fonds-true-faithful-relation": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 2066885,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "entites/wall",
+   "lieux/rome",
+   "lieux/prague",
+   "personnages/salomon",
+   "entites/amon",
+   "lieux/mortlake",
+   "entites/andras",
+   "lieux/paris"
+  ],
+  "relu": false
+ },
+ "gazu-hyakki-1": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 462,
+  "langue_estimee": "indéterminée",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "gazu-hyakki-3": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1073,
+  "langue_estimee": "indéterminée",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "glanvill-saducismus": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 461307,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 2,
+  "principales_mentions": [
+   "personnages/scot",
+   "lieux/rome"
+  ],
+  "relu": false
+ },
+ "hopkins-1647": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 26615,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "hutchinson-essay-1718": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 599829,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 9,
+  "principales_mentions": [
+   "lieux/salem",
+   "lieux/rome",
+   "lieux/paris",
+   "entites/wall",
+   "lieux/lyon",
+   "lieux/loudun",
+   "lieux/avignon",
+   "lieux/rouen"
+  ],
+  "relu": false
+ },
+ "mather-1693": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 322396,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 5,
+  "principales_mentions": [
+   "lieux/salem",
+   "entites/wall",
+   "entites/belial",
+   "personnages/mather",
+   "lieux/lyon"
+  ],
+  "relu": false
+ },
+ "newes-from-scotland": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 25828,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 0,
+  "principales_mentions": [],
+  "relu": false
+ },
+ "potts-1845": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 594928,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 8,
+  "principales_mentions": [
+   "entites/leonard",
+   "lieux/lyon",
+   "entites/wall",
+   "entites/mammon",
+   "lieux/rome",
+   "entites/bael",
+   "personnages/salomon",
+   "lieux/paris"
+  ],
+  "relu": false
+ },
+ "salem-records-woodward-1": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 392484,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 5,
+  "principales_mentions": [
+   "lieux/salem",
+   "lieux/new-york",
+   "entites/wall",
+   "entites/leonard",
+   "entites/andras"
+  ],
+  "relu": false
+ },
+ "salem-records-woodward-2": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 451428,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 4,
+  "principales_mentions": [
+   "lieux/salem",
+   "entites/wall",
+   "entites/leonard",
+   "entites/andras"
+  ],
+  "relu": false
+ },
+ "salem-upham-1867": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 1016062,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 5,
+  "principales_mentions": [
+   "lieux/salem",
+   "personnages/mather",
+   "lieux/new-york",
+   "entites/wall",
+   "entites/belial"
+  ],
+  "relu": false
+ },
+ "spee-cautio-1631": {
+  "source_du_texte": "OCR de l’établissement",
+  "pages_de_texte": 1,
+  "caracteres": 491465,
+  "langue_estimee": "latin",
+  "fiches_mentionnees": 1,
+  "principales_mentions": [
+   "lieux/paris"
+  ],
+  "relu": false
+ },
+ "survey-scottish-witchcraft": {
+  "source_du_texte": "couche texte du PDF",
+  "pages_de_texte": 78,
+  "caracteres": 161905,
+  "langue_estimee": "anglais",
+  "fiches_mentionnees": 5,
+  "principales_mentions": [
+   "lieux/new-york",
+   "lieux/north-berwick",
+   "entites/leonard",
+   "lieux/lyon",
+   "lieux/paris"
+  ],
+  "relu": false
+ }
+}

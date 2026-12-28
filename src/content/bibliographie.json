@@ -453,5 +453,12 @@
   "annee": "2017",
   "editeur": "Université Lumière Lyon 2 et Enssib, mémoire de master",
   "lieu": "Lyon"
+ },
+ "goodare-2003": {
+  "type": "edition",
+  "auteur": "Goodare, Julian ; Martin, Lauren ; Miller, Joyce ; Yeoman, Louise",
+  "titre": "The Survey of Scottish Witchcraft, 1563-1736",
+  "annee": "2003",
+  "editeur": "University of Edinburgh, DOI 10.7488/ds/100"
  }
 }

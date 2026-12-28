@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/lecomtedegabalis01vill/manifest.json",
+ "pdf": "https://archive.org/download/lecomtedegabalis01vill/lecomtedegabalis01vill.pdf",
+ "notice": "https://archive.org/details/lecomtedegabalis01vill",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/lecomtedegabalis01vill/lecomtedegabalis01vill.pdf",
+   "octets": 25619179,
+   "sha256": "e40ac4012a9ac87cb627db9abf3e8184f3764b1aa9a217ad5d9dc894afd1a97a",
+   "collecte_le": "2026-12-28"
+  },
+  "lecomtedegabalis01vill_djvu.txt": {
+   "url": "https://archive.org/download/lecomtedegabalis01vill/lecomtedegabalis01vill_djvu.txt",
+   "octets": 329438,
+   "sha256": "471657cd8044167fd949714bf709b3d0c1bbd01512d8181e403cddf0c37c244c",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/lecomtedegabalis01vill/manifest.json",
+   "octets": 376605,
+   "sha256": "2b035c37bda2dbba538e26db6b80b9666a80c47cc35d7bb79151d6d98ee47dba",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

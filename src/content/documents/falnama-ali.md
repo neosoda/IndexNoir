@@ -13,12 +13,12 @@ cote: "50.23.2"
 lieux: ["new-york"]
 provenance: "Purchase, Francis M. Weld Gift, 1950 ; Iran, Qazvin (attribution)."
 resume: "Un feuillet d'un livre de présages iranien, lié à un récit de tradition chiite."
-images: []
+images: [{"cle": "o/falnama-ali", "legende": "Le cercueil porté par un chameau, conduit par un personnage voilé"}]
 source: "https://www.metmuseum.org/art/collection/search/451017"
-droits: "Image signalée Public Domain par le Met ; non copiée."
-assertions: [{"statut":"fait","texte":"Le Met identifie un feuillet de Falnama du XVIe siècle."},{"statut":"croyance","texte":"Le récit associé attribue à l'imam Ali la connaissance anticipée de sa mort."},{"statut":"hypothese","texte":"La localisation à Qazvin est une attribution du catalogue."}]
+droits: "Image Open Access (CC0) du Metropolitan Museum of Art."
+assertions: [{"statut": "fait", "texte": "Le Met identifie un feuillet de Falnama du XVIe siècle."}, {"statut": "croyance", "texte": "Le récit associé attribue à l'imam Ali la connaissance anticipée de sa mort."}, {"statut": "hypothese", "texte": "La localisation à Qazvin est une attribution du catalogue."}]
 biblio: []
-relations: [{"vers":"documents/falnama-muhammad","nature":"autre feuillet catalogué du Falnama"}]
+relations: [{"vers": "documents/falnama-muhammad", "nature": "autre feuillet catalogué du Falnama"}]
 ---
 
 ## Un livre de présages

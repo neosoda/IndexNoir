@@ -21,6 +21,7 @@ def req(url, methode="GET"):
 SANS_MANIFESTE_COMPLET = {
     "astromagia-vatican": "https://digi.vatlib.it/mss/detail/Reg.lat.1283.pt.A",
     "schicksalsbuch": "https://digi.ub.uni-heidelberg.de/diglit/cpg832",
+    "clm849": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00037155-2",
 }
 
 

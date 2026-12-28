@@ -92,6 +92,16 @@
   "page": "https://wellcomecollection.org/works/yn4sttw2",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19370647"
  },
+ "ashley-book-magical-charms": {
+  "manifeste": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2695/manifest.json",
+  "etiquette": "Book of magical charms, Newberry Case MS 5017",
+  "vues": 153,
+  "licence": "No Copyright - United States",
+  "attribution": "Newberry Library",
+  "metadonnees": {},
+  "page": "https://collections.newberry.org/archive/-2KXJ8ZQ5AZP9.html",
+  "verifie_le": "2026-12-28"
+ },
  "astromagia-vatican": {
   "manifeste": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json",
   "etiquette": "Reg.lat.1283.pt.A",
@@ -124,6 +134,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/ut2w4vzd",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b1220674x"
+ },
+ "cautio-criminalis": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb_DeLxDHqPtmAC/manifest.json",
+  "etiquette": "Cautio criminalis, seu De processibus contra sagas liber. Ad magistratus Germaniæ hoc tempore necessarius, tum autem consiliariis, et confessariis principum, inquisitoribus, iudicibus, aduocatis, confessariis reorum, concionatoribus, cæterisque lectu vtilissimus. Auctore incerto theologo Romano",
+  "vues": 492,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb_DeLxDHqPtmAC",
+   "creator": "Friedrich : von Spee",
+   "date": "1632",
+   "google-id": "DeLxDHqPtmAC",
+   "language": "Latin",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=DeLxDHqPtmAC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "Cautio criminalis, seu De processibus contra sagas liber. Ad magistratus Germaniæ hoc tempore necessarius, tum autem consiliariis, et confessariis principum, inquisitoribus, iudicibus, aduocatis, confessariis reorum, concionatoribus, cæteri",
+   "year": "1632",
+   "collection": "europeanlibraries",
+   "addeddate": "2014-11-22 02:30:49"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb_DeLxDHqPtmAC",
+  "pdf": "https://archive.org/download/bub_gb_DeLxDHqPtmAC/bub_gb_DeLxDHqPtmAC.pdf"
  },
  "christian-astrology": {
   "manifeste": "https://iiif.archive.org/iiif/b30338724/manifest.json",
@@ -276,6 +312,26 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/d88atgmk",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19431132"
+ },
+ "clm849": {
+  "manifeste": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037155/manifest",
+  "etiquette": "Liber incantationum, exorcismorum et fascinationum variarum - BSB Clm 849",
+  "vues": 317,
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek ; München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek ; München, Bayerische Staatsbibliothek ; Bayerische Staatsbibliothek",
+  "metadonnees": {
+   "Title ; Titel ; 題名": "Liber incantationum, exorcismorum et fascinationum variarum - BSB Clm 849",
+   "Published ; Erschienen ; 出版資訊": "[S.l.]",
+   "Date ; Zeit ; 時間": "15. Jh.",
+   "Extent ; Umfang ; 數量": "156 Bl. - Papier",
+   "Dimensions ; Maße ; 尺寸": "4",
+   "Languages ; Sprachen ; 作品語文": "Latin ; German ; Latein ; Deutsch ; 拉丁语 ; 德语",
+   "Note ; Anmerkung ; 註記": "BSB-Provenienz: München, alte kurfürstliche Hofbibliothek vor 1803",
+   "Media type ; Medienart ; 媒體類型": "Book ; Buch ; 圖書",
+   "Identifier ; Identifikator ; 識別碼": "BSB-Hss Clm 849"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00037155-2"
  },
  "compendium-maleficarum": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33351491",
@@ -760,6 +816,32 @@
   "page": "https://wellcomecollection.org/works/zgvs7b2r",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b20458563"
  },
+ "gazu-hyakki-yagyo": {
+  "manifeste": "https://iiif.archive.org/iiif/GazuHyakkiyagyo1Tori/manifest.json",
+  "etiquette": "Gazu Hyakki yagyō",
+  "vues": 26,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "GazuHyakkiyagyo1Tori",
+   "call_number": "39088017933912",
+   "call-number": "39088017933912",
+   "contributor": "Smithsonian Libraries",
+   "creator": "Toriyama, Sekien, 1712-1788",
+   "date": "1805",
+   "identifier-bib": "39088017933912",
+   "language": "jpn",
+   "mediatype": "texts",
+   "possible-copyright-status": "Public domain. The Library considers that this work is no longer under copyright protection",
+   "sponsor": "Biodiversity Heritage Library",
+   "title": "Gazu Hyakki yagyō",
+   "volume": "v. 1",
+   "year": "1805 ; Bunka 2 [1805]"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/GazuHyakkiyagyo1Tori",
+  "pdf": "https://archive.org/download/GazuHyakkiyagyo1Tori/GazuHyakkiyagyo1Tori.pdf"
+ },
  "gemma-sapientiae": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19294578",
   "etiquette": "Gemma Sapientiae et Prudentiae",
@@ -879,6 +961,42 @@
   "page": "https://wellcomecollection.org/works/f7ugtf4g",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33000074"
  },
+ "gyosai-hyakki-gadan": {
+  "manifeste": "https://www.loc.gov/resource/asian.0053101540A/",
+  "etiquette": "Gyōsai hyakki gadan",
+  "vues": 33,
+  "licence": "Public domain or no known copyright restrictions",
+  "attribution": "Library of Congress, Asian Division",
+  "metadonnees": {},
+  "page": "https://www.loc.gov/item/2002536031/",
+  "verifie_le": "2026-12-28"
+ },
+ "hopkins-discovery-witches": {
+  "manifeste": "https://iiif.archive.org/iiif/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/manifest.json",
+  "etiquette": "The Discovery of Witches in Answer to Severall Queries  1647: Iss 488",
+  "vues": 12,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+   "adaptive_ocr": "true",
+   "auditor": "associate-jonathan-balignot@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40607927",
+   "canister": "IA40607927-34",
+   "collection": "pub_witchcraft-in-europe-and-america ; bim_microfilm ; sim_microfilm ; periodicals",
+   "collection-catalog-number": "NA",
+   "contrast_max": "229",
+   "contrast_min": "50",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Hopkins Matthew",
+   "date": "1647"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+  "pdf": "https://archive.org/download/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488.pdf"
+ },
  "horoscope-iskandar": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b14804384",
   "etiquette": "[Wellcome MS Persian 474].",
@@ -898,6 +1016,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/ua87equq",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b14804384"
+ },
+ "hutchinson-essay": {
+  "manifeste": "https://iiif.archive.org/iiif/b30500370_0001/manifest.json",
+  "etiquette": "An historical essay concerning witchcraft. With observations upon matters of fact; tending to clear the texts of the sacred Scriptures, and confute the vulgar errors about that point, and also two sermons. One in proof of the Christian religion; the other concerning the good and evil angels",
+  "vues": 306,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "eng",
+   "scanningcenter": "euston",
+   "sponsor": "Wellcome Library",
+   "contributor": "Wellcome Library",
+   "date": "1718",
+   "subject": "Witchcraft -- history ; Christianity ; Angels ; Demonology ; Witchcraft",
+   "title": "An historical essay concerning witchcraft. With observations upon matters of fact; tending to clear the texts of the sacred Scriptures, and confute the vulgar errors about that point, and also two sermons. One in proof of the Christian reli",
+   "creator": "Hutchinson, Francis, 1661-1739",
+   "collection": "wellcomelibrary ; ukmhl ; medicalheritagelibrary ; europeanlibraries ; medicallibrary",
+   "shiptracking": "ST010319",
+   "rights": "<a href=\"http://creativecommons.org/publicdomain/mark/1.0/\" rel=\"ugc nofollow\">This work is available under the Creative Commons, Public Domain Mark</a>",
+   "references": "ESTC T99484; Sabin, 34063",
+   "mediatype": "texts",
+   "repub_state": "20"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/b30500370_0001",
+  "pdf": "https://archive.org/download/b30500370_0001/b30500370_0001.pdf"
  },
  "index-1564": {
   "manifeste": "https://iiif.archive.org/iiif/ita-bnc-ald-00000310-001/manifest.json",
@@ -1011,6 +1155,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/9413083.nlm.nih.gov",
   "pdf": "https://archive.org/download/9413083.nlm.nih.gov/9413083.pdf"
+ },
+ "mather-wonders": {
+  "manifeste": "https://iiif.archive.org/iiif/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4/manifest.json",
+  "etiquette": "The wonders of the invisible world, ...  1693",
+  "vues": 113,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4",
+   "adaptive_ocr": "true",
+   "auditor": "associate-russelpamela-maglasang@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40313712",
+   "canister": "IA40313712-27",
+   "collection": "pub_early-english-books-1641-1700 ; bim_microfilm ; microfilm",
+   "collection-catalog-number": "M1175",
+   "contrast_max": "158",
+   "contrast_min": "27",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Mather, Cotton.",
+   "date": "1693"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4",
+  "pdf": "https://archive.org/download/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4/bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4.pdf"
  },
  "memoires-jacobinisme": {
   "manifeste": "https://iiif.archive.org/iiif/mmoirespours01barr/manifest.json",
@@ -1133,6 +1303,32 @@
   "page": "https://archive.org/details/b14557551_0002",
   "pdf": "https://archive.org/download/b14557551_0002/b14557551_0002.pdf"
  },
+ "newes-from-scotland": {
+  "manifeste": "https://iiif.archive.org/iiif/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591/manifest.json",
+  "etiquette": "Newes from Scotland, declaring the damnable life...  1591",
+  "vues": 31,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591",
+   "adaptive_ocr": "true",
+   "auditor": "associate-jobert-apor@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40313702",
+   "canister": "IA40313702-62",
+   "collection": "pub_early-english-books-1475-1640 ; bim_microfilm ; microfilm",
+   "collection-catalog-number": "NA",
+   "contrast_max": "150",
+   "contrast_min": "18",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Fian, Dr.",
+   "date": "1591"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591",
+  "pdf": "https://archive.org/download/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591.pdf"
+ },
  "originalschriften-illuminaten": {
   "manifeste": "https://iiif.archive.org/iiif/einigeoriginalsc01duke_0/manifest.json",
   "etiquette": "Einige Originalschriften des Illuminatenordens, welche bey dem gewesenen Regierungsrath Zwack durch vorgenommene Hausvisitation zu Landshut den 11. und 12. Oktob. &C. 1786 vorgefunden worden : auf höchsten Befehl Seiner Churfürstlichen Durchleucht zum druck befördert",
@@ -1232,6 +1428,32 @@
   "page": "https://wellcomecollection.org/works/ukbqdd75",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33552137"
  },
+ "potts-lancashire": {
+  "manifeste": "https://iiif.archive.org/iiif/pottsdiscoveryof00manc/manifest.json",
+  "etiquette": "Pott's Discovery of witches in the county of Lancaster,",
+  "vues": 348,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "eng",
+   "scanningcenter": "gainesville",
+   "sponsor": "University of Florida, George A. Smathers Libraries",
+   "contributor": "University of Florida, George A. Smathers Libraries",
+   "date": "1845",
+   "subject": "Preston, Jennet, d. 1612 ; Witchcraft",
+   "title": "Pott's Discovery of witches in the county of Lancaster,",
+   "creator": "[Manchester]Printed for the Chetham society, ; Potts, Thomas, fl. 1612-1618 ; Bromley, Edward, Sir, fl. 1612 ; Crossley, James, 1800-1883, ed ; Bromley, Edward, Sir",
+   "lccn": "18005233",
+   "collection": "uffamilysearch ; univ_florida_smathers ; americana",
+   "shiptracking": "ST006450",
+   "mediatype": "texts",
+   "repub_state": "4",
+   "page-progression": "lr"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/pottsdiscoveryof00manc",
+  "pdf": "https://archive.org/download/pottsdiscoveryof00manc/pottsdiscoveryof00manc.pdf"
+ },
  "proofs-of-a-conspiracy": {
   "manifeste": "https://iiif.archive.org/iiif/proofsofconspira00robi/manifest.json",
   "etiquette": "Proofs of a conspiracy against all the religions and governments of Europe : carried on in the secret meetings of Free Masons, Illuminati, and reading societies",
@@ -1257,6 +1479,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/proofsofconspira00robi",
   "pdf": "https://archive.org/download/proofsofconspira00robi/proofsofconspira00robi.pdf"
+ },
+ "records-salem": {
+  "manifeste": "https://iiif.archive.org/iiif/salemwitchcraft02woodrich/manifest.json",
+  "etiquette": "Records of Salem witchcraft, copied from the original documents",
+  "vues": 330,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "salemwitchcraft02woodrich",
+   "call_number": "ucb:GLAD-33853429",
+   "volume": "2",
+   "scanningcenter": "rich",
+   "sponsor": "MSN",
+   "mediatype": "texts",
+   "contributor": "University of California Libraries",
+   "updatedate": "2006-08-30 19:08:33",
+   "updater": "marcus lucero",
+   "title": "Records of Salem witchcraft, copied from the original documents",
+   "creator": "Woodward, William Eliot, d. 1892",
+   "subject": "Witchcraft -- Massachusetts Salem",
+   "date": "1864",
+   "language": "eng"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/salemwitchcraft02woodrich",
+  "pdf": "https://archive.org/download/salemwitchcraft02woodrich/salemwitchcraft02woodrich.pdf"
  },
  "requete-cagliostro": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b28780346",
@@ -1296,6 +1544,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/c6zug9t9",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b18968831"
+ },
+ "saducismus-triumphatus": {
+  "manifeste": "https://iiif.archive.org/iiif/saducismustriump00glan_0/manifest.json",
+  "etiquette": "Saducismus triumphatus, or, Full and plain evidence concerning witches and apparitions",
+  "vues": 362,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "eng",
+   "scanningcenter": "boston",
+   "sponsor": "Boston Library Consortium Member Libraries",
+   "contributor": "Boston College",
+   "date": "1705",
+   "subject": "Witchcraft -- Early works to 1800 ; Apparitions -- Early works to 1800 ; Apparitions ; Witchcraft",
+   "title": "Saducismus triumphatus, or, Full and plain evidence concerning witches and apparitions",
+   "creator": "Glanvill, Joseph ; Glanvill, Joseph, 1636-1680 author",
+   "collection": "Boston_College_Library ; blc ; americana",
+   "shiptracking": "BCUP93",
+   "physical_id": "10",
+   "references": "English short title catalogue, R25463; Wing, D.G. Short-title catalogue of books printed in England, Scotland, Ireland, Wales, and British America, and of English books printed in other countries, 1641-1700 (2nd ed.) G822",
+   "associated-names": "More, Henry, 1614-1687, writer of supplementary textual content; Horneck, Anthony, 1641-1697, translator; Collins, Freeman, bookseller; Lowndes, Samuel, bookseller; Faithorne, William, 1616-1691, printmaker",
+   "mediatype": "texts"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/saducismustriump00glan_0",
+  "pdf": "https://archive.org/download/saducismustriump00glan_0/saducismustriump00glan_0.pdf"
  },
  "schicksalsbuch": {
   "manifeste": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg832/manifest.json",
