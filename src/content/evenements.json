@@ -489,5 +489,21 @@
   "texte": "Un traducteur de Lombardie copie la Clavicula di Salomone.",
   "theme": "livres",
   "lien": "documents/clavicula-italien-1524"
+ },
+ "1204-gigas": {
+  "annee": 1204,
+  "date": "1204 à 1230",
+  "titre": "Le Codex Gigas",
+  "texte": "Une Bible géante de Bohême reçoit une image du diable en pleine page.",
+  "theme": "livres",
+  "lien": "documents/codex-gigas"
+ },
+ "1404-voynich": {
+  "annee": 1404,
+  "date": "1404 à 1438",
+  "titre": "Parchemin du manuscrit de Voynich",
+  "texte": "La peau sur laquelle sera écrit un texte que personne n’a lu.",
+  "theme": "livres",
+  "lien": "documents/voynich"
  }
 }

@@ -277,6 +277,23 @@
   "page": "https://wellcomecollection.org/works/d88atgmk",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19431132"
  },
+ "codex-gigas": {
+  "manifeste": "https://www.manuscripta.se/iiif/100500/manifest.json",
+  "etiquette": "National Library of Sweden, A 148",
+  "vues": 629,
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "National Library of Sweden (Photographer: Per B. Adolphson)",
+  "metadonnees": {
+   "Repository": "National Library of Sweden",
+   "Shelfmark": "A 148",
+   "Title": "Codex Gigas",
+   "Date": "between 1204 and 1230",
+   "Support": "Parchment",
+   "Extent": "309, i´ ff.",
+   "Language": "Latin"
+  },
+  "verifie_le": "2026-12-28"
+ },
  "compendium-maleficarum": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33351491",
   "etiquette": "Compendium maleficarum ex quo nefandissima in genus humanum opera venefica, ac ad illa vitanda remedia conspiciuntur ... / In hac ... secunda aeditione ... remediis locupletatum. His additus est exorcismus potentissimus ad solvendum omne opus diabolicum: nec non modus curandi febricitantes.",
@@ -1538,5 +1555,29 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/tymqmuxa",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b12645163_0001"
+ },
+ "voynich": {
+  "manifeste": "https://collections.library.yale.edu/manifests/2002046",
+  "etiquette": "Cipher manuscript",
+  "vues": 213,
+  "licence": "",
+  "attribution": "Yale University Library",
+  "metadonnees": {
+   "Alternative Title": "Voynich manuscript",
+   "Published/Created Date": "[ca. 1401-1599?]",
+   "Publication Place": "Central Europe?",
+   "Abstract": "Scientific or magical text in an unidentified language, in cipher, apparently based on Roman minuscule characters; the text is believed by some scholars to be the work of Roger Bacon since the themes of the illustrations seem to represent t",
+   "Description": "In unidentified cipher. ; Decoration: Almost every page contains botanical and scientific drawings, many full-page, of a provincial but lively character, in ink with washes in various shades of green, brown, yellow, blue and red. ; Binding:",
+   "Provenance": "From the library of Emperor Rudolph II of Germany. Johannes Marcus Marci of Cronland presented the book to Athanasius Kircher, S. J. (1601-80) in 1666. Acquired by Wilfred M. Voynich in 1912 from the Jesuit College at Frascati near Rome.  G",
+   "Extent": "ff. 102 +1 : 225 x 160 mm.",
+   "Language": "Undetermined",
+   "Repository": "bein121",
+   "Call Number": "Beinecke MS 408 1",
+   "Extent of Digitization": "Completely digitized",
+   "Related Resources Online": "<span><a href=\"https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM\">View a detailed description.</a></span>",
+   "Genre": "Manuscripts, Medieval Europe 15th century ; Manuscripts, Medieval Europe 16th century ; Medieval and Renaissance Manuscripts in Beinecke Library ; Manuscripts",
+   "Material": "parchment ;"
+  },
+  "verifie_le": "2026-12-28"
  }
 }

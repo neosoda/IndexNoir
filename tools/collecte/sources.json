@@ -69,5 +69,7 @@
  "three-books-1651": {"w": "b30335231"},
  "grimoire-magie-naturelle": {"w": "b33000074"},
  "dragon-rouge": {"w": "b33030169"},
- "grimoire-honorius": {"w": "b33028308"}
+ "grimoire-honorius": {"w": "b33028308"},
+ "codex-gigas": {"m": "https://www.manuscripta.se/iiif/100500/manifest.json"},
+ "voynich": {"m": "https://collections.library.yale.edu/manifests/2002046"}
 }
