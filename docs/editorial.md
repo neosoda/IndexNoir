@@ -40,6 +40,24 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 
 Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest), elle est affichée depuis son serveur ou seulement liée.
 
+## Se méfier du titre et de la date
+
+- La date imprimée va dans `date_pretendue`, celle du catalogue dans `date`. Le *Dragon rouge* affiche 1521 pour un livre du XIXe siècle.
+- Ouvrir le volume au-delà du titre. L'exemplaire Wellcome du *Grimoire du pape Honorius* contient *Le Grand Grimoire*, avec les planches d'un autre livre.
+- Une même œuvre reliée à la suite d'une autre reste dans la même fiche : la *Poule noire* est dans celle du *Dragon rouge*.
+
+## Où chercher
+
+| Fonds | Intérêt | Accès constaté le 28/12/2026 |
+| --- | --- | --- |
+| [Wellcome Collection](https://wellcomecollection.org) | magie, alchimie, livres de secrets | ouvert, IIIF, domaine public |
+| [Internet Archive](https://archive.org) | éditions anciennes | ouvert, IIIF |
+| [Biblissima](https://portail.biblissima.fr) | manuscrits médiévaux, notices | ouvert |
+| [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | site ouvert, réutilisation des images à vérifier |
+| [Gallica](https://gallica.bnf.fr) | grimoires français, manuscrits | refuse la consultation automatique |
+| [Library of Congress](https://www.loc.gov) | démonologie | refuse la consultation automatique |
+| [Bibliothèques virtuelles humanistes](https://www.bvh.univ-tours.fr) | traités de la Renaissance | sans réponse lors de l'essai |
+
 ## Écrire
 
 Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les personnes, y compris les accusés. On ne donne pas de mode d'emploi.
@@ -47,8 +65,8 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 ## Limites connues
 
 - Gallica, la British Library, le British Museum, la Library of Congress et la bibliothèque de Munich n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
-- Sans image à ce jour : le *Lemegeton* (British Library, Sloane) et le *Tableau de l'inconstance* de Pierre de Lancre.
-- 37 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- Sans image à ce jour : le *Lemegeton* (British Library, Sloane), le *Tableau de l'inconstance* de Pierre de Lancre, et trois manuscrits de la Bibliothèque nationale de France (Italien 1524, Latin 17871, Français 24245), décrits d'après leurs notices et la recherche.
+- 42 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.

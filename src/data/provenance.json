@@ -47,7 +47,9 @@
    "updater": "KatieLawson",
    "identifier": "apologiepovrtovs00naud"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/apologiepovrtovs00naud",
+  "pdf": "https://archive.org/download/apologiepovrtovs00naud/apologiepovrtovs00naud.pdf"
  },
  "ars-notoria": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b18937135",
@@ -67,8 +69,28 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/jaunz2nx",
+  "page": "https://wellcomecollection.org/works/afsfdgzh",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b18937135"
+ },
+ "art-magique": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19370647",
+  "etiquette": "L'art Magique",
+  "vues": 150,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "ART (L') magique: ou la Science Angélique d'Agripa [sic], Salomon, Arbatel, Pierre de Abano et de plusieurs autres auteurs, avec plusieurs secrets servant à la même science, le tout sans énigme, expliqué sincèrement et recueillit par xxx. T",
+   "Reference": "MS.983",
+   "Publication/creation": "c.1709",
+   "Physical description": "1 volume 69 ll. first bl. + 7 bl. ll. 12mo. 131/2 x 91/2 cm. Original vellum binding: both clasps wanting. Title in red, green, and black, headings in red, figures, diagrams of sigils, etc. in red, green, and black.",
+   "Subjects": "Demonology; Occultism; Magic",
+   "Acquisition note": "Purchased 1928.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/yn4sttw2",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b19370647"
  },
  "astromagia-vatican": {
   "manifeste": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json",
@@ -172,7 +194,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/egvryyhs",
+  "page": "https://wellcomecollection.org/works/b7g9p3mu",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19662853"
  },
  "clavicules-grand-grimoire": {
@@ -192,7 +214,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/e7a67xuz",
+  "page": "https://wellcomecollection.org/works/zfwn4rng",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19370209"
  },
  "clavicules-papus": {
@@ -212,7 +234,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/va2vm8un",
+  "page": "https://wellcomecollection.org/works/kvnptb24",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b1930237x"
  },
  "clavicules-rabbi-salomon": {
@@ -252,7 +274,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/u3hfe4m2",
+  "page": "https://wellcomecollection.org/works/d88atgmk",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19431132"
  },
  "compendium-maleficarum": {
@@ -271,7 +293,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/dvr3gkwy",
+  "page": "https://wellcomecollection.org/works/c6rwvq6p",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33351491"
  },
  "compendium-rarissimum": {
@@ -291,7 +313,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/cvnpwy8d",
+  "page": "https://wellcomecollection.org/works/ug24vw3b",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b1968583x"
  },
  "comte-de-gabalis": {
@@ -316,7 +338,9 @@
    "mediatype": "texts",
    "repub_state": "4"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/lecomtedegabalis01vill",
+  "pdf": "https://archive.org/download/lecomtedegabalis01vill/lecomtedegabalis01vill.pdf"
  },
  "constitutions-anderson": {
   "manifeste": "https://iiif.archive.org/iiif/constitutionsoff00anderich/manifest.json",
@@ -637,6 +661,22 @@
   "page": "https://wellcomecollection.org/works/fe9d7m4a",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b12981795"
  },
+ "dragon-rouge": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33030169",
+  "etiquette": "Le véritable dragon rouge, ou l'art de commander les esprits célestes, aëriens, terrestres et infernaux, etc. Suivi de la poule noire, cabale inconnue jusqu'ici.",
+  "vues": 116,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "[Paris?] : [publisher not identified], [1521 [i.e. 1850?]",
+   "Physical description": "2 unnumbered leaves, 108 pages : frontispiece, illustrations ; (12mo)",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/qss4ugsf",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b33030169"
+ },
  "etteilla-tablette": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19175334",
   "etiquette": "Alliette, (pseud. Etteilla) ( -1791)",
@@ -655,7 +695,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/rewj25pq",
+  "page": "https://wellcomecollection.org/works/vckmg3j7",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19175334"
  },
  "etteilla-tarot": {
@@ -736,7 +776,9 @@
    "Attribution": "Wellcome Collection",
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/evb27udh",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b19294578"
  },
  "geomancie-knodius": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19371299",
@@ -756,7 +798,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/kgzqwz69",
+  "page": "https://wellcomecollection.org/works/ejt5ebtj",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19371299"
  },
  "goetia-1916": {
@@ -799,7 +841,43 @@
    "Attribution": "Wellcome Collection",
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/ay9uk5vk",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b33011497"
+ },
+ "grimoire-honorius": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33028308",
+  "etiquette": "Grimoire du Pape Honorius ... A Rome 1760 / [Honorius III].",
+  "vues": 140,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "[Avignon] : [Offray, Snr], [1850?]",
+   "Physical description": "95 page, color frontispiece & plates ; (16mo)",
+   "Contributors": "Honorius III, Pope, -1227",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/bn28svbp",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b33028308"
+ },
+ "grimoire-magie-naturelle": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33000074",
+  "etiquette": "Grimoire ou la magie naturelle.",
+  "vues": 612,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "La Haye : 'Aux dépens de la Compagnie,', [1750?]",
+   "Physical description": "600 pages ; (12mo)",
+   "Notes": "Date supplied from A. L. Caillet, Manuel bibliographique des sciences psychiques ou occultes, 1912, no. 4782.; Copy 1 Note: Possibly based on a 17th-century 'grimoire', e.g. the German work entitled 'Heldenschutz' (see Yve-Plessis R., 'Essa",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/f7ugtf4g",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b33000074"
  },
  "horoscope-iskandar": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b14804384",
@@ -956,7 +1034,9 @@
    "source": "box 49",
    "call_number": "DC 178 .B27 1803"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/mmoirespours01barr",
+  "pdf": "https://archive.org/download/mmoirespours01barr/mmoirespours01barr.pdf"
  },
  "monas-hieroglyphica": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33350838",
@@ -997,7 +1077,9 @@
    "collection": "europeanlibraries",
    "addeddate": "2014-12-25 12:22:53"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb_-xQUfVMRkuAC",
+  "pdf": "https://archive.org/download/bub_gb_-xQUfVMRkuAC/bub_gb_-xQUfVMRkuAC.pdf"
  },
  "monde-primitif": {
   "manifeste": "https://iiif.archive.org/iiif/mondeprimitifana08cour/manifest.json",
@@ -1073,7 +1155,9 @@
    "barcode": "D99051319.",
    "mediatype": "texts"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/einigeoriginalsc01duke_0",
+  "pdf": "https://archive.org/download/einigeoriginalsc01duke_0/einigeoriginalsc01duke_0.pdf"
  },
  "petit-albert": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33016306",
@@ -1170,7 +1254,9 @@
    "language": "eng",
    "sponsor": "Sloan Foundation"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/proofsofconspira00robi",
+  "pdf": "https://archive.org/download/proofsofconspira00robi/proofsofconspira00robi.pdf"
  },
  "requete-cagliostro": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b28780346",
@@ -1187,7 +1273,9 @@
    "Attribution": "Wellcome Collection",
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/brb338uk",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b28780346"
  },
  "ripley-scroll": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b18968831",
@@ -1206,7 +1294,7 @@
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
   "verifie_le": "2026-12-28",
-  "page": "https://wellcomecollection.org/works/b38k86ch",
+  "page": "https://wellcomecollection.org/works/c6zug9t9",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b18968831"
  },
  "schicksalsbuch": {
@@ -1227,6 +1315,26 @@
   "verifie_le": "2026-12-28",
   "page": "https://digi.ub.uni-heidelberg.de/diglit/cpg832"
  },
+ "secrets-misterieux-salomon": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19145111",
+  "etiquette": "Pseudo-Solomon",
+  "vues": 465,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "Les secret misterieux que Dieu a revellez au sage et saivent Salomon, fils de David. Traduit de l'hébreux en françois. With two other short works on magic. Illustrated with numerous pen-drawings of magical figures, sigils, talismans, etc. P",
+   "Reference": "MS.4667",
+   "Publication/creation": "mid-18th century",
+   "Physical description": "1 volume 1 l. + 435 pp. + 2 ll. (last bl.). 8vo. 181/2 × 124 cm. Original calf binding. The first title and that of the last tract are written within a roughly drawn coloured historiated panel, one in yellow and black, the other in red and ",
+   "Subjects": "Talismans; Magic; Jewish literature",
+   "Acquisition note": "Purchased 1933.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/cs5fybkx",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b19145111"
+ },
  "semler-rosenkreuzer": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b28774541",
   "etiquette": "Unparteiische Samlungen zur Historie der Rosenkreuzer. Stük 2. / [Joh. Salomo Semler].",
@@ -1241,7 +1349,9 @@
    "Attribution": "Wellcome Collection",
    "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/jwp9qecn",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b28774541"
  },
  "steganographia": {
   "manifeste": "https://iiif.archive.org/iiif/bub_gb_8A75sRz4b3gC/manifest.json",
@@ -1314,6 +1424,25 @@
   "page": "https://wellcomecollection.org/works/m54n2gqn",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b22006795"
  },
+ "three-books-1651": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b30335231",
+  "etiquette": "Three books of occult philosophy / Written by Henry Cornelius Agrippa of Nettesheim. Translated out of the Latin into the English by J.F[reake].",
+  "vues": 612,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "London : Printed by R.W. for Gregory Moule, 1651.",
+   "Physical description": "10 pages, 14 unnumbered leaves, 583 pages, 6 unnumbered leaves, 1 unnumbered folded leaf of plates : illustrations (woodcuts), portrait, woodcut figs., symbols, etc., folded table ; (4to)",
+   "Contributors": "Agrippa von Nettesheim, Heinrich Cornelius, 1486-1535. De occulta philosophia. English; John French",
+   "Notes": "First published [Cologne : J. Soler], 1533, cf. A.L. Caillet, Sciences psychiques, I, 14, no. 93; Probably translated by John French, cf. BM, 2:732 and DNB, 7:692; NUC pre-1956, 5:306 notes John French or John Freake; Signatures: a⁴ A⁸ b² B",
+   "Subjects": "Alchemy; Occultism",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/ftahuupv",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b30335231"
+ },
  "traite-des-superstitions": {
   "manifeste": "https://iiif.archive.org/iiif/bub_gb_RScWgf1234AC/manifest.json",
   "etiquette": "Traite' des superstitions selon l'Ecriture Sainte, les decrets des conciles, et les sentimens des Saint Peres, et des theologiens, par M. Jean Baptiste Thiers, docteur en theologie, & curé de Vibraie. ... Tome premier second Traite' des superstitions qui regardent les sacremens, selon l'Ecriture Sai",
@@ -1336,7 +1465,9 @@
    "addeddate": "2016-08-14 02:34:56",
    "contributor": "National Central Library of Rome"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb_RScWgf1234AC",
+  "pdf": "https://archive.org/download/bub_gb_RScWgf1234AC/bub_gb_RScWgf1234AC.pdf"
  },
  "trois-imposteurs": {
   "manifeste": "https://iiif.archive.org/iiif/traitdestroisim00arpegoog/manifest.json",
@@ -1360,7 +1491,9 @@
    "copyright-region": "US",
    "source": "http://books.google.com/books?id=i1wAAAAAMAAJ&oe=UTF-8"
   },
-  "verifie_le": "2026-12-28"
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/traitdestroisim00arpegoog",
+  "pdf": "https://archive.org/download/traitdestroisim00arpegoog/traitdestroisim00arpegoog.pdf"
  },
  "true-faithful-relation": {
   "manifeste": "https://iiif.archive.org/iiif/truefaithfulrela00deej/manifest.json",

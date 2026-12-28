@@ -38,6 +38,8 @@ for (const [id, d] of docs) {
   if (d.iiif && !prov[d.iiif]) err.push(`${id} : provenance absente`);
   if (!d.droits) err.push(`${id} : droits absents`);
   if (d.source && !d.source.startsWith('https://')) err.push(`${id} : source non https`);
+  // La Wellcome a renuméroté des notices : la fiche doit suivre l'adresse relevée par liens.py.
+  if (d.source?.includes('wellcomecollection.org') && d.source !== prov[d.iiif]?.page) err.push(`${id} : notice ${d.source}, provenance ${prov[d.iiif]?.page}`);
   for (const r of d.reperes) if (r.vue >= nbVues(d)) err.push(`${id} : repère ${r.vue} hors volume`);
 }
 for (const [k, p] of Object.entries(lire('src/content/passages.json'))) { const d = docs.get(p.doc); if (!d || p.vue >= nbVues(d)) err.push(`passage ${k} : vue ou document invalide`); if (p.traduction && p.traduction.length !== p.original.length) err.push(`passage ${k} : ${p.original.length} lignes, ${p.traduction.length} traduites`); }

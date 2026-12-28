@@ -16,7 +16,7 @@ support: "111 feuillets, 20 × 15 cm, demi-veau du XIXe siècle"
 resume: "Un cahier de travail élisabéthain : l’art d’apprendre sans étudier, et le trésor des esprits."
 iiif: "ars-notoria"
 images: [{"cle": "d/ars-notoria-14", "legende": "Premier feuillet monté, vue 15"}]
-source: "https://wellcomecollection.org/works/jaunz2nx"
+source: "https://wellcomecollection.org/works/afsfdgzh"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "Le catalogue date le manuscrit de la fin du XVIe siècle."}, {"statut": "legende", "texte": "L’attribution à Roger Bacon, franciscain mort vers 1292."}]
 biblio: ["veronese-2007", "kieckhefer-1989"]

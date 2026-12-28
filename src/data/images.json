@@ -47,6 +47,38 @@
   "doc": "ars-notoria",
   "vue": 14
  },
+ "d/art-magique-12": {
+  "l": 1357,
+  "h": 1900,
+  "ls": 543,
+  "hs": 760,
+  "doc": "art-magique",
+  "vue": 12
+ },
+ "d/art-magique-5": {
+  "l": 1318,
+  "h": 1900,
+  "ls": 527,
+  "hs": 760,
+  "doc": "art-magique",
+  "vue": 5
+ },
+ "d/art-magique-51": {
+  "l": 1421,
+  "h": 1900,
+  "ls": 560,
+  "hs": 749,
+  "doc": "art-magique",
+  "vue": 51
+ },
+ "d/art-magique-81": {
+  "l": 1417,
+  "h": 1900,
+  "ls": 560,
+  "hs": 751,
+  "doc": "art-magique",
+  "vue": 81
+ },
  "d/atalanta-fugiens-100": {
   "l": 1387,
   "h": 1800,
@@ -559,6 +591,46 @@
   "doc": "douze-clefs",
   "vue": 6
  },
+ "d/dragon-rouge-108": {
+  "l": 1092,
+  "h": 1900,
+  "ls": 437,
+  "hs": 760,
+  "doc": "dragon-rouge",
+  "vue": 108
+ },
+ "d/dragon-rouge-3": {
+  "l": 1129,
+  "h": 1900,
+  "ls": 452,
+  "hs": 760,
+  "doc": "dragon-rouge",
+  "vue": 3
+ },
+ "d/dragon-rouge-4": {
+  "l": 1129,
+  "h": 1900,
+  "ls": 452,
+  "hs": 760,
+  "doc": "dragon-rouge",
+  "vue": 4
+ },
+ "d/dragon-rouge-54": {
+  "l": 1092,
+  "h": 1900,
+  "ls": 437,
+  "hs": 760,
+  "doc": "dragon-rouge",
+  "vue": 54
+ },
+ "d/dragon-rouge-62": {
+  "l": 1092,
+  "h": 1900,
+  "ls": 437,
+  "hs": 760,
+  "doc": "dragon-rouge",
+  "vue": 62
+ },
  "d/etteilla-tablette-8": {
   "l": 1165,
   "h": 1800,
@@ -694,6 +766,62 @@
   "hs": 760,
   "doc": "grand-albert",
   "vue": 6
+ },
+ "d/grimoire-honorius-44": {
+  "l": 995,
+  "h": 1900,
+  "ls": 398,
+  "hs": 760,
+  "doc": "grimoire-honorius",
+  "vue": 44
+ },
+ "d/grimoire-honorius-6": {
+  "l": 995,
+  "h": 1900,
+  "ls": 398,
+  "hs": 760,
+  "doc": "grimoire-honorius",
+  "vue": 6
+ },
+ "d/grimoire-honorius-9": {
+  "l": 995,
+  "h": 1900,
+  "ls": 398,
+  "hs": 760,
+  "doc": "grimoire-honorius",
+  "vue": 9
+ },
+ "d/grimoire-honorius-93": {
+  "l": 1010,
+  "h": 1900,
+  "ls": 404,
+  "hs": 760,
+  "doc": "grimoire-honorius",
+  "vue": 93
+ },
+ "d/grimoire-magie-naturelle-154": {
+  "l": 1094,
+  "h": 1900,
+  "ls": 438,
+  "hs": 760,
+  "doc": "grimoire-magie-naturelle",
+  "vue": 154
+ },
+ "d/grimoire-magie-naturelle-6": {
+  "l": 1089,
+  "h": 1900,
+  "ls": 436,
+  "hs": 760,
+  "doc": "grimoire-magie-naturelle",
+  "vue": 6
+ },
+ "d/grimoire-magie-naturelle-8": {
+  "l": 1089,
+  "h": 1900,
+  "ls": 436,
+  "hs": 760,
+  "doc": "grimoire-magie-naturelle",
+  "vue": 8
  },
  "d/horoscope-iskandar-12": {
   "l": 1199,
@@ -983,6 +1111,38 @@
   "doc": "schicksalsbuch",
   "vue": 45
  },
+ "d/secrets-misterieux-salomon-311": {
+  "l": 1215,
+  "h": 1900,
+  "ls": 486,
+  "hs": 760,
+  "doc": "secrets-misterieux-salomon",
+  "vue": 311
+ },
+ "d/secrets-misterieux-salomon-376": {
+  "l": 1231,
+  "h": 1900,
+  "ls": 492,
+  "hs": 760,
+  "doc": "secrets-misterieux-salomon",
+  "vue": 376
+ },
+ "d/secrets-misterieux-salomon-7": {
+  "l": 1288,
+  "h": 1900,
+  "ls": 515,
+  "hs": 760,
+  "doc": "secrets-misterieux-salomon",
+  "vue": 7
+ },
+ "d/secrets-misterieux-salomon-72": {
+  "l": 1236,
+  "h": 1900,
+  "ls": 494,
+  "hs": 760,
+  "doc": "secrets-misterieux-salomon",
+  "vue": 72
+ },
  "d/semler-rosenkreuzer-4": {
   "l": 986,
   "h": 1900,
@@ -1054,6 +1214,30 @@
   "hs": 744,
   "doc": "the-magus",
   "vue": 272
+ },
+ "d/three-books-1651-264": {
+  "l": 1462,
+  "h": 1900,
+  "ls": 560,
+  "hs": 728,
+  "doc": "three-books-1651",
+  "vue": 264
+ },
+ "d/three-books-1651-286": {
+  "l": 1442,
+  "h": 1900,
+  "ls": 560,
+  "hs": 738,
+  "doc": "three-books-1651",
+  "vue": 286
+ },
+ "d/three-books-1651-451": {
+  "l": 1500,
+  "h": 1867,
+  "ls": 560,
+  "hs": 697,
+  "doc": "three-books-1651",
+  "vue": 451
  },
  "d/traite-des-superstitions-3": {
   "l": 1067,

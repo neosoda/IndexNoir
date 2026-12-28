@@ -16,7 +16,7 @@ support: "248 pages in-folio, 35,5 × 22,5 cm"
 resume: "Un somptueux manuel de divination offert à l’empereur le plus curieux d’Europe."
 iiif: "geomancie-knodius"
 images: [{"cle": "d/geomancie-knodius-40", "legende": "Roue des seize figures, vue 41"}, {"cle": "d/geomancie-knodius-250", "legende": "Anneau sur pied, vue 251"}]
-source: "https://wellcomecollection.org/works/kgzqwz69"
+source: "https://wellcomecollection.org/works/ejt5ebtj"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "La dédicace à Rodolphe II et la date de 1589 figurent dans le volume."}]
 biblio: ["charmasson-1980"]

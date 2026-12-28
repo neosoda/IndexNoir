@@ -16,7 +16,7 @@ support: "204 pages, 21,5 × 18 cm, cartonnage d’origine"
 resume: "Quatre livres défendus en un seul volume, comme une bibliothèque clandestine de poche."
 iiif: "clavicules-grand-grimoire"
 images: [{"cle": "d/clavicules-grand-grimoire-10", "legende": "Page de titre, vue 11"}, {"cle": "d/clavicules-grand-grimoire-9", "legende": "Les cieux et les douze signes, vue 10"}, {"cle": "d/clavicules-grand-grimoire-18", "legende": "Cercle, vue 19"}]
-source: "https://wellcomecollection.org/works/e7a67xuz"
+source: "https://wellcomecollection.org/works/zfwn4rng"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "Le volume contient quatre textes d’origines différentes, copiés de la même main."}, {"statut": "legende", "texte": "L’attribution au pape Honorius III."}]
 biblio: ["davies-2009"]

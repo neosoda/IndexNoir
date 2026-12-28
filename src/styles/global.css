@@ -86,6 +86,7 @@
   .prose h2 { margin-top: 1.9em; margin-bottom: 0.5em; font-size: 1.75rem; }
   .prose h3 { margin-top: 1.6em; margin-bottom: 0.3em; font-size: 1.32rem; }
   .prose p, .prose li { max-width: var(--mesure); hyphens: auto; }
+  .prose p a { text-decoration-line: underline; }
   .prose ul { list-style: none; padding: 0; }
   .prose ul li { padding-left: 1.4em; text-indent: -1.4em; }
   .prose ul li::before { content: '¶'; display: inline-block; width: 1.4em; text-indent: 0; color: var(--color-bronze); }

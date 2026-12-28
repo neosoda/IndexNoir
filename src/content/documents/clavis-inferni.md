@@ -17,7 +17,7 @@ support: "11 feuillets de vélin, 17,5 × 11,5 cm, or et couleurs, fermoir de la
 resume: "Onze feuillets de vélin peints à l’or, serrés dans du velours et du cuir doré. Le cuir du grimoire de l’accueil vient de ses plats."
 iiif: "clavis-inferni"
 images: [{"cle": "d/clavis-inferni-5", "legende": "Page de titre, vue 6"}, {"cle": "d/clavis-inferni-0", "legende": "Plat de cuir et fermoir, vue 1"}, {"cle": "d/clavis-inferni-3", "legende": "Grand cercle dépliant, vue 4"}, {"cle": "d/clavis-inferni-7", "legende": "Les quatre rois, vue 8"}, {"cle": "d/clavis-inferni-14", "legende": "Pentagramme, vue 15"}, {"cle": "d/clavis-inferni-18", "legende": "Dos, vue 19"}]
-source: "https://wellcomecollection.org/works/u3hfe4m2"
+source: "https://wellcomecollection.org/works/d88atgmk"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "La reliure actuelle, velours sur ais de bois et plats de cuir doré, est décrite au catalogue."}, {"statut": "hypothese", "texte": "La lecture de la date en 1717."}, {"statut": "legende", "texte": "L’attribution à Cyprien."}]
 biblio: ["skinner-rankine-2009", "davies-2009"]

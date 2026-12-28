@@ -585,5 +585,70 @@
    "Thiers, Jean-Baptiste. De la diminution des jours de fête. Jusqu’à correction. Décret du 23 mars 1672.",
    "Traité des superstitions. Décrets du 12 mars 1703 et du 10 mai 1757."
   ]
+ },
+ "art-magique-titre": {
+  "doc": "art-magique",
+  "vue": 5,
+  "titre": "Page de titre",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "MCCCIX",
+   "L’art Magique ou la Science Angelique d’agripa, Salomon, arbatel, pierre di abano et de plusieurs autres auteurs, avec plusieurs secrets servant a la mesme science, le tout sans Enigme, Expliqué sincerement et Recuillit par *****"
+  ],
+  "note": "Lu sur l’image. Orthographe conservée, abréviations résolues, mots séparés, u et v rétablis selon l’usage moderne. Les astérisques sont dans l’original."
+ },
+ "secrets-titre": {
+  "doc": "secrets-misterieux-salomon",
+  "vue": 7,
+  "titre": "Page de titre",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Les secret misterieux que Dieu a Revellez au sage et sauvent Salomon fils de David",
+   "Traduit de l’hebreux en francois"
+  ],
+  "note": "Lu sur l’image. Orthographe conservée, u et v rétablis selon l’usage moderne. « Sauvent » se lit « savant »."
+ },
+ "secrets-esprits": {
+  "doc": "secrets-misterieux-salomon",
+  "vue": 287,
+  "titre": "« Traitté des Esprits »",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "TRAITTÉ Des Esprits du petit payzan Reformeé",
+   "Les Esprit Celeste sont les plus docille, et meillieurs que les inferneau. Il nous obeïse avec plus de facillité, Ils sont sujet aux intelligence des planete, au signe du Zodiaque.",
+   "Il sont aux nombre de vingt et un, qui sont sous la domination des sept planeste, et qui peuvent beaucoup servir a ceux qui les invocque"
+  ],
+  "note": "Lu sur l’image. Orthographe conservée, mots séparés, i et j, u et v rétablis selon l’usage moderne. Une tache couvre la fin du mot « planete »."
+ },
+ "dragon-esprits": {
+  "doc": "dragon-rouge",
+  "vue": 54,
+  "titre": "« Leurs Signes et Caractères »",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "LUCIFUGE, premier ministre.",
+   "SATANACHIA, grand général.",
+   "AGALIAREPT, aussi général.",
+   "FLEURETY, lieutenant général.",
+   "SARGATANAS, Brigadier.",
+   "NEBIROS, maréchal de camp."
+  ],
+  "note": "Lu sur l’image. Chaque nom est suivi, dans l’original, d’un ou de plusieurs caractères gravés. Ponctuation régularisée."
+ },
+ "grand-grimoire-adieu": {
+  "doc": "grimoire-honorius",
+  "vue": 134,
+  "titre": "L’adieu au lecteur",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Lecteur Bénévole, pénètre-toi bien de tout ce que le grand Salomon vient de t’enseigner par mon organe. Sois sage comme lui, si tu veux que toutes les richesses que je viens de mettre en ton pouvoir puissent faire ta félicité.",
+   "Sois humain envers tes semblables, soulage les malheureux, vis content. Adieu."
+  ],
+  "note": "Lu sur l’image, dernière page du volume."
  }
 }

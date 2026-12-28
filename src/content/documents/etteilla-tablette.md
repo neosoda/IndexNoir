@@ -16,7 +16,7 @@ support: "153 pages in-8, 21 × 13,5 cm, veau d’origine"
 resume: "Le répertoire manuscrit d’un praticien : une carte, un sens, un sens renversé."
 iiif: "etteilla-tablette"
 images: [{"cle": "d/etteilla-tablette-8", "legende": "Page de titre, vue 9"}]
-source: "https://wellcomecollection.org/works/rewj25pq"
+source: "https://wellcomecollection.org/works/vckmg3j7"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "Le catalogue date le manuscrit vers 1790."}]
 biblio: ["decker-depaulis-dummett-1996"]

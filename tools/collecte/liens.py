@@ -24,6 +24,14 @@ SANS_MANIFESTE_COMPLET = {
 }
 
 
+def notice_wellcome(cote):
+    """Adresse actuelle de la notice. Les manifestes gardent d'anciens identifiants qui répondent 404."""
+    base = "https://api.wellcomecollection.org/catalogue/v2/works"
+    r = json.load(req(f"{base}?query={cote}&include=identifiers"))["results"]
+    ident = next((w["id"] for w in r if any(i["value"] == cote for i in w["identifiers"])), None)
+    return f"https://wellcomecollection.org/works/{ident}" if ident else None
+
+
 def completer(cle):
     p = P[cle]
     m = p["manifeste"]
@@ -31,7 +39,7 @@ def completer(cle):
     try:
         if "wellcomecollection" in m:
             v3 = json.load(req(m.replace("/v2/", "/v3/")))
-            page = next((h["id"] for h in v3.get("homepage", [])), None)
+            page = notice_wellcome(m.rstrip("/").split("/")[-1])
             pdf = next((r["id"] for r in v3.get("rendering", []) if "pdf" in r.get("format", "")), None)
         elif "archive.org" in m:
             ident = m.split("/iiif/")[1].split("/manifest")[0].split("/")[-1] if "/iiif/3/" not in m else m.split("/iiif/3/")[1].split("/")[0]

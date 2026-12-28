@@ -421,5 +421,37 @@
   "annee": "2017",
   "dans": "Arabica, 64",
   "pages": "673-693"
+ },
+ "boudet-moulinier-2019": {
+  "type": "article",
+  "auteur": "Boudet, Jean-Patrice ; Moulinier-Brogi, Laurence",
+  "titre": "Miscellanées magico-scientifiques en Italie au Quattrocento : l’exemple du manuscrit Paris, BnF, italien 1524",
+  "annee": "2019",
+  "dans": "Les miscellanées scientifiques au Moyen Âge, Micrologus, XXVII",
+  "pages": "399-428"
+ },
+ "cova-2021": {
+  "type": "article",
+  "auteur": "Cova, Matteo",
+  "titre": "Un manuale di negromanzia a Trento",
+  "annee": "2021",
+  "dans": "Studi Trentini. Storia, 100/1",
+  "pages": "149-176"
+ },
+ "pingree-1986": {
+  "type": "edition",
+  "auteur": "Pingree, David (éd.)",
+  "titre": "Picatrix: The Latin Version of the Ghāyat al-Ḥakīm",
+  "annee": "1986",
+  "editeur": "The Warburg Institute",
+  "lieu": "Londres"
+ },
+ "papot-liberal-2017": {
+  "type": "livre",
+  "auteur": "Papot-Libéral, Mélanie",
+  "titre": "Le Dragon rouge : éditions et réception d’un grimoire à l’époque contemporaine",
+  "annee": "2017",
+  "editeur": "Université Lumière Lyon 2 et Enssib, mémoire de master",
+  "lieu": "Lyon"
  }
 }

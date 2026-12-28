@@ -198,5 +198,37 @@
   "vue": 7,
   "image": "d/gemma-sapientiae-7",
   "texte": "Un globe ailé cueille les fruits numérotés. Les racines plongent dans deux disques, l’un clair à la croix, l’autre noir au serpent."
+ },
+ "art-magique-51": {
+  "nom": "« Forme du cercle »",
+  "famille": "Cercles",
+  "doc": "art-magique",
+  "vue": 51,
+  "image": "d/art-magique-51",
+  "texte": "Le nom Adonaï dans l’anneau, Agla aux quatre angles, les points cardinaux autour."
+ },
+ "art-magique-81": {
+  "nom": "Cercle du dimanche",
+  "famille": "Cercles",
+  "doc": "art-magique",
+  "vue": 81,
+  "image": "d/art-magique-81",
+  "texte": "Pour la première heure du dimanche, au printemps. Quatre étoiles le bordent."
+ },
+ "secrets-misterieux-salomon-72": {
+  "nom": "Pentacle d’invisibilité",
+  "famille": "Pentacles et sceaux",
+  "doc": "secrets-misterieux-salomon",
+  "vue": 72,
+  "image": "d/secrets-misterieux-salomon-72",
+  "texte": "« Barcaras, Sacaras, Valaras », dit le tour. Le texte lui prête le pouvoir de rendre invisible."
+ },
+ "dragon-rouge-62": {
+  "nom": "« Triangle des pactes »",
+  "famille": "Cercles",
+  "doc": "dragon-rouge",
+  "vue": 62,
+  "image": "d/dragon-rouge-62",
+  "texte": "Un triangle entre deux chandeliers, les lettres JHS à sa base : le signe du Christ protège celui qui appelle le diable."
  }
 }

@@ -263,9 +263,10 @@
   "lat": 45.464,
   "lon": 9.19,
   "nature": [
-   "impression"
+   "impression",
+   "savoir"
   ],
-  "texte": "Francesco Maria Guazzo y publie son Compendium maleficarum."
+  "texte": "En 1446, on y traduit les Clavicules de Salomon en italien, ou non loin de là. Francesco Maria Guazzo y publie son Compendium maleficarum."
  },
  "mantoue": {
   "nom": "Mantoue",
@@ -438,5 +439,15 @@
    "objet"
   ],
   "texte": "Les lettrés y composent des rouleaux de guérison en guèze. Le point est placé au centre de la région, le lieu exact étant inconnu."
+ },
+ "avignon": {
+  "nom": "Avignon",
+  "pays": "France",
+  "lat": 43.949,
+  "lon": 4.806,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Offray aîné y imprime le Grand Grimoire, vendu sous le nom du pape Honorius."
  }
 }

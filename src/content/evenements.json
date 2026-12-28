@@ -481,5 +481,13 @@
   "texte": "Le livre de Robison, réimprimé à Philadelphie, nourrit la peur d’un complot.",
   "theme": "societes",
   "lien": "documents/proofs-of-a-conspiracy"
+ },
+ "1446-clavicules": {
+  "annee": 1446,
+  "date": "1446",
+  "titre": "Les Clavicules passent en italien",
+  "texte": "Un traducteur de Lombardie copie la Clavicula di Salomone.",
+  "theme": "livres",
+  "lien": "documents/clavicula-italien-1524"
  }
 }

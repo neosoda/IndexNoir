@@ -27,11 +27,13 @@ tools/            collecte, Blender, identité, vérification
 
 ## Ajouter un document
 
-1. Ajouter la source dans `tools/collecte/sources.json`, puis `python tools/collecte/manifestes.py <id>`.
+1. Ajouter la source dans `tools/collecte/sources.json`, puis `python tools/collecte/manifestes.py <id>`. Lancer ensuite `python tools/collecte/liens.py <id>`, qui relève la page de l'établissement et le PDF.
 2. Voir les vues d'un coup d'œil : `python tools/collecte/planche_contact.py <id> planche.jpg`.
 3. Choisir les images dans `tools/collecte/illustrations.json`, puis `python tools/collecte/illustrations.py <id>` (ou `manquantes`). La rubrique `met_details` y découpe un détail dans une vue complémentaire du Met.
 4. Écrire `src/content/documents/<id>.md`. Le schéma est dans `src/content.config.ts`.
 5. `npm run build`, puis `npm run verifier`.
+
+Pour la Wellcome, prendre l'adresse `page` écrite par `liens.py` dans `provenance.json`. Les manifestes gardent d'anciens identifiants de notice, et neuf fiches renvoyaient ainsi vers une page 404. `npm run verifier` compare désormais les deux adresses.
 
 Attention aux numéros : `vue` compte à partir de 0 dans les données, à partir de 1 dans l'adresse et dans les textes.
 

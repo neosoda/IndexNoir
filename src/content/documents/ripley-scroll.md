@@ -16,7 +16,7 @@ support: "Rouleau de 328 × 40 cm, encre et couleurs sur papier entoilé"
 resume: "Plus de trois mètres de dragons, d’oiseaux et de fontaines pour décrire la pierre des philosophes."
 iiif: "ripley-scroll"
 images: [{"cle": "d/ripley-scroll-5", "legende": "L’oiseau d’Hermès, vue 6"}, {"cle": "d/ripley-scroll-7", "legende": "Le dragon, vue 8"}, {"cle": "d/ripley-scroll-8", "legende": "Le philosophe, vue 9"}]
-source: "https://wellcomecollection.org/works/b38k86ch"
+source: "https://wellcomecollection.org/works/c6zug9t9"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "Le rouleau est la copie d’un exemplaire de 1588."}, {"statut": "hypothese", "texte": "Une vente ancienne a suggéré une commande de John Dee. Rien ne le démontre."}, {"statut": "legende", "texte": "La composition des images par Ripley lui-même."}]
 biblio: ["principe-2013"]

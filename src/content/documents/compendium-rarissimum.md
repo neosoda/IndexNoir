@@ -17,7 +17,7 @@ support: "48 feuillets, 26,5 × 21 cm, papiers blanc, brun et gris-vert"
 resume: "Trente et une aquarelles de démons, un titre bordé de crânes et un avertissement : Noli me tangere."
 iiif: "compendium-rarissimum"
 images: [{"cle": "d/compendium-rarissimum-40", "legende": "Dagol, « prince des ténèbres », vue 41"}, {"cle": "d/compendium-rarissimum-4", "legende": "Page de titre, vue 5"}, {"cle": "d/compendium-rarissimum-32", "legende": "Belzébuth, vue 33"}, {"cle": "d/compendium-rarissimum-46", "legende": "Le portier de l’enfer, vue 47"}, {"cle": "d/compendium-rarissimum-60", "legende": "Le nécromant dans son cercle, vue 61"}, {"cle": "d/compendium-rarissimum-16", "legende": "« Circulus Operationis Magicae », vue 17"}]
-source: "https://wellcomecollection.org/works/cvnpwy8d"
+source: "https://wellcomecollection.org/works/ug24vw3b"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "Le catalogue de la Wellcome le date vers 1775."}, {"statut": "interpretation", "texte": "La date de 1057 relève du procédé courant qui vieillit un grimoire pour en augmenter l’autorité et le prix."}]
 biblio: ["davies-2009"]

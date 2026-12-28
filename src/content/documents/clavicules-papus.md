@@ -16,7 +16,7 @@ support: "242 pages, 20 × 13,5 cm, vélin d’origine"
 resume: "Un manuscrit du XVIIIe siècle passé par les mains du plus actif des occultistes de la Belle Époque."
 iiif: "clavicules-papus"
 images: [{"cle": "d/clavicules-papus-3", "legende": "Ex-libris de Papus, vue 4"}]
-source: "https://wellcomecollection.org/works/va2vm8un"
+source: "https://wellcomecollection.org/works/kvnptb24"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "La provenance Papus est établie par le cachet et l’ex-libris."}]
 biblio: ["mathiesen-2007"]

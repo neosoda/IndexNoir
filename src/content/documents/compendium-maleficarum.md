@@ -17,7 +17,7 @@ support: "391 pages in-4"
 resume: "Le sabbat en images, étape par étape, comme un formulaire."
 iiif: "compendium-maleficarum"
 images: [{"cle": "d/compendium-maleficarum-104", "legende": "La danse avec le diable, vue 105"}, {"cle": "d/compendium-maleficarum-96", "legende": "Le baiser d’hommage, vue 97"}, {"cle": "d/compendium-maleficarum-272", "legende": "Le diable en chaire, livre II, chapitre XV, vue 273"}, {"cle": "d/compendium-maleficarum-280", "legende": "Deux démons et leurs fidèles, livre II, chapitre XIX, vue 281"}]
-source: "https://wellcomecollection.org/works/dvr3gkwy"
+source: "https://wellcomecollection.org/works/c6rwvq6p"
 droits: "Domaine public. Numérisation Wellcome Collection, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "La seconde édition, de 1626, est augmentée d’un exorcisme."}, {"statut": "fait", "texte": "De nombreux récits proviennent de la Daemonolatreia de Rémy."}]
 biblio: ["zika-2007", "clark-1997"]
