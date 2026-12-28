@@ -58,7 +58,7 @@ export const collections: Collection[] = [
   },
   {
     slug: 'artefacts-objets', nom: 'Artefacts et objets rituels', href: '/collections/artefacts-objets/', genre: 'documents',
-    resume: 'Bols à incantations, amulettes, stèles et astrolabes : la magie tenue en main.',
+    resume: 'Amulettes, bols à incantations, rouleaux et chemises : la magie tenue en main.',
     intro: 'Avant le livre, il y a l’objet : posé sur un seuil, pendu à un cou, enterré sous une maison. Les pièces viennent du Metropolitan Museum of Art, dont les notices et photographies sont versées au domaine public.',
     image: 'o/pendentif-pazuzu', legende: 'Pendentif à tête de Pazuzu, vers le VIIIe-VIIe siècle avant notre ère',
   },
@@ -70,13 +70,13 @@ export const collections: Collection[] = [
   },
   {
     slug: 'societes-secretes', nom: 'Sociétés secrètes', href: '/collections/societes-secretes/', genre: 'documents',
-    resume: 'Rose-Croix, francs-maçons : quand le secret se publie.',
+    resume: 'Rose-Croix, francs-maçons, Illuminés : quand le secret se publie.',
     intro: 'Les sociétés secrètes ont laissé surtout des imprimés. Certains fondèrent des institutions réelles, d’autres décrivent une fraternité dont aucune archive ne prouve l’existence avant qu’un livre l’annonce.',
     image: 'd/chymische-hochzeit-8', legende: 'Les Noces chymiques, Strasbourg, 1616',
   },
   {
     slug: 'ouvrages-interdits', nom: 'Ouvrages interdits et censurés', href: '/collections/ouvrages-interdits/', genre: 'documents',
-    resume: 'L’Index romain et les livres qu’il condamnait.',
+    resume: 'L’Index romain, et les livres que les Églises ont condamnés.',
     intro: 'L’Index librorum prohibitorum, publié à partir de 1559 et abandonné en 1966, a donné son nom à cette bibliothèque. On trouve ici ses éditions, et des livres poursuivis, brûlés ou retirés de la vente.',
     image: 'd/index-benoit-xiv-6', legende: 'Index de Benoît XIV, Rome, 1758',
   },

@@ -23,6 +23,22 @@
   "doc": "amphitheatrum-khunrath",
   "vue": 8
  },
+ "d/apologie-naude-7": {
+  "l": 1120,
+  "h": 1900,
+  "ls": 448,
+  "hs": 760,
+  "doc": "apologie-naude",
+  "vue": 7
+ },
+ "d/apologie-naude-8": {
+  "l": 1120,
+  "h": 1900,
+  "ls": 448,
+  "hs": 760,
+  "doc": "apologie-naude",
+  "vue": 8
+ },
  "d/ars-notoria-14": {
   "l": 1357,
   "h": 1800,
@@ -327,6 +343,22 @@
   "doc": "compendium-rarissimum",
   "vue": 60
  },
+ "d/comte-de-gabalis-4": {
+  "l": 1011,
+  "h": 1900,
+  "ls": 404,
+  "hs": 760,
+  "doc": "comte-de-gabalis",
+  "vue": 4
+ },
+ "d/comte-de-gabalis-6": {
+  "l": 968,
+  "h": 1900,
+  "ls": 387,
+  "hs": 760,
+  "doc": "comte-de-gabalis",
+  "vue": 6
+ },
  "d/constitutions-anderson-8": {
   "l": 1045,
   "h": 1800,
@@ -567,6 +599,46 @@
   "doc": "fourth-book-heptameron",
   "vue": 96
  },
+ "d/gemma-sapientiae-26": {
+  "l": 1254,
+  "h": 1900,
+  "ls": 502,
+  "hs": 760,
+  "doc": "gemma-sapientiae",
+  "vue": 26
+ },
+ "d/gemma-sapientiae-46": {
+  "l": 1268,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "gemma-sapientiae",
+  "vue": 46
+ },
+ "d/gemma-sapientiae-54": {
+  "l": 1269,
+  "h": 1900,
+  "ls": 508,
+  "hs": 760,
+  "doc": "gemma-sapientiae",
+  "vue": 54
+ },
+ "d/gemma-sapientiae-6": {
+  "l": 1272,
+  "h": 1900,
+  "ls": 509,
+  "hs": 760,
+  "doc": "gemma-sapientiae",
+  "vue": 6
+ },
+ "d/gemma-sapientiae-7": {
+  "l": 1302,
+  "h": 1900,
+  "ls": 521,
+  "hs": 760,
+  "doc": "gemma-sapientiae",
+  "vue": 7
+ },
  "d/geomancie-knodius-250": {
   "l": 1275,
   "h": 1800,
@@ -606,6 +678,22 @@
   "hs": 760,
   "doc": "goetia-1916",
   "vue": 9
+ },
+ "d/grand-albert-5": {
+  "l": 971,
+  "h": 1900,
+  "ls": 388,
+  "hs": 760,
+  "doc": "grand-albert",
+  "vue": 5
+ },
+ "d/grand-albert-6": {
+  "l": 971,
+  "h": 1900,
+  "ls": 388,
+  "hs": 760,
+  "doc": "grand-albert",
+  "vue": 6
  },
  "d/horoscope-iskandar-12": {
   "l": 1199,
@@ -671,6 +759,14 @@
   "doc": "malleus-maleficarum",
   "vue": 8
  },
+ "d/memoires-jacobinisme-6": {
+  "l": 1120,
+  "h": 1900,
+  "ls": 448,
+  "hs": 760,
+  "doc": "memoires-jacobinisme",
+  "vue": 6
+ },
  "d/monas-hieroglyphica-56": {
   "l": 1296,
   "h": 1800,
@@ -686,6 +782,22 @@
   "hs": 760,
   "doc": "monas-hieroglyphica",
   "vue": 8
+ },
+ "d/monde-enchante-5": {
+  "l": 1038,
+  "h": 1900,
+  "ls": 415,
+  "hs": 760,
+  "doc": "monde-enchante",
+  "vue": 5
+ },
+ "d/monde-enchante-6": {
+  "l": 1062,
+  "h": 1900,
+  "ls": 425,
+  "hs": 760,
+  "doc": "monde-enchante",
+  "vue": 6
  },
  "d/monde-primitif-710": {
   "l": 1390,
@@ -735,6 +847,22 @@
   "doc": "mutus-liber",
   "vue": 8
  },
+ "d/originalschriften-illuminaten-10": {
+  "l": 1070,
+  "h": 1900,
+  "ls": 428,
+  "hs": 760,
+  "doc": "originalschriften-illuminaten",
+  "vue": 10
+ },
+ "d/originalschriften-illuminaten-4": {
+  "l": 1070,
+  "h": 1900,
+  "ls": 428,
+  "hs": 760,
+  "doc": "originalschriften-illuminaten",
+  "vue": 4
+ },
  "d/petit-albert-3": {
   "l": 1071,
   "h": 1800,
@@ -783,6 +911,30 @@
   "doc": "polygraphia",
   "vue": 8
  },
+ "d/proofs-of-a-conspiracy-6": {
+  "l": 1065,
+  "h": 1900,
+  "ls": 426,
+  "hs": 760,
+  "doc": "proofs-of-a-conspiracy",
+  "vue": 6
+ },
+ "d/requete-cagliostro-10": {
+  "l": 1424,
+  "h": 1900,
+  "ls": 560,
+  "hs": 747,
+  "doc": "requete-cagliostro",
+  "vue": 10
+ },
+ "d/requete-cagliostro-9": {
+  "l": 1451,
+  "h": 1900,
+  "ls": 560,
+  "hs": 733,
+  "doc": "requete-cagliostro",
+  "vue": 9
+ },
  "d/ripley-scroll-5": {
   "l": 1163,
   "h": 1800,
@@ -830,6 +982,14 @@
   "hs": 740,
   "doc": "schicksalsbuch",
   "vue": 45
+ },
+ "d/semler-rosenkreuzer-4": {
+  "l": 986,
+  "h": 1900,
+  "ls": 394,
+  "hs": 760,
+  "doc": "semler-rosenkreuzer",
+  "vue": 4
  },
  "d/steganographia-1": {
   "l": 1343,
@@ -894,6 +1054,22 @@
   "hs": 744,
   "doc": "the-magus",
   "vue": 272
+ },
+ "d/traite-des-superstitions-3": {
+  "l": 1067,
+  "h": 1900,
+  "ls": 427,
+  "hs": 760,
+  "doc": "traite-des-superstitions",
+  "vue": 3
+ },
+ "d/trois-imposteurs-7": {
+  "l": 1373,
+  "h": 1900,
+  "ls": 549,
+  "hs": 760,
+  "doc": "trois-imposteurs",
+  "vue": 7
  },
  "d/true-faithful-relation-10": {
   "l": 1148,
@@ -1207,6 +1383,14 @@
   "doc": "alchimiste-bruegel",
   "source": "https://www.metmuseum.org/art/collection/search/366817"
  },
+ "o/amulette-bes": {
+  "l": 1493,
+  "h": 1900,
+  "ls": 560,
+  "hs": 713,
+  "doc": "amulette-bes",
+  "source": "https://www.metmuseum.org/art/collection/search/243741"
+ },
  "o/amulette-lamashtu": {
   "l": 1400,
   "h": 1532,
@@ -1239,6 +1423,14 @@
   "doc": "bol-incantatoire-mandeen",
   "source": "https://www.metmuseum.org/art/collection/search/322404"
  },
+ "o/chemise-talismanique": {
+  "l": 1500,
+  "h": 1010,
+  "ls": 560,
+  "hs": 377,
+  "doc": "chemise-talismanique",
+  "source": "https://www.metmuseum.org/art/collection/search/453498"
+ },
  "o/faust-rembrandt": {
   "l": 1400,
   "h": 1799,
@@ -1247,6 +1439,14 @@
   "doc": "faust-rembrandt",
   "source": "https://www.metmuseum.org/art/collection/search/359924"
  },
+ "o/intaille-incantation": {
+  "l": 1500,
+  "h": 1210,
+  "ls": 560,
+  "hs": 452,
+  "doc": "intaille-incantation",
+  "source": "https://www.metmuseum.org/art/collection/search/249035"
+ },
  "o/pendentif-pazuzu": {
   "l": 1400,
   "h": 1719,
@@ -1254,6 +1454,38 @@
   "hs": 688,
   "doc": "pendentif-pazuzu",
   "source": "https://www.metmuseum.org/art/collection/search/327485"
+ },
+ "o/plaque-humbaba": {
+  "l": 1500,
+  "h": 1795,
+  "ls": 560,
+  "hs": 670,
+  "doc": "plaque-humbaba",
+  "source": "https://www.metmuseum.org/art/collection/search/324480"
+ },
+ "o/rouleau-ethiopien": {
+  "l": 234,
+  "h": 1900,
+  "ls": 94,
+  "hs": 760,
+  "doc": "rouleau-ethiopien",
+  "source": "https://www.metmuseum.org/art/collection/search/320962"
+ },
+ "o/rouleau-ethiopien-tetes": {
+  "l": 1066,
+  "h": 1207,
+  "ls": 560,
+  "hs": 634,
+  "doc": "rouleau-ethiopien",
+  "source": "https://www.metmuseum.org/art/collection/search/320962"
+ },
+ "o/rouleau-ethiopien-visages": {
+  "l": 1109,
+  "h": 1772,
+  "ls": 476,
+  "hs": 760,
+  "doc": "rouleau-ethiopien",
+  "source": "https://www.metmuseum.org/art/collection/search/320962"
  },
  "o/rouleau-talismanique": {
   "l": 661,
@@ -1286,6 +1518,14 @@
   "hs": 747,
   "doc": "stele-magique-metternich",
   "source": "https://www.metmuseum.org/art/collection/search/546037"
+ },
+ "o/tablette-gula": {
+  "l": 1500,
+  "h": 1407,
+  "ls": 560,
+  "hs": 525,
+  "doc": "tablette-gula",
+  "source": "https://www.metmuseum.org/art/collection/search/321719"
  },
  "p/kelley-cimetiere": {
   "l": 1120,

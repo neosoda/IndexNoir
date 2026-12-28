@@ -405,5 +405,35 @@
   "voir": [
    "documents/schicksalsbuch"
   ]
+ },
+ "elementaires": {
+  "terme": "Esprits élémentaires",
+  "etymologie": "latin elementum",
+  "definition": "Habitants des quatre éléments selon Paracelse : ondins ou nymphes de l’eau, sylphes de l’air, gnomes ou pygmées de la terre, salamandres du feu. Le Comte de Gabalis les fait connaître au grand public.",
+  "voir": [
+   "documents/comte-de-gabalis"
+  ]
+ },
+ "loge": {
+  "terme": "Loge",
+  "etymologie": "francique *laubja, abri de feuillage",
+  "definition": "Local des tailleurs de pierre, puis groupe de francs-maçons qui se réunit et, par extension, le lieu de la réunion.",
+  "voir": []
+ },
+ "superstition": {
+  "terme": "Superstition",
+  "etymologie": "latin superstitio",
+  "definition": "Pour les théologiens, attente d’un effet que la chose employée ne peut produire ni par nature, ni par institution de Dieu, ni par approbation de l’Église. Le mot juge : il ne décrit pas une croyance, il la condamne.",
+  "voir": [
+   "documents/traite-des-superstitions"
+  ]
+ },
+ "charakteres": {
+  "terme": "Charaktêres",
+  "etymologie": "grec χαρακτῆρες, marques gravées",
+  "definition": "Signes sans valeur alphabétique des papyrus et des gemmes antiques, souvent terminés par de petits cercles ou formés en étoile. Les grimoires en héritent sous le nom de caractères.",
+  "voir": [
+   "documents/intaille-incantation"
+  ]
  }
 }

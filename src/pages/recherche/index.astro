@@ -12,7 +12,7 @@ import Base from '@/layouts/Base.astro';
   </div>
 </Base>
 <script>
-  interface R { url: string; excerpt: string; meta: Record<string, string>; filters: Record<string, string[]>; sub_results?: { title: string; url: string; excerpt: string }[] }
+  interface R { url: string; content: string; excerpt: string; meta: Record<string, string>; filters: Record<string, string[]>; sub_results?: { title: string; url: string; excerpt: string }[] }
   interface P { options(o: object): Promise<void>; init(): Promise<void>; filters(): Promise<Record<string, Record<string, number>>>; debouncedSearch(q: string, o?: object, ms?: number): Promise<{ results: { data(): Promise<R> }[]; filters: Record<string, Record<string, number>> } | null> }
   const q = document.querySelector<HTMLInputElement>('#q')!, etat = document.querySelector<HTMLElement>('#etat')!, res = document.querySelector<HTMLElement>('#res')!, plus = document.querySelector<HTMLButtonElement>('#plus')!, rub = document.querySelector<HTMLElement>('.rubriques')!;
   const accueil = etat.textContent!;
@@ -26,6 +26,9 @@ import Base from '@/layouts/Base.astro';
     li.append(a, s, p); return li;
   };
   const afficher = async (n: number) => { const lot = suite.splice(0, n), j = jeton; const d = await Promise.all(lot.map((r) => r.data())); if (j !== jeton) return; res.append(...d.map(item)); plus.hidden = !suite.length; };
+  // Pagefind raccourcit un mot introuvable jusqu'à trouver quelque chose (« bitcoin » donne « B ») : on exige que chaque mot demandé existe vraiment.
+  const mots = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/œ/g, 'oe').replace(/æ/g, 'ae').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const fidele = (t: string, r: R) => { const page = mots(`${r.meta.title} ${r.content}`); return mots(t).every((m) => { const d = m.slice(0, Math.max(3, Math.ceil(m.length * 0.6))); return page.some((x) => x.startsWith(d)); }); };
   const chercher = async () => {
     const t = q.value.trim(), j = ++jeton;
     history.replaceState(null, '', t ? `?q=${encodeURIComponent(t)}${rubrique ? `&rubrique=${encodeURIComponent(rubrique)}` : ''}` : location.pathname);
@@ -33,8 +36,10 @@ import Base from '@/layouts/Base.astro';
     etat.textContent = 'Recherche…';
     const p = await moteur, r = await p.debouncedSearch(t, rubrique ? { filters: { rubrique } } : {}, 160);
     if (!r || j !== jeton) return;
-    res.replaceChildren(); suite = r.results; const n = suite.length;
-    if (!rubrique) { const f = Object.entries(r.filters.rubrique ?? {}).filter(([, c]) => c > 0); rub.hidden = f.length < 2; rub.replaceChildren(...f.map(([k, c]) => bouton(k, c))); }
+    const vrai = r.results.length > 0 && fidele(t, await r.results[0].data());
+    if (j !== jeton) return;
+    res.replaceChildren(); suite = vrai ? r.results : []; const n = suite.length;
+    if (!rubrique) { const f = Object.entries((vrai && r.filters.rubrique) || {}).filter(([, c]) => c > 0); rub.hidden = f.length < 2; rub.replaceChildren(...f.map(([k, c]) => bouton(k, c))); }
     etat.textContent = n ? `${n} ${n > 1 ? 'résultats' : 'résultat'} pour « ${t} »` : `Rien pour « ${t} ». Essayez une autre graphie, ou le mot latin : u et v, i et j sont souvent échangés dans les sources.`;
     await afficher(15);
   };
@@ -42,7 +47,7 @@ import Base from '@/layouts/Base.astro';
   q.addEventListener('input', () => { rubrique = ''; chercher(); });
   document.querySelector('form')!.addEventListener('submit', (e) => { e.preventDefault(); chercher(); });
   plus.addEventListener('click', () => afficher(15));
-  q.value = new URLSearchParams(location.search).get('q') ?? '';
+  q.value = new URLSearchParams(location.search).get('q') ?? q.value; // garde ce qui a été tapé avant l'arrivée du script
   if (q.value) moteur.then(chercher, () => {}); else if (matchMedia('(pointer: fine)').matches) q.focus();
 </script>
 <style>

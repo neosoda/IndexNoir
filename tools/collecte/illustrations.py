@@ -88,6 +88,17 @@ def objet(t):
     ecrire(f"o/{nom}", im, doc=nom, source=o["objectURL"])
 
 
+def detail(t):
+    """Partie d'une vue complémentaire du Met, pour un objet illisible en entier."""
+    nom, d = t
+    o = json.loads(lire(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{CHOIX['met'][d['objet']]}"))
+    assert o["isPublicDomain"], nom
+    im = Image.open(io.BytesIO(lire(o["additionalImages"][d["n"]].replace(" ", "%20")))).convert("RGB")
+    x, y, w, h = d["cadre"]
+    im = im.crop((round(x * im.width), round(y * im.height), round((x + w) * im.width), round((y + h) * im.height)))
+    ecrire(f"o/{nom}", im, doc=d["objet"], source=o["objectURL"])
+
+
 def portrait(t):
     nom, ident = t
     im = Image.open(io.BytesIO(lire(f"https://iiif.wellcomecollection.org/image/{ident}/full/1200,/0/default.jpg"))).convert("RGB")
@@ -97,9 +108,10 @@ def portrait(t):
 
 taches = [(document, (d, i)) for d, l in CHOIX["documents"].items() for i in l]
 taches += [(gravure, t) for t in CHOIX["gravures_dictionnaire_infernal"].items()]
+taches += [(detail, t) for t in CHOIX["met_details"].items()]
 taches += [(objet, t) for t in CHOIX["met"].items()] + [(portrait, t) for t in CHOIX["wellcome"].items()]
 if FILTRE == "manquantes":
-    pre = {document: lambda t: f"d/{t[0]}-{t[1]}", gravure: lambda t: f"e/{t[0]}", objet: lambda t: f"o/{t[0]}", portrait: lambda t: f"p/{t[0]}"}
+    pre = {document: lambda t: f"d/{t[0]}-{t[1]}", gravure: lambda t: f"e/{t[0]}", objet: lambda t: f"o/{t[0]}", detail: lambda t: f"o/{t[0]}", portrait: lambda t: f"p/{t[0]}"}
     taches = [(f, t) for f, t in taches if pre[f](t) not in images]
 elif FILTRE:
     taches = [(f, t) for f, t in taches if FILTRE in str(t)]

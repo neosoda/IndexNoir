@@ -357,5 +357,69 @@
   "annee": "1988",
   "editeur": "Cambridge University Press",
   "lieu": "Cambridge"
+ },
+ "dulmen-1975": {
+  "type": "livre",
+  "auteur": "Dülmen, Richard van",
+  "titre": "Der Geheimbund der Illuminaten",
+  "annee": "1975",
+  "editeur": "Frommann-Holzboog",
+  "lieu": "Stuttgart-Bad Cannstatt"
+ },
+ "leforestier-1914": {
+  "type": "livre",
+  "auteur": "Le Forestier, René",
+  "titre": "Les Illuminés de Bavière et la franc-maçonnerie allemande",
+  "annee": "1914",
+  "editeur": "Hachette",
+  "lieu": "Paris"
+ },
+ "pintard-1943": {
+  "type": "livre",
+  "auteur": "Pintard, René",
+  "titre": "Le Libertinage érudit dans la première moitié du XVIIe siècle",
+  "annee": "1943",
+  "editeur": "Boivin",
+  "lieu": "Paris"
+ },
+ "fix-1999": {
+  "type": "livre",
+  "auteur": "Fix, Andrew C.",
+  "titre": "Fallen Angels",
+  "annee": "1999",
+  "editeur": "Kluwer",
+  "lieu": "Dordrecht"
+ },
+ "mccalman-2003": {
+  "type": "livre",
+  "auteur": "McCalman, Iain",
+  "titre": "The Last Alchemist: Count Cagliostro, Master of Magic in the Age of Reason",
+  "annee": "2003",
+  "editeur": "HarperCollins",
+  "lieu": "New York"
+ },
+ "mercier-1979": {
+  "type": "livre",
+  "auteur": "Mercier, Jacques",
+  "titre": "Ethiopian Magic Scrolls",
+  "annee": "1979",
+  "editeur": "George Braziller",
+  "lieu": "New York"
+ },
+ "bonner-1950": {
+  "type": "livre",
+  "auteur": "Bonner, Campbell",
+  "titre": "Studies in Magical Amulets, Chiefly Graeco-Egyptian",
+  "annee": "1950",
+  "editeur": "University of Michigan Press",
+  "lieu": "Ann Arbor"
+ },
+ "muravchick-2017": {
+  "type": "article",
+  "auteur": "Muravchick, Rose",
+  "titre": "Objectifying the Occult: Studying an Islamic Talismanic Shirt as an Embodied Object",
+  "annee": "2017",
+  "dans": "Arabica, 64",
+  "pages": "673-693"
  }
 }

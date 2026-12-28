@@ -174,5 +174,29 @@
   "vue": 7,
   "image": "d/dogme-et-rituel-7",
   "texte": "Le macroprosope blanc et son reflet noir, dessinés par Éliphas Lévi."
+ },
+ "originalschriften-illuminaten-10": {
+  "nom": "Le chiffre des Illuminés",
+  "famille": "Alphabets et chiffres",
+  "doc": "originalschriften-illuminaten",
+  "vue": 10,
+  "image": "d/originalschriften-illuminaten-10",
+  "texte": "Un nombre par lettre : A vaut 12, m vaut 1, n vaut 13. Le secret tenait à cette seule inversion."
+ },
+ "gemma-sapientiae-54": {
+  "nom": "La Vierge Sophia",
+  "famille": "Figures philosophiques",
+  "doc": "gemma-sapientiae",
+  "vue": 54,
+  "image": "d/gemma-sapientiae-54",
+  "texte": "La Sagesse couronnée, le sceptre dans une main, dans l’autre un globe entouré des quatre éléments, au-dessus du cercle du zodiaque."
+ },
+ "gemma-sapientiae-7": {
+  "nom": "L’arbre de la connaissance",
+  "famille": "Figures philosophiques",
+  "doc": "gemma-sapientiae",
+  "vue": 7,
+  "image": "d/gemma-sapientiae-7",
+  "texte": "Un globe ailé cueille les fruits numérotés. Les racines plongent dans deux disques, l’un clair à la croix, l’autre noir au serpent."
  }
 }

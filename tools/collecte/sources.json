@@ -51,5 +51,17 @@
  "dogme-et-rituel": {"w": "b24884340"},
  "index-1564": {"ia": "ita-bnc-ald-00000310-001"},
  "index-benoit-xiv": {"w": "b30535554"},
- "astromagia-vatican": {"m": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json"}
+ "astromagia-vatican": {"m": "https://digi.vatlib.it/iiif/MSS_Reg.lat.1283.pt.A/manifest.json"},
+ "originalschriften-illuminaten": {"ia": "einigeoriginalsc01duke_0"},
+ "proofs-of-a-conspiracy": {"ia": "proofsofconspira00robi"},
+ "memoires-jacobinisme": {"ia": "mmoirespours01barr"},
+ "requete-cagliostro": {"w": "b28780346"},
+ "comte-de-gabalis": {"ia": "lecomtedegabalis01vill"},
+ "semler-rosenkreuzer": {"w": "b28774541"},
+ "gemma-sapientiae": {"w": "b19294578"},
+ "apologie-naude": {"ia": "apologiepovrtovs00naud"},
+ "trois-imposteurs": {"ia": "traitdestroisim00arpegoog"},
+ "traite-des-superstitions": {"ia": "bub_gb_RScWgf1234AC"},
+ "monde-enchante": {"ia": "bub_gb_-xQUfVMRkuAC"},
+ "grand-albert": {"w": "b33011497"}
 }

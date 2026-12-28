@@ -186,6 +186,8 @@ const jsonld = {
 
   .rang { display: flex; flex-wrap: wrap; gap: 1.6rem; align-items: flex-end; }
   .rang :global(.fac) { flex: 0 1 15rem; }
+  .rang :global(.plaque) { width: fit-content; }
+  .rang :global(.plaque img) { width: auto; max-width: 100%; max-height: 30rem; }
   @media (max-width: 40rem) { .rang :global(.fac) { flex: 1 1 42%; } }
   .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4.5rem; border-top: 3px double var(--color-brun); }
   .biblio { list-style: none; padding: 0; }

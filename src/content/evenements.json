@@ -417,5 +417,69 @@
   "titre": "Fin de l’Index",
   "texte": "La liste des livres interdits perd toute force légale.",
   "theme": "livres"
+ },
+ "1625-naude": {
+  "annee": 1625,
+  "date": "1625",
+  "titre": "Naudé défend les prétendus magiciens",
+  "texte": "L’Apologie examine la source de chaque accusation de magie.",
+  "theme": "savoirs",
+  "lien": "documents/apologie-naude"
+ },
+ "1670-gabalis": {
+  "annee": 1670,
+  "date": "1670",
+  "titre": "Le Comte de Gabalis",
+  "texte": "L’abbé de Villars fait entrer sylphes et gnomes dans les salons.",
+  "theme": "livres",
+  "lien": "documents/comte-de-gabalis"
+ },
+ "1692-bekker": {
+  "annee": 1692,
+  "date": "1692",
+  "titre": "Bekker perd sa chaire",
+  "texte": "Son Église dépose le pasteur qui niait le pouvoir du diable.",
+  "theme": "savoirs",
+  "lien": "documents/monde-enchante"
+ },
+ "1703-thiers": {
+  "annee": 1703,
+  "date": "12 mars 1703",
+  "titre": "Le Traité des superstitions à l’Index",
+  "texte": "Rome condamne un livre écrit contre les superstitions.",
+  "theme": "livres",
+  "lien": "documents/traite-des-superstitions"
+ },
+ "1776-illumines": {
+  "annee": 1776,
+  "date": "1er mai 1776",
+  "titre": "Fondation des Illuminés de Bavière",
+  "texte": "Adam Weishaupt réunit ses premiers membres à Ingolstadt.",
+  "theme": "societes",
+  "lien": "personnages/weishaupt"
+ },
+ "1786-cagliostro": {
+  "annee": 1786,
+  "date": "31 mai 1786",
+  "titre": "Cagliostro acquitté",
+  "texte": "Le Parlement de Paris le met hors de cause dans l’affaire du collier.",
+  "theme": "proces",
+  "lien": "documents/requete-cagliostro"
+ },
+ "1787-illumines": {
+  "annee": 1787,
+  "date": "1787",
+  "titre": "Les papiers des Illuminés imprimés",
+  "texte": "Chiffre, calendrier et liste des membres, publiés sur ordre de l’électeur.",
+  "theme": "societes",
+  "lien": "documents/originalschriften-illuminaten"
+ },
+ "1798-robison": {
+  "annee": 1798,
+  "date": "1798",
+  "titre": "L’alarme des Illuminés en Amérique",
+  "texte": "Le livre de Robison, réimprimé à Philadelphie, nourrit la peur d’un complot.",
+  "theme": "societes",
+  "lien": "documents/proofs-of-a-conspiracy"
  }
 }

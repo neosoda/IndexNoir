@@ -48,5 +48,7 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 
 - Gallica, la British Library, le British Museum, la Library of Congress et la bibliothèque de Munich n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
 - Sans image à ce jour : le *Lemegeton* (British Library, Sloane) et le *Tableau de l'inconstance* de Pierre de Lancre.
-- 19 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- 37 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
+- Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.

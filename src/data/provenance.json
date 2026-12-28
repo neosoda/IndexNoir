@@ -25,6 +25,30 @@
   "page": "https://archive.org/details/BIUSante_pharma_res005272",
   "pdf": "https://archive.org/download/BIUSante_pharma_res005272/BIUSante_pharma_res005272.pdf"
  },
+ "apologie-naude": {
+  "manifeste": "https://iiif.archive.org/iiif/apologiepovrtovs00naud/manifest.json",
+  "etiquette": "Apologie povr tovs les grands personnages qui ont esté faussement soupçonnez de magie",
+  "vues": 710,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Apologie povr tovs les grands personnages qui ont esté faussement soupçonnez de magie",
+   "creator": "Naudé, Gabriel, 1600-1653 ; Block, Henri van den, 1740-1807 (association)",
+   "subject": "Magic",
+   "date": "1625",
+   "language": "fre",
+   "page-progression": "lr",
+   "sponsor": "University of Ottawa",
+   "contributor": "Fisher - University of Toronto",
+   "scanningcenter": "uoft",
+   "mediatype": "texts",
+   "call_number": "AJW-4212",
+   "updatedate": "2010-01-18 20:14:34",
+   "updater": "KatieLawson",
+   "identifier": "apologiepovrtovs00naud"
+  },
+  "verifie_le": "2026-12-28"
+ },
  "ars-notoria": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b18937135",
   "etiquette": "Pseudo-Bacon Roger (1214?-1294) (& others)",
@@ -269,6 +293,30 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/cvnpwy8d",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b1968583x"
+ },
+ "comte-de-gabalis": {
+  "manifeste": "https://iiif.archive.org/iiif/lecomtedegabalis01vill/manifest.json",
+  "etiquette": "Le comte de Gabalis; ou, Entretiens sur les sciences secretes",
+  "vues": 344,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "fre",
+   "scanningcenter": "uoft",
+   "sponsor": "University of Toronto",
+   "contributor": "Robarts - University of Toronto",
+   "date": "1742",
+   "subject": "Demonology ; Rosicrucians",
+   "title": "Le comte de Gabalis; ou, Entretiens sur les sciences secretes",
+   "creator": "Villars, de Montfaucon, abbé de, 1635 ca.-1673",
+   "collection": "uoftpreservation ; robarts ; toronto ; university_of_toronto",
+   "shiptracking": "pres08",
+   "volume": "1",
+   "call_number": "BF1522 .V55 1742 t.1",
+   "mediatype": "texts",
+   "repub_state": "4"
+  },
+  "verifie_le": "2026-12-28"
  },
  "constitutions-anderson": {
   "manifeste": "https://iiif.archive.org/iiif/constitutionsoff00anderich/manifest.json",
@@ -672,6 +720,24 @@
   "page": "https://wellcomecollection.org/works/zgvs7b2r",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b20458563"
  },
+ "gemma-sapientiae": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19294578",
+  "etiquette": "Gemma Sapientiae et Prudentiae",
+  "vues": 169,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "In German throughout.\nIllustrated with 5 full-page coloured and illuminated symbolic drawings, and a smaller illustration of the 'Sigillum Sielentium [sic] Artis', showing two double-headed eagles. The title as given above is inscribed on a",
+   "Reference": "MS.2492",
+   "Publication/creation": "c. 1735",
+   "Physical description": "1 volume 1 l. + 165 pp. folio. 32 × 20 cm. Original half-vellum binding.",
+   "Subjects": "Alchemy; Theology; Occultism; Mysticism; Bible; Jewish literature; Prophecies",
+   "Acquisition note": "Purchased 1930.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28"
+ },
  "geomancie-knodius": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19371299",
   "etiquette": "Knodius à Schlammersdorf, Philippus",
@@ -718,6 +784,22 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/lesserkeyofsolom00dela",
   "pdf": "https://archive.org/download/lesserkeyofsolom00dela/lesserkeyofsolom00dela.pdf"
+ },
+ "grand-albert": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33011497",
+  "etiquette": "Les admirables secrets d'Albert le Grand contenant plusieurs traitez sur la conception des femmes, & les vertus des herbes, des pierres précieuses, & des animaux. Augmentéz d'un abregé curieux de physionomie, & d'un préservatif contre la peste. Les fiévres malignes, les poisons, & l'infection de l'a",
+  "vues": 352,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "Lion : Les Héritiers de Beringos fratres, 1729.",
+   "Physical description": "11 unnumbered leaves, 306 pages, 3 unnumbered leaves : frontispiece, plates. ; (12mo)",
+   "Contributors": "Albertus, Magnus, Saint, 1193?-1280; Landré, Christophe. Oecoiatrie; Scot, Michael, approximately 1175-approximately 1234. Physionomia. French",
+   "Notes": "The imprint is false. Cf. Baudier, Bibl. lyonnaise, v. 3, p. 55; Bk. 3 includes Christophe Landré's Oecoiatrie under title: Traité des vertus de plusieurs sortes de fientes; Bk. 4 includes pt. 3 of Michael Scott's Physionomia; This collecti",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28"
  },
  "horoscope-iskandar": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b14804384",
@@ -852,6 +934,30 @@
   "page": "https://archive.org/details/9413083.nlm.nih.gov",
   "pdf": "https://archive.org/download/9413083.nlm.nih.gov/9413083.pdf"
  },
+ "memoires-jacobinisme": {
+  "manifeste": "https://iiif.archive.org/iiif/mmoirespours01barr/manifest.json",
+  "etiquette": "Mémoires pour servir à l'histoire du jacobinisme \\",
+  "vues": 336,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Mémoires pour servir à l'histoire du jacobinisme \\",
+   "volume": "1",
+   "creator": "Barruel, Augustin de, 1741-1820",
+   "subject": "Club des Jacobins",
+   "date": "1803",
+   "language": "fre",
+   "page-progression": "lr",
+   "sponsor": "University of Ottawa",
+   "contributor": "University of Ottawa",
+   "scanningcenter": "uoft",
+   "mediatype": "texts",
+   "collection": "universityofottawa ; toronto",
+   "source": "box 49",
+   "call_number": "DC 178 .B27 1803"
+  },
+  "verifie_le": "2026-12-28"
+ },
  "monas-hieroglyphica": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33350838",
   "etiquette": "Monas hieroglyphica / [John Dee].",
@@ -868,6 +974,30 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/rzge7jad",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33350838"
+ },
+ "monde-enchante": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb_-xQUfVMRkuAC/manifest.json",
+  "etiquette": "Le monde enchanté ou Examen des communs sentimens touchant les esprits, leur nature, leur pouvoir, leur administration, & leur opérations. Et touchant les éfets que les hommes sont capables de produire par leur communication & leur vertu, divisé en quatre parties par Balthasar Bekker, ... Traduit du",
+  "vues": 546,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb_-xQUfVMRkuAC",
+   "creator": "Balthasar 1634-1698 Bekker",
+   "date": "1694",
+   "google-id": "-xQUfVMRkuAC",
+   "language": "French",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=-xQUfVMRkuAC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "Le monde enchanté ou Examen des communs sentimens touchant les esprits, leur nature, leur pouvoir, leur administration, & leur opérations. Et touchant les éfets que les hommes sont capables de produire par leur communication & leur vertu, d",
+   "year": "1694",
+   "collection": "europeanlibraries",
+   "addeddate": "2014-12-25 12:22:53"
+  },
+  "verifie_le": "2026-12-28"
  },
  "monde-primitif": {
   "manifeste": "https://iiif.archive.org/iiif/mondeprimitifana08cour/manifest.json",
@@ -920,6 +1050,30 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/b14557551_0002",
   "pdf": "https://archive.org/download/b14557551_0002/b14557551_0002.pdf"
+ },
+ "originalschriften-illuminaten": {
+  "manifeste": "https://iiif.archive.org/iiif/einigeoriginalsc01duke_0/manifest.json",
+  "etiquette": "Einige Originalschriften des Illuminatenordens, welche bey dem gewesenen Regierungsrath Zwack durch vorgenommene Hausvisitation zu Landshut den 11. und 12. Oktob. &C. 1786 vorgefunden worden : auf höchsten Befehl Seiner Churfürstlichen Durchleucht zum druck befördert",
+  "vues": 428,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "ger",
+   "scanningcenter": "durham",
+   "sponsor": "Duke University Libraries",
+   "contributor": "Duke University Libraries",
+   "date": "1787",
+   "subject": "Illuminatenorden",
+   "title": "Einige Originalschriften des Illuminatenordens, welche bey dem gewesenen Regierungsrath Zwack durch vorgenommene Hausvisitation zu Landshut den 11. und 12. Oktob. &C. 1786 vorgefunden worden : auf höchsten Befehl Seiner Churfürstlichen Durc",
+   "creator": "Duke University. Library. Jantz Collection. German Baroque Literature",
+   "collection": "duljantz ; duke_libraries ; americana",
+   "shiptracking": "ST002697",
+   "call_number": "Jantz #1258",
+   "volume": "c.1",
+   "barcode": "D99051319.",
+   "mediatype": "texts"
+  },
+  "verifie_le": "2026-12-28"
  },
  "petit-albert": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33016306",
@@ -994,6 +1148,47 @@
   "page": "https://wellcomecollection.org/works/ukbqdd75",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33552137"
  },
+ "proofs-of-a-conspiracy": {
+  "manifeste": "https://iiif.archive.org/iiif/proofsofconspira00robi/manifest.json",
+  "etiquette": "Proofs of a conspiracy against all the religions and governments of Europe : carried on in the secret meetings of Free Masons, Illuminati, and reading societies",
+  "vues": 412,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "proofsofconspira00robi",
+   "title": "Proofs of a conspiracy against all the religions and governments of Europe : carried on in the secret meetings of Free Masons, Illuminati, and reading societies",
+   "creator": "Robison, John, 1739-1805 ; John Adams Library (Boston Public Library) BRL ; Adams, John, 1735-1826, former owner ; Adams, Abigail, 1744-1818, former owner",
+   "mediatype": "texts",
+   "date": "1798",
+   "year": "1798",
+   "subject": "Freemasonry ; Illuminati",
+   "addeddate": "2008-01-23 20:08:38",
+   "updater": "alison-wood ; alison-wood ; paul nguyen",
+   "updatedate": "2008-01-23 20:16:38 ; 2008-04-04 13:54:58 ; 2008-04-24 14:52:38",
+   "notes": "Page number printing error",
+   "contributor": "John Adams Library at the Boston Public Library",
+   "language": "eng",
+   "sponsor": "Sloan Foundation"
+  },
+  "verifie_le": "2026-12-28"
+ },
+ "requete-cagliostro": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b28780346",
+  "etiquette": "Requête à joindre au Mémoire du Comte de Cagliostro / [Alessandro Cagliostro].",
+  "vues": 116,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "[Paris] : [Lottin], [1786]",
+   "Physical description": "11 pages ; (4to)",
+   "Contributors": "Cagliostro, Alessandro, conte di, 1743-1795.",
+   "Notes": "Caption title; Thilorier, avocat; Printer's imprint of Lottin, l'aîné, & Lottin de S.-Germain, p. 11; A legal protest for release from imprisonment in the Bastille.; Copy 1 Note: Port. (dated 1795) inserted as front. Bound with: this are co",
+   "Subjects": "Diamond Necklace Affair, France, 1785; France",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28"
+ },
  "ripley-scroll": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b18968831",
   "etiquette": "Ripley (George) (1415?-1490)",
@@ -1031,6 +1226,22 @@
   },
   "verifie_le": "2026-12-28",
   "page": "https://digi.ub.uni-heidelberg.de/diglit/cpg832"
+ },
+ "semler-rosenkreuzer": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b28774541",
+  "etiquette": "Unparteiische Samlungen zur Historie der Rosenkreuzer. Stük 2. / [Joh. Salomo Semler].",
+  "vues": 216,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Publication/creation": "Leipzig : G.E. Beer, 1787.",
+   "Physical description": "14 unnumbered leaves, 179 pages ; (8vo)",
+   "Contributors": "Semler, Joh. Salomo 1725-1791.",
+   "Notes": "Published in 4 pts., 1786-88.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28"
  },
  "steganographia": {
   "manifeste": "https://iiif.archive.org/iiif/bub_gb_8A75sRz4b3gC/manifest.json",
@@ -1102,6 +1313,54 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/m54n2gqn",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b22006795"
+ },
+ "traite-des-superstitions": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb_RScWgf1234AC/manifest.json",
+  "etiquette": "Traite' des superstitions selon l'Ecriture Sainte, les decrets des conciles, et les sentimens des Saint Peres, et des theologiens, par M. Jean Baptiste Thiers, docteur en theologie, & curé de Vibraie. ... Tome premier second Traite' des superstitions qui regardent les sacremens, selon l'Ecriture Sai",
+  "vues": 556,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb_RScWgf1234AC",
+   "date": "1697",
+   "google-id": "RScWgf1234AC",
+   "language": "French",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=RScWgf1234AC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "Traite' des superstitions selon l'Ecriture Sainte, les decrets des conciles, et les sentimens des Saint Peres, et des theologiens, par M. Jean Baptiste Thiers, docteur en theologie, & curé de Vibraie. ... Tome premier second Traite' des sup",
+   "year": "1697",
+   "collection": "europeanlibraries",
+   "addeddate": "2016-08-14 02:34:56",
+   "contributor": "National Central Library of Rome"
+  },
+  "verifie_le": "2026-12-28"
+ },
+ "trois-imposteurs": {
+  "manifeste": "https://iiif.archive.org/iiif/traitdestroisim00arpegoog/manifest.json",
+  "etiquette": "Traité des trois imposteurs",
+  "vues": 163,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "traitdestroisim00arpegoog",
+   "scanner": "google",
+   "title": "Traité des trois imposteurs",
+   "notes": "A revision by Vroes, J. Aymon and J. Rousset de Missy of the 2d pt. of \"La vie et l'esprit de m. Benoît Spinosa\", a work attributed by some authorities to J. M. Lucas. cf. Barbier, Dictionnaire des ouvrages anonymes, and Brit. mus. Catalogu",
+   "creator": "Lucas, Jean Maximilien, d. 1697, supposed author ; Vroes ; Aymon, Jean, 1661-ca. 1720 ; Rousset de Missy, Jean, 1686-1762 ; La Monnoye, Bernard de, 1641-1728 ; Arpe, Peter Friedrich, 1682-1740",
+   "mediatype": "texts",
+   "collection": "americana",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "year": "1777",
+   "date": "1777",
+   "oclc-id": "1367345",
+   "scandate": "20060619",
+   "copyright-region": "US",
+   "source": "http://books.google.com/books?id=i1wAAAAAMAAJ&oe=UTF-8"
+  },
+  "verifie_le": "2026-12-28"
  },
  "true-faithful-relation": {
   "manifeste": "https://iiif.archive.org/iiif/truefaithfulrela00deej/manifest.json",

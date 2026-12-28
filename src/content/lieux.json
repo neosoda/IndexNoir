@@ -378,5 +378,65 @@
    "proces"
   ],
   "texte": "Trèves et sa région, frappées par de grandes persécutions à la fin du XVIe siècle."
+ },
+ "munich": {
+  "nom": "Munich",
+  "pays": "Allemagne",
+  "lat": 48.137,
+  "lon": 11.575,
+  "nature": [
+   "impression"
+  ],
+  "texte": "L’électeur y fait imprimer en 1787 les papiers saisis des Illuminés, qui appelaient la ville Athènes."
+ },
+ "ingolstadt": {
+  "nom": "Ingolstadt",
+  "pays": "Allemagne",
+  "lat": 48.766,
+  "lon": 11.425,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Adam Weishaupt, professeur à l’université, y fonde l’ordre des Illuminés le 1er mai 1776."
+ },
+ "leipzig": {
+  "nom": "Leipzig",
+  "pays": "Allemagne",
+  "lat": 51.34,
+  "lon": 12.375,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Grande place du livre allemand : Semler y publie ses recueils sur les Rose-Croix en 1787."
+ },
+ "hambourg": {
+  "nom": "Hambourg",
+  "pays": "Allemagne",
+  "lat": 53.551,
+  "lon": 9.994,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Adresse de l’édition de 1803 des Mémoires de Barruel, chez Fauche."
+ },
+ "philadelphie": {
+  "nom": "Philadelphie",
+  "pays": "États-Unis",
+  "lat": 39.953,
+  "lon": -75.164,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Les Preuves d’une conspiration de Robison y paraissent en 1798 et alarment la jeune république."
+ },
+ "ethiopie": {
+  "nom": "Hauts plateaux du nord",
+  "pays": "Éthiopie",
+  "lat": 14.1,
+  "lon": 38.7,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Les lettrés y composent des rouleaux de guérison en guèze. Le point est placé au centre de la région, le lieu exact étant inconnu."
  }
 }

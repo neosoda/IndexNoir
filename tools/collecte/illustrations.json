@@ -218,6 +218,52 @@
   ],
   "index-benoit-xiv": [
    6
+  ],
+  "originalschriften-illuminaten": [
+   10,
+   4
+  ],
+  "proofs-of-a-conspiracy": [
+   6
+  ],
+  "memoires-jacobinisme": [
+   6
+  ],
+  "requete-cagliostro": [
+   9,
+   10
+  ],
+  "semler-rosenkreuzer": [
+   4
+  ],
+  "gemma-sapientiae": [
+   54,
+   6,
+   7,
+   26,
+   46
+  ],
+  "comte-de-gabalis": [
+   4,
+   6
+  ],
+  "traite-des-superstitions": [
+   3
+  ],
+  "monde-enchante": [
+   5,
+   6
+  ],
+  "trois-imposteurs": [
+   7
+  ],
+  "apologie-naude": [
+   8,
+   7
+  ],
+  "grand-albert": [
+   5,
+   6
   ]
  },
  "gravures_dictionnaire_infernal": {
@@ -530,7 +576,13 @@
   "sorcieres-baldung": 336235,
   "sorciere-durer": 391137,
   "faust-rembrandt": 359924,
-  "alchimiste-bruegel": 366817
+  "alchimiste-bruegel": 366817,
+  "chemise-talismanique": 453498,
+  "plaque-humbaba": 324480,
+  "rouleau-ethiopien": 320962,
+  "intaille-incantation": 249035,
+  "tablette-gula": 321719,
+  "amulette-bes": 243741
  },
  "wellcome": {
   "portrait-dee": "V0001506",
@@ -542,5 +594,27 @@
   "portrait-hopkins": "V0025870",
   "sabbat-gravure": "V0025816",
   "portrait-fludd": "V0001947"
+ },
+ "met_details": {
+  "rouleau-ethiopien-tetes": {
+   "objet": "rouleau-ethiopien",
+   "n": 0,
+   "cadre": [
+    0.19,
+    0.075,
+    0.63,
+    0.31
+   ]
+  },
+  "rouleau-ethiopien-visages": {
+   "objet": "rouleau-ethiopien",
+   "n": 1,
+   "cadre": [
+    0.19,
+    0.535,
+    0.64,
+    0.455
+   ]
+  }
  }
 }

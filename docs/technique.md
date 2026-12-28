@@ -29,7 +29,7 @@ tools/            collecte, Blender, identité, vérification
 
 1. Ajouter la source dans `tools/collecte/sources.json`, puis `python tools/collecte/manifestes.py <id>`.
 2. Voir les vues d'un coup d'œil : `python tools/collecte/planche_contact.py <id> planche.jpg`.
-3. Choisir les images dans `tools/collecte/illustrations.json`, puis `python tools/collecte/illustrations.py <id>`.
+3. Choisir les images dans `tools/collecte/illustrations.json`, puis `python tools/collecte/illustrations.py <id>` (ou `manquantes`). La rubrique `met_details` y découpe un détail dans une vue complémentaire du Met.
 4. Écrire `src/content/documents/<id>.md`. Le schéma est dans `src/content.config.ts`.
 5. `npm run build`, puis `npm run verifier`.
 

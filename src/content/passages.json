@@ -298,5 +298,292 @@
   "traduction": [
    "Que celui qui ne comprend pas se taise, ou apprenne."
   ]
+ },
+ "illumines-chiffre": {
+  "doc": "originalschriften-illuminaten",
+  "vue": 10,
+  "titre": "Le chiffre et le calendrier de l’ordre",
+  "langue": "allemand",
+  "code": "de",
+  "original": [
+   "I. Der schon bekannte Chiffre des Illuminaten-Ordens.",
+   "12. 11. 10. 9. 8. 7. 6. 5. 4. 3. 2. 1.",
+   "A. b. c. d. e. f. g. h. i. k. l. m.",
+   "13. 14. 15. 16. 17. 18. 19. 20. 21.",
+   "n. o. p. q. r. s. t. u. w.",
+   "22. 23. 24.",
+   "x. y. z.",
+   "II. Die Zeitrechnung des Ordens ist die Jezdegerdische, oder persische.",
+   "1. Pharavardin hat 41 Tage von 21. Merz samt April.",
+   "2. Adarpahascht, May. 3. Chardad, Junius. 4. Thirmeh, Julius. 5. Merdedmeh, Augustus."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "I. Le chiffre, déjà connu, de l’ordre des Illuminés.",
+   "12. 11. 10. 9. 8. 7. 6. 5. 4. 3. 2. 1.",
+   "A. b. c. d. e. f. g. h. i. k. l. m.",
+   "13. 14. 15. 16. 17. 18. 19. 20. 21.",
+   "n. o. p. q. r. s. t. u. w.",
+   "22. 23. 24.",
+   "x. y. z.",
+   "II. Le comput de l’ordre est celui de Yazdgard, ou persan.",
+   "1. Pharavardin a 41 jours, du 21 mars à la fin d’avril.",
+   "2. Adarpahascht, mai. 3. Chardad, juin. 4. Thirmeh, juillet. 5. Merdedmeh, août."
+  ]
+ },
+ "illumines-villes": {
+  "doc": "originalschriften-illuminaten",
+  "vue": 11,
+  "titre": "Les noms antiques des provinces et des villes",
+  "langue": "allemand et latin",
+  "code": "de",
+  "original": [
+   "III. Nomina geographica. Provinciæ.",
+   "Die Handschrift ist vom Cato (Zwack.)",
+   "Bayern, Achaia. Schwaben, Pannonien. Franken, Illyricum. Oesterreich, Egypten. Tyrol, Peloponensus.",
+   "Urbium.",
+   "München, Athen. Ravensburg, Sparta. Merseburg, Sestos. Konstanz, Abydos. Freysing, Theben. Eichstädt, Erzerum. Bamberg, Antiochia. Landsberg, Megara. Augsburg, Nicomedia. Regensburg, Corinth. Nürnberg, Nicoea."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "III. Noms géographiques. Des provinces.",
+   "L’écriture est de Caton (Zwack).",
+   "Bavière, Achaïe. Souabe, Pannonie. Franconie, Illyrie. Autriche, Égypte. Tyrol, Péloponnèse.",
+   "Des villes.",
+   "Munich, Athènes. Ravensbourg, Sparte. Mersebourg, Sestos. Constance, Abydos. Freising, Thèbes. Eichstätt, Erzurum. Bamberg, Antioche. Landsberg, Mégare. Augsbourg, Nicomédie. Ratisbonne, Corinthe. Nuremberg, Nicée."
+  ]
+ },
+ "illumines-statuts": {
+  "doc": "originalschriften-illuminaten",
+  "vue": 21,
+  "titre": "Statuts des Illuminés, articles 1 et 3",
+  "langue": "allemand",
+  "code": "de",
+  "original": [
+   "VI. Statuten der Illuminaten.",
+   "Da die Gesellschaft nicht gedenkt, vernünftige Bande, denen man im Staat zugethan, aufzuheben, sondern solche noch vielmehr zu befestigen; so ist ihr Willen:",
+   "1. Daß allen mit Liebe, Achtung, Unterscheidung, und ihrem Stand gemäß begegnet werde.",
+   "3. Unter Ordensbrüdern allein aber verschwindet aller Unterschied des Stands, den man in der bürgerlichen Gesellschaft hat, und gelten blos allein Alter und Karakter, den man im Orden hat."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "VI. Statuts des Illuminés.",
+   "La société n’entend pas dissoudre les liens raisonnables auxquels on est tenu dans l’État, mais au contraire les affermir ; sa volonté est donc :",
+   "1. Que chacun soit traité avec amour, estime et distinction, et selon son état.",
+   "3. Mais entre frères de l’ordre seulement disparaît toute différence de l’état que l’on a dans la société civile ; ne comptent que l’ancienneté et le caractère que l’on a dans l’ordre."
+  ]
+ },
+ "gemma-ouverture": {
+  "doc": "gemma-sapientiae",
+  "vue": 4,
+  "titre": "Ouverture du premier chapitre",
+  "langue": "allemand",
+  "code": "de",
+  "original": [
+   "Das 1. Capittel.",
+   "Führet an den Grund der Wahren Cabala, und Ursprung der Magie.",
+   "Die Liebe zu gott, und erforschung Göttlicher, und Himmlischer dinge, verursachet einen Unversönlichen Haß zur ruchlosen Unwissenheit, Auß welcher alle Laster ihren Ursprung nehmen, Auch darvon erhalten und Vortgepflantzet Werden."
+  ],
+  "note": "Transcription établie sur le fac-similé, d’une écriture gothique cursive : mots coupés par le copiste réunis, abréviations résolues. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image. Une lecture par un paléographe resterait utile.",
+  "traduction": [
+   "Premier chapitre.",
+   "Il conduit au fondement de la vraie Cabale, et à l’origine de la Magie.",
+   "L’amour de Dieu et la recherche des choses divines et célestes produisent une haine irréconciliable envers l’ignorance impie, d’où tous les vices tirent leur origine, et par quoi ils sont entretenus et propagés."
+  ]
+ },
+ "gemma-sagesse": {
+  "doc": "gemma-sapientiae",
+  "vue": 26,
+  "titre": "Sentence sous la figure de la divine théosophie",
+  "langue": "allemand",
+  "code": "de",
+  "original": [
+   "Die Weißheit kömt nicht in eine boßhaffte Seele, und Wohnet nicht in einen Leibe der Sünden undter Worffen.",
+   "Dan der heyllige Geist, So recht Lehret, Fleucht di Abgöttischen, und Weichet von denen Ruchloßen.",
+   "b: Weißheit. 1. Cap: 4. 5. v:"
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "La sagesse n’entre pas dans une âme méchante, et n’habite pas dans un corps soumis aux péchés.",
+   "Car le Saint-Esprit, qui enseigne droitement, fuit les idolâtres et s’écarte des impies.",
+   "Livre de la Sagesse, chapitre 1, versets 4 et 5."
+  ]
+ },
+ "gemma-sophia": {
+  "doc": "gemma-sapientiae",
+  "vue": 54,
+  "titre": "Titre de la figure de Sophia",
+  "langue": "allemand",
+  "code": "de",
+  "original": [
+   "Jungfrau Sophia, die himmlische und Irdische Eva, die Mutter aller Creaturen."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "La Vierge Sophia, l’Ève céleste et terrestre, la mère de toutes les créatures."
+  ]
+ },
+ "gabalis-ouverture": {
+  "doc": "comte-de-gabalis",
+  "vue": 6,
+  "titre": "Premier entretien, l’ouverture",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Devant Dieu soit l’ame de Monsieur le Comte de Gabalis : on m’écrit qu’il vient de mourir d’apoplexie. Messieurs les Curieux ne manqueront pas de dire que ce genre de mort est ordinaire à ceux qui ménagent mal les secrets des Sages, & que depuis que le Bien-heureux Raymond Lulle en a prononcé l’arrêt dans son testament, un Ange exécuteur n’a jamais manqué de tordre promptement le col à tous ceux qui ont indiscretement révélé les Mysteres Philosophiques."
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées. Le passage se termine à la vue suivante."
+ },
+ "gabalis-gnomes": {
+  "doc": "comte-de-gabalis",
+  "vue": 32,
+  "titre": "Les peuples des eaux et de la terre",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Ecoutez donc jusqu’à la fin, & sçachez que les mers & les fleuves sont habités de même que l’air ; les anciens Sages ont nommé Ondiens ou Nymphes, cette espece de Peuples. Ils sont peu de mâles, & les femmes y sont en grand nombre ; leur beauté est extrême, & les filles des hommes n’ont rien de comparable.",
+   "La Terre est remplie presque jusqu’au centre, de Gnomes, gens de petite stature, gardiens des tresors des minieres, & des pierreries. Ceux-cy sont ingénieux, amis de l’homme, & faciles à commander."
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées."
+ },
+ "naude-preface": {
+  "doc": "apologie-naude",
+  "vue": 14,
+  "titre": "Préface, contre les démonographes",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Amy Lecteur, comme ie ne fais nulle doute que l’histoire de Polydamas ne te soit cognuë, lequel voulant arrester vn pesant caillou qui rouloit du haut d’vne montaigne fut accablé sous iceluy ; aussi suis-ie bien asseuré que tu ne manqueras de l’appliquer à mon dessein pour iuger du hazard & de la difficulté de cette mienne entreprise ;",
+   "qui te pourroit encores sembler beaucoup plus perilleuse si tu auois veu auec moy combien ces opinions communes que i’entreprends de combattre & renuerser sont enracinees dans la fantaisie de quelques Historiens, & maintenues obstinément par la plus-part de nos Demonographes, lesquels n’estans d’vne complexion assez forte & bien temperee pour resister à la contagion des Erreurs populaires & communes, se sont laissez gaigner facilement"
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées. Les u et v de l’imprimeur sont gardés. La phrase continue à la vue suivante."
+ },
+ "imposteurs-demons": {
+  "doc": "trois-imposteurs",
+  "vue": 99,
+  "titre": "Chapitre VI, des esprits qu’on nomme démons",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Nous avons dit ailleurs comment la notion des Esprits s’est introduite parmi les hommes, & nous avons fait voir que ces esprits n’étoient que des Phantômes qui n’existent que dans leur propre imagination.",
+   "Les premiers docteurs du genre humain n’étoient pas assez éclairés pour expliquer au peuple ce que c’étoit que ces Phantômes ; mais ils ne laissoient pas de lui dire ce qu’ils en pensoient."
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées."
+ },
+ "thiers-definition": {
+  "doc": "traite-des-superstitions",
+  "vue": 41,
+  "titre": "Ce qu’est une superstition",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Troisiémement, parce que dans la pensée du Concile Provincial de Malines en 1607 & du Synode diocesain de Namur en 1659 c’est une Superstition que d’attendre quelque effet que ce soit d’une chose qui ne le peut produire, ni par sa vertu naturelle, ni par l’institution de Dieu, ni par l’approbation ou le consentement de l’Eglise."
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées. Les appels de note sont omis. Les derniers mots se lisent à la vue suivante."
+ },
+ "bekker-synode": {
+  "doc": "monde-enchante",
+  "vue": 16,
+  "titre": "Bekker sur les poursuites de son Église",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "les procédures qu’on y a tenuës contre moi n’aiant fait qu’exciter la curiosité du Public à cet égard. J’ai donc prévenu les desseins de ceux qui s’étoient proposé de faire cette Version, & j’ai pourvû en même tems à ce qu’il ne puisse en paroître aucune autre sous mon nom, ou sous mon aveu, sans que j’y aie donné mon agrément & que j’en aie fait la révision, comme j’assure l’avoir faite de celle-ci."
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées. La phrase commence à la vue précédente, où Bekker nomme le « dernier Sinode de Northollande »."
+ },
+ "albert-planetes": {
+  "doc": "grand-albert",
+  "vue": 158,
+  "titre": "Ce que gouvernent les planètes",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Il faut remarquer que chaque chose veut être faite sous sa planete, & il est même meilleur & plus à propos de le faire le jour & à l’heure sur laquelle elle domine, comme par exemple.",
+   "Saturne domine sur la vie, les édifices, la science & les changemens.",
+   "Jupiter domine sur l’honneur, les souhaits, les richesses & la propreté aux habits.",
+   "Mars préside à la guerre, dans les prisons, aux Mariages & dans la haine.",
+   "Le Soleil, donne bonne esperance, le profit, le bonheur & les heritages.",
+   "Venus domine sur les amis, les amoureux, les Amans & les Voiageurs.",
+   "Mercure preside aux maladies, aux pertes, aux dettes & à la crainte.",
+   "La Lune domine sur les plaies, les songes, le negoce & les larcins."
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées."
+ },
+ "cagliostro-requete": {
+  "doc": "requete-cagliostro",
+  "vue": 10,
+  "titre": "Ouverture de la requête",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "A Nosseigneurs de Parlement, la Grand’-Chambre assemblée.",
+   "Supplie humblement Alexandre Comte de Cagliostro, Disant que son épouse & lui ont été accusés par la Comtesse de la Motte d’avoir dépecé le Collier de diamants dont il s’agit au Procès, & de s’en être approprié la plus grande partie."
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées."
+ },
+ "barruel-ouverture": {
+  "doc": "memoires-jacobinisme",
+  "vue": 12,
+  "titre": "Discours préliminaire, les premières lignes",
+  "langue": "français",
+  "code": "fr",
+  "original": [
+   "Sous le nom désastreux de Jacobins, une secte a paru dans les premiers jours de la Révolution Françoise, enseignant que les hommes sont tous égaux et libres ; au nom de cette égalité, de cette liberté désorganisatrices, foulant aux pieds les autels et les trônes ; au nom de cette même égalité, de cette même liberté, appelant tous les peuples aux désastres de la rebellion et aux horreurs de l’anarchie.",
+   "Dès les premiers instans de son apparition, cette secte s’est trouvée forte de trois cent mille adeptes, soutenues de deux millions de bras qu’elle faisoit mouvoir dans toute l’étendue de la France"
+  ],
+  "note": "Transcription établie sur le fac-similé : s long rendu par s, coupures de ligne résolues, orthographe et ponctuation conservées. L’accord fautif « soutenues » est dans l’imprimé."
+ },
+ "robison-introduction": {
+  "doc": "proofs-of-a-conspiracy",
+  "vue": 10,
+  "titre": "Introduction, l’origine de l’enquête",
+  "langue": "anglais",
+  "code": "en",
+  "original": [
+   "Being at a friend’s house in the country during some part of the summer 1795, I there saw a volume of a German periodical work, called Religions Begebenheiten, i. e. Religious Occurrences: in which there was an account of the various schisms in the Fraternity of Free Masons, with frequent allusions to the origin and history of that celebrated association.",
+   "This account interested me a good deal, because, in my early life, I had taken some part in the occupations (shall I call them) of Free Masonry; and, having chiefly frequented the Lodges on the Continent, I had learned many doctrines, and seen many ceremonials which have no place in the simple system of Free Masonry which obtains in this country."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "Me trouvant chez un ami à la campagne pendant une partie de l’été 1795, j’y vis un volume d’un périodique allemand intitulé Religions Begebenheiten, c’est-à-dire Événements religieux, où l’on rendait compte des divers schismes de la Fraternité des francs-maçons, avec de fréquentes allusions à l’origine et à l’histoire de cette célèbre association.",
+   "Ce récit m’intéressa beaucoup, car, dans ma jeunesse, j’avais pris quelque part aux occupations (les appellerai-je ainsi ?) de la franc-maçonnerie ; et, ayant surtout fréquenté les loges du continent, j’avais appris bien des doctrines et vu bien des cérémonies qui n’ont pas de place dans le système simple de franc-maçonnerie en usage dans ce pays."
+  ]
+ },
+ "index-gabalis": {
+  "doc": "index-benoit-xiv",
+  "vue": 114,
+  "titre": "L’entrée du Comte de Gabalis",
+  "langue": "français et latin",
+  "code": "la",
+  "original": [
+   "Comte de Gabalis, ou Entretiens sur les sciences secrétes, renouvellé, & augmenté d’une lettre sur ce sujet.",
+   "Idem Italice. Vide Conte di Gabalì.",
+   "La Suite du Comte de Gabalis, ou nouveaux Entretiens sur les sciences secrétes, touchant la nouvelle Philosophie.",
+   "Decr. 22. Junii 1712."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "Le Comte de Gabalis, ou Entretiens sur les sciences secrètes, renouvelé et augmenté d’une lettre sur ce sujet.",
+   "Le même en italien. Voir Conte di Gabalì.",
+   "La Suite du Comte de Gabalis, ou nouveaux entretiens sur les sciences secrètes, touchant la nouvelle philosophie.",
+   "Décret du 22 juin 1712."
+  ]
+ },
+ "index-thiers": {
+  "doc": "index-benoit-xiv",
+  "vue": 325,
+  "titre": "Les entrées de Jean-Baptiste Thiers",
+  "langue": "latin et français",
+  "code": "la",
+  "original": [
+   "Thiers Joannes Baptista. De Festorum dierum imminutione. Donec corrigatur. Decr. 23. Martii 1672.",
+   "Traité des Superstitions. Decr. 12. Martii 1703., & 10. Maii 1757."
+  ],
+  "note": "Transcription établie sur le fac-similé, orthographe conservée. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "Thiers, Jean-Baptiste. De la diminution des jours de fête. Jusqu’à correction. Décret du 23 mars 1672.",
+   "Traité des superstitions. Décrets du 12 mars 1703 et du 10 mai 1757."
+  ]
  }
 }

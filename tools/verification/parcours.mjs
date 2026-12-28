@@ -135,7 +135,12 @@ essai('graphe', { ...BUREAU, ...CALME }, async (p) => {
 });
 essai('recherche', { ...BUREAU, ...CALME }, async (p) => {
   await p.goto(SITE + '/recherche/'); await p.fill('#q', 'pentacle'); await p.waitForSelector('main mark'); vrai(/q=pentacle/.test(p.url()), 'adresse'); await p.waitForTimeout(400); const b = await p.locator('#res a').first().boundingBox(); await p.mouse.click(b.x + b.width / 2, b.y + b.height / 2); await p.waitForURL((u) => !u.pathname.startsWith('/recherche'));
-  await p.goto(SITE + '/recherche/?q=zzxqwk'); await p.waitForSelector('text=/Rien pour/');
+  for (const m of ['zzxqwk', 'bitcoin', 'téléphone']) { await p.goto(SITE + '/recherche/?q=' + m); await p.waitForSelector('text=/Rien pour/'); }
+  for (const m of ['sorcières', 'demonologie', 'Eichstädt', 'sceau de Salomon', 'œuvre']) { await p.goto(SITE + '/recherche/?q=' + m); await p.waitForSelector('main mark'); }
+});
+essai('recherche, saisie avant le script', { ...BUREAU, ...CALME }, async (p) => {
+  await p.route('**/*.js', async (r) => { await new Promise((f) => setTimeout(f, 700)); await r.continue(); });
+  await p.goto(SITE + '/recherche/', { waitUntil: 'commit' }); await p.fill('#q', 'pentacle'); await p.waitForSelector('main mark');
 });
 essai('carnet et export', { ...BUREAU, ...CALME, acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'] }, async (p) => {
   await p.goto(SITE + '/documents/malleus-maleficarum/');

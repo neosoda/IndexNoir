@@ -13,6 +13,21 @@
   "objectURL": "https://www.metmuseum.org/art/collection/search/366817",
   "isPublicDomain": true
  },
+ "amulette-bes": {
+  "objectID": 243741,
+  "accessionNumber": "74.51.4473",
+  "title": "Faience amulet of Bes image",
+  "objectName": "Amulet, Bes",
+  "culture": "Egyptian",
+  "period": "Third Intermediate Period",
+  "objectDate": "ca. 1090–900 BCE",
+  "medium": "Faience",
+  "dimensions": "H.: 1 7/8 in. (4.7 cm)",
+  "department": "Greek and Roman Art",
+  "creditLine": "The Cesnola Collection, Purchased by subscription, 1874–76",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/243741",
+  "isPublicDomain": true
+ },
  "amulette-lamashtu": {
   "objectID": 326961,
   "accessionNumber": "1984.348",
@@ -75,6 +90,21 @@
   "isPublicDomain": true,
   "region": "Mesopotamia"
  },
+ "chemise-talismanique": {
+  "objectID": 453498,
+  "accessionNumber": "1998.199",
+  "title": "Talismanic Shirt",
+  "objectName": "Shirt",
+  "objectDate": "15th–early 16th century",
+  "medium": "Cotton, ink, gold; plain weave, painted",
+  "dimensions": "Textile: L. 25  in. (63.5 cm)\r\n             W. 38 3/4 in. (98.4 cm)\r\nMount: L. 25 in. (63.5 cm)\r\n             W. 38 3/4 in. (98.4 cm)",
+  "department": "Islamic Art",
+  "creditLine": "Purchase, Friends of Islamic Art Gifts, 1998",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/453498",
+  "isPublicDomain": true,
+  "geographyType": "Attributed to",
+  "country": "Northern India or Deccan"
+ },
  "faust-rembrandt": {
   "objectID": 359924,
   "accessionNumber": "50.583.1",
@@ -87,6 +117,21 @@
   "department": "Drawings and Prints",
   "creditLine": "Bequest of Mary Stillman Harkness, 1950",
   "objectURL": "https://www.metmuseum.org/art/collection/search/359924",
+  "isPublicDomain": true
+ },
+ "intaille-incantation": {
+  "objectID": 249035,
+  "accessionNumber": "15.43.317",
+  "title": "Onyx intaglio: Incantation in Greek letters",
+  "objectName": "Intaglio, magical",
+  "culture": "Roman",
+  "period": "Imperial",
+  "objectDate": "ca. 2nd–3rd century CE",
+  "medium": "Onyx",
+  "dimensions": "H.: 1 1/8 in. (2.8 cm)",
+  "department": "Greek and Roman Art",
+  "creditLine": "Bequest of Mary Anna Palmer Draper, 1915",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/249035",
   "isPublicDomain": true
  },
  "pendentif-pazuzu": {
@@ -104,6 +149,39 @@
   "objectURL": "https://www.metmuseum.org/art/collection/search/327485",
   "isPublicDomain": true,
   "region": "Mesopotamia"
+ },
+ "plaque-humbaba": {
+  "objectID": 324480,
+  "accessionNumber": "55.162.1",
+  "title": "Plaque with face of the demon Humbaba",
+  "objectName": "Relief",
+  "culture": "Babylonian",
+  "period": "Old Babylonian",
+  "objectDate": "ca. 2000–1600 BCE",
+  "medium": "Ceramic",
+  "dimensions": "2 15/16 × 2 3/8 × 11/16 in. (7.5 × 6 × 1.7 cm)",
+  "department": "Ancient West Asian Art",
+  "creditLine": "Gift of E. S. David, 1955",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/324480",
+  "isPublicDomain": true,
+  "region": "Mesopotamia"
+ },
+ "rouleau-ethiopien": {
+  "objectID": 320962,
+  "accessionNumber": "2012.5",
+  "title": "Tälsäm or yä bərana kətab (healing scroll)",
+  "objectName": "Scroll",
+  "culture": "Tigrinya peoples",
+  "artistDisplayName": "Northern Highlands däbtära (religious scholar)",
+  "objectDate": "18th–19th century",
+  "medium": "Parchment, ink, pigments, cotton",
+  "dimensions": "L. 75 9/16 x W. 6 11/16 in. (192 x 17 cm)",
+  "department": "The Michael C. Rockefeller Wing",
+  "creditLine": "Purchase, Marie Sussek Gift, 2012",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/320962",
+  "isPublicDomain": true,
+  "country": "Ethiopia",
+  "region": "Northern Highlands region"
  },
  "rouleau-talismanique": {
   "objectID": 452895,
@@ -163,5 +241,21 @@
   "isPublicDomain": true,
   "geographyType": "Probably originally from",
   "region": "Memphite Region"
+ },
+ "tablette-gula": {
+  "objectID": 321719,
+  "accessionNumber": "86.11.130",
+  "title": "Cuneiform tablet: Gula incantation",
+  "objectName": "Cuneiform tablet",
+  "culture": "Babylonian or Achaemenid",
+  "period": "Neo-Babylonian or Achaemenid",
+  "objectDate": "ca. mid- to late 1st millennium BCE",
+  "medium": "Clay",
+  "dimensions": "2 in. × 2 9/16 in. × 1 in. (5.1 × 6.5 × 2.5 cm)",
+  "department": "Ancient West Asian Art",
+  "creditLine": "Purchase, 1886",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/321719",
+  "isPublicDomain": true,
+  "region": "Mesopotamia"
  }
 }
