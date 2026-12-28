@@ -30,6 +30,14 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 - Une traduction du site est signée comme telle et mentionne l'assistance d'une IA.
 - Une lecture incertaine est signalée. On ne complète pas une lacune.
 
+## Résumés du contenu
+
+- Tout manuscrit ou imprimé sans passage transcrit a un résumé dans `src/content/resumes.json`. `npm run verifier` le contrôle. Trois feuillets peints en sont dispensés : leur fiche les décrit.
+- Dire sur quoi le résumé s'appuie : `ouvrage` (tables, titres et pages du volume), `notice` (la description de l'établissement), `oeuvre` (ce que l'on sait du texte par ses éditions et les études). La page l'affiche.
+- Chaque vue citée est regardée. Comme partout dans les données, elle se compte à partir de zéro.
+- Rapporter ce que le livre affirme sans le reprendre à son compte, et ne donner ni recette ni marche à suivre.
+- Quand un passage est transcrit, retirer le résumé.
+
 ## Reconstitutions et IA
 
 - Aucune image de document n'est générée, retouchée ou complétée. Les gravures du *Dictionnaire infernal* sont détourées : le trait n'est pas redessiné.
@@ -75,6 +83,7 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 - Sans image à ce jour : le *Lemegeton* (British Library, Sloane), le *Tableau de l'inconstance* de Pierre de Lancre, et trois manuscrits de la Bibliothèque nationale de France (Italien 1524, Latin 17871, Français 24245), décrits d'après leurs notices et la recherche.
 - Les biographies des vingt personnages ajoutés le 28/12/2026 reposent en partie sur des connaissances générales, non sur des ouvrages ouverts pendant la campagne. Les références modernes ajoutées à la bibliographie n'ont pas été lues : elles orientent, elles ne prouvent pas. Toutes n'ont pas pu être vérifiées dans un catalogue.
 - 51 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- 116 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.

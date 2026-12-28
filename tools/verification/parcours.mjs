@@ -114,6 +114,11 @@ essai('texte et traduction', BUREAU, async (p) => {
   await p.click('.regards >> text=Original'); vrai(!(await p.locator('.trad').count()), 'original'); await p.click('.regards >> text=Traduction'); vrai(!(await p.locator('#volet [lang=la]').count()), 'traduction');
   await p.click('.regards >> text=Les deux'); vrai(await p.locator('.trad').count() && await p.locator('#volet [lang=la]').count(), 'les deux');
 });
+essai('page, résumé du contenu', BUREAU, async (p) => {
+  const r = guetter(p); await p.goto(SITE + '/documents/directorium-inquisitorum/');
+  vrai(/Eymerich/.test(await p.locator('section.contenu').innerText()) && !/\*/.test(await p.locator('section.contenu').innerText()), 'texte du résumé');
+  await p.click('section.contenu >> text=Troisième partie'); await p.waitForURL(/doc=directorium-inquisitorum&vue=463/); await chargee(p, r);
+});
 essai('lecteur, téléphone', TELEPHONE, async (p) => { const r = guetter(p); await p.goto(SITE + '/lecteur/?doc=mutus-liber&vue=9'); await chargee(p, r); await p.tap('.lecteur >> text=Suivante'); await p.waitForURL(/vue=10/); });
 essai('manifeste externe', BUREAU, async (p) => {
   const r = guetter(p);

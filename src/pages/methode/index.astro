@@ -8,6 +8,7 @@ const ass = [...docs, ...(await getCollection('personnages'))].flatMap((d) => d.
 const numer = docs.filter((d) => d.data.iiif);
 const vues = numer.reduce((n, d) => n + (prov(d.data.iiif)?.vues ?? 0), 0);
 const passages = await getCollection('passages');
+const resumes = await getCollection('resumes');
 ---
 <Base titre="Méthode" description="Comment les documents sont choisis, vérifiés et décrits, et comment L’Index Noir distingue faits, croyances, légendes, interprétations et hypothèses.">
   <div class="feuille"><div class="cadre page">
@@ -24,8 +25,9 @@ const passages = await getCollection('passages');
     <div class="prose">
       <h2>Textes, transcriptions, traductions</h2>
       <p>{passages.length} passages sont transcrits. Ils ont été lus sur l’image, et non recopiés d’une reconnaissance automatique, sauf mention contraire. Les abréviations sont résolues, l’usage des lettres u et v est précisé pour chaque passage. Le reste de chaque volume n’est pas transcrit, et le lecteur l’indique.</p>
+      <p>{resumes.length} documents sans transcription ont un résumé de leur contenu. Chaque résumé dit sur quoi il s’appuie : des pages du volume, la notice de l’établissement ou ce que l’on sait de l’œuvre. Aucun ne remplace la lecture, car ces volumes n’ont pas été lus en entier.</p>
       <h2>Ce qui a été fait avec une intelligence artificielle</h2>
-      <p>Les notices, les dossiers, les traductions et le code de ce site ont été rédigés avec Claude, un modèle d’Anthropic, à partir des documents et des études citées. Ils n’ont pas été relus par un comité scientifique. Une erreur reste possible : l’original est toujours à un clic, et il fait foi.</p>
+      <p>Les notices, les résumés, les dossiers, les traductions et le code de ce site ont été rédigés avec Claude, un modèle d’Anthropic, à partir des documents et des études citées. Ils n’ont pas été relus par un comité scientifique. Une erreur reste possible : l’original est toujours à un clic, et il fait foi.</p>
       <p>Aucune image de document n’a été générée, retouchée ou complétée. Les gravures du Dictionnaire infernal ont seulement été détourées de leur page.</p>
       <h2>Le grimoire de l’accueil</h2>
       <p>C’est une reconstitution en trois dimensions, modélisée pour ce site. Aucun livre réel n’a cette forme exacte. Le cuir de ses plats vient d’une photographie de la reliure du manuscrit 2000 de la Wellcome Collection ; les images de ses pages viennent des documents des collections.</p>

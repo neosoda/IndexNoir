@@ -15,7 +15,7 @@ Site statique, sans serveur applicatif ni base de données.
 ## Arborescence
 
 ```
-src/content/      documents, personnages, dossiers (Markdown) ; entités, lieux, glossaire, passages (JSON)
+src/content/      documents, personnages, dossiers (Markdown) ; entités, lieux, glossaire, passages, résumés (JSON)
 src/data/         collections, statuts, dimensions des images, provenance relevée dans les manifestes
 src/islands/      composants React
 src/scripts/scene/  géométrie des feuillets et composition des pages du grimoire
