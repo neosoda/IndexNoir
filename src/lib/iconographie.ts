@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import type { CollectionEntry } from 'astro:content';
+import type { Entite } from '@/lib/entites';
 import brut from '@/data/entites-iconographie.json';
 import { image, imageExiste } from '@/lib/images';
 import { lienLecteur } from '@/lib/donnees';
@@ -22,12 +22,9 @@ export function urlCommons(fichier: string) {
   const hash = createHash('md5').update(nom).digest('hex');
   return `https://upload.wikimedia.org/wikipedia/commons/${hash[0]}/${hash.slice(0, 2)}/${encodeURIComponent(nom)}`;
 }
-export function illustrationsEntite(e: CollectionEntry<'entites'>): Illustration[] {
+export function illustrationsEntite(e: Entite): Illustration[] {
+  // La gravure de 1863 est affichée par les pages elles-mêmes : on n'ajoute ici que le reste.
   const r: Illustration[] = [];
-  if (e.data.gravure && e.data.vue !== undefined) {
-    const i = image(`e/${e.id}`);
-    r.push({ type: 'representation', legende: `${e.data.nom}, gravure du Dictionnaire infernal (1863).`, credit: 'Louis Le Breton ; Collin de Plancy', droits: 'Droits précisés sur la fiche du document', grande: i.grande, petite: i.petite, href: lienLecteur('dictionnaire-infernal', e.data.vue), distante: false, largeur: i.l, hauteur: i.h, largeurPetite: i.ls, hauteurPetite: i.hs });
-  }
   // Découpes locales (tools/collecte/illustrations.py) : la nature se déduit de l'ouvrage d'origine.
   for (const cle of [`e/${e.id}`, `s/${e.id}`, `s/${e.id}-2`, `x/${e.id}`]) {
     // e/ sert aussi aux gravures du Dictionnaire infernal, déjà ajoutées : leur ouvrage n'est pas dans DECOUPES.

@@ -1,80 +1,91 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '@/layouts/Base.astro';
-import { illustrationsEntite, typeIllustration } from '@/lib/iconographie';
 import { alphabetique } from '@/lib/donnees';
-const e = (await getCollection('entites')).sort((a, b) => alphabetique(a.data.nom, b.data.nom));
-const iconographie = new Map(e.map((x) => [x.id, illustrationsEntite(x)]));
-const avecVisuel = e.filter((x) => iconographie.get(x.id)!.length).length;
-const avecIndividuel = e.filter((x) => iconographie.get(x.id)!.some((i) => i.type === 'representation' || i.type === 'sceau')).length;
-const avecMention = e.filter((x) => iconographie.get(x.id)!.length && iconographie.get(x.id)!.every((i) => i.type === 'mention')).length;
-const familles = [...new Set(e.map((x) => x.data.categorie))].sort(alphabetique);
-const traditions = [...new Set(e.flatMap((x) => x.data.traditions))].sort(alphabetique);
-const periodes = [...new Set(e.flatMap((x) => x.data.periodes))].sort(alphabetique);
-const idsSources = [...new Set(e.flatMap((x) => x.data.sources.map((s) => s.doc)))];
-const docs = (await getCollection('documents')).filter((d) => idsSources.includes(d.id)).sort((a,b) => alphabetique(a.data.titre,b.data.titre));
-const initiales = [...new Set(e.map((x) => x.data.nom.normalize('NFD').replace(/\p{M}/gu, '').charAt(0).toUpperCase()))].sort(alphabetique);
-const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.filter((x) => x.data.aspects.includes(a)).length > 1).sort(alphabetique);
+import { illustrationsEntite } from '@/lib/iconographie';
+import { lesEntites, lesSources, initiale, sourcesDe, motsCles, CATEGORIES, TRADITIONS, DOCUMENTATION } from '@/lib/entites';
+const e = await lesEntites();
+const sources = [...(await lesSources()).values()].sort((a, b) => a.data.annee - b.data.annee);
+const compte = (f: (x: (typeof e)[number]) => string[]) => { const m = new Map<string, number>(); for (const x of e) for (const k of f(x)) m.set(k, (m.get(k) ?? 0) + 1); return m; };
+const cats = compte((x) => [x.data.categorie]), trads = compte((x) => x.data.traditions), srcs = compte(sourcesDe), aspects = compte((x) => x.data.aspects);
+const lettres = [...new Set(e.map((x) => initiale(x.data.nom)))];
+const gravures = e.filter((x) => x.data.gravure).length;
+const icono = new Map(e.map((x) => [x.id, [...new Set([...(x.data.gravure ? ['representation'] : []), ...illustrationsEntite(x).map((i) => i.type)])]]));
+const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', aucune: 'Sans image' };
+const attestations = e.reduce((n, x) => n + x.data.attestations.length, 0);
+/** Époque du plus ancien texte relevé ici, pas de la croyance elle-même. */
+const epoque = (a: number) => (a < 500 ? 'antique' : a < 1500 ? 'medieval' : a < 1800 ? 'moderne' : 'contemporain');
+const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
 ---
-<Base titre="Encyclopédie des entités" description="Entités de la démonologie, de l’angélologie et des grimoires : attestations et sources historiques.">
+<Base titre="Encyclopédie des entités" description={`${e.length} noms de démons, d’anges, de génies et d’esprits, chacun rattaché aux textes qui le mentionnent.`}>
   <div class="feuille">
     <div class="cadre">
       <header>
         <h1>Encyclopédie des entités</h1>
         <div>
-          <p>{e.length} entités issues de {docs.length} documents référencés. Les traditions et les éditions sont distinguées ; aucune existence surnaturelle n’est tenue pour établie. Ce qui est documenté, c’est l’histoire des noms, des récits et des croyances.</p>
-          <p class="outil">{avecIndividuel} fiches avec une représentation ou un sceau individuel ; {avecMention} avec la seule mention imprimée du nom ; {avecVisuel - avecIndividuel - avecMention} avec un document de contexte ; {e.length - avecVisuel} sans image.</p>
-          <p class="outil"><a href="/dossiers/le-visage-de-bael/">Comment ces visages ont été inventés</a></p>
+          <p>{e.length} noms, {attestations} attestations tirées de {sources.length} ouvrages, {gravures} gravures. Aucun de ces êtres n’est présenté comme réel. Ce qui l’est, c’est l’histoire de leurs noms.</p>
+          <p class="outil"><a href="/entites/corpus/">Parcourir par ouvrage</a> · <a href="/entites/galerie/">Voir les gravures</a> · <a href="/dossiers/le-visage-de-bael/">Comment ces visages ont été inventés</a></p>
         </div>
       </header>
       <form class="filtres" aria-label="Filtrer les entités">
-        <label class="outil"><span>Nom</span><input class="champ" type="search" name="nom" placeholder="Stolas, Eligos…" autocomplete="off" /></label>
-        <label class="outil"><span>Source</span><select class="champ" name="source"><option value="">Toutes</option>{docs.map((d) => <option value={d.id}>{d.data.titre}</option>)}</select></label>
-        <label class="outil"><span>Aspect</span><select class="champ" name="aspect"><option value="">Tous</option>{aspects.map((a) => <option>{a}</option>)}</select></label>
-        <label class="outil"><span>Famille</span><select class="champ" name="famille"><option value="">Toutes</option>{familles.map((x) => <option>{x}</option>)}</select></label>
-        <label class="outil"><span>Tradition</span><select class="champ" name="tradition"><option value="">Toutes</option>{traditions.map((x) => <option>{x}</option>)}</select></label>
-        <label class="outil"><span>Période</span><select class="champ" name="periode"><option value="">Toutes</option>{periodes.map((x) => <option>{x}</option>)}</select></label>
-        <label class="outil"><span>Initiale</span><select class="champ" name="initiale"><option value="">Toutes</option>{initiales.map((x) => <option>{x}</option>)}</select></label>
-        <label class="outil"><span>Iconographie</span><select class="champ" name="iconographie"><option value="">Toutes</option><option value="representation">Représentation</option><option value="sceau">Sceau ou caractère</option><option value="mention">Mention du nom</option><option value="contexte">Document de contexte</option><option value="aucune">Sans image</option></select></label>
+        <label class="outil"><span>Nom ou graphie</span><input class="champ" type="search" name="nom" placeholder="Stolas, Lamashtu…" autocomplete="off" /></label>
+        <label class="outil"><span>Catégorie</span><select class="champ" name="cat"><option value="">Toutes</option>{Object.entries(CATEGORIES).filter(([k]) => cats.has(k)).map(([k, v]) => <option value={k}>{v} ({cats.get(k)})</option>)}</select></label>
+        <label class="outil"><span>Tradition</span><select class="champ" name="trad"><option value="">Toutes</option>{[...trads.keys()].sort((a, b) => alphabetique(TRADITIONS[a] ?? a, TRADITIONS[b] ?? b)).map((k) => <option value={k}>{TRADITIONS[k] ?? k} ({trads.get(k)})</option>)}</select></label>
+        <label class="outil"><span>Ouvrage</span><select class="champ" name="source"><option value="">Tous</option>{sources.filter((s) => srcs.has(s.id)).map((s) => <option value={s.id}>{s.data.court} ({srcs.get(s.id)})</option>)}</select></label>
+        <label class="outil"><span>Plus ancien texte relevé</span><select class="champ" name="epoque"><option value="">Toutes époques</option><option value="antique">Antiquité</option><option value="medieval">Moyen Âge</option><option value="moderne">XVIe au XVIIIe siècle</option><option value="contemporain">XIXe et XXe siècles</option></select></label>
+        <label class="outil"><span>Fiche</span><select class="champ" name="doc"><option value="">Toutes</option>{Object.entries(DOCUMENTATION).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+        <label class="outil"><span>Aspect</span><select class="champ" name="aspect"><option value="">Tous</option>{[...aspects.keys()].filter((a) => aspects.get(a)! > 1).sort(alphabetique).map((a) => <option>{a}</option>)}</select></label>
+        <label class="outil"><span>Illustration</span><select class="champ" name="image"><option value="">Toutes</option>{Object.entries(NATURES).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
         <button class="bouton" type="reset">Effacer</button>
         <p class="outil" role="status">{e.length} entités</p>
       </form>
-      <ul class="planche">
-        {e.map((x) => {
-          const visuels = iconographie.get(x.id)!;
-          const i = visuels[0];
-          return <li data-iconographie={visuels.length ? [...new Set(visuels.map((v) => v.type))].join('|') : 'aucune'} data-nom={[x.data.nom, ...x.data.variantes].join(' ').toLowerCase()} data-sources={x.data.sources.map((s) => s.doc).join('|')} data-famille={x.data.categorie} data-traditions={x.data.traditions.join('|')} data-periodes={x.data.periodes.join('|')} data-initiale={x.data.nom.normalize('NFD').replace(/\p{M}/gu, '').charAt(0).toUpperCase()} data-aspect={x.data.aspects.join('|')}>
-            <a href={`/entites/${x.id}/`}>
-              <span class:list={['g', i?.type]}>{i ? <><img src={i.petite} width={i.largeurPetite} height={i.hauteurPetite} alt={i.legende} loading="lazy" decoding="async" referrerpolicy={i.distante ? 'no-referrer' : undefined} data-illustration /><span class="sans outil" hidden>Image indisponible</span></> : <span class="monogramme" aria-hidden="true">{x.data.nom.charAt(0)}</span>}</span>
-              <span class="n">{x.data.nom}</span>
-              <span class="outil d">{x.data.nature}</span><span class="outil etiquette">{i ? typeIllustration(i.type) : "Pas d’illustration identifiée"}</span>
-            </a></li>;
-        })}
-      </ul>
+      <nav class="lettres" aria-label="Index alphabétique">{lettres.map((l) => <a href={`#l-${l}`}>{l}</a>)}</nav>
+      {lettres.map((l) => (
+        <section class="lettre" id={`l-${l}`}>
+          <h2>{l}</h2>
+          <ul>
+            {e.filter((x) => initiale(x.data.nom) === l).map((x) => (
+              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={icono.get(x.id)!.join(' ') || 'aucune'}>
+                <a href={`/entites/${x.id}/`}>{x.data.nom}</a> <span class="outil">{x.data.nature}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
       <p class="rien" hidden>Aucune entité ne répond à ces critères. Essayez une autre graphie : les copistes en changeaient souvent.</p>
     </div>
   </div>
 </Base>
 <script>
   const f = document.querySelector<HTMLFormElement>('.filtres')!;
-  const li = [...document.querySelectorAll<HTMLElement>('.planche li')];
+  const li = [...document.querySelectorAll<HTMLElement>('.lettre li')];
+  const lettres = [...document.querySelectorAll<HTMLElement>('.lettre')];
   const nu = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  const noms = ['nom', 'cat', 'trad', 'source', 'epoque', 'doc', 'aspect', 'image'];
   const go = () => {
-    const d = new FormData(f), q = nu(String(d.get('nom') ?? '').trim()), s = d.get('source'), a = String(d.get('aspect') ?? '');
+    const d = new FormData(f), v = Object.fromEntries(noms.map((k) => [k, String(d.get(k) ?? '').trim()]));
+    const q = nu(v.nom);
     let n = 0;
     for (const l of li) {
-      const match = (key: string, value: string | undefined) => !d.get(key) || (value ?? '').split('|').includes(String(d.get(key)));
-      const ok = nu(l.dataset.nom!).includes(q) && (!s || l.dataset.sources!.split('|').includes(String(s))) && (!a || l.dataset.aspect!.split('|').includes(a)) && match('famille',l.dataset.famille) && match('tradition',l.dataset.traditions) && match('periode',l.dataset.periodes) && match('initiale',l.dataset.initiale) && match('iconographie',l.dataset.iconographie);
+      const x = l.dataset;
+      const ok = x.mots!.includes(q) && (!v.cat || x.cat === v.cat) && (!v.trad || x.trad!.split(' ').includes(v.trad)) && (!v.source || x.source!.split(' ').includes(v.source)) && (!v.epoque || x.epoque === v.epoque) && (!v.doc || x.doc === v.doc) && (!v.aspect || x.aspect!.split('|').includes(v.aspect)) && (!v.image || x.image!.split(' ').includes(v.image));
       l.hidden = !ok; if (ok) n++;
+    }
+    for (const s of lettres) {
+      const vide = !s.querySelector('li:not([hidden])');
+      s.hidden = vide;
+      document.querySelector<HTMLElement>(`.lettres a[href="#${s.id}"]`)!.hidden = vide;
     }
     f.querySelector('[role=status]')!.textContent = `${n} ${n > 1 ? 'entités' : 'entité'}`;
     document.querySelector<HTMLElement>('.rien')!.hidden = n > 0;
+    const p = new URLSearchParams(Object.entries(v).filter(([, x]) => x));
+    history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
   };
-  for (const img of document.querySelectorAll<HTMLImageElement>('[data-illustration]')) {
-    const erreur = () => { img.hidden = true; const p = img.nextElementSibling; if (p instanceof HTMLElement) p.hidden = false; };
-    img.addEventListener('error', erreur);
-    if (img.complete && !img.naturalWidth) erreur();
+  for (const [k, v] of new URLSearchParams(location.search)) {
+    const c = f.elements.namedItem(k) as HTMLInputElement | null;
+    if (!c) continue;
+    c.value = v;
   }
+  if (location.search) go();
   f.addEventListener('input', go); f.addEventListener('reset', () => setTimeout(go)); f.addEventListener('submit', (e) => e.preventDefault());
 </script>
 <style>
@@ -82,27 +93,22 @@ const aspects = [...new Set(e.flatMap((x) => x.data.aspects))].filter((a) => e.f
   header { display: grid; grid-template-columns: 1fr minmax(0, 34rem); gap: 1.4rem 4rem; align-items: end; padding-block: clamp(2.4rem, 5vw, 4.4rem) 2rem; }
   header p { font-size: 1.12rem; } header p + p { margin-top: 0.7rem; font-size: 1rem; }
   .filtres { display: flex; flex-wrap: wrap; gap: 0.9rem 1.1rem; align-items: end; padding-block: 1.2rem; border-block: 1px solid var(--color-filet); }
-  .filtres label { display: grid; gap: 0.25rem; flex: 0 1 13rem; }
+  .filtres label { display: grid; gap: 0.25rem; flex: 0 1 13rem; min-width: 0; }
   .filtres [role=status] { margin-left: auto; align-self: center; }
-  .champ { background: #efe6d2; color: var(--color-encre); border-color: var(--color-brun); }
+  .champ { background: #efe6d2; color: var(--color-encre); border-color: var(--color-brun); max-width: 100%; }
   .champ::placeholder { color: #5b4d3e; }
-  .planche { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 13.5rem), 1fr)); gap: 2.6rem 1.6rem; padding-top: 2.4rem; }
-  .planche li[hidden] { display: none; }
-  .planche a { display: grid; grid-template-rows: 13rem auto auto auto; text-decoration: none; justify-items: center; text-align: center; }
-  .g { display: grid; place-items: end center; height: 13rem; width: 100%; }
-  .g img { max-height: 13rem; width: auto; max-width: 100%; object-fit: contain; transition: scale 0.5s var(--sortie); transform-origin: 50% 100%; }
-  a:hover img { scale: 1.05; }
-  .g img[hidden], .sans[hidden] { display: none; }
-  .g.sceau { place-items: center; } .g.sceau img { max-height: 10rem; }
-  .g.contexte img { max-height: 11rem; }
-  .g.mention { place-items: center; } .g.mention img { max-height: 6rem; }
-  .monogramme { align-self: center; display: grid; place-items: center; width: 6rem; height: 7rem; border: 1px solid var(--color-filet); font-family: var(--font-titre); font-size: 4.5rem; color: var(--color-brun); }
-  .etiquette { font-size: .75rem; margin-top: .35rem; }
-  .sans { max-width: 9rem; align-self: center; color: var(--color-brun); }
-  .n { font-family: var(--font-titre); font-size: 1.6rem; line-height: 1.1; margin-top: 0.8rem; }
-  a:hover .n { color: var(--color-bordeaux); text-decoration: underline; }
-  .d { color: var(--color-brun); }
+  .lettres { display: flex; flex-wrap: wrap; padding-top: 1.2rem; font-family: var(--font-titre); font-size: 1.4rem; }
+  .lettres a { display: inline-grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; text-decoration: none; }
+  .lettres a:hover { color: var(--color-bordeaux); text-decoration: underline; }
+  .lettres a[hidden], .lettre[hidden] { display: none; }
+  .lettre { scroll-margin-top: calc(var(--h-entete) + 1rem); padding-top: 2rem; }
+  .lettre h2 { font-size: 2.6rem; border-bottom: 1px solid var(--color-filet); }
+  .lettre ul { list-style: none; padding: 0; columns: 18rem; column-gap: 2.5rem; margin-top: 0.8rem; }
+  .lettre li { break-inside: avoid; padding-block: 0.3rem; }
+  .lettre li[hidden] { display: none; }
+  .lettre li a { font-family: var(--font-titre); font-size: 1.3rem; display: inline-block; padding-block: 0.15rem; }
+  .lettre li span { color: var(--color-brun); display: block; }
   .rien { padding-block: 3rem; font-size: 1.25rem; }
   @media (max-width: 56rem) { header { grid-template-columns: 1fr; } }
-  @media (max-width: 34rem) { .planche a { grid-template-rows: 10rem auto auto auto; } .g, .g img { height: 10rem; max-height: 10rem; } .filtres label { flex: 1 1 44%; } }
+  @media (max-width: 34rem) { .filtres label { flex: 1 1 44%; } }
 </style>

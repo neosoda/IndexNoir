@@ -1,0 +1,30 @@
+---
+import Base from '@/layouts/Base.astro';
+import { lesEntites, lesSources, sourcesDe } from '@/lib/entites';
+const e = await lesEntites();
+const s = [...(await lesSources()).values()].sort((a, b) => a.data.annee - b.data.annee)
+  .map((x) => ({ x, n: e.filter((f) => sourcesDe(f).includes(x.id)).length })).filter((g) => g.n);
+---
+<Base titre="Les ouvrages dépouillés" description="Les textes d’où viennent les noms de l’encyclopédie, avec leur édition et leurs droits.">
+  <div class="feuille">
+    <div class="cadre page">
+      <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
+      <h1>Les ouvrages dépouillés</h1>
+      <p>Dans l’ordre approximatif des textes. La date de l’édition consultée est souvent bien plus tardive que celle de l’œuvre.</p>
+      <ul>
+        {s.map(({ x, n }) => (
+          <li>
+            <h2><a href={`/entites/corpus/${x.id}/`}>{x.data.titre}</a></h2>
+            <p class="outil">{x.data.auteur}, {x.data.date}. {n} {n > 1 ? 'noms' : 'nom'}. Langue : {x.data.langue}.</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</Base>
+<style>
+  .page { padding-block: clamp(2.4rem, 5vw, 4.4rem) 5rem; } .page > p { margin-top: 0.6rem; max-width: var(--mesure); }
+  ul { list-style: none; padding: 0; margin-top: 2rem; }
+  li { border-top: 1px solid var(--color-filet); padding-block: 1.1rem; }
+  h2 { font-size: 1.5rem; }
+</style>

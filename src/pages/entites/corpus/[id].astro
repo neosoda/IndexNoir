@@ -1,0 +1,37 @@
+---
+import Base from '@/layouts/Base.astro';
+import { lesEntites, lesSources } from '@/lib/entites';
+export async function getStaticPaths() {
+  const e = await lesEntites();
+  return [...(await lesSources()).values()].flatMap((s) => {
+    const l = e.flatMap((x) => { const a = x.data.attestations.find((a) => a.source.id === s.id); return a ? [{ x, a }] : []; });
+    // L'ordre du livre quand il est connu (numéro, puis page), sinon l'ordre alphabétique.
+    l.sort((p, q) => (p.a.numero ?? p.a.vue ?? 1e9) - (q.a.numero ?? q.a.vue ?? 1e9));
+    return l.length ? [{ params: { id: s.id }, props: { s, l } }] : [];
+  });
+}
+const { s, l } = Astro.props;
+const d = s.data;
+---
+<Base titre={d.court} description={`${d.titre} : ${l.length} noms relevés.`}>
+  <div class="feuille">
+    <div class="cadre page" data-pagefind-body data-pagefind-filter="rubrique:Entités">
+      <p class="outil"><a href="/entites/corpus/">Les ouvrages dépouillés</a></p>
+      <h1>{d.titre}</h1>
+      <p class="outil">{d.auteur}, {d.date}. Édition consultée : {d.edition}. {d.droits}</p>
+      <p class="outil"><a href={d.url}>Consulter la source</a>{d.document && <> · <a href={`/documents/${d.document.id}/`}>Fiche du document</a></>} · <a href={`/entites/?source=${s.id}`}>Filtrer l’index sur cet ouvrage</a></p>
+      <p>{l.length} {l.length > 1 ? 'noms' : 'nom'}.</p>
+      <ul>
+        {l.map(({ x, a }) => <li><a href={`/entites/${x.id}/`}>{x.data.nom}</a> <span class="outil">{[a.repere, a.rang, a.legions != null && `${a.legions} légions`].filter(Boolean).join(', ')}</span></li>)}
+      </ul>
+    </div>
+  </div>
+</Base>
+<style>
+  .page { padding-block: clamp(2.4rem, 5vw, 4.4rem) 5rem; } .page > p { margin-top: 0.6rem; max-width: var(--mesure); }
+  ul { list-style: none; padding: 0; margin-top: 1.6rem; columns: 18rem; column-gap: 2.5rem; }
+  li { break-inside: avoid; padding-block: 0.3rem; border-top: 1px solid var(--color-filet); }
+  a { display: inline-block; padding-block: 0.15rem; }
+  li a { font-family: var(--font-titre); font-size: 1.3rem; }
+  li span { display: block; color: var(--color-brun); }
+</style>

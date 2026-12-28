@@ -25,6 +25,7 @@ const resumes = await getCollection('resumes');
     <div class="prose">
       <h2>Textes, transcriptions, traductions</h2>
       <p>{passages.length} passages sont transcrits. Ils ont été lus sur l’image, et non recopiés d’une reconnaissance automatique, sauf mention contraire. Les abréviations sont résolues, l’usage des lettres u et v est précisé pour chaque passage. Le reste de chaque volume n’est pas transcrit, et le lecteur l’indique.</p>
+      <p>Dans l’encyclopédie des entités, les notices brèves du <i>Dictionnaire infernal</i> sont reprises d’une reconnaissance automatique non relue, et les descriptions tirées des ouvrages latins ou anglais sont résumées par le site. Chaque attestation dit comment elle a été lue et renvoie à sa source.</p>
       <p>{resumes.length} documents sans transcription ont un résumé de leur contenu. Chaque résumé dit sur quoi il s’appuie : des pages du volume, la notice de l’établissement ou ce que l’on sait de l’œuvre. Aucun ne remplace la lecture, car ces volumes n’ont pas été lus en entier.</p>
       <h2>Ce qui a été fait avec une intelligence artificielle</h2>
       <p>Les notices, les résumés, les dossiers, les traductions et le code de ce site ont été rédigés avec Claude, un modèle d’Anthropic, à partir des documents et des études citées. Ils n’ont pas été relus par un comité scientifique. Une erreur reste possible : l’original est toujours à un clic, et il fait foi.</p>

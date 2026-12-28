@@ -10,7 +10,7 @@ On entre par un grimoire en trois dimensions, posé sur une table. Ses pages mè
 
 ## Contenu
 
-- 174 documents, 82 personnages, 239 fiches d’entités, 42 sceaux et symboles, 82 entrées de glossaire
+- 174 documents, 82 personnages, 926 fiches d’entités, 42 sceaux et symboles, 82 entrées de glossaire
 - 5 dossiers d'enquête, 91 dates, 74 lieux, et les 3 219 accusés du Survey of Scottish Witchcraft
 - lecteur IIIF avec transcription et traduction en regard, comparateur, atlas, graphe des relations, recherche intégrale
 - carnet de recherche conservé dans le navigateur, export BibTeX et RIS
@@ -38,6 +38,7 @@ docker compose up --build
 - [Technique](docs/technique.md) : architecture, scène, vérifications, déploiement sur Coolify
 - [Éditoriale](docs/editorial.md) : vérification des sources, statuts, limites connues
 - [Inventaire des pistes](docs/inventaire/README.md) : notices à examiner, accès bloqués
+- [Inventaire des entités](docs/inventaire/entites.md) : sources dépouillées, chiffres, ce qui reste
 - [Direction artistique](DESIGN.md)
 
 ## Honnêteté
