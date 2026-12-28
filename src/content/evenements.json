@@ -553,5 +553,61 @@
   "texte": "Un manuscrit daté porte des indices d'usage protecteur et divinatoire.",
   "theme": "savoirs",
   "lien": "documents/coran-portatif-1785"
+ },
+ "1489-molitor": {
+  "annee": 1489,
+  "date": "1489",
+  "titre": "Les sorcières en images",
+  "texte": "Le dialogue de Molitor paraît avec des gravures sur bois.",
+  "theme": "livres",
+  "lien": "documents/sorcieres-molitor"
+ },
+ "1517-reuchlin": {
+  "annee": 1517,
+  "date": "1517",
+  "titre": "La kabbale chrétienne",
+  "texte": "Reuchlin publie le De arte cabalistica.",
+  "theme": "savoirs",
+  "lien": "documents/de-arte-cabalistica"
+ },
+ "1575-arbatel": {
+  "annee": 1575,
+  "date": "1575",
+  "titre": "L’Arbatel à Bâle",
+  "texte": "Un rituel aux sept esprits olympiques paraît sans nom d’auteur.",
+  "theme": "livres",
+  "lien": "documents/arbatel-1575"
+ },
+ "1610-logrono": {
+  "annee": 1610,
+  "date": "novembre 1610",
+  "titre": "Autodafé de Logroño",
+  "texte": "L’Inquisition espagnole juge des accusés de sorcellerie du pays basque.",
+  "theme": "proces",
+  "lien": "documents/autodafe-logrono-1610"
+ },
+ "1611-gaufridy": {
+  "annee": 1611,
+  "date": "1611",
+  "titre": "Exécution de Louis Gaufridy",
+  "texte": "Le prêtre est brûlé à Aix après une affaire de possession.",
+  "theme": "proces",
+  "lien": "documents/possession-gaufridy-michaelis"
+ },
+ "1631-spee": {
+  "annee": 1631,
+  "date": "1631",
+  "titre": "La Cautio criminalis",
+  "texte": "Friedrich Spee dénonce la torture dans les procès de sorcellerie.",
+  "theme": "livres",
+  "lien": "documents/cautio-criminalis-spee"
+ },
+ "1897-taxil": {
+  "annee": 1897,
+  "date": "avril 1897",
+  "titre": "L’aveu de Léo Taxil",
+  "texte": "La fable d’une maçonnerie luciférienne s’effondre.",
+  "theme": "societes",
+  "lien": "documents/diable-xixe-siecle-taxil"
  }
 }

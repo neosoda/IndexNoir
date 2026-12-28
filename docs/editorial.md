@@ -38,7 +38,7 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 
 ## Droits
 
-Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest), elle est affichée depuis son serveur ou seulement liée.
+Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest, Bodleian, e-codices, mention « non commercial » à Munich), elle est affichée depuis son serveur ou seulement liée.
 
 ## Se méfier du titre et de la date
 
@@ -53,7 +53,7 @@ Une image n'est copiée dans le dépôt que si l'établissement la place dans le
 | [Wellcome Collection](https://wellcomecollection.org) | magie, alchimie, livres de secrets | ouvert, IIIF, domaine public |
 | [Internet Archive](https://archive.org) | éditions anciennes | ouvert, IIIF |
 | [Biblissima](https://portail.biblissima.fr) | manuscrits médiévaux, notices | ouvert |
-| [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | site ouvert, réutilisation des images à vérifier |
+| [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | les droits se lisent notice par notice : marque du domaine public sur Clm 849, « non commercial » sur la *Cautio criminalis* |
 | [Gallica](https://gallica.bnf.fr) | grimoires français, manuscrits | refuse la consultation automatique |
 | [Library of Congress](https://www.loc.gov) | démonologie | refuse la consultation automatique |
 | [Bibliothèques virtuelles humanistes](https://www.bvh.univ-tours.fr) | traités de la Renaissance | sans réponse lors de l'essai |
@@ -64,7 +64,9 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 
 ## Limites connues
 
-- Gallica, la British Library, le British Museum, la Library of Congress et la bibliothèque de Munich n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
+- Campagne du 28 décembre : les fiches ont été rédigées par une IA et n'ont pas été relues par une personne. Les vues citées ont été regardées ; le contexte historique repose en partie sur des connaissances générales, pas sur des ouvrages ouverts pendant la campagne. Les références de bibliographie renvoient à des lectures, elles n'ont pas été reconsultées.
+- Plusieurs numérisations d'Internet Archive n'indiquent aucun droit. L'ancienneté de l'ouvrage fonde la copie locale ; la fiche le dit.
+- Gallica, la British Library, le British Museum et la Library of Congress n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
 - Sans image à ce jour : le *Lemegeton* (British Library, Sloane), le *Tableau de l'inconstance* de Pierre de Lancre, et trois manuscrits de la Bibliothèque nationale de France (Italien 1524, Latin 17871, Français 24245), décrits d'après leurs notices et la recherche.
 - 42 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.

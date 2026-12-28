@@ -23,6 +23,22 @@
   "doc": "amphitheatrum-khunrath",
   "vue": 8
  },
+ "d/amulette-hebraique-esther-0": {
+  "l": 972,
+  "h": 1900,
+  "ls": 389,
+  "hs": 760,
+  "doc": "amulette-hebraique-esther",
+  "vue": 0
+ },
+ "d/amulette-hebraique-esther-1": {
+  "l": 965,
+  "h": 1900,
+  "ls": 386,
+  "hs": 760,
+  "doc": "amulette-hebraique-esther",
+  "vue": 1
+ },
  "d/apologie-naude-7": {
   "l": 1120,
   "h": 1900,
@@ -37,6 +53,54 @@
   "ls": 448,
   "hs": 760,
   "doc": "apologie-naude",
+  "vue": 8
+ },
+ "d/apparitions-vampires-calmet-9": {
+  "l": 1042,
+  "h": 1900,
+  "ls": 417,
+  "hs": 760,
+  "doc": "apparitions-vampires-calmet",
+  "vue": 9
+ },
+ "d/arbatel-1575-30": {
+  "l": 844,
+  "h": 1456,
+  "ls": 441,
+  "hs": 760,
+  "doc": "arbatel-1575",
+  "vue": 30
+ },
+ "d/arbatel-1575-32": {
+  "l": 844,
+  "h": 1456,
+  "ls": 441,
+  "hs": 760,
+  "doc": "arbatel-1575",
+  "vue": 32
+ },
+ "d/arbatel-1575-4": {
+  "l": 844,
+  "h": 1456,
+  "ls": 441,
+  "hs": 760,
+  "doc": "arbatel-1575",
+  "vue": 4
+ },
+ "d/archives-bastille-poisons-6": {
+  "l": 1202,
+  "h": 1900,
+  "ls": 481,
+  "hs": 760,
+  "doc": "archives-bastille-poisons",
+  "vue": 6
+ },
+ "d/archives-bastille-poisons-8": {
+  "l": 1202,
+  "h": 1900,
+  "ls": 481,
+  "hs": 760,
+  "doc": "archives-bastille-poisons",
   "vue": 8
  },
  "d/ars-notoria-14": {
@@ -79,6 +143,38 @@
   "doc": "art-magique",
   "vue": 81
  },
+ "d/arts-interdits-hartlieb-0": {
+  "l": 1258,
+  "h": 1840,
+  "ls": 520,
+  "hs": 760,
+  "doc": "arts-interdits-hartlieb",
+  "vue": 0
+ },
+ "d/arts-interdits-hartlieb-4": {
+  "l": 1258,
+  "h": 1840,
+  "ls": 520,
+  "hs": 760,
+  "doc": "arts-interdits-hartlieb",
+  "vue": 4
+ },
+ "d/astronomia-magna-paracelse-8": {
+  "l": 1232,
+  "h": 1900,
+  "ls": 493,
+  "hs": 760,
+  "doc": "astronomia-magna-paracelse",
+  "vue": 8
+ },
+ "d/astronomia-magna-paracelse-88": {
+  "l": 1223,
+  "h": 1900,
+  "ls": 489,
+  "hs": 760,
+  "doc": "astronomia-magna-paracelse",
+  "vue": 88
+ },
  "d/atalanta-fugiens-100": {
   "l": 1387,
   "h": 1800,
@@ -111,6 +207,14 @@
   "doc": "atalanta-fugiens",
   "vue": 8
  },
+ "d/autodafe-logrono-1610-0": {
+  "l": 1243,
+  "h": 1900,
+  "ls": 497,
+  "hs": 760,
+  "doc": "autodafe-logrono-1610",
+  "vue": 0
+ },
  "d/christian-astrology-11": {
   "l": 1298,
   "h": 1800,
@@ -142,6 +246,46 @@
   "hs": 760,
   "doc": "chymische-hochzeit",
   "vue": 8
+ },
+ "d/clavicula-italienne-4668-140": {
+  "l": 1344,
+  "h": 1900,
+  "ls": 538,
+  "hs": 760,
+  "doc": "clavicula-italienne-4668",
+  "vue": 140
+ },
+ "d/clavicula-italienne-4668-170": {
+  "l": 1342,
+  "h": 1900,
+  "ls": 537,
+  "hs": 760,
+  "doc": "clavicula-italienne-4668",
+  "vue": 170
+ },
+ "d/clavicula-italienne-4668-200": {
+  "l": 1319,
+  "h": 1900,
+  "ls": 528,
+  "hs": 760,
+  "doc": "clavicula-italienne-4668",
+  "vue": 200
+ },
+ "d/clavicula-italienne-4668-40": {
+  "l": 1281,
+  "h": 1900,
+  "ls": 512,
+  "hs": 760,
+  "doc": "clavicula-italienne-4668",
+  "vue": 40
+ },
+ "d/clavicula-italienne-4668-50": {
+  "l": 1279,
+  "h": 1900,
+  "ls": 512,
+  "hs": 760,
+  "doc": "clavicula-italienne-4668",
+  "vue": 50
  },
  "d/clavicule-colorno-0": {
   "l": 1400,
@@ -431,6 +575,22 @@
   "doc": "daemonologie",
   "vue": 14
  },
+ "d/de-arte-cabalistica-12": {
+  "l": 1300,
+  "h": 1900,
+  "ls": 520,
+  "hs": 760,
+  "doc": "de-arte-cabalistica",
+  "vue": 12
+ },
+ "d/de-arte-cabalistica-136": {
+  "l": 1308,
+  "h": 1900,
+  "ls": 523,
+  "hs": 760,
+  "doc": "de-arte-cabalistica",
+  "vue": 136
+ },
  "d/de-occulta-philosophia-156": {
   "l": 1193,
   "h": 1800,
@@ -503,6 +663,14 @@
   "doc": "demonomanie-des-sorciers",
   "vue": 10
  },
+ "d/diable-xixe-siecle-taxil-7": {
+  "l": 1279,
+  "h": 1900,
+  "ls": 512,
+  "hs": 760,
+  "doc": "diable-xixe-siecle-taxil",
+  "vue": 7
+ },
  "d/diables-de-loudun-5": {
   "l": 945,
   "h": 1800,
@@ -535,6 +703,22 @@
   "doc": "dictionnaire-infernal",
   "vue": 9
  },
+ "d/directorium-inquisitorum-4": {
+  "l": 1270,
+  "h": 1900,
+  "ls": 508,
+  "hs": 760,
+  "doc": "directorium-inquisitorum",
+  "vue": 4
+ },
+ "d/directorium-inquisitorum-462": {
+  "l": 1273,
+  "h": 1900,
+  "ls": 509,
+  "hs": 760,
+  "doc": "directorium-inquisitorum",
+  "vue": 462
+ },
  "d/discours-execrable-des-sorciers-4": {
   "l": 906,
   "h": 1596,
@@ -551,6 +735,22 @@
   "doc": "discoverie-of-witchcraft",
   "vue": 8
  },
+ "d/hopkins-discovery-witches-0": {
+  "l": 1401,
+  "h": 1900,
+  "ls": 560,
+  "hs": 759,
+  "doc": "hopkins-discovery-witches",
+  "vue": 0
+ },
+ "d/hopkins-discovery-witches-2": {
+  "l": 1395,
+  "h": 1900,
+  "ls": 558,
+  "hs": 760,
+  "doc": "hopkins-discovery-witches",
+  "vue": 2
+ },
  "d/disquisitiones-magicae-4": {
   "l": 1388,
   "h": 1800,
@@ -558,6 +758,30 @@
   "hs": 726,
   "doc": "disquisitiones-magicae",
   "vue": 4
+ },
+ "d/divination-liuren-1621-24": {
+  "l": 1101,
+  "h": 1900,
+  "ls": 440,
+  "hs": 760,
+  "doc": "divination-liuren-1621",
+  "vue": 24
+ },
+ "d/divination-liuren-1621-4": {
+  "l": 1101,
+  "h": 1900,
+  "ls": 440,
+  "hs": 760,
+  "doc": "divination-liuren-1621",
+  "vue": 4
+ },
+ "d/divination-liuren-1621-44": {
+  "l": 1101,
+  "h": 1900,
+  "ls": 440,
+  "hs": 760,
+  "doc": "divination-liuren-1621",
+  "vue": 44
  },
  "d/dogme-et-rituel-7": {
   "l": 1125,
@@ -654,6 +878,62 @@
   "hs": 760,
   "doc": "fama-fraternitatis",
   "vue": 4
+ },
+ "d/figures-secretes-rose-croix-14": {
+  "l": 1227,
+  "h": 1900,
+  "ls": 491,
+  "hs": 760,
+  "doc": "figures-secretes-rose-croix",
+  "vue": 14
+ },
+ "d/figures-secretes-rose-croix-2": {
+  "l": 1227,
+  "h": 1900,
+  "ls": 491,
+  "hs": 760,
+  "doc": "figures-secretes-rose-croix",
+  "vue": 2
+ },
+ "d/figures-secretes-rose-croix-29": {
+  "l": 1227,
+  "h": 1900,
+  "ls": 491,
+  "hs": 760,
+  "doc": "figures-secretes-rose-croix",
+  "vue": 29
+ },
+ "d/figures-secretes-rose-croix-50": {
+  "l": 1227,
+  "h": 1900,
+  "ls": 491,
+  "hs": 760,
+  "doc": "figures-secretes-rose-croix",
+  "vue": 50
+ },
+ "d/figures-secretes-rose-croix-56": {
+  "l": 1227,
+  "h": 1900,
+  "ls": 491,
+  "hs": 760,
+  "doc": "figures-secretes-rose-croix",
+  "vue": 56
+ },
+ "d/flagellum-daemonum-0": {
+  "l": 1167,
+  "h": 1900,
+  "ls": 467,
+  "hs": 760,
+  "doc": "flagellum-daemonum",
+  "vue": 0
+ },
+ "d/flagellum-daemonum-12": {
+  "l": 1176,
+  "h": 1900,
+  "ls": 470,
+  "hs": 760,
+  "doc": "flagellum-daemonum",
+  "vue": 12
  },
  "d/fourth-book-heptameron-64": {
   "l": 1400,
@@ -847,12 +1127,36 @@
   "doc": "index-benoit-xiv",
   "vue": 6
  },
+ "d/index-inquisition-espagnole-8": {
+  "l": 1307,
+  "h": 1900,
+  "ls": 523,
+  "hs": 760,
+  "doc": "index-inquisition-espagnole",
+  "vue": 8
+ },
  "d/justice-criminelle-lorraine-6": {
   "l": 1110,
   "h": 1800,
   "ls": 469,
   "hs": 760,
   "doc": "justice-criminelle-lorraine",
+  "vue": 6
+ },
+ "d/kabbala-denudata-5": {
+  "l": 1477,
+  "h": 1900,
+  "ls": 560,
+  "hs": 720,
+  "doc": "kabbala-denudata",
+  "vue": 5
+ },
+ "d/kabbala-denudata-6": {
+  "l": 1477,
+  "h": 1900,
+  "ls": 560,
+  "hs": 720,
+  "doc": "kabbala-denudata",
   "vue": 6
  },
  "d/key-of-solomon-mathers-7": {
@@ -871,6 +1175,30 @@
   "doc": "key-of-solomon-mathers",
   "vue": 8
  },
+ "d/livre-henoch-martin-8": {
+  "l": 1192,
+  "h": 1900,
+  "ls": 477,
+  "hs": 760,
+  "doc": "livre-henoch-martin",
+  "vue": 8
+ },
+ "d/magie-naturelle-porta-0": {
+  "l": 1306,
+  "h": 1900,
+  "ls": 522,
+  "hs": 760,
+  "doc": "magie-naturelle-porta",
+  "vue": 0
+ },
+ "d/magie-naturelle-porta-196": {
+  "l": 1298,
+  "h": 1900,
+  "ls": 519,
+  "hs": 760,
+  "doc": "magie-naturelle-porta",
+  "vue": 196
+ },
  "d/malleus-maleficarum-6": {
   "l": 1338,
   "h": 1800,
@@ -886,6 +1214,30 @@
   "hs": 753,
   "doc": "malleus-maleficarum",
   "vue": 8
+ },
+ "d/manuel-necromancie-munich-147": {
+  "l": 1248,
+  "h": 1900,
+  "ls": 499,
+  "hs": 760,
+  "doc": "manuel-necromancie-munich",
+  "vue": 147
+ },
+ "d/manuel-necromancie-munich-7": {
+  "l": 1280,
+  "h": 1900,
+  "ls": 512,
+  "hs": 760,
+  "doc": "manuel-necromancie-munich",
+  "vue": 7
+ },
+ "d/manuel-necromancie-munich-70": {
+  "l": 1265,
+  "h": 1900,
+  "ls": 506,
+  "hs": 760,
+  "doc": "manuel-necromancie-munich",
+  "vue": 70
  },
  "d/memoires-jacobinisme-6": {
   "l": 1120,
@@ -951,6 +1303,14 @@
   "doc": "monde-primitif",
   "vue": 8
  },
+ "d/monsieur-oufle-bordelon-11": {
+  "l": 1129,
+  "h": 1900,
+  "ls": 452,
+  "hs": 760,
+  "doc": "monsieur-oufle-bordelon",
+  "vue": 11
+ },
  "d/mutus-liber-14": {
   "l": 1233,
   "h": 1800,
@@ -975,6 +1335,54 @@
   "doc": "mutus-liber",
   "vue": 8
  },
+ "d/oedipus-aegyptiacus-kircher-144": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "oedipus-aegyptiacus-kircher",
+  "vue": 144
+ },
+ "d/oedipus-aegyptiacus-kircher-312": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "oedipus-aegyptiacus-kircher",
+  "vue": 312
+ },
+ "d/oedipus-aegyptiacus-kircher-4": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "oedipus-aegyptiacus-kircher",
+  "vue": 4
+ },
+ "d/ombres-des-idees-bruno-156": {
+  "l": 1098,
+  "h": 1900,
+  "ls": 439,
+  "hs": 760,
+  "doc": "ombres-des-idees-bruno",
+  "vue": 156
+ },
+ "d/ombres-des-idees-bruno-198": {
+  "l": 1074,
+  "h": 1900,
+  "ls": 430,
+  "hs": 760,
+  "doc": "ombres-des-idees-bruno",
+  "vue": 198
+ },
+ "d/ombres-des-idees-bruno-78": {
+  "l": 1092,
+  "h": 1900,
+  "ls": 437,
+  "hs": 760,
+  "doc": "ombres-des-idees-bruno",
+  "vue": 78
+ },
  "d/originalschriften-illuminaten-10": {
   "l": 1070,
   "h": 1900,
@@ -990,6 +1398,30 @@
   "hs": 760,
   "doc": "originalschriften-illuminaten",
   "vue": 4
+ },
+ "d/papyrus-magiques-berlin-54": {
+  "l": 1462,
+  "h": 1900,
+  "ls": 560,
+  "hs": 728,
+  "doc": "papyrus-magiques-berlin",
+  "vue": 54
+ },
+ "d/papyrus-magiques-berlin-6": {
+  "l": 1462,
+  "h": 1900,
+  "ls": 560,
+  "hs": 728,
+  "doc": "papyrus-magiques-berlin",
+  "vue": 6
+ },
+ "d/papyrus-magiques-berlin-80": {
+  "l": 1347,
+  "h": 1900,
+  "ls": 539,
+  "hs": 760,
+  "doc": "papyrus-magiques-berlin",
+  "vue": 80
  },
  "d/petit-albert-3": {
   "l": 1071,
@@ -1039,6 +1471,30 @@
   "doc": "polygraphia",
   "vue": 8
  },
+ "d/possession-gaufridy-michaelis-0": {
+  "l": 1238,
+  "h": 1900,
+  "ls": 495,
+  "hs": 760,
+  "doc": "possession-gaufridy-michaelis",
+  "vue": 0
+ },
+ "d/proces-salem-calef-16": {
+  "l": 1352,
+  "h": 1900,
+  "ls": 541,
+  "hs": 760,
+  "doc": "proces-salem-calef",
+  "vue": 16
+ },
+ "d/proces-salem-calef-4": {
+  "l": 1336,
+  "h": 1900,
+  "ls": 534,
+  "hs": 760,
+  "doc": "proces-salem-calef",
+  "vue": 4
+ },
  "d/proofs-of-a-conspiracy-6": {
   "l": 1065,
   "h": 1900,
@@ -1087,6 +1543,30 @@
   "doc": "ripley-scroll",
   "vue": 8
  },
+ "d/rouleau-ethiopien-wellcome-20-1": {
+  "l": 570,
+  "h": 1900,
+  "ls": 228,
+  "hs": 760,
+  "doc": "rouleau-ethiopien-wellcome-20",
+  "vue": 1
+ },
+ "d/rouleau-ethiopien-wellcome-20-3": {
+  "l": 570,
+  "h": 1900,
+  "ls": 228,
+  "hs": 760,
+  "doc": "rouleau-ethiopien-wellcome-20",
+  "vue": 3
+ },
+ "d/royale-chymie-croll-5": {
+  "l": 1208,
+  "h": 1900,
+  "ls": 483,
+  "hs": 760,
+  "doc": "royale-chymie-croll",
+  "vue": 5
+ },
  "d/schicksalsbuch-180": {
   "l": 1362,
   "h": 1800,
@@ -1110,6 +1590,30 @@
   "hs": 740,
   "doc": "schicksalsbuch",
   "vue": 45
+ },
+ "d/science-des-lettres-arabe-716-14": {
+  "l": 1500,
+  "h": 1173,
+  "ls": 560,
+  "hs": 438,
+  "doc": "science-des-lettres-arabe-716",
+  "vue": 14
+ },
+ "d/science-des-lettres-arabe-716-20": {
+  "l": 1500,
+  "h": 1173,
+  "ls": 560,
+  "hs": 438,
+  "doc": "science-des-lettres-arabe-716",
+  "vue": 20
+ },
+ "d/science-des-lettres-arabe-716-22": {
+  "l": 1500,
+  "h": 1173,
+  "ls": 560,
+  "hs": 438,
+  "doc": "science-des-lettres-arabe-716",
+  "vue": 22
  },
  "d/secrets-misterieux-salomon-311": {
   "l": 1215,
@@ -1150,6 +1654,54 @@
   "hs": 760,
   "doc": "semler-rosenkreuzer",
   "vue": 4
+ },
+ "d/sorcieres-molitor-10": {
+  "l": 1394,
+  "h": 1900,
+  "ls": 558,
+  "hs": 760,
+  "doc": "sorcieres-molitor",
+  "vue": 10
+ },
+ "d/sorcieres-molitor-17": {
+  "l": 1344,
+  "h": 1900,
+  "ls": 538,
+  "hs": 760,
+  "doc": "sorcieres-molitor",
+  "vue": 17
+ },
+ "d/sorcieres-molitor-21": {
+  "l": 1387,
+  "h": 1900,
+  "ls": 555,
+  "hs": 760,
+  "doc": "sorcieres-molitor",
+  "vue": 21
+ },
+ "d/sorcieres-molitor-30": {
+  "l": 1398,
+  "h": 1900,
+  "ls": 559,
+  "hs": 760,
+  "doc": "sorcieres-molitor",
+  "vue": 30
+ },
+ "d/sorcieres-molitor-42": {
+  "l": 1378,
+  "h": 1900,
+  "ls": 551,
+  "hs": 760,
+  "doc": "sorcieres-molitor",
+  "vue": 42
+ },
+ "d/sorcieres-molitor-5": {
+  "l": 1355,
+  "h": 1900,
+  "ls": 542,
+  "hs": 760,
+  "doc": "sorcieres-molitor",
+  "vue": 5
  },
  "d/steganographia-1": {
   "l": 1343,
@@ -1615,6 +2167,30 @@
   "doc": "chemise-talismanique",
   "source": "https://www.metmuseum.org/art/collection/search/453498"
  },
+ "o/coran-portatif-1785": {
+  "l": 1421,
+  "h": 1900,
+  "ls": 560,
+  "hs": 749,
+  "doc": "coran-portatif-1785",
+  "source": "https://www.metmuseum.org/art/collection/search/458905"
+ },
+ "o/falnama-ali": {
+  "l": 1438,
+  "h": 1900,
+  "ls": 560,
+  "hs": 740,
+  "doc": "falnama-ali",
+  "source": "https://www.metmuseum.org/art/collection/search/451017"
+ },
+ "o/falnama-muhammad": {
+  "l": 1470,
+  "h": 1900,
+  "ls": 560,
+  "hs": 724,
+  "doc": "falnama-muhammad",
+  "source": "https://www.metmuseum.org/art/collection/search/451016"
+ },
  "o/faust-rembrandt": {
   "l": 1400,
   "h": 1799,
@@ -1630,6 +2206,14 @@
   "hs": 452,
   "doc": "intaille-incantation",
   "source": "https://www.metmuseum.org/art/collection/search/249035"
+ },
+ "o/nesiamun-livre-morts": {
+  "l": 1500,
+  "h": 337,
+  "ls": 560,
+  "hs": 126,
+  "doc": "nesiamun-livre-morts",
+  "source": "https://www.metmuseum.org/art/collection/search/550820"
  },
  "o/pendentif-pazuzu": {
   "l": 1400,

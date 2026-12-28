@@ -299,6 +299,135 @@
    9,
    44,
    93
+  ],
+  "manuel-necromancie-munich": [
+   7,
+   70,
+   147
+  ],
+  "arts-interdits-hartlieb": [
+   4,
+   0
+  ],
+  "arbatel-1575": [
+   4,
+   30,
+   32
+  ],
+  "clavicula-italienne-4668": [
+   50,
+   140,
+   170,
+   40,
+   200
+  ],
+  "de-arte-cabalistica": [
+   136,
+   12
+  ],
+  "kabbala-denudata": [
+   6,
+   5
+  ],
+  "amulette-hebraique-esther": [
+   0,
+   1
+  ],
+  "ombres-des-idees-bruno": [
+   156,
+   78,
+   198
+  ],
+  "sorcieres-molitor": [
+   30,
+   5,
+   10,
+   17,
+   21,
+   42
+  ],
+  "directorium-inquisitorum": [
+   4,
+   462
+  ],
+  "flagellum-daemonum": [
+   0,
+   12
+  ],
+  "possession-gaufridy-michaelis": [
+   0
+  ],
+  "autodafe-logrono-1610": [
+   0
+  ],
+  "hopkins-discovery-witches": [
+   0,
+   2
+  ],
+  "archives-bastille-poisons": [
+   6,
+   8
+  ],
+  "proces-salem-calef": [
+   4,
+   16
+  ],
+  "index-inquisition-espagnole": [
+   8
+  ],
+  "astronomia-magna-paracelse": [
+   8,
+   88
+  ],
+  "magie-naturelle-porta": [
+   0,
+   196
+  ],
+  "royale-chymie-croll": [
+   5
+  ],
+  "oedipus-aegyptiacus-kircher": [
+   4,
+   312,
+   144
+  ],
+  "figures-secretes-rose-croix": [
+   14,
+   29,
+   50,
+   56,
+   2
+  ],
+  "papyrus-magiques-berlin": [
+   54,
+   80,
+   6
+  ],
+  "livre-henoch-martin": [
+   8
+  ],
+  "monsieur-oufle-bordelon": [
+   11
+  ],
+  "apparitions-vampires-calmet": [
+   9
+  ],
+  "diable-xixe-siecle-taxil": [
+   7
+  ],
+  "science-des-lettres-arabe-716": [
+   14,
+   22,
+   20
+  ],
+  "divination-liuren-1621": [
+   24,
+   4,
+   44
+  ],
+  "rouleau-ethiopien-wellcome-20": [
+   1,
+   3
   ]
  },
  "gravures_dictionnaire_infernal": {
@@ -617,7 +746,11 @@
   "rouleau-ethiopien": 320962,
   "intaille-incantation": 249035,
   "tablette-gula": 321719,
-  "amulette-bes": 243741
+  "amulette-bes": 243741,
+  "nesiamun-livre-morts": 550820,
+  "falnama-ali": 451017,
+  "falnama-muhammad": 451016,
+  "coran-portatif-1785": 458905
  },
  "wellcome": {
   "portrait-dee": "V0001506",
