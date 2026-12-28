@@ -58,21 +58,61 @@ const personnages = defineCollection({
   }),
 });
 
+/** Sources des notices d'entités : une par ouvrage ou corpus. */
+const sources = defineCollection({
+  loader: file('./src/content/sources.json'),
+  schema: z.object({
+    titre: z.string(),
+    court: z.string(),
+    auteur: z.string(),
+    date: z.string(),
+    /** Année de l'état du texte, pour ordonner les attestations (négative avant notre ère). */
+    annee: z.number(),
+    langue: z.string(),
+    url: z.url(),
+    edition: z.string(),
+    droits: z.string(),
+    consulte: z.string(),
+    document: reference('documents').optional(),
+  }),
+});
+
+/** Ce qu'une source dit d'un nom. Rien n'est fusionné : chaque texte garde sa description, son rang et ses légions. */
+const attestation = z.object({
+  source: reference('sources'),
+  nom: z.string().optional(),
+  texte: z.string().optional(),
+  langue: z.string().optional(),
+  vue: z.number().optional(),
+  /** image : relu sur le fac-similé ; ocr : reconnaissance automatique non relue ; transcription : d'après une transcription éditée. */
+  lecture: z.enum(['image', 'ocr', 'transcription']).optional(),
+  repere: z.string().optional(),
+  numero: z.number().optional(),
+  rang: z.string().optional(),
+  legions: z.number().nullable().optional(),
+  apparence: z.string().optional(),
+  pouvoirs: z.string().optional(),
+  resume: z.string().optional(),
+});
+
+export const categories = ['demon', 'ange', 'ange-dechu', 'esprit', 'genie', 'divinite', 'fee', 'lutin', 'revenant', 'geant', 'creature', 'elementaire', 'collectif'] as const;
+
 const entites = defineCollection({
   loader: file('./src/content/entites.json'),
   schema: z.object({
     nom: z.string(),
     variantes: z.array(z.string()).default([]),
     nature: z.string(),
+    categorie: z.enum(categories),
+    traditions: z.array(z.string()).default([]),
+    attestations: z.array(attestation).min(1),
+    relations: z.array(z.object({ vers: z.string(), nature: z.string(), statut })).default([]),
     gravure: z.boolean().default(false),
-    /** Rang et légions dans la Goetia éditée en 1904 (réimpression 1916). */
-    goetia: z.object({ numero: z.number(), rang: z.string(), legions: z.number().nullable() }).optional(),
-    weyer: z.boolean().default(false),
-    /** Notice du Dictionnaire infernal de 1863, citée d'après le fac-similé. */
-    notice: z.string(),
-    vue: z.number(),
-    commentaire: z.string(),
     aspects: z.array(z.string()).default([]),
+    subordonnes: z.array(z.object({ source: reference('sources'), noms: z.array(z.string()) })).default([]),
+    /** Commentaire historique relu, présent pour les fiches développées à la main. */
+    commentaire: z.string().optional(),
+    documentation: z.enum(['developpee', 'breve', 'mention']),
   }),
 });
 
@@ -152,4 +192,4 @@ const symboles = defineCollection({
   schema: z.object({ nom: z.string(), famille: z.enum(['Pentacles et sceaux', 'Cercles', 'Alphabets et chiffres', 'Figures philosophiques']), doc: z.string(), vue: z.number(), image: z.string(), texte: z.string() }),
 });
 
-export const collections = { documents, personnages, entites, dossiers, glossaire, bibliographie, lieux, evenements, passages, resumes, symboles };
+export const collections = { documents, personnages, entites, dossiers, glossaire, bibliographie, lieux, evenements, passages, resumes, symboles, sources };

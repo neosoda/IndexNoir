@@ -41,6 +41,27 @@ Pour la Wellcome, prendre l'adresse `page` écrite par `liens.py` dans `provenan
 
 Attention aux numéros : `vue` compte à partir de 0 dans les données, à partir de 1 dans l'adresse et dans les textes.
 
+## Les entités
+
+`src/content/entites.json` et `sources.json` sont **engendrés** : ne pas les modifier à la main.
+
+```
+python3 tools/collecte/entites/recuperer.py   textes publics dans corpus/textes (environ 140 Mo)
+python3 tools/collecte/entites/dico.py        découpe le Dictionnaire infernal en notices
+python3 tools/collecte/entites/weyer.py       découpe la Pseudomonarchia
+python3 tools/collecte/entites/construire.py  écrit les deux fichiers
+```
+
+| Fichier | Rôle |
+| --- | --- |
+| `initial.json` | les 34 fiches d'origine, relues ; reprises telles quelles |
+| `goetia_fr.tsv`, `theurgia.tsv` | catalogues transposés en français |
+| `autres.tsv` | noms des autres ouvrages, avec le repère et le mot contrôlé dans le texte |
+| `gravures.tsv` | associations nom et gravure vérifiées sur la page |
+| `dico_selection.py` | tri des notices qui désignent un être |
+
+`gravures.py` propose des associations à partir des cadres repérés par la reconnaissance de caractères. Après examen, les reporter dans `gravures.tsv` et dans `illustrations.json`, puis lancer `illustrations.py manquantes`.
+
 ## La scène
 
 `tools/blender/grimoire.py` construit la reliure, les fermoirs, la table et les objets avec le module `bpy`, sans interface. Le livre s'ouvre par une cinématique : chaque feuillet suit un arc centré sur la charnière, puis une droite, à longueur constante. La formule est la même dans Blender et dans `src/scripts/scene/feuillets.ts`, ce qui permet d'animer l'ouverture en direct.

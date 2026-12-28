@@ -1,11 +1,15 @@
 ---
+import { getCollection } from 'astro:content';
 import { voisins } from '@/lib/donnees';
 interface Props { reference: string }
 const v = await voisins(Astro.props.reference);
 const groupes = [
-  { titre: 'Depuis cette fiche', l: v.filter((r) => r.sens === 'sort') },
+  // Les noms décrits par un catalogue se comptent par centaines : l'encyclopédie les liste.
+  { titre: 'Depuis cette fiche', l: v.filter((r) => r.sens === 'sort' && r.type !== 'entites') },
   { titre: 'Fiches qui y renvoient', l: v.filter((r) => r.sens === 'entre' && r.type !== 'entites') },
 ].filter((g) => g.l.length);
+const decrits = v.filter((r) => r.sens === 'sort' && r.type === 'entites');
+const source = (await getCollection('sources')).find((s) => Astro.props.reference === `documents/${s.data.document?.id}`);
 ---
 <div class="groupes">
   {groupes.map((g) => (
@@ -17,6 +21,13 @@ const groupes = [
       {g.l.length > 14 && <p class="outil"><a href="/relations/">Voir les {g.l.length} liens dans le graphe</a></p>}
     </section>
   ))}
+  {decrits.length > 0 && source && (
+    <section>
+      <h3>Noms décrits</h3>
+      <ul>{decrits.slice(0, 8).map((r) => <li><a class="doigt" href={r.href}>{r.nom}</a></li>)}</ul>
+      <p class="outil"><a href={`/entites/corpus/${source.id}/`}>Voir les {decrits.length} noms relevés dans cet ouvrage</a></p>
+    </section>
+  )}
 </div>
 <style>
   .groupes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2rem 4rem; }

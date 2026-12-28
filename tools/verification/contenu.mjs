@@ -59,6 +59,22 @@ for (const [k, s] of Object.entries(lire('src/content/symboles.json'))) { const 
 const im = lire('src/data/images.json');
 for (const k of Object.keys(im)) for (const s of ['', '-s']) if (!existsSync(`public/img/${k}${s}.webp`)) err.push(`image absente ${k}${s}`);
 
+// Entités : relations et sources existantes, gravures présentes, aucune graphie attribuée deux fois sans lien déclaré.
+const entites = lire('src/content/entites.json');
+const sources = lire('src/content/sources.json');
+const noms = new Map();
+for (const [id, e] of Object.entries(entites)) {
+  for (const a of e.attestations) if (!sources[a.source]) err.push(`entité ${id} : source inconnue ${a.source}`);
+  for (const r of e.relations ?? []) if (!entites[r.vers]) err.push(`entité ${id} : relation vers ${r.vers}, inexistante`);
+  if (e.gravure && !im[`e/${id}`]) err.push(`entité ${id} : gravure absente`);
+  const n = e.nom.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  noms.set(n, [...(noms.get(n) ?? []), id]);
+}
+for (const [n, l] of noms) {
+  if (l.length > 1 && !l.every((a) => l.some((b) => a !== b && [...(entites[a].relations ?? []), ...(entites[b].relations ?? [])].some((r) => r.vers === a || r.vers === b)))) err.push(`nom « ${n} » porté par ${l.join(', ')} sans lien déclaré`);
+}
+
+console.log(`${Object.keys(entites).length} entités contrôlées.`);
 console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length} images contrôlés.`);
 if (err.length) { console.error(`${err.length} défauts :\n${[...new Set(err)].slice(0, 60).join('\n')}`); process.exit(1); }
 console.log('Aucune référence cassée.');

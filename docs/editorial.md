@@ -26,9 +26,20 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 ## Transcriptions et traductions
 
 - Lire sur l'image, jamais sur une reconnaissance automatique non relue.
+- Exception pour l'encyclopédie des entités : les notices brèves du *Dictionnaire infernal* sont reprises de la reconnaissance automatique d'Internet Archive, sans relecture. Chacune porte la mention « non relu » et un lien vers la page. Une notice relue sur l'image passe en `lecture: "image"`.
 - Résoudre les abréviations, garder l'orthographe, et le dire dans la note du passage.
 - Une traduction du site est signée comme telle et mentionne l'assistance d'une IA.
 - Une lecture incertaine est signalée. On ne complète pas une lacune.
+
+## Entités
+
+- Une fiche réunit des attestations, une par ouvrage. Les descriptions, rangs et légions ne sont jamais fondus en un seul.
+- Deux noms proches ne sont pas le même être. Un rapprochement non démontré est un lien de statut « hypothèse ».
+- Un nom cité sans description reste un nom : il figure dans la troupe de son chef, sans fiche.
+- Aucun champ n'est complété de mémoire. Ce que la source ne dit pas reste vide.
+- Une gravure n'est associée à un nom qu'après examen de la page entière : le cadre repéré par le logiciel appartient souvent à la notice voisine.
+- Une divinité ancienne est classée « divinité », pas « démon ».
+- Les citations gardent leur ponctuation, sauf le tiret long, remplacé par un tiret moyen.
 
 ## Résumés du contenu
 
@@ -86,4 +97,7 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 - 116 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
+- Entités : les résumés en français (apparence, pouvoirs, descriptions tirées de sources anglaises ou latines) ont été rédigés par une IA et n'ont pas été relus. La présence de chaque nom dans son texte a été contrôlée par programme, parfois sur un radical court ; le contenu des résumés ne l'a pas été.
+- Entités : le classement par catégorie et par tradition des notices du *Dictionnaire infernal* est déduit de mots-clés. 111 fiches ont une tradition « non précisée », et des erreurs de classement sont probables.
+- Entités : Budge, Lane et Thompson datent du XIXe siècle et de 1903. L'assyriologie et l'égyptologie ont changé depuis.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.

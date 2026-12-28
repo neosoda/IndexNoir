@@ -9,7 +9,7 @@ const table = (await Promise.all(refs.map(async (r) => ({ s: await cible(r), v: 
   <header class="cadre tete"><h1>Graphe des relations</h1><p>Chaque trait vient d’une fiche : une traduction, une réponse, une copie, une rencontre. Choisissez un point pour isoler ses liens.</p></header>
   <div class="cadre barre outil">
     <label>Aller à<input class="champ" list="noms" id="aller" placeholder="Weyer, Atalanta…" autocomplete="off" /><datalist id="noms"></datalist></label>
-    <label class="coche"><input type="checkbox" id="entites" /> Montrer les entités</label>
+    <label class="coche"><input type="checkbox" id="entites" /> Montrer les entités commentées</label>
     <button type="button" class="bouton" id="tout">Tout le réseau</button>
     <p class="cles"><span><i class="doc"></i>Document</span><span><i class="per"></i>Personnage</span><span><i class="ent"></i>Entité</span></p>
   </div>
