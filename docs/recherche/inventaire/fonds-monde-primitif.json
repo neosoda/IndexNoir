@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/mondeprimitifana08cour/manifest.json",
+ "pdf": "https://archive.org/download/mondeprimitifana08cour/mondeprimitifana08cour.pdf",
+ "notice": "https://archive.org/details/mondeprimitifana08cour",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/mondeprimitifana08cour/mondeprimitifana08cour.pdf",
+   "octets": 37772536,
+   "sha256": "7175920b938d114f5b1b4bb63ea75ad6ddcdf66b6d00438611ce98ddfb6458fe",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/mondeprimitifana08cour/manifest.json",
+   "octets": 788574,
+   "sha256": "3f4b084270aace2514da7ad29113522988850095939f04bac98bfc56ba25553f",
+   "collecte_le": "2026-12-28"
+  },
+  "mondeprimitifana08cour_djvu.txt": {
+   "url": "https://archive.org/download/mondeprimitifana08cour/mondeprimitifana08cour_djvu.txt",
+   "octets": 1777296,
+   "sha256": "89f111ec407b9017237f67122dba07b95ced69d721b66f1bb9566815eccb8d82",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "url",
+ "piste": "Publications sur la magie médiévale",
+ "url": "https://er.ceres.rub.de/index.php/ER/article/download/10246/9899",
+ "nom": "art-entangled-magic.pdf",
+ "titre": "Entangled Magic in the Medieval Latin West",
+ "date": "2023",
+ "institution": "Entangled Religions, Ruhr-Universität Bochum",
+ "cote": "Entangled Magic in the Medieval Latin West",
+ "licence": "CC BY",
+ "notice": "https://er.ceres.rub.de/index.php/ER/article/download/10246/9899",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "art-entangled-magic.pdf": {
+   "url": "https://er.ceres.rub.de/index.php/ER/article/download/10246/9899",
+   "octets": 287375,
+   "sha256": "7cc620ed7d62d98daab7c0d55a69f09e6a043e6d96472cbe93cefdd83515cbdd",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

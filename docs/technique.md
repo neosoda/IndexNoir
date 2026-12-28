@@ -41,6 +41,22 @@ Pour la Wellcome, prendre l'adresse `page` écrite par `liens.py` dans `provenan
 
 Attention aux numéros : `vue` compte à partir de 0 dans les données, à partir de 1 dans l'adresse et dans les textes.
 
+## Corpus et inventaire
+
+Les originaux vivent dans `corpus/`, ignoré par Git. Seuls leurs inventaires (URL, taille, SHA-256) sont versionnés, dans `docs/recherche/inventaire/`.
+
+```
+python tools/collecte/acquerir.py              # lots de acquisitions.json
+python tools/collecte/acquerir.py --fonds      # documents déjà au catalogue : manifeste, OCR, PDF
+python tools/collecte/acquerir.py --verifier   # recalcule les empreintes, sans réseau
+python tools/collecte/traiter.py [--ocr]       # texte, langue, noms repérés ; --ocr demande Tesseract
+python tools/collecte/ecosse.py                # données de la page /ecosse/
+python tools/collecte/manifestes_locaux.py     # manifestes Newberry et Library of Congress
+python tools/collecte/inventaire.py            # tableau de bord docs/recherche/inventaire/README.md
+```
+
+Dépendances : Python 3.11, `pillow`, `pymupdf`, et pour `--ocr` `tesseract` avec les langues `eng`, `lat`, `fra`. Compter environ 6 Go.
+
 ## Les entités
 
 `src/content/entites.json` et `sources.json` sont **engendrés** : ne pas les modifier à la main.
@@ -54,7 +70,7 @@ python3 tools/collecte/entites/construire.py  écrit les deux fichiers
 
 | Fichier | Rôle |
 | --- | --- |
-| `initial.json` | les 34 fiches d'origine, relues ; reprises telles quelles |
+| `base.json` | les 239 fiches publiées avant cette campagne, reprises avec leurs identifiants |
 | `goetia_fr.tsv`, `theurgia.tsv` | catalogues transposés en français |
 | `autres.tsv` | noms des autres ouvrages, avec le repère et le mot contrôlé dans le texte |
 | `gravures.tsv` | associations nom et gravure vérifiées sur la page |

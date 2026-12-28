@@ -1,0 +1,35 @@
+{
+ "type": "ia",
+ "piste": "Archives judiciaires de Salem",
+ "ia": "recordssalemwit00woodgoog",
+ "institution": "Internet Archive (numérisation Google)",
+ "cote": "W. E. Woodward, Records of Salem Witchcraft",
+ "date": "1864",
+ "licence": "Domaine public (édition de 1864)",
+ "titre": "Records of Salem Witchcraft: Copied from the Original Documents ...",
+ "auteur": "William Elliot Woodward",
+ "licence_declaree": "NOT_IN_COPYRIGHT",
+ "notice": "https://archive.org/details/recordssalemwit00woodgoog",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "metadata.json": {
+   "url": "https://archive.org/metadata/recordssalemwit00woodgoog",
+   "octets": 5507,
+   "sha256": "f7203126de8394d3ba57e1becfcfe2b0338798b62daa11455a718896bb13ee35",
+   "collecte_le": "2026-12-28"
+  },
+  "recordssalemwit00woodgoog.pdf": {
+   "url": "https://archive.org/download/recordssalemwit00woodgoog/recordssalemwit00woodgoog.pdf",
+   "octets": 5116243,
+   "sha256": "44bd93bf3d01aaba83bb4f045691ee38069d399d8b09169af8e7e7d29fc47d06",
+   "collecte_le": "2026-12-28"
+  },
+  "recordssalemwit00woodgoog_djvu.txt": {
+   "url": "https://archive.org/download/recordssalemwit00woodgoog/recordssalemwit00woodgoog_djvu.txt",
+   "octets": 393091,
+   "sha256": "e48f743bbf1c3ecd0a118b1afad006428fc219c24a22ee151abe712523bc93bc",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

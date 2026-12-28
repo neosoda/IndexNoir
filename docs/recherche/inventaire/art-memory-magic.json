@@ -1,0 +1,23 @@
+{
+ "type": "url",
+ "piste": "Publications sur la magie médiévale",
+ "url": "https://journal.fi/mirator/article/download/119801/75523",
+ "nom": "art-memory-magic.pdf",
+ "titre": "Memory and magic: magical images in medieval image magic",
+ "date": "2022",
+ "institution": "Mirator",
+ "cote": "Memory and magic: magical images in medieval image magic",
+ "licence": "Accès libre ; licence non déclarée par OpenAlex",
+ "notice": "https://journal.fi/mirator/article/download/119801/75523",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "art-memory-magic.pdf": {
+   "url": "https://journal.fi/mirator/article/download/119801/75523",
+   "octets": 522491,
+   "sha256": "cc84683bcf2cd5f81cde95b41972dc8058674e0cd32fa943b6bc200671245233",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

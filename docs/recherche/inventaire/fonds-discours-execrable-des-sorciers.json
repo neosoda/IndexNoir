@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/BIUSante_39589/manifest.json",
+ "pdf": "https://archive.org/download/BIUSante_39589/BIUSante_39589.pdf",
+ "notice": "https://archive.org/details/BIUSante_39589",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "BIUSante_39589_djvu.txt": {
+   "url": "https://archive.org/download/BIUSante_39589/BIUSante_39589_djvu.txt",
+   "octets": 428336,
+   "sha256": "8b534065866ab1ba4f296fdc50438c6f8cf90617ba21f15a0e9d7b22056f3aae",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/BIUSante_39589/BIUSante_39589.pdf",
+   "octets": 9881067,
+   "sha256": "97e8c349c8d993a48d41d8b2cc20b8ccc0166147e4d8a0738ea6f9ba2ad21cb4",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/BIUSante_39589/manifest.json",
+   "octets": 370499,
+   "sha256": "0cc6bab4bee44a0847fec63cdaafd3c239d74dbb3a17bbdb9557adf877b7caba",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

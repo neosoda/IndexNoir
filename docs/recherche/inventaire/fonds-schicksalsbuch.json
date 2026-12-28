@@ -1,0 +1,19 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg832/manifest.json",
+ "pdf": null,
+ "notice": "https://digi.ub.uni-heidelberg.de/diglit/cpg832",
+ "licence": "http://creativecommons.org/publicdomain/mark/1.0/deed.de",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "manifest.json": {
+   "url": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg832/manifest.json",
+   "octets": 926407,
+   "sha256": "4fcb1b4f8fb3e7a1068fd652d9997d9b81f69360737c0d0c7b504320df3686d2",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

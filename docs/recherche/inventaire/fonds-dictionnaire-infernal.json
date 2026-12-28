@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/McGillLibrary-104434-147/manifest.json",
+ "pdf": "https://archive.org/download/McGillLibrary-104434-147/104434.pdf",
+ "notice": "https://archive.org/details/McGillLibrary-104434-147",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "104434_djvu.txt": {
+   "url": "https://archive.org/download/McGillLibrary-104434-147/104434_djvu.txt",
+   "octets": 4005364,
+   "sha256": "b7bb4bb3e81562ac52d652d0833586ebe16569d023c6fe1aa6629074fafa67aa",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/McGillLibrary-104434-147/104434.pdf",
+   "octets": 64283354,
+   "sha256": "9d34426374027784eb21b3bcd3689cb6e0624f4dfba6619e171e3879fcb05abd",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/McGillLibrary-104434-147/manifest.json",
+   "octets": 728395,
+   "sha256": "0b1c1abfaa1624ea87a2237d5b8427f0c557ad4dd1d224cf302677d5b3c92b05",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "type": "ia",
+ "piste": "Gazu Hyakki Yagyō",
+ "ia": "GazuHyakkiyagyo3Tori",
+ "institution": "Smithsonian Libraries",
+ "cote": "Tome 3",
+ "date": "1805",
+ "licence": "Domaine public (déclaré par Smithsonian Libraries)",
+ "titre": "Gazu Hyakki yagyō",
+ "auteur": "Toriyama, Sekien, 1712-1788",
+ "licence_declaree": "Public domain. The Library considers that this work is no longer under copyright protection",
+ "notice": "https://archive.org/details/GazuHyakkiyagyo3Tori",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "GazuHyakkiyagyo3Tori.pdf": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo3Tori/GazuHyakkiyagyo3Tori.pdf",
+   "octets": 6738213,
+   "sha256": "cba731bbc1d4b1e04a530068e068f6bdfb93908feae77dec73c841aac3700f78",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo3Tori_dc.xml": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo3Tori/GazuHyakkiyagyo3Tori_dc.xml",
+   "octets": 719,
+   "sha256": "b65cb286ead9d0ea380a542e80cd83269646baa3f2540073f032571a1585b778",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo3Tori_djvu.txt": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo3Tori/GazuHyakkiyagyo3Tori_djvu.txt",
+   "octets": 1567,
+   "sha256": "ed90c86f71722358624066d7cbb91662c81124f5ad4c03a1c0fd0d7334d77596",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo3Tori_jp2.zip": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo3Tori/GazuHyakkiyagyo3Tori_jp2.zip",
+   "octets": 7018047,
+   "sha256": "eb8228ccd1710996dfa73fcef934fb8939d2c203463709871a60e9cbb9849ba8",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo3Tori_marc.xml": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo3Tori/GazuHyakkiyagyo3Tori_marc.xml",
+   "octets": 3672,
+   "sha256": "31ab5cad380ce6dc4e485575235196d91644d40e22e0a6e76b166f02358099c9",
+   "collecte_le": "2026-12-28"
+  },
+  "metadata.json": {
+   "url": "https://archive.org/metadata/GazuHyakkiyagyo3Tori",
+   "octets": 13270,
+   "sha256": "5a676bb82a44e53b88899af057320cc46169c2d5a1faa50deefc00f75d4f0a2f",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

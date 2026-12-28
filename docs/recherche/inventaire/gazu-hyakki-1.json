@@ -1,0 +1,59 @@
+{
+ "type": "ia",
+ "piste": "Gazu Hyakki Yagyō",
+ "ia": "GazuHyakkiyagyo1Tori",
+ "institution": "Smithsonian Libraries",
+ "cote": "DOI 10.5479/sil.892809.39088017933912",
+ "date": "1805",
+ "licence": "Domaine public (déclaré par Smithsonian Libraries)",
+ "titre": "Gazu Hyakki yagyō",
+ "auteur": "Toriyama, Sekien, 1712-1788",
+ "licence_declaree": "Public domain. The Library considers that this work is no longer under copyright protection",
+ "notice": "https://archive.org/details/GazuHyakkiyagyo1Tori",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "GazuHyakkiyagyo1Tori.epub": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo1Tori/GazuHyakkiyagyo1Tori.epub",
+   "octets": 16771045,
+   "sha256": "0d52a070f16bec20594a1abcab697771fe5915b9ba53542650a1b3e0d012eb53",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo1Tori.pdf": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo1Tori/GazuHyakkiyagyo1Tori.pdf",
+   "octets": 3157454,
+   "sha256": "07e2cfa2ccdaaa08d44525ba9e2e6631fe9296fe6c2101efb8fada08327cf584",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo1Tori_dc.xml": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo1Tori/GazuHyakkiyagyo1Tori_dc.xml",
+   "octets": 719,
+   "sha256": "b65cb286ead9d0ea380a542e80cd83269646baa3f2540073f032571a1585b778",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo1Tori_djvu.txt": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo1Tori/GazuHyakkiyagyo1Tori_djvu.txt",
+   "octets": 617,
+   "sha256": "03e27a8e19e6fb872c3de2561762779065be152e63269d545fd31de83aeaa7fb",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo1Tori_jp2.zip": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo1Tori/GazuHyakkiyagyo1Tori_jp2.zip",
+   "octets": 6996535,
+   "sha256": "23b6c54918d5b7131f561f1d521757a02b67d4a496a55a1fe55bfa0e56695657",
+   "collecte_le": "2026-12-28"
+  },
+  "GazuHyakkiyagyo1Tori_marc.xml": {
+   "url": "https://archive.org/download/GazuHyakkiyagyo1Tori/GazuHyakkiyagyo1Tori_marc.xml",
+   "octets": 3672,
+   "sha256": "31ab5cad380ce6dc4e485575235196d91644d40e22e0a6e76b166f02358099c9",
+   "collecte_le": "2026-12-28"
+  },
+  "metadata.json": {
+   "url": "https://archive.org/metadata/GazuHyakkiyagyo1Tori",
+   "octets": 6046,
+   "sha256": "43d24294c2ccc1b8018acf3dd330b9863607336f20933efbdd85b72be76c1e95",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

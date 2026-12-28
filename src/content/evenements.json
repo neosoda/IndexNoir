@@ -665,5 +665,58 @@
   "texte": "Des commissions royales rejettent le magnétisme animal de Mesmer.",
   "theme": "savoirs",
   "lien": "documents/mesmer-memoire"
+ },
+ "1563-ecosse": {
+  "annee": 1563,
+  "date": "1563",
+  "titre": "Loi écossaise contre la sorcellerie",
+  "texte": "La sorcellerie devient un crime passible de mort en Écosse.",
+  "theme": "proces"
+ },
+ "1662-ecosse": {
+  "annee": 1662,
+  "date": "1661-1662",
+  "titre": "Grande chasse écossaise",
+  "texte": "La base d’Édimbourg montre un des pics d’accusation de la période.",
+  "theme": "proces"
+ },
+ "1681-glanvill": {
+  "annee": 1681,
+  "date": "1681",
+  "titre": "Saducismus triumphatus",
+  "texte": "Glanvill et More défendent la réalité des sorcières par des récits.",
+  "theme": "livres",
+  "lien": "documents/glanvill-saducismus"
+ },
+ "1718-hutchinson": {
+  "annee": 1718,
+  "date": "1718",
+  "titre": "Essai historique de Hutchinson",
+  "texte": "Un aumônier du roi fait l’histoire critique des procès.",
+  "theme": "livres",
+  "lien": "documents/hutchinson-essay"
+ },
+ "1736-abrogation": {
+  "annee": 1736,
+  "date": "1736",
+  "titre": "Abrogation de la loi de 1563",
+  "texte": "Le Parlement de Grande-Bretagne met fin au crime de sorcellerie.",
+  "theme": "proces"
+ },
+ "1776-sekien": {
+  "annee": 1776,
+  "date": "1776",
+  "titre": "Les yōkai de Sekien",
+  "texte": "Toriyama Sekien publie le Gazu hyakki yagyō.",
+  "theme": "savoirs",
+  "lien": "documents/gazu-hyakki-yagyo"
+ },
+ "1889-gyosai": {
+  "annee": 1889,
+  "date": "1889",
+  "titre": "Les démons de Gyōsai",
+  "texte": "Parution du Gyōsai hyakki gadan.",
+  "theme": "livres",
+  "lien": "documents/gyosai-hyakki-gadan"
  }
 }

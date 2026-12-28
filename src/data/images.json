@@ -2359,7 +2359,7 @@
   "doc": "dictionnaire-infernal",
   "vue": 21
  },
- "e/aguares": {
+ "e/agares": {
   "l": 760,
   "h": 801,
   "ls": 560,
@@ -2511,7 +2511,7 @@
   "doc": "dictionnaire-infernal",
   "vue": 136
  },
- "e/byleth": {
+ "e/beleth": {
   "l": 527,
   "h": 840,
   "ls": 477,
@@ -2583,7 +2583,7 @@
   "doc": "dictionnaire-infernal",
   "vue": 291
  },
- "e/forcas": {
+ "e/foras": {
   "l": 760,
   "h": 812,
   "ls": 560,
@@ -2599,7 +2599,7 @@
   "doc": "dictionnaire-infernal",
   "vue": 303
  },
- "e/gomory": {
+ "e/gremory": {
   "l": 698,
   "h": 840,
   "ls": 560,
@@ -3086,5 +3086,165 @@
   "hs": 361,
   "source": "https://iiif.wellcomecollection.org/image/V0025816/info.json",
   "credit": "Wellcome Collection, domaine public"
+ },
+ "d/ashley-book-magical-charms-10": {
+  "l": 1111,
+  "h": 1900,
+  "ls": 444,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 10
+ },
+ "d/ashley-book-magical-charms-116": {
+  "l": 1239,
+  "h": 1900,
+  "ls": 496,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 116
+ },
+ "d/ashley-book-magical-charms-16": {
+  "l": 1112,
+  "h": 1900,
+  "ls": 445,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 16
+ },
+ "d/ashley-book-magical-charms-4": {
+  "l": 1227,
+  "h": 1900,
+  "ls": 491,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 4
+ },
+ "d/ashley-book-magical-charms-64": {
+  "l": 1067,
+  "h": 1900,
+  "ls": 427,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 64
+ },
+ "d/ashley-book-magical-charms-68": {
+  "l": 1041,
+  "h": 1900,
+  "ls": 416,
+  "hs": 760,
+  "doc": "ashley-book-magical-charms",
+  "vue": 68
+ },
+ "d/gazu-hyakki-yagyo-0": {
+  "l": 1360,
+  "h": 1900,
+  "ls": 544,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 0
+ },
+ "d/gazu-hyakki-yagyo-11": {
+  "l": 1244,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 11
+ },
+ "d/gazu-hyakki-yagyo-16": {
+  "l": 1236,
+  "h": 1900,
+  "ls": 494,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 16
+ },
+ "d/gazu-hyakki-yagyo-17": {
+  "l": 1261,
+  "h": 1900,
+  "ls": 504,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 17
+ },
+ "d/gazu-hyakki-yagyo-23": {
+  "l": 1253,
+  "h": 1900,
+  "ls": 501,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 23
+ },
+ "d/gazu-hyakki-yagyo-9": {
+  "l": 1251,
+  "h": 1900,
+  "ls": 500,
+  "hs": 760,
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 9
+ },
+ "d/gyosai-hyakki-gadan-0": {
+  "l": 1159,
+  "h": 1900,
+  "ls": 464,
+  "hs": 760,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 0
+ },
+ "d/gyosai-hyakki-gadan-27": {
+  "l": 1500,
+  "h": 1318,
+  "ls": 560,
+  "hs": 492,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 27
+ },
+ "d/gyosai-hyakki-gadan-6": {
+  "l": 1500,
+  "h": 1325,
+  "ls": 560,
+  "hs": 495,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 6
+ },
+ "d/gyosai-hyakki-gadan-9": {
+  "l": 1500,
+  "h": 1327,
+  "ls": 560,
+  "hs": 495,
+  "doc": "gyosai-hyakki-gadan",
+  "vue": 9
+ },
+ "d/hutchinson-essay-10": {
+  "l": 1052,
+  "h": 1900,
+  "ls": 421,
+  "hs": 760,
+  "doc": "hutchinson-essay",
+  "vue": 10
+ },
+ "d/manuel-necromancie-munich-145": {
+  "l": 1248,
+  "h": 1900,
+  "ls": 499,
+  "hs": 760,
+  "doc": "manuel-necromancie-munich",
+  "vue": 145
+ },
+ "d/manuel-necromancie-munich-45": {
+  "l": 1264,
+  "h": 1900,
+  "ls": 506,
+  "hs": 760,
+  "doc": "manuel-necromancie-munich",
+  "vue": 45
+ },
+ "d/manuel-necromancie-munich-50": {
+  "l": 1282,
+  "h": 1900,
+  "ls": 513,
+  "hs": 760,
+  "doc": "manuel-necromancie-munich",
+  "vue": 50
  }
 }

@@ -734,5 +734,26 @@
    "savoir"
   ],
   "texte": "Charmes en jawi et enquête de Skeat au Selangor."
+ },
+ "north-berwick": {
+  "nom": "North Berwick",
+  "pays": "Royaume-Uni",
+  "lat": 56.058,
+  "lon": -2.719,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Les accusés de 1590-1591 situent dans son église l’assemblée où se serait tramée la perte du roi."
+ },
+ "tokyo": {
+  "nom": "Edo, aujourd’hui Tokyo",
+  "pays": "Japon",
+  "lat": 35.69,
+  "lon": 139.692,
+  "nature": [
+   "impression",
+   "savoir"
+  ],
+  "texte": "Sekien y publie ses yōkai au XVIIIe siècle, Gyōsai ses démons à l’ère Meiji."
  }
 }

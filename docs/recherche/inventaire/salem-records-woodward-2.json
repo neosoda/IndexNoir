@@ -1,0 +1,47 @@
+{
+ "type": "ia",
+ "piste": "Archives judiciaires de Salem",
+ "ia": "salemwitchcraft02woodrich",
+ "institution": "Internet Archive (University of California)",
+ "cote": "W. E. Woodward, Records of Salem Witchcraft",
+ "date": "1864",
+ "licence": "Domaine public (édition de 1864)",
+ "titre": "Records of Salem witchcraft, copied from the original documents",
+ "auteur": "Woodward, William Eliot, d. 1892",
+ "licence_declaree": "NOT_IN_COPYRIGHT",
+ "notice": "https://archive.org/details/salemwitchcraft02woodrich",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "metadata.json": {
+   "url": "https://archive.org/metadata/salemwitchcraft02woodrich",
+   "octets": 67281,
+   "sha256": "05b2a878ee74ea65216a067886c79a8209cd386f649d53e82fe0e2eea8a1a24d",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraft02woodrich.pdf": {
+   "url": "https://archive.org/download/salemwitchcraft02woodrich/salemwitchcraft02woodrich.pdf",
+   "octets": 14467323,
+   "sha256": "ebf90675c5d014ce47a855b216a779213d877d8893084977899c0c32c150b724",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraft02woodrich_dc.xml": {
+   "url": "https://archive.org/download/salemwitchcraft02woodrich/salemwitchcraft02woodrich_dc.xml",
+   "octets": 692,
+   "sha256": "8e83804ee510d86db48e6c6a7433b413fc9f8f2a5ca3a90bb2cad07367eab2b3",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraft02woodrich_djvu.txt": {
+   "url": "https://archive.org/download/salemwitchcraft02woodrich/salemwitchcraft02woodrich_djvu.txt",
+   "octets": 451805,
+   "sha256": "f86562dda2592cbbb260bcfa769251181546975b3c7ba40860872c18284de251",
+   "collecte_le": "2026-12-28"
+  },
+  "salemwitchcraft02woodrich_marc.xml": {
+   "url": "https://archive.org/download/salemwitchcraft02woodrich/salemwitchcraft02woodrich_marc.xml",
+   "octets": 3746,
+   "sha256": "c45e11f4b767de2f2f3cfebefc4968a6711f57f9005f7bdf511a1be584b4ad6a",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

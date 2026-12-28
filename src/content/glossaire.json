@@ -563,5 +563,55 @@
   "voir": [
    "documents/glanvill-saducismus"
   ]
+ },
+ "yokai": {
+  "terme": "Yōkai",
+  "definition": "Mot japonais pour les êtres et les phénomènes étranges : esprits, bêtes métamorphes, objets animés. Aucune traduction française ne le couvre.",
+  "voir": [
+   "documents/gazu-hyakki-yagyo",
+   "documents/gyosai-hyakki-gadan"
+  ]
+ },
+ "hyakki-yagyo": {
+  "terme": "Hyakki yagyō",
+  "definition": "La « parade nocturne des cent démons », motif japonais d’un défilé d’êtres étranges à la nuit.",
+  "voir": [
+   "documents/gazu-hyakki-yagyo"
+  ]
+ },
+ "kappa": {
+  "terme": "Kappa",
+  "definition": "Yōkai des cours d’eau, que Sekien nomme aussi kawatarō.",
+  "voir": [
+   "documents/gazu-hyakki-yagyo"
+  ]
+ },
+ "tengu": {
+  "terme": "Tengu",
+  "definition": "Être des montagnes japonaises, souvent mi-oiseau mi-homme.",
+  "voir": [
+   "documents/gazu-hyakki-yagyo"
+  ]
+ },
+ "nekomata": {
+  "terme": "Nekomata",
+  "definition": "Chat devenu yōkai, figuré chez Sekien.",
+  "voir": [
+   "documents/gazu-hyakki-yagyo"
+  ]
+ },
+ "preuve-spectrale": {
+  "terme": "Preuve spectrale",
+  "definition": "Témoignage sur l’apparition d’un accusé, visible du seul plaignant. Elle a pesé à Salem en 1692.",
+  "voir": [
+   "documents/records-salem"
+  ]
+ },
+ "piqure": {
+  "terme": "Piqûre",
+  "definition": "En Écosse, recherche sur le corps d’une « marque du diable » insensible, à l’aide d’une pointe. La base d’Édimbourg en relève la mention.",
+  "voir": [
+   "documents/newes-from-scotland"
+  ]
  }
 }

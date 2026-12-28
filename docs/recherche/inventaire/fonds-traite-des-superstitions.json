@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/bub_gb_RScWgf1234AC/manifest.json",
+ "pdf": "https://archive.org/download/bub_gb_RScWgf1234AC/bub_gb_RScWgf1234AC.pdf",
+ "notice": "https://archive.org/details/bub_gb_RScWgf1234AC",
+ "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "bub_gb_RScWgf1234AC_djvu.txt": {
+   "url": "https://archive.org/download/bub_gb_RScWgf1234AC/bub_gb_RScWgf1234AC_djvu.txt",
+   "octets": 1029658,
+   "sha256": "400b7bfe9a9e00ca60b404ed80a0061d8dbd91acfafbc8b14cda1012f27ac291",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/bub_gb_RScWgf1234AC/bub_gb_RScWgf1234AC.pdf",
+   "octets": 24029745,
+   "sha256": "d1fffe6812265fc7f788fbb6699c8e88c8a11b3357c437d8d8c4bd2055894cec",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/bub_gb_RScWgf1234AC/manifest.json",
+   "octets": 578102,
+   "sha256": "8cca978b47a56c2ce98ce5418c81e2316700b9b4fb2e6477a39423a0372b8ce7",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

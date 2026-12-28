@@ -9,7 +9,7 @@ from pathlib import Path
 
 T = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[3] / 'corpus' / 'textes'
 EA = 'https://www.esotericarchives.com/'
-PAGES = {n: f'solomon/{n}.htm' for n in ('goetia', 'theurgia', 'paulina', 'weyer', 'arbatel', 'heptamer', 'testamen', 'gv', 'grand')}
+PAGES = {n: f'solomon/{n}.htm' for n in ('goetia', 'theurgia', 'paulina', 'weyer', 'arbatel', 'heptamer', 'testamen', 'gv', 'grand', 'almadel')}
 # fichier local : (identifiant Internet Archive, suffixe du fichier voulu)
 IA = {
     'dico1863_djvu.xml': ('McGillLibrary-104434-147', '_djvu.xml'),

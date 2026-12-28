@@ -278,5 +278,61 @@
   "vue": 33,
   "image": "d/theatrum-chemicum-britannicum-33",
   "texte": "Maître, disciple, banderoles et colombe : l’alchimie comme don sous serment."
+ },
+ "ashley-10": {
+  "nom": "La figure de Daniel",
+  "famille": "Pentacles et sceaux",
+  "doc": "ashley-book-magical-charms",
+  "vue": 10,
+  "image": "d/ashley-book-magical-charms-10",
+  "texte": "Croix à plusieurs traverses dans un cadre, avec une légende latine protectrice."
+ },
+ "ashley-64": {
+  "nom": "Caractères copiés par Ashley",
+  "famille": "Alphabets et chiffres",
+  "doc": "ashley-book-magical-charms",
+  "vue": 64,
+  "image": "d/ashley-book-magical-charms-64",
+  "texte": "Plusieurs séries de signes anguleux présentés comme des caractères, avec des variantes."
+ },
+ "ashley-68": {
+  "nom": "Cercle contre le mal de tête",
+  "famille": "Cercles",
+  "doc": "ashley-book-magical-charms",
+  "vue": 68,
+  "image": "d/ashley-book-magical-charms-68",
+  "texte": "Cercle inscrit et croix, sous un titre latin qui le destine au mal de tête."
+ },
+ "manuel-necromancie-munich-45": {
+  "nom": "Cercle aux quatre directions",
+  "famille": "Cercles",
+  "doc": "manuel-necromancie-munich",
+  "vue": 45,
+  "image": "d/manuel-necromancie-munich-45",
+  "texte": "Couronne divisée en compartiments nommés d’après les points cardinaux, avec la place du maître au centre."
+ },
+ "manuel-necromancie-munich-50": {
+  "nom": "Pentagramme cerné de cercles",
+  "famille": "Cercles",
+  "doc": "manuel-necromancie-munich",
+  "vue": 50,
+  "image": "d/manuel-necromancie-munich-50",
+  "texte": "Étoile à cinq branches dans des cercles portant des noms et des signes."
+ },
+ "manuel-necromancie-munich-70": {
+  "nom": "Cercle des noms divins",
+  "famille": "Cercles",
+  "doc": "manuel-necromancie-munich",
+  "vue": 70,
+  "image": "d/manuel-necromancie-munich-70",
+  "texte": "Croix, noms d’archanges et noms divins disposés en triangle dans un double cercle."
+ },
+ "manuel-necromancie-munich-145": {
+  "nom": "Sceaux des anges planétaires",
+  "famille": "Pentacles et sceaux",
+  "doc": "manuel-necromancie-munich",
+  "vue": 145,
+  "image": "d/manuel-necromancie-munich-145",
+  "texte": "Signes linéaires à bouts bouclés, attribués par le texte à des anges et à des jours."
  }
 }

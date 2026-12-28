@@ -6,7 +6,7 @@ auteurs: []
 date: "XIXe-XXe siècle"
 annee: 1900
 type: "objet"
-collections: ["artefacts-objets","divination-astrologie"]
+collections: ["artefacts-objets", "divination-astrologie"]
 langues: []
 institution: "Metropolitan Museum of Art, New York"
 cote: "1991.452.3"
@@ -15,8 +15,8 @@ provenance: "Gift of Dr. and Mrs. Melvin A. Scharfman, 1991 ; Nigeria."
 resume: "Un support matériel d'une tradition yoruba de divination toujours vivante."
 images: []
 source: "https://www.metmuseum.org/art/collection/search/316337"
-droits: "Notice du musée consultée ; aucune image copiée ; vérifier les droits et usages culturels avant reproduction."
-assertions: [{"statut":"fait","texte":"Le Met identifie un plateau yoruba en bois et pigment."},{"statut":"fait","texte":"L'UNESCO a inscrit le système divinatoire Ifa en 2008."},{"statut":"interpretation","texte":"L'objet relève d'un système de savoir et de transmission, non de la démonologie européenne."}]
+droits: "Le Met ne place pas les images de cet objet en Open Access : aucune reproduction. Vérifié par l’API du musée."
+assertions: [{"statut": "fait", "texte": "Le Met identifie un plateau yoruba en bois et pigment."}, {"statut": "fait", "texte": "L'UNESCO a inscrit le système divinatoire Ifa en 2008."}, {"statut": "interpretation", "texte": "L'objet relève d'un système de savoir et de transmission, non de la démonologie européenne."}]
 biblio: []
 relations: []
 ---

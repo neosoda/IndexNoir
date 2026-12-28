@@ -75,8 +75,9 @@ Exception admise (décision du 28/12/2026) : les vues d'ouvrages anciens numéri
 | [Internet Archive](https://archive.org) | éditions anciennes | ouvert, IIIF |
 | [Biblissima](https://portail.biblissima.fr) | manuscrits médiévaux, notices | ouvert |
 | [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | les droits se lisent notice par notice : marque du domaine public sur Clm 849, « non commercial » sur la *Cautio criminalis* |
+| [Library of Congress, API](https://www.loc.gov) | fonds japonais en domaine public | ouvert avec `?fo=json` |
+| [Edinburgh DataShare](https://datashare.ed.ac.uk) | base des accusés d'Écosse | ouvert, CC BY 4.0 |
 | [Gallica](https://gallica.bnf.fr) | grimoires français, manuscrits | refuse la consultation automatique |
-| [Library of Congress](https://www.loc.gov) | démonologie | refuse la consultation automatique |
 | [HathiTrust](https://www.hathitrust.org) | éditions anciennes | refuse la consultation automatique |
 | [British Library](https://www.bl.uk) | manuscrits magiques | sans réponse lors de l'essai |
 | [Bodléienne](https://digital.bodleian.ox.ac.uk), [e-codices](https://www.e-codices.unifr.ch), [HAL](https://hal.science), [Persée](https://www.persee.fr) | manuscrits, recherche | site joignable, fonds à explorer |
@@ -92,12 +93,22 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 - Plusieurs numérisations d'Internet Archive n'indiquent aucun droit. L'ancienneté de l'ouvrage fonde la copie locale ; la fiche le dit.
 - Gallica, la British Library, le British Museum et la Library of Congress n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
 - Sans image à ce jour : le *Lemegeton* (British Library, Sloane), le *Tableau de l'inconstance* de Pierre de Lancre, et trois manuscrits de la Bibliothèque nationale de France (Italien 1524, Latin 17871, Français 24245), décrits d'après leurs notices et la recherche.
+- Le texte extrait par `traiter.py` (OCR des établissements, transcriptions participatives) n'est ni relu ni publié.
+- Les légendes du kodama et la traduction du japonais sont à faire relire par un japonisant.
 - Les biographies des vingt personnages ajoutés le 28/12/2026 reposent en partie sur des connaissances générales, non sur des ouvrages ouverts pendant la campagne. Les références modernes ajoutées à la bibliographie n'ont pas été lues : elles orientent, elles ne prouvent pas. Toutes n'ont pas pu être vérifiées dans un catalogue.
-- 51 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
-- 116 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
+- 54 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- 119 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - Entités : les résumés en français (apparence, pouvoirs, descriptions tirées de sources anglaises ou latines) ont été rédigés par une IA et n'ont pas été relus. La présence de chaque nom dans son texte a été contrôlée par programme, parfois sur un radical court ; le contenu des résumés ne l'a pas été.
 - Entités : le classement par catégorie et par tradition des notices du *Dictionnaire infernal* est déduit de mots-clés. 111 fiches ont une tradition « non précisée », et des erreurs de classement sont probables.
 - Entités : Budge, Lane et Thompson datent du XIXe siècle et de 1903. L'assyriologie et l'égyptologie ont changé depuis.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.
+
+## Entités : attestations multisources (28/12/2026)
+
+Les 34 fiches antérieures conservent leurs identifiants, notices et vues. Les nouvelles notices reposent sur des transcriptions d’éditions historiques consultées (Goetia 1916, Arbatel 1575, 1 Hénoch dans la traduction Martin de 1906), et non sur une nouvelle inspection des fac-similés. Une référence héritée reste identifiée comme telle. La période désigne la tradition textuelle ou l’édition citée, pas nécessairement la première attestation. Les formes et les fonctions sont des mots-clés documentaires, non des pouvoirs établis. Les variantes incertaines d’Hénoch restent à confronter, notamment Asaël/Azazel et Ramiel/Remeiel. Aucun visuel inédit n’est déclaré vérifié. La liste n’est pas un catalogue exhaustif des traditions.
+
+## Deuxième campagne : Lemegeton et Weyer (28/12/2026)
+
+Les folios cités sont ceux de la transcription de Sloane 3825 par Joseph H. Peterson, non des vues examinées dans le lecteur. Les noms et les données de classement sont relevés dans les textes historiques ; aucun passage, dessin ou traduction protégés de l’édition moderne n’est reproduit. Les homonymes provenant de catalogues différents sont distingués en fiches d’attestation, et liés lorsque leur nom coïncide. Gabriel reçoit une attestation supplémentaire explicitement limitée au rapprochement nominal. Les 48 ducs des quatre empereurs ont des notices brèves : aucune biographie ni attribution individuelle n’est inventée. Les 69 numéros de Weyer sont couverts par des références de paragraphe ; les numéros de Goetia et Weyer sont indépendants. Les 239 fiches ne constituent donc pas une affirmation de 239 identités surnaturelles distinctes.

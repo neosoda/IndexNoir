@@ -1,0 +1,23 @@
+{
+ "type": "url",
+ "piste": "Publications sur la magie médiévale",
+ "url": "https://ojs.lib.unideb.hu/classica/article/download/8017/7296",
+ "nom": "art-characters-picatrix.pdf",
+ "titre": "Characters and magic signs in the Picatrix",
+ "date": "2011",
+ "institution": "University of Debrecen",
+ "cote": "Characters and magic signs in the Picatrix",
+ "licence": "Accès libre (other-oa)",
+ "notice": "https://ojs.lib.unideb.hu/classica/article/download/8017/7296",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "art-characters-picatrix.pdf": {
+   "url": "https://ojs.lib.unideb.hu/classica/article/download/8017/7296",
+   "octets": 150621,
+   "sha256": "a9586a09beaf6d40398f311fc7ba84be23cd9c75d896da073d4b06c080afdba0",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

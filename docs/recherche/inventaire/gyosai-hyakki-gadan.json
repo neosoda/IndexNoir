@@ -1,0 +1,27 @@
+{
+ "type": "loc",
+ "piste": "Folklore japonais",
+ "notice": "https://www.loc.gov/item/2002536031/",
+ "institution": "Library of Congress",
+ "cote": "ND1059.K3 A4 1890",
+ "date": "1890",
+ "licence": "Domaine public ou sans restriction connue (Japanese Rare Book Collection)",
+ "titre": "Gyōsai hyakki gadan",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "0053101540A.pdf": {
+   "url": "https://tile.loc.gov/storage-services/public/asian/0053101540A/0053101540A.pdf",
+   "octets": 9822709,
+   "sha256": "42c6143cca0591c6bb02b883e03e849341a394e549d1900e05ba8ee4239b6045",
+   "collecte_le": "2026-12-28"
+  },
+  "notice.json": {
+   "url": "https://www.loc.gov/item/2002536031/?fo=json",
+   "octets": 83378,
+   "sha256": "a04b02d98a817919e76463578f23004b00905c6538e33ccfcec78dd9a21e8857",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

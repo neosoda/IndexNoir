@@ -34,18 +34,55 @@ def fiche(i, nom, **k):
             e[a] = v
     return e
 def atteste(i, source, **k):
-    E[i]['attestations'].append({'source': source, **{a: v for a, v in k.items() if v not in (None, '', [])}})
+    k = {a: v for a, v in k.items() if v not in (None, '', [])}
+    deja = next((a for a in E[i]['attestations'] if a['source'] == source), None) if i in base and source != 'dico' else None
+    if deja is None:
+        E[i]['attestations'].append({'source': source, **k})
+        return
+    if k.get('lecture') and deja.get('texte'):
+        return
+    if 'repere' in k and 'repere' in deja:
+        del k['repere']
+    deja.update(k)
 def libre(base, suffixe):
     return base if base not in E else f'{base}-{suffixe}'
 
-# ---------- 1. Les 34 fiches d'origine ----------
-initial = json.load(open(ICI / 'initial.json'))
-CAT = {'adramelech': 'demon'}
-TRAD = {'deumus': ['indienne', 'demonologie-chretienne'], 'behemoth': ['biblique', 'demonologie-chretienne'], 'moloch': ['biblique', 'demonologie-chretienne'], 'adramelech': ['biblique', 'demonologie-chretienne'], 'belial': ['biblique', 'demonologie-chretienne'], 'belzebuth': ['biblique', 'demonologie-chretienne'], 'asmodee': ['biblique', 'demonologie-chretienne'], 'mammon': ['biblique', 'demonologie-chretienne'], 'astaroth': ['biblique', 'demonologie-chretienne'], 'belphegor': ['biblique', 'demonologie-chretienne'], 'bael': ['biblique', 'demonologie-chretienne']}
-for i, x in initial.items():
-    e = fiche(i, x['nom'], variantes=x.get('variantes', []), traditions=TRAD.get(i, ['demonologie-chretienne']), nature=x['nature'], categorie='demon', commentaire=x['commentaire'])
+# ---------- 1. Les fiches déjà publiées (base.json), reprises avec leurs identifiants ----------
+base = json.load(open(ICI / 'base.json'))
+initial = {i: x for i, x in base.items() if 'notice' in x}  # les 34 notices relues sur le fac-similé
+CATEG = {'Esprits aériens': 'esprit', 'Esprits des grimoires': 'demon', 'Anges des heures': 'ange', 'Anges déchus': 'ange-dechu', 'Anges des altitudes': 'ange', 'Figures du Dictionnaire infernal': 'demon', 'Esprits olympiques': 'esprit', 'Anges et archanges': 'ange'}
+TRADS = {'Magie salomonienne': 'magie-medievale', 'Démonologie européenne (réception)': 'demonologie-chretienne', 'Apocalyptique juive ancienne (1 Hénoch)': 'juive-apocryphe', 'Magie savante de la Renaissance': 'occultisme-renaissance'}
+LUS = {'transcription': 'transcription', 'hérité': 'image'}
+def source_de(x):
+    if x['doc'] != 'lemegeton-sloane':
+        return {'goetia-1916': 'goetia', 'de-praestigiis-daemonum': 'weyer', 'dictionnaire-infernal': 'dico', 'livre-henoch-martin': 'henoch-martin', 'arbatel-1575': 'arbatel'}[x['doc']]
+    return next(k for k, m in (('theurgia', 'Theurgia'), ('paulina', 'Paulina'), ('almadel', 'Almadel')) if m in x['repere'])
+PUBLIE = {}  # (source, nom) -> identifiant déjà publié
+for i, x in base.items():
+    e = fiche(i, x['nom'], variantes=x.get('variantes', []), traditions=[TRADS[t] for t in x['traditions']], nature=x['nature'], categorie=CATEG[x['categorie']], commentaire=x['commentaire'])
     e['gravure'] = x.get('gravure', False); e['aspects'] = x.get('aspects', [])
-    atteste(i, 'dico', texte=x['notice'], langue='français', vue=x['vue'], lecture='image')
+    for k in ('attributs', 'periodes'):
+        if x.get(k): e[k] = x[k]
+    for r in x.get('relations', []):
+        e['relations'].append({'vers': r['vers'].removeprefix('entites/'), 'nature': r['nature'], 'statut': 'hypothese' if r['nature'].startswith('homonyme') else 'croyance'})
+    for q in x['sources']:
+        src = source_de(q)
+        for n in [x['nom'], *x.get('variantes', [])]:
+            PUBLIE.setdefault((src, nu(n)), i)
+        renvoi = {k: q[k] for k in ('edition', 'repere', 'url') if k in q}
+        if src == 'dico':
+            atteste(i, 'dico', texte=x['notice'], langue='français', vue=x['vue'], lecture='image', renvois=[renvoi])
+        else:
+            g = x.get('goetia') if src == 'goetia' else None
+            atteste(i, src, repere=q['repere'], vue=q.get('vue'), lecture=LUS[q['verification']], renvois=[renvoi],
+                    **({'numero': g['numero'], 'rang': g['rang'], 'legions': g['legions']} if g else {}))
+PUBLIE_GOETIA = {x['goetia']['numero']: i for i, x in base.items() if 'goetia' in x}
+# Tête du Dictionnaire infernal -> fiche de la Goetia déjà publiée.
+ALIAS = {}
+for l in tsv('goetia_fr.tsv'):
+    for n in (l[1], l[5]):
+        if n: ALIAS[nu(n)] = PUBLIE_GOETIA[int(l[0])]
+ALIAS['pruflas'] = PUBLIE[('weyer', 'pruflas')]
 
 # ---------- 2. Dictionnaire infernal ----------
 FAUTES = {'Azraél': 'Azraël', 'Azraïl': 'Azraïl'}
@@ -97,10 +134,12 @@ for n in charger():
     m = re.match(r'ou ([A-ZÉ][\w’\-]+)(?: ou ([A-ZÉ][\w’\-]+))?,? ', n['texte'])
     if m:
         var += [g for g in m.groups() if g]
-    deja = rattacher(nom, n['vue'])
+    deja = rattacher(nom, n['vue']) or ALIAS.get(nu(nom))
     if deja:
         dico_id[nu(nom)] = deja
         fiche(deja, nom, variantes=var)
+        if deja not in initial:
+            atteste(deja, 'dico', texte=propre(n['texte']), langue='français', vue=n['vue'], lecture='ocr')
         continue
     cat = 'collectif' if nom in COLLECTIFS else categorie(n['texte'])
     i = slug(nom)
@@ -113,7 +152,7 @@ for n in charger():
         dico_id.setdefault(nu(v), i)
 
 def cible_dico(cle):
-    return cle if cle in initial else dico_id.get(nu(cle))
+    return cle if cle in base else ALIAS.get(nu(cle)) or dico_id.get(nu(cle))
 
 # ---------- 3. Goetia ----------
 GOETIA = {}
@@ -122,12 +161,10 @@ manques = []
 for l in tsv('goetia_fr.tsv'):
     num, nom, rang, leg, _, cle, app, pou = l
     num = int(num)
-    i = cible_dico(cle) if cle else None
-    if cle and not i:
+    if cle and nu(cle) not in dico_id and nu(cle) not in ALIAS:
         manques.append(f'Goetia {num} {nom} : {cle} absent')
-    if not i:
-        i = libre(slug(nom), 'goetia')
-    e = fiche(i, nom if i not in E else E[i]['nom'], variantes=[nom], categorie='demon', traditions=['magie-medievale', 'demonologie-chretienne'], nature=f'{rang.capitalize()}')
+    i = PUBLIE_GOETIA[num]
+    e = fiche(i, E[i]['nom'], variantes=[nom], nature=rang.capitalize())
     atteste(i, 'goetia', repere=f'{num}{"er" if num == 1 else "e"} esprit', rang=rang, legions=int(leg), apparence=app, pouvoirs=pou, numero=num)
     GOETIA[num] = i
 
@@ -143,7 +180,7 @@ for nom, num in W.items():
     if b is None:
         manques.append(f'Weyer {nom} sans texte'); continue
     if num is None:
-        i = cible_dico(nom) or libre(slug(nom), 'weyer')
+        i = PUBLIE[('weyer', nu(nom))]
         fiche(i, nom, categorie='demon', traditions=['demonologie-chretienne'], nature='Grand prince et duc', variantes=['Busas'])
     else:
         i = GOETIA[num]
@@ -155,43 +192,48 @@ def mot(nom, texte):
     return nu(nom[:5]) in nu(texte)
 theu = (T / 'ea_theurgia.txt').read_text()
 for chef, rang, direc, sup, troupe, subs in tsv('theurgia.tsv'):
-    base = chef.split(' (')[0]
-    if not mot(base, theu):
-        manques.append(f'Theurgia {base} introuvable')
-    i = libre(slug(base), 'theurgia')
+    base_nom = chef.split(' (')[0]
+    if not mot(base_nom, theu):
+        manques.append(f'Theurgia {base_nom} introuvable')
+    i = PUBLIE.get(('theurgia', nu(base_nom))) or libre(slug(base_nom), 'theurgia')
     noms = [s.strip() for s in subs.split(',') if s.strip()]
     for s in noms:
         if not mot(s, theu):
-            manques.append(f'Theurgia {base} : {s} introuvable')
+            manques.append(f'Theurgia {base_nom} : {s} introuvable')
     dire = f', sous {sup}' if sup else ''
     res = f'{rang.capitalize()}{", direction : " + direc if direc else ""}{dire}. Troupe : {troupe}.'
-    e = fiche(i, base, categorie='esprit', traditions=['magie-medievale'], nature=f'{rang.capitalize()} aérien')
+    e = fiche(i, base_nom, categorie='esprit', traditions=['magie-medievale'], nature=f'{rang.capitalize()} aérien')
     e['subordonnes'] = [{'source': 'theurgia', 'noms': noms}] if noms else []
-    atteste(i, 'theurgia', repere=f'liste de {base}', rang=rang, resume=res)
+    atteste(i, 'theurgia', repere=f'liste de {base_nom}', rang=rang, resume=res)
 for chef, rang, direc, sup, troupe, subs in tsv('theurgia.tsv'):
     if sup:
-        i, j = slug(chef), next(k for k in E if E[k]['nom'] == sup)
-        i = i if 'theurgia' in [a['source'] for a in E[i]['attestations']] else i + '-theurgia'
+        ici = lambda n: PUBLIE.get(('theurgia', nu(n))) or next(k for k in E if E[k]['nom'] == n and any(a['source'] == 'theurgia' for a in E[k]['attestations']))
+        i, j = ici(chef.split(' (')[0]), ici(sup)
+        if any(r['vers'] == j for r in E[i]['relations']):
+            continue
         E[i]['relations'].append({'vers': j, 'nature': 'sert sous', 'statut': 'croyance'})
 
 # ---------- 6. Traditions diverses ----------
-textes = {k: nu(' '.join((T / f).read_text(errors='replace') for f in v['fichier'].split(','))) for k, v in SOURCES.items() if k != 'dico'}
+textes = {k: nu(' '.join((T / f).read_text(errors='replace') for f in v['fichier'].split(','))) for k, v in SOURCES.items() if k != 'dico' and v['fichier']}
 textes = {k: re.sub(r'\s+', ' ', v) for k, v in textes.items()}
 NAT = {'ange-dechu': 'Ange déchu'}
+RANGS = {}
 MEME = {'michael', 'gabriel', 'raphael', 'uriel'}  # figures que les textes nomment comme les mêmes archanges
 for i, nom, var, cat, trad, nat, src, rep, terme, desc in tsv('autres.tsv'):
     if nu(terme) not in textes[src]:
         manques.append(f'{src} : « {terme} » introuvable ({i})')
-    ident = i if i not in E else f'{i}-{src}'
+    publiee = PUBLIE.get(('henoch-martin' if src == 'henoch' else src, nu(nom)))
+    ident = publiee or (i if i not in E else f'{i}-{src}')
+    RANGS.setdefault(i, ident)
     fiche(ident, nom, variantes=[v for v in var.split(';') if v], categorie=cat, traditions=[trad], nature=nat)
     atteste(ident, src, repere=rep, resume=desc)
 # Hénoch et Heptameron désignent les mêmes archanges : on rattache les autres attestations.
 for i, src, rep, desc in [('michael', 'heptameron', 'Dimanche', 'Premier des trois anges du dimanche.'), ('raphael', 'heptameron', 'Mercredi', 'Premier ange du mercredi.'),
                           ('gabriel', 'heptameron', 'Lundi', 'Premier ange du lundi.'), ('uriel', 'heptameron', 'Samedi', 'Troisième ange du samedi.')]:
-    atteste(i, src, repere=rep, resume=desc)
+    atteste(RANGS[i], src, repere=rep, resume=desc)
 
 # ---------- 7. Sous-ordres déclarés par le Grand Grimoire ----------
-SOUS = {'lucifuge': ['bael', 'Aguarès', 'Marbas'], 'satanachia': ['Pruflas', 'amon', 'barbatos'], 'agliarept': ['buer', 'Gusoyn', 'Otis'], 'fleurety': ['bathin', 'Pursan', 'abigor'], 'sargatanas': ['Loray', 'Valafar', 'Forças'], 'nebiros': ['ipes', 'Nabérus', 'caacrinolaas']}
+SOUS = {'lucifuge': ['bael', 'Aguarès', 'Marbas'], 'satanachia': ['Pruflas', 'amon', 'barbatos'], 'agliarept': ['buer', 'Gusoyn', 'Otis'], 'fleurety': ['bathin', 'Pursan', 'abigor'], 'sargatanas': ['Leraje', 'Valafar', 'Forças'], 'nebiros': ['ipes', 'Nabérus', 'caacrinolaas']}
 for chef, l in SOUS.items():
     if chef not in E:
         continue
@@ -232,7 +274,9 @@ for e in ordre.values():
 # Gravures associées après examen de la page entière (gravures.tsv).
 for l in open(ICI / 'gravures.tsv'):
     if l.startswith('#'): continue
-    E[l.split('\t')[0]]['gravure'] = True
+    i = l.split('\t')[0]
+    if i in E: E[i]['gravure'] = True
+    else: manques.append(f'gravure {i} : fiche absente')
 # Règle typographique du site : le tiret cadratin des textes anciens est rendu par un demi-cadratin.
 ordre = json.loads(json.dumps(ordre, ensure_ascii=False).replace('\u2014', '\u2013'))
 # Apostrophe typographique dans les textes rédigés par le site.

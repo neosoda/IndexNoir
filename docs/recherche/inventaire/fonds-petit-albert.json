@@ -1,0 +1,27 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33016306",
+ "pdf": "https://iiif.wellcomecollection.org/pdf/b33016306",
+ "notice": "https://wellcomecollection.org/works/jzsk5sbz",
+ "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "licence_declaree": "",
+ "statut": "partiel",
+ "echecs": {
+  "texte.txt": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://iiif.wellcomecollection.org/pdf/b33016306",
+   "octets": 49804380,
+   "sha256": "83819e42a0f78f91f37d6ce77aa2ec98aeaf9836d8951aa34100fea99a2cbd14",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.wellcomecollection.org/presentation/v2/b33016306",
+   "octets": 521264,
+   "sha256": "1aa2aa5672c54cb0635060dbd13f2a62519316d44ab19466bf1f22bcb40e0243",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

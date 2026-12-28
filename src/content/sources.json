@@ -107,7 +107,8 @@
   "url": "https://www.esotericarchives.com/solomon/theurgia.htm",
   "edition": "Mss Sloane 3825 et apparentés",
   "droits": "Texte ancien du domaine public ; transcription et notes modernes de J. H. Peterson, citées et liées, non reproduites.",
-  "consulte": "2026-12-28"
+  "consulte": "2026-12-28",
+  "document": "lemegeton-sloane"
  },
  "goetia": {
   "titre": "Ars Goetia (Lemegeton, 1re partie)",
@@ -132,7 +133,8 @@
   "url": "https://www.esotericarchives.com/solomon/paulina.htm",
   "edition": "Mss Sloane 3825 et apparentés",
   "droits": "Texte ancien du domaine public ; transcription et notes modernes de J. H. Peterson, citées et liées, non reproduites.",
-  "consulte": "2026-12-28"
+  "consulte": "2026-12-28",
+  "document": "lemegeton-sloane"
  },
  "gv": {
   "titre": "Grimorium Verum",
@@ -157,6 +159,32 @@
   "edition": "Édition française",
   "droits": "Texte ancien du domaine public ; transcription et notes modernes de J. H. Peterson, citées et liées, non reproduites.",
   "consulte": "2026-12-28"
+ },
+ "henoch-martin": {
+  "titre": "Le Livre d’Hénoch, traduction François Martin",
+  "court": "Hénoch, trad. Martin",
+  "auteur": "Anonyme ; François Martin et collaborateurs",
+  "date": "trad. 1906 (texte ancien)",
+  "annee": -199,
+  "langue": "français (d’après le guèze)",
+  "url": "https://archive.org/details/lelivredhnoch00mart",
+  "edition": "Paris, Letouzey et Ané, 1906",
+  "droits": "Domaine public.",
+  "consulte": "2026-12-28",
+  "document": "livre-henoch-martin"
+ },
+ "almadel": {
+  "titre": "Ars Almadel (Lemegeton, 4e partie)",
+  "court": "Ars Almadel",
+  "auteur": "Anonyme",
+  "date": "manuscrits du XVIIe siècle",
+  "annee": 1650,
+  "langue": "anglais",
+  "url": "https://www.esotericarchives.com/solomon/almadel.htm",
+  "edition": "Sloane 3825",
+  "droits": "Texte ancien du domaine public ; transcription et notes modernes de J. H. Peterson, citées et liées, non reproduites.",
+  "consulte": "2026-12-28",
+  "document": "lemegeton-sloane"
  },
  "dico": {
   "titre": "Dictionnaire infernal, sixième édition",

@@ -50,6 +50,8 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
             <div><dt>Plus ancien texte relevé ici</dt><dd>{src(att[0].source.id).court}, {src(att[0].source.id).date}</dd></div>
             <div><dt>Fiche</dt><dd>{DOCUMENTATION[x.documentation]}{x.documentation === 'mention' && ' : la source ne donne guère plus que le nom'}</dd></div>
           </dl>
+          {x.aspects.length > 0 && <p><strong>Aspects rapportés :</strong> {x.aspects.join(', ')}.</p>}
+          {x.attributs.length > 0 && <p><strong>Attributions du texte :</strong> {x.attributs.join(', ')}.</p>}
           {x.commentaire && <><h2>Ce que l’on peut en dire</h2><p class="com">{x.commentaire}</p></>}
           {!im && <p class="outil">Aucune gravure associée à ce nom dans les ouvrages dépouillés.</p>}
         </div>
@@ -76,10 +78,11 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
             {a.pouvoirs && <p><b>Pouvoirs prêtés.</b> {a.pouvoirs}</p>}
             {a.texte && !(a.source.id === 'weyer' && latin) && <blockquote lang={LANGUES[a.langue ?? ''] ?? undefined}><p>« {coupe(a.texte)} »</p></blockquote>}
             <p class="outil note">
-              {a.source.id === 'weyer' && latin ? 'Texte latin et traduction ci-dessous. ' : a.lecture ? `${LECTURE[a.lecture]} ` : 'Résumé rédigé par le site d’après la source. '}
+              {a.source.id === 'weyer' && latin ? 'Texte latin et traduction ci-dessous. ' : a.lecture && a.texte ? `${LECTURE[a.lecture]} ` : a.lecture ? 'Référence relevée dans une transcription éditée ; description résumée par le site. ' : 'Résumé rédigé par le site d’après la source. '}
               {a.source.id === 'dico' && a.vue != null ? <a href={lienLecteur('dictionnaire-infernal', a.vue)}>Voir la page</a> : <a href={src(a.source.id).url}>Consulter la source</a>}
               {' · '}<a href={`/entites/corpus/${a.source.id}/`}>Autres noms de cet ouvrage</a>
             </p>
+            {a.renvois.length > 0 && <ul class="outil note">{a.renvois.map((r) => <li>{r.edition}, {r.repere}.{r.url && <> <a href={r.url}>Consulter le texte</a></>}</li>)}</ul>}
           </div>
         ))}
       </section>
@@ -125,6 +128,7 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
   section { border-top: 1px solid var(--color-filet); padding-bottom: 1.6rem; }
   .att { padding-top: 1.4rem; max-width: 46rem; } .att h3 { font-size: 1.3rem; } .att p { margin-top: 0.4rem; }
   .ref, .note { color: var(--color-brun); }
+  .att ul { list-style: none; padding: 0; margin-top: 0.4rem; overflow-wrap: anywhere; }
   blockquote { font-size: 1.16rem; line-height: 1.55; font-style: italic; margin-top: 0.6rem; overflow-wrap: anywhere; }
   .troupe { max-width: var(--mesure); margin-top: 0.6rem; overflow-wrap: anywhere; }
   .liens { list-style: none; padding: 0; } .liens li { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; align-items: baseline; padding-block: 0.4rem; } .liens a { font-family: var(--font-titre); font-size: 1.25rem; }

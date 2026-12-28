@@ -303,7 +303,10 @@
   "manuel-necromancie-munich": [
    7,
    70,
-   147
+   147,
+   45,
+   50,
+   145
   ],
   "arts-interdits-hartlieb": [
    4,
@@ -540,6 +543,31 @@
   ],
   "demon-singhalais": [
    0
+  ],
+  "ashley-book-magical-charms": [
+   4,
+   10,
+   16,
+   64,
+   68,
+   116
+  ],
+  "gazu-hyakki-yagyo": [
+   0,
+   9,
+   11,
+   16,
+   17,
+   23
+  ],
+  "gyosai-hyakki-gadan": [
+   0,
+   6,
+   9,
+   27
+  ],
+  "hutchinson-essay": [
+   10
   ]
  },
  "gravures_dictionnaire_infernal": {
@@ -840,7 +868,7 @@
     0.2708
    ]
   },
-  "aguares": {
+  "agares": {
    "vue": 23,
    "cadre": [
     0.5055,
@@ -903,7 +931,7 @@
     0.2484
    ]
   },
-  "byleth": {
+  "beleth": {
    "vue": 138,
    "cadre": [
     0.1731,
@@ -939,7 +967,7 @@
     0.2439
    ]
   },
-  "forcas": {
+  "foras": {
    "vue": 293,
    "cadre": [
     0.1346,
@@ -948,7 +976,7 @@
     0.246
    ]
   },
-  "gomory": {
+  "gremory": {
    "vue": 320,
    "cadre": [
     0.1435,
@@ -1111,10 +1139,10 @@
   "intaille-incantation": 249035,
   "tablette-gula": 321719,
   "amulette-bes": 243741,
-  "nesiamun-livre-morts": 550820,
-  "falnama-ali": 451017,
   "falnama-muhammad": 451016,
-  "coran-portatif-1785": 458905
+  "falnama-ali": 451017,
+  "coran-portatif-1785": 458905,
+  "nesiamun-livre-morts": 550820
  },
  "wellcome": {
   "portrait-dee": "V0001506",

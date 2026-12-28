@@ -93,6 +93,8 @@ const attestation = z.object({
   apparence: z.string().optional(),
   pouvoirs: z.string().optional(),
   resume: z.string().optional(),
+  /** Autres références relevées pour ce même ouvrage : édition, emplacement, adresse. */
+  renvois: z.array(z.object({ edition: z.string(), repere: z.string(), url: z.url().optional() })).default([]),
 });
 
 export const categories = ['demon', 'ange', 'ange-dechu', 'esprit', 'genie', 'divinite', 'fee', 'lutin', 'revenant', 'geant', 'creature', 'elementaire', 'collectif'] as const;
@@ -112,6 +114,8 @@ const entites = defineCollection({
     subordonnes: z.array(z.object({ source: reference('sources'), noms: z.array(z.string()) })).default([]),
     /** Commentaire historique relu, présent pour les fiches développées à la main. */
     commentaire: z.string().optional(),
+    attributs: z.array(z.string()).default([]),
+    periodes: z.array(z.string()).default([]),
     documentation: z.enum(['developpee', 'breve', 'mention']),
   }),
 });

@@ -1,0 +1,35 @@
+{
+ "type": "ia",
+ "piste": "Éditions historiques de Hopkins",
+ "ia": "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+ "institution": "Internet Archive (microfilm Witchcraft in Europe and America)",
+ "cote": "Londres, 1647",
+ "date": "1647",
+ "licence": "Texte de 1647 dans le domaine public ; droits du microfilm à vérifier",
+ "titre": "The Discovery of Witches in Answer to Severall Queries  1647: Iss 488",
+ "auteur": "Hopkins Matthew",
+ "notice": "https://archive.org/details/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "metadata.json": {
+   "url": "https://archive.org/metadata/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+   "octets": 15262,
+   "sha256": "6dca0b7b2e53ff5baf1b4ac2361b106d743e9bbe2bf5002d779201c61abafeb1",
+   "collecte_le": "2026-12-28"
+  },
+  "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488.pdf": {
+   "url": "https://archive.org/download/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488.pdf",
+   "octets": 9423942,
+   "sha256": "4061047599dfd02e1cbd2776985ba8cac27c08e117de399c198d0344eddb4357",
+   "collecte_le": "2026-12-28"
+  },
+  "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488_djvu.txt": {
+   "url": "https://archive.org/download/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488_djvu.txt",
+   "octets": 26864,
+   "sha256": "4159dce70b81a9eb06a52c6d663ba86f258fc796c45dae91cde4ae768d16cb79",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

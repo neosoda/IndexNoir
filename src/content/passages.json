@@ -791,5 +791,53 @@
    "Mais en comparant ces histoires avec d’autres qui prouvent qu’elles n’y vont qu’en esprit & en imagination, on peut avancer que tout ce qu’on raconte des sorciers & sorcieres, qui vont ou qui croyent aller au Sabat, n’est qu’illusion de la part du Diable & séduction de la part de ceux & celles qui s’imaginent voler & voyager, quoiqu’ils ne bougent de leurs places."
   ],
   "note": "Lu sur le fac-similé, pages 160 et 161 (la phrase passe d’une vue à la suivante) ; le s long est rendu par s."
+ },
+ "hopkins-querie-1": {
+  "doc": "hopkins-discovery-witches",
+  "vue": 2,
+  "titre": "La première objection faite à Hopkins",
+  "langue": "anglais",
+  "code": "en",
+  "original": [
+   "That he must needs be the greatest Witch, Sorcerer, and Wizzard himselfe, else hee could not doe it.",
+   "Answ. If Satans kingdome be divided against it selfe, how shall it stand?"
+  ],
+  "traduction": [
+   "Qu’il doit être lui-même le plus grand sorcier, enchanteur et magicien, sans quoi il ne pourrait pas le faire.",
+   "Réponse. Si le royaume de Satan est divisé contre lui-même, comment tiendra-t-il ?"
+  ],
+  "note": "Lu sur le fac-similé ; l’orthographe est conservée, le s long est rendu par s. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA."
+ },
+ "hopkins-querie-3": {
+  "doc": "hopkins-discovery-witches",
+  "vue": 2,
+  "titre": "D’où lui vient son savoir",
+  "langue": "anglais",
+  "code": "en",
+  "original": [
+   "From whence then proceeded this his skill? was it from his profound learning, or from much reading of learned Authors concerning that subject?",
+   "Answ. From neither of both, but from experience, which though it be meanly esteemed of, yet the surest and safest way to judge by."
+  ],
+  "traduction": [
+   "D’où lui est donc venue cette habileté ? De son profond savoir, ou de la lecture des auteurs savants sur ce sujet ?",
+   "Réponse. Ni de l’un ni de l’autre, mais de l’expérience qui, si peu qu’on l’estime, reste la voie la plus sûre pour juger."
+  ],
+  "note": "Lu sur le fac-similé ; l’orthographe est conservée, le s long est rendu par s. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA."
+ },
+ "sekien-kodama": {
+  "doc": "gazu-hyakki-yagyo",
+  "vue": 9,
+  "titre": "Le kodama",
+  "langue": "japonais",
+  "code": "ja",
+  "original": [
+   "木魅（こだま）",
+   "百年の樹には神ありてかたちをあらはすといふ。"
+  ],
+  "traduction": [
+   "Kodama.",
+   "On dit qu’un arbre de cent ans abrite une divinité qui y prend forme."
+  ],
+  "note": "Lu sur le fac-similé ; les kana anciens sont rendus sous leur forme actuelle. Lecture et traduction assistées par une IA, à faire relire par un japonisant."
  }
 }

@@ -74,6 +74,11 @@ for (const [n, l] of noms) {
   if (l.length > 1 && !l.every((a) => l.some((b) => a !== b && [...(entites[a].relations ?? []), ...(entites[b].relations ?? [])].some((r) => r.vers === a || r.vers === b)))) err.push(`nom « ${n} » porté par ${l.join(', ')} sans lien déclaré`);
 }
 
+// Couverture des deux catalogues numérotés : les 72 esprits de la Goetia et les 69 paragraphes de Weyer.
+const attestations = Object.values(entites).flatMap((e) => e.attestations);
+const couvre = (l, n, quoi) => { l.sort((a, b) => a - b); if (l.length !== n || l.some((v, i) => v !== i + 1)) err.push(`${quoi} : numéros manquants ou en double`); };
+couvre(attestations.filter((a) => a.source === 'goetia').map((a) => a.numero), 72, 'Goetia');
+couvre(attestations.filter((a) => a.source === 'weyer').flatMap((a) => (a.repere?.match(/§ (\d+)$/) ? [Number(a.repere.split('§ ')[1])] : [])), 69, 'Weyer');
 console.log(`${Object.keys(entites).length} entités contrôlées.`);
 console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length} images contrôlés.`);
 if (err.length) { console.error(`${err.length} défauts :\n${[...new Set(err)].slice(0, 60).join('\n')}`); process.exit(1); }
