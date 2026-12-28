@@ -436,6 +436,42 @@
    "documents/intaille-incantation"
   ]
  },
+ "falnama": {
+  "terme": "Falnama",
+  "definition": "Livre de présages illustré, documenté notamment dans l'Iran du XVIe siècle. Il relève de traditions divinatoires propres à ce contexte.",
+  "voir": [
+   "documents/falnama-ali",
+   "documents/falnama-muhammad"
+  ]
+ },
+ "pustaha": {
+  "terme": "Pustaha",
+  "definition": "Livre de savoirs rituels des Batak de Sumatra, souvent fait d'un support végétal plié en accordéon.",
+  "voir": [
+   "documents/pustaha-toba-batak"
+  ]
+ },
+ "opon-ifa": {
+  "terme": "Opon Ifa",
+  "definition": "Plateau employé dans le système de divination Ifa des communautés yoruba. Il ne relève pas de la démonologie chrétienne.",
+  "voir": [
+   "documents/opon-ifa"
+  ]
+ },
+ "datu": {
+  "terme": "Datu",
+  "definition": "Spécialiste de la transmission des savoirs religieux, rituels et pratiques dans le contexte Toba Batak.",
+  "voir": [
+   "documents/pustaha-toba-batak"
+  ]
+ },
+ "livre-des-morts": {
+  "terme": "Livre des morts",
+  "definition": "Nom moderne d'un corpus de textes funéraires égyptiens, dont les sélections et l'agencement varient selon les exemplaires.",
+  "voir": [
+   "documents/nesiamun-livre-morts"
+  ]
+ },
  "armee-furieuse": {
   "terme": "Armée furieuse",
   "etymologie": "allemand « wütendes Heer »",

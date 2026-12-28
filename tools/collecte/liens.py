@@ -21,6 +21,13 @@ def req(url, methode="GET"):
 SANS_MANIFESTE_COMPLET = {
     "astromagia-vatican": "https://digi.vatlib.it/mss/detail/Reg.lat.1283.pt.A",
     "schicksalsbuch": "https://digi.ub.uni-heidelberg.de/diglit/cpg832",
+    "manuel-necromancie-munich": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00037155-2",
+    "cautio-criminalis-spee": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10393952-7",
+    "arts-interdits-hartlieb": "https://digi.ub.uni-heidelberg.de/diglit/cpg478",
+    "arbatel-1575": "https://www.e-rara.ch/bau_1/content/titleinfo/2475456",
+    "aurora-consurgens": "https://www.e-codices.unifr.ch/en/list/one/zbz/Ms-Rh-0172",
+    "kitab-al-bulhan": "https://digital.bodleian.ox.ac.uk/objects/5c9da286-6a02-406c-b990-0896b8ddbbb0/",
+    "codex-borgia": "https://digi.vatlib.it/mss/detail/Borg.mess.1",
 }
 
 

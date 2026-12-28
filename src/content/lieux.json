@@ -450,6 +450,169 @@
   ],
   "texte": "Offray aîné y imprime le Grand Grimoire, vendu sous le nom du pape Honorius."
  },
+ "augsbourg": {
+  "nom": "Augsbourg",
+  "pays": "Allemagne",
+  "lat": 48.371,
+  "lon": 10.898,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Le manuscrit de Heidelberg du traité de Hartlieb contre les arts interdits y est copié vers 1465."
+ },
+ "sulzbach": {
+  "nom": "Sulzbach",
+  "pays": "Allemagne",
+  "lat": 49.501,
+  "lon": 11.746,
+  "nature": [
+   "impression"
+  ],
+  "texte": "La Kabbala denudata y paraît en 1677. La Cautio criminalis y est réimprimée en 1695."
+ },
+ "francfort": {
+  "nom": "Francfort-sur-le-Main",
+  "pays": "Allemagne",
+  "lat": 50.111,
+  "lon": 8.682,
+  "nature": [
+   "impression"
+  ],
+  "texte": "L’Astronomia magna de Paracelse y est imprimée en 1571."
+ },
+ "altona": {
+  "nom": "Altona",
+  "pays": "Allemagne",
+  "lat": 53.55,
+  "lon": 9.935,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Les Figures secrètes des Rose-Croix y paraissent entre 1785 et 1788."
+ },
+ "naples": {
+  "nom": "Naples",
+  "pays": "Italie",
+  "lat": 40.852,
+  "lon": 14.268,
+  "nature": [
+   "impression",
+   "savoir"
+  ],
+  "texte": "Della Porta y publie en 1589 la version en vingt livres de sa Magie naturelle."
+ },
+ "haguenau": {
+  "nom": "Haguenau",
+  "pays": "France",
+  "lat": 48.816,
+  "lon": 7.79,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Thomas Anshelm y imprime en 1517 le De arte cabalistica de Reuchlin."
+ },
+ "mayence": {
+  "nom": "Mayence",
+  "pays": "Allemagne",
+  "lat": 49.992,
+  "lon": 8.247,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Lieu que porte la page de titre d’un Enchiridion du pape Léon daté de 1633, date que son contenu dément."
+ },
+ "madrid": {
+  "nom": "Madrid",
+  "pays": "Espagne",
+  "lat": 40.417,
+  "lon": -3.704,
+  "nature": [
+   "impression"
+  ],
+  "texte": "On y réimprime en 1820 la relation de l’autodafé de Logroño, et en 1873 une compilation des Index espagnols."
+ },
+ "logrono": {
+  "nom": "Logroño",
+  "pays": "Espagne",
+  "lat": 42.462,
+  "lon": -2.445,
+  "nature": [
+   "proces"
+  ],
+  "texte": "L’autodafé de novembre 1610 y juge des personnes accusées de sorcellerie."
+ },
+ "marseille": {
+  "nom": "La Sainte-Baume et Aix",
+  "pays": "France",
+  "lat": 43.34,
+  "lon": 5.78,
+  "nature": [
+   "proces"
+  ],
+  "texte": "L’affaire Gaufridy, racontée par Michaelis, commence par des exorcismes à la Sainte-Baume en 1610."
+ },
+ "salem": {
+  "nom": "Salem",
+  "pays": "États-Unis",
+  "lat": 42.52,
+  "lon": -70.895,
+  "nature": [
+   "proces"
+  ],
+  "texte": "Les poursuites de 1692 y sont suivies de controverses imprimées, dont le livre de Robert Calef."
+ },
+ "berlin": {
+  "nom": "Berlin",
+  "pays": "Allemagne",
+  "lat": 52.52,
+  "lon": 13.405,
+  "nature": [
+   "impression",
+   "conservation"
+  ],
+  "texte": "Parthey y édite en 1866 deux papyrus magiques grecs des musées. La première édition de la Pistis Sophia y paraît en 1851."
+ },
+ "zurich": {
+  "nom": "Zurich",
+  "pays": "Suisse",
+  "lat": 47.374,
+  "lon": 8.541,
+  "nature": [
+   "conservation"
+  ],
+  "texte": "La Zentralbibliothek conserve un manuscrit de l’Aurora consurgens."
+ },
+ "oxford": {
+  "nom": "Oxford",
+  "pays": "Royaume-Uni",
+  "lat": 51.752,
+  "lon": -1.258,
+  "nature": [
+   "conservation",
+   "savoir"
+  ],
+  "texte": "La Bodleian Library conserve le Kitab al-Bulhan et le manuscrit d’Hénoch traduit par Laurence."
+ },
+ "vatican": {
+  "nom": "Vatican",
+  "pays": "Vatican",
+  "lat": 41.905,
+  "lon": 12.454,
+  "nature": [
+   "conservation"
+  ],
+  "texte": "La Bibliothèque apostolique conserve le Codex Borgia."
+ },
+ "puebla": {
+  "nom": "Puebla-Tlaxcala",
+  "pays": "Mexique",
+  "lat": 19.042,
+  "lon": -98.197,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Région d’origine que la Bibliothèque vaticane donne au Codex Borgia."
+ },
  "reutlingen": {
   "nom": "Reutlingen",
   "pays": "Allemagne",
@@ -510,27 +673,6 @@
    "savoir"
   ],
   "texte": "Menghi y publie son Fouet des démons en 1577."
- },
- "berlin": {
-  "nom": "Berlin",
-  "pays": "Allemagne",
-  "lat": 52.52,
-  "lon": 13.405,
-  "nature": [
-   "impression"
-  ],
-  "texte": "Première édition de la Pistis Sophia, 1851."
- },
- "oxford": {
-  "nom": "Oxford",
-  "pays": "Royaume-Uni",
-  "lat": 51.752,
-  "lon": -1.258,
-  "nature": [
-   "savoir",
-   "conservation"
-  ],
-  "texte": "La Bodléienne conserve le manuscrit d’Hénoch traduit par Laurence."
  },
  "geneve": {
   "nom": "Genève",

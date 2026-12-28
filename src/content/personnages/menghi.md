@@ -1,15 +1,14 @@
 ---
 nom: "Girolamo Menghi"
-tri: "Menghi"
-dates: "1529-1609"
-naissance: 1529
+tri: "Menghi, Girolamo"
+dates: "Mort vers 1609"
 mort: 1609
-role: "Franciscain et exorciste"
-resume: "Auteur des manuels d’exorcisme les plus diffusés d’Italie avant le rituel romain."
-lieux: ["bologne"]
-assertions: [{"statut": "fait", "texte": "Il publie le *Flagellum daemonum* à Bologne en 1577."}]
-biblio: ["mora-1991"]
-relations: [{"vers": "personnages/del-rio", "nature": "contemporain de"}]
+role: "Franciscain exorciste"
+resume: "Auteur de recueils d’exorcismes très réimprimés."
+lieux: ["venise", "bologne"]
+assertions: [{"statut": "croyance", "texte": "Les exorcismes qu’il publie doivent chasser les démons."}, {"statut": "fait", "texte": "Il publie le *Flagellum daemonum* à Bologne en 1577."}]
+biblio: ["clark-1997", "mora-1991"]
+relations: [{"vers": "documents/flagellum-daemonum", "nature": "auteur de"}, {"vers": "personnages/del-rio", "nature": "contemporain de"}]
 ---
 
-Franciscain de l’Observance, Menghi fait de l’exorcisme une spécialité écrite, avec ses règles et ses recettes.
+Menghi publie des manuels d’exorcisme à la fin du XVIe siècle. Leur succès dure, puis l’Église leur préfère le Rituel romain.

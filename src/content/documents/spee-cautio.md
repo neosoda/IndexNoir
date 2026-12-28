@@ -19,7 +19,7 @@ source: "https://archive.org/details/per_witchcraft-in-europe-and-america_spee-f
 droits: "Œuvre du domaine public. Numérisation d’un microfilm, sans licence déclarée, diffusée par Internet Archive."
 assertions: [{"statut": "fait", "texte": "La première édition ne nomme pas son auteur : « un théologien orthodoxe incertain »."}, {"statut": "fait", "texte": "L’auteur dit avoir souvent eu affaire à des accusés dans leurs prisons."}, {"statut": "fait", "texte": "Il affirme qu’il existe des sorciers, mais refuse de croire que tous ceux qui sont partis en cendres l’étaient."}, {"statut": "fait", "texte": "Il cite Rémy, del Río et Bodin parmi les auteurs de la thèse commune."}]
 biblio: ["spee-hellyer-2003", "levack-1987"]
-relations: [{"vers": "documents/daemonolatreia", "nature": "met en doute les certitudes de"}, {"vers": "documents/disquisitiones-magicae", "nature": "répond à"}, {"vers": "documents/demonomanie-des-sorciers", "nature": "conteste la méthode de"}, {"vers": "documents/monde-enchante", "nature": "précède la critique de"}]
+relations: [{"vers": "documents/daemonolatreia", "nature": "met en doute les certitudes de"}, {"vers": "documents/disquisitiones-magicae", "nature": "répond à"}, {"vers": "documents/demonomanie-des-sorciers", "nature": "conteste la méthode de"}, {"vers": "documents/monde-enchante", "nature": "précède la critique de"}, {"vers": "documents/cautio-criminalis-spee", "nature": "première édition, à comparer avec"}]
 ---
 
 ## Contexte

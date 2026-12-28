@@ -19,7 +19,7 @@ source: "https://archive.org/details/bookenochprophe00laurgoog"
 droits: "Œuvre du domaine public. Numérisation Google Books d’un exemplaire de Harvard, diffusée par Internet Archive."
 assertions: [{"statut": "fait", "texte": "La traduction est faite sur un manuscrit éthiopien de la bibliothèque Bodléienne."}, {"statut": "fait", "texte": "Le livre n’a été conservé en entier qu’en guèze ; des fragments araméens ont été trouvés à Qumrân."}, {"statut": "croyance", "texte": "Des anges descendus sur terre auraient enseigné aux humains les armes, les fards et les enchantements."}]
 biblio: ["nickelsburg-2001"]
-relations: [{"vers": "documents/rouleau-ethiopien", "nature": "même tradition écrite éthiopienne que"}, {"vers": "documents/dictionnaire-infernal", "nature": "nourrit la liste des anges déchus de"}]
+relations: [{"vers": "documents/rouleau-ethiopien", "nature": "même tradition écrite éthiopienne que"}, {"vers": "documents/dictionnaire-infernal", "nature": "nourrit la liste des anges déchus de"}, {"vers": "documents/livre-henoch-martin", "nature": "autre traduction que"}]
 ---
 
 ## Contexte

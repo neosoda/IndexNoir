@@ -1,5 +1,5 @@
 ---
-titre: "Des sorcières et des devineresses"
+titre: "Des sorcières et des devineresses, exemplaire de Boston"
 titre_original: "De laniis et phitonicis mulieribus"
 auteur: "Ulrich Molitor"
 auteurs: ["molitor"]
@@ -19,7 +19,7 @@ source: "https://archive.org/details/delamiisetphiton00moli"
 droits: "Domaine public. Numérisation de la Boston Public Library, marque du domaine public."
 assertions: [{"statut": "fait", "texte": "La lettre de dédicace est datée de Constance, le 10 janvier 1489."}, {"statut": "fait", "texte": "Une notice jointe à l’exemplaire attribue l’impression à Johann Otmar, à Reutlingen."}, {"statut": "interpretation", "texte": "Selon cette notice, l’auteur juge illusoires la plupart des pouvoirs prêtés aux sorcières, mais veut qu’elles soient mises à mort pour leur apostasie."}, {"statut": "croyance", "texte": "Les images montrent des croyances discutées dans le texte, pas des faits observés."}]
 biblio: ["zika-2007", "behringer-2004"]
-relations: [{"vers": "documents/malleus-maleficarum", "nature": "écrit deux ans après"}, {"vers": "documents/geiler-emeis", "nature": "mêmes thèmes prêchés à Strasbourg"}, {"vers": "documents/sorcieres-baldung", "nature": "avant les sorcières de"}]
+relations: [{"vers": "documents/malleus-maleficarum", "nature": "écrit deux ans après"}, {"vers": "documents/geiler-emeis", "nature": "mêmes thèmes prêchés à Strasbourg"}, {"vers": "documents/sorcieres-baldung", "nature": "avant les sorcières de"}, {"vers": "documents/sorcieres-molitor", "nature": "autre numérisation, exemplaire différent de"}]
 ---
 
 ## Contexte

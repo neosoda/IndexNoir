@@ -10,8 +10,8 @@ On entre par un grimoire en trois dimensions, posé sur une table. Ses pages mè
 
 ## Contenu
 
-- 125 documents, 63 personnages, 34 entités, 35 sceaux et symboles, 70 entrées de glossaire
-- 5 dossiers d'enquête, 72 dates, 58 lieux
+- 169 documents, 76 personnages, 34 entités, 35 sceaux et symboles, 75 entrées de glossaire
+- 5 dossiers d'enquête, 84 dates, 72 lieux
 - lecteur IIIF avec transcription et traduction en regard, comparateur, atlas, graphe des relations, recherche intégrale
 - carnet de recherche conservé dans le navigateur, export BibTeX et RIS
 

@@ -20,7 +20,7 @@ source: "https://archive.org/details/hin-wel-all-00002388-001"
 droits: "Œuvre du domaine public. Images ProQuest Early European Books (exemplaire Wellcome), affichées depuis Internet Archive, sans copie locale."
 assertions: [{"statut": "fait", "texte": "La page de titre porte Bologne, Giovanni Rossi, 1577, avec la permission de la curie épiscopale et de l’Inquisition."}, {"statut": "croyance", "texte": "Des formules et des bénédictions chasseraient les démons et déferaient les maléfices."}]
 biblio: ["mora-1991"]
-relations: [{"vers": "documents/compendium-maleficarum", "nature": "même milieu de la Contre-Réforme que"}, {"vers": "documents/diables-de-loudun", "nature": "les pratiques discutées à"}]
+relations: [{"vers": "documents/compendium-maleficarum", "nature": "même milieu de la Contre-Réforme que"}, {"vers": "documents/diables-de-loudun", "nature": "les pratiques discutées à"}, {"vers": "documents/flagellum-daemonum", "nature": "édition de Bologne, à comparer avec"}]
 ---
 
 ## Contexte

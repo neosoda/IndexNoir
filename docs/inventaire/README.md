@@ -26,13 +26,13 @@ python3 tools/collecte/moisson.py
 
 ## À traiter en priorité
 
+Une autre campagne, fusionnée le même jour, a déjà intégré des ouvrages présents dans `pistes.jsonl` (voir [son compte rendu](../recherche/2026-12-28-campagne.md)). Comparer avec `src/data/provenance.json` avant d’ajouter.
+
 | Piste | Pourquoi | Où |
 | --- | --- | --- |
+| Kircher, *Mundus subterraneus* | science et merveilles | Internet Archive |
+| *Raziel* (1701) | kabbale pratique juive | à chercher, à vérifier vue par vue |
 | Nider, *Formicarius*, édition de 1602 | source du XVe siècle sur les premières chasses | Internet Archive, `bub_gb_Wc9WEqgqjZQC` |
-| *Geheime Figuren der Rosenkreuzer*, Altona, 1785-1788 | planches rosicruciennes | Internet Archive, `Geheime-Figuren-der-Rosenkreuzer_3-Hefte_Altona-1785-1788` |
-| Kircher, *Mundus subterraneus* ; Della Porta, *Magia naturalis* | magie naturelle | Internet Archive |
-| *Kabbala denudata* ; *Raziel* (1701) | kabbale chrétienne et juive | à chercher, à vérifier vue par vue |
-| Cotton et Increase Mather | Salem | Internet Archive, Library of Congress |
 | Flamel, traduction anglaise de 1624 | comparaison avec l'édition de 1612 | à localiser |
 | Autres manuscrits éthiopiens et arabes, séries de talismans chinois et de gouaches de Sri Lanka | la Wellcome en conserve d'autres | `pistes.jsonl` |
 | Autres exemplaires d'Indagine | départager date et imprimeur | à localiser |
