@@ -83,3 +83,5 @@ Le lecteur dépend des serveurs IIIF. Internet Archive répond parfois par une e
 ## Versions imposées
 
 `overrides`, dans `package.json`, remplace des versions vulnérables que deux outils de fabrication réclament encore : `css-select`, `css-what` et `domutils` pour svgo 4.1.0 (tiré par Astro), `glob` pour caporal 0.0.10 (tiré par `@gltf-transform/cli`). Quand ces outils auront suivi, retirer l'entrée correspondante, puis lancer `npm install` et `npm audit`. Ne pas lancer `npm audit fix --force` : la commande ferait reculer Astro en version 5.
+
+`pagefind` est figé en 1.5.2. Le programme de la version 1.6.0 exige un processeur avec AVX2, que le serveur Coolify n'a pas (Pentium Gold G6500T) : la construction s'y arrête sans message. Avant toute montée de version, l'essayer sur ce serveur.
