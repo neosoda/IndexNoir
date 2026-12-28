@@ -23,6 +23,14 @@
   "doc": "amphitheatrum-khunrath",
   "vue": 8
  },
+ "d/amulette-tibetaine-0": {
+  "l": 1413,
+  "h": 1900,
+  "ls": 560,
+  "hs": 753,
+  "doc": "amulette-tibetaine",
+  "vue": 0
+ },
  "d/apologie-naude-7": {
   "l": 1120,
   "h": 1900,
@@ -110,6 +118,86 @@
   "hs": 703,
   "doc": "atalanta-fugiens",
   "vue": 8
+ },
+ "d/bandelette-justice-1": {
+  "l": 625,
+  "h": 1900,
+  "ls": 250,
+  "hs": 760,
+  "doc": "bandelette-justice",
+  "vue": 1
+ },
+ "d/bandelette-justice-4": {
+  "l": 625,
+  "h": 1900,
+  "ls": 250,
+  "hs": 760,
+  "doc": "bandelette-justice",
+  "vue": 4
+ },
+ "d/budge-egyptian-magic-140": {
+  "l": 1281,
+  "h": 1900,
+  "ls": 512,
+  "hs": 760,
+  "doc": "budge-egyptian-magic",
+  "vue": 140
+ },
+ "d/budge-egyptian-magic-8": {
+  "l": 1263,
+  "h": 1900,
+  "ls": 505,
+  "hs": 760,
+  "doc": "budge-egyptian-magic",
+  "vue": 8
+ },
+ "d/calmet-apparitions-201": {
+  "l": 1042,
+  "h": 1900,
+  "ls": 417,
+  "hs": 760,
+  "doc": "calmet-apparitions",
+  "vue": 201
+ },
+ "d/calmet-apparitions-204": {
+  "l": 1042,
+  "h": 1900,
+  "ls": 417,
+  "hs": 760,
+  "doc": "calmet-apparitions",
+  "vue": 204
+ },
+ "d/calmet-apparitions-205": {
+  "l": 1042,
+  "h": 1900,
+  "ls": 417,
+  "hs": 760,
+  "doc": "calmet-apparitions",
+  "vue": 205
+ },
+ "d/calmet-apparitions-9": {
+  "l": 1042,
+  "h": 1900,
+  "ls": 417,
+  "hs": 760,
+  "doc": "calmet-apparitions",
+  "vue": 9
+ },
+ "d/cardan-metoposcopie-0": {
+  "l": 1166,
+  "h": 1900,
+  "ls": 466,
+  "hs": 760,
+  "doc": "cardan-metoposcopie",
+  "vue": 0
+ },
+ "d/cardan-metoposcopie-30": {
+  "l": 1248,
+  "h": 1900,
+  "ls": 499,
+  "hs": 760,
+  "doc": "cardan-metoposcopie",
+  "vue": 30
  },
  "d/christian-astrology-11": {
   "l": 1298,
@@ -495,6 +583,14 @@
   "doc": "de-praestigiis-daemonum",
   "vue": 464
  },
+ "d/demon-singhalais-0": {
+  "l": 1181,
+  "h": 1900,
+  "ls": 472,
+  "hs": 760,
+  "doc": "demon-singhalais",
+  "vue": 0
+ },
  "d/demonomanie-des-sorciers-10": {
   "l": 1254,
   "h": 1800,
@@ -575,6 +671,30 @@
   "doc": "dogme-et-rituel",
   "vue": 8
  },
+ "d/dore-superstitions-4": {
+  "l": 1169,
+  "h": 1900,
+  "ls": 468,
+  "hs": 760,
+  "doc": "dore-superstitions",
+  "vue": 4
+ },
+ "d/dore-superstitions-450": {
+  "l": 1169,
+  "h": 1900,
+  "ls": 468,
+  "hs": 760,
+  "doc": "dore-superstitions",
+  "vue": 450
+ },
+ "d/dore-superstitions-78": {
+  "l": 1257,
+  "h": 1900,
+  "ls": 503,
+  "hs": 760,
+  "doc": "dore-superstitions",
+  "vue": 78
+ },
  "d/douze-clefs-21": {
   "l": 1168,
   "h": 1800,
@@ -631,6 +751,14 @@
   "doc": "dragon-rouge",
   "vue": 62
  },
+ "d/enoch-laurence-5": {
+  "l": 1091,
+  "h": 1900,
+  "ls": 436,
+  "hs": 760,
+  "doc": "enoch-laurence",
+  "vue": 5
+ },
  "d/etteilla-tablette-8": {
   "l": 1165,
   "h": 1800,
@@ -647,6 +775,14 @@
   "doc": "etteilla-tarot",
   "vue": 1
  },
+ "d/evangiles-quenouilles-6": {
+  "l": 1119,
+  "h": 1900,
+  "ls": 448,
+  "hs": 760,
+  "doc": "evangiles-quenouilles",
+  "vue": 6
+ },
  "d/fama-fraternitatis-4": {
   "l": 1077,
   "h": 1800,
@@ -654,6 +790,30 @@
   "hs": 760,
   "doc": "fama-fraternitatis",
   "vue": 4
+ },
+ "d/flamel-figures-2": {
+  "l": 1269,
+  "h": 1900,
+  "ls": 508,
+  "hs": 760,
+  "doc": "flamel-figures",
+  "vue": 2
+ },
+ "d/flamel-figures-50": {
+  "l": 1204,
+  "h": 1900,
+  "ls": 482,
+  "hs": 760,
+  "doc": "flamel-figures",
+  "vue": 50
+ },
+ "d/flamel-figures-79": {
+  "l": 1204,
+  "h": 1900,
+  "ls": 482,
+  "hs": 760,
+  "doc": "flamel-figures",
+  "vue": 79
  },
  "d/fourth-book-heptameron-64": {
   "l": 1400,
@@ -670,6 +830,54 @@
   "hs": 709,
   "doc": "fourth-book-heptameron",
   "vue": 96
+ },
+ "d/geiler-emeis-0": {
+  "l": 1214,
+  "h": 1900,
+  "ls": 486,
+  "hs": 760,
+  "doc": "geiler-emeis",
+  "vue": 0
+ },
+ "d/geiler-emeis-103": {
+  "l": 1220,
+  "h": 1900,
+  "ls": 488,
+  "hs": 760,
+  "doc": "geiler-emeis",
+  "vue": 103
+ },
+ "d/geiler-emeis-69": {
+  "l": 1216,
+  "h": 1900,
+  "ls": 486,
+  "hs": 760,
+  "doc": "geiler-emeis",
+  "vue": 69
+ },
+ "d/geiler-emeis-7": {
+  "l": 1242,
+  "h": 1900,
+  "ls": 497,
+  "hs": 760,
+  "doc": "geiler-emeis",
+  "vue": 7
+ },
+ "d/geiler-emeis-71": {
+  "l": 1224,
+  "h": 1900,
+  "ls": 490,
+  "hs": 760,
+  "doc": "geiler-emeis",
+  "vue": 71
+ },
+ "d/geiler-emeis-77": {
+  "l": 1222,
+  "h": 1900,
+  "ls": 489,
+  "hs": 760,
+  "doc": "geiler-emeis",
+  "vue": 77
  },
  "d/gemma-sapientiae-26": {
   "l": 1254,
@@ -711,6 +919,22 @@
   "doc": "gemma-sapientiae",
   "vue": 7
  },
+ "d/geomancie-arabe-664-33": {
+  "l": 1500,
+  "h": 1094,
+  "ls": 560,
+  "hs": 408,
+  "doc": "geomancie-arabe-664",
+  "vue": 33
+ },
+ "d/geomancie-arabe-664-39": {
+  "l": 1500,
+  "h": 1094,
+  "ls": 560,
+  "hs": 408,
+  "doc": "geomancie-arabe-664",
+  "vue": 39
+ },
  "d/geomancie-knodius-250": {
   "l": 1275,
   "h": 1800,
@@ -726,6 +950,22 @@
   "hs": 760,
   "doc": "geomancie-knodius",
   "vue": 40
+ },
+ "d/glanvill-saducismus-5": {
+  "l": 1041,
+  "h": 1900,
+  "ls": 416,
+  "hs": 760,
+  "doc": "glanvill-saducismus",
+  "vue": 5
+ },
+ "d/glanvill-saducismus-6": {
+  "l": 1041,
+  "h": 1900,
+  "ls": 416,
+  "hs": 760,
+  "doc": "glanvill-saducismus",
+  "vue": 6
  },
  "d/goetia-1916-10": {
   "l": 1174,
@@ -823,6 +1063,14 @@
   "doc": "grimoire-magie-naturelle",
   "vue": 8
  },
+ "d/hopkins-discovery-0": {
+  "l": 1401,
+  "h": 1900,
+  "ls": 560,
+  "hs": 759,
+  "doc": "hopkins-discovery",
+  "vue": 0
+ },
  "d/horoscope-iskandar-12": {
   "l": 1199,
   "h": 1800,
@@ -871,6 +1119,70 @@
   "doc": "key-of-solomon-mathers",
   "vue": 8
  },
+ "d/kircher-oedipus-4": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "kircher-oedipus",
+  "vue": 4
+ },
+ "d/kircher-oedipus-440": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "kircher-oedipus",
+  "vue": 440
+ },
+ "d/kircher-oedipus-458": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "kircher-oedipus",
+  "vue": 458
+ },
+ "d/kircher-oedipus-466": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "kircher-oedipus",
+  "vue": 466
+ },
+ "d/lancre-incredulite-2": {
+  "l": 1356,
+  "h": 1900,
+  "ls": 542,
+  "hs": 760,
+  "doc": "lancre-incredulite",
+  "vue": 2
+ },
+ "d/lancre-incredulite-3": {
+  "l": 1360,
+  "h": 1900,
+  "ls": 544,
+  "hs": 760,
+  "doc": "lancre-incredulite",
+  "vue": 3
+ },
+ "d/mains-charmes-malais-25": {
+  "l": 1500,
+  "h": 1014,
+  "ls": 560,
+  "hs": 379,
+  "doc": "mains-charmes-malais",
+  "vue": 25
+ },
+ "d/mains-charmes-malais-6": {
+  "l": 1248,
+  "h": 1900,
+  "ls": 499,
+  "hs": 760,
+  "doc": "mains-charmes-malais",
+  "vue": 6
+ },
  "d/malleus-maleficarum-6": {
   "l": 1338,
   "h": 1800,
@@ -894,6 +1206,86 @@
   "hs": 760,
   "doc": "memoires-jacobinisme",
   "vue": 6
+ },
+ "d/mesmer-memoire-6": {
+  "l": 1094,
+  "h": 1900,
+  "ls": 438,
+  "hs": 760,
+  "doc": "mesmer-memoire",
+  "vue": 6
+ },
+ "d/molitor-lamiis-15": {
+  "l": 1246,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 15
+ },
+ "d/molitor-lamiis-20": {
+  "l": 1246,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 20
+ },
+ "d/molitor-lamiis-27": {
+  "l": 1246,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 27
+ },
+ "d/molitor-lamiis-31": {
+  "l": 1246,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 31
+ },
+ "d/molitor-lamiis-40": {
+  "l": 1191,
+  "h": 1900,
+  "ls": 476,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 40
+ },
+ "d/molitor-lamiis-52": {
+  "l": 1246,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 52
+ },
+ "d/molitor-lamiis-59": {
+  "l": 1246,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 59
+ },
+ "d/molitor-lamiis-8": {
+  "l": 1261,
+  "h": 1900,
+  "ls": 504,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 8
+ },
+ "d/molitor-lamiis-9": {
+  "l": 1246,
+  "h": 1900,
+  "ls": 498,
+  "hs": 760,
+  "doc": "molitor-lamiis",
+  "vue": 9
  },
  "d/monas-hieroglyphica-56": {
   "l": 1296,
@@ -975,6 +1367,22 @@
   "doc": "mutus-liber",
   "vue": 8
  },
+ "d/nynauld-lycanthropie-0": {
+  "l": 1178,
+  "h": 1900,
+  "ls": 471,
+  "hs": 760,
+  "doc": "nynauld-lycanthropie",
+  "vue": 0
+ },
+ "d/nynauld-lycanthropie-4": {
+  "l": 1178,
+  "h": 1900,
+  "ls": 471,
+  "hs": 760,
+  "doc": "nynauld-lycanthropie",
+  "vue": 4
+ },
  "d/originalschriften-illuminaten-10": {
   "l": 1070,
   "h": 1900,
@@ -990,6 +1398,22 @@
   "hs": 760,
   "doc": "originalschriften-illuminaten",
   "vue": 4
+ },
+ "d/pandaemonium-bovet-0": {
+  "l": 1102,
+  "h": 1900,
+  "ls": 441,
+  "hs": 760,
+  "doc": "pandaemonium-bovet",
+  "vue": 0
+ },
+ "d/pandaemonium-bovet-1": {
+  "l": 1102,
+  "h": 1900,
+  "ls": 441,
+  "hs": 760,
+  "doc": "pandaemonium-bovet",
+  "vue": 1
  },
  "d/petit-albert-3": {
   "l": 1071,
@@ -1022,6 +1446,14 @@
   "hs": 700,
   "doc": "pimander",
   "vue": 4
+ },
+ "d/pistis-sophia-11": {
+  "l": 1169,
+  "h": 1900,
+  "ls": 468,
+  "hs": 760,
+  "doc": "pistis-sophia",
+  "vue": 11
  },
  "d/polygraphia-477": {
   "l": 1314,
@@ -1087,6 +1519,30 @@
   "doc": "ripley-scroll",
   "vue": 8
  },
+ "d/rouleau-ethiopien-wellcome-3-1": {
+  "l": 683,
+  "h": 1900,
+  "ls": 273,
+  "hs": 760,
+  "doc": "rouleau-ethiopien-wellcome-3",
+  "vue": 1
+ },
+ "d/rouleau-ethiopien-wellcome-3-2": {
+  "l": 683,
+  "h": 1900,
+  "ls": 273,
+  "hs": 760,
+  "doc": "rouleau-ethiopien-wellcome-3",
+  "vue": 2
+ },
+ "d/rouleau-ethiopien-wellcome-3-4": {
+  "l": 683,
+  "h": 1900,
+  "ls": 273,
+  "hs": 760,
+  "doc": "rouleau-ethiopien-wellcome-3",
+  "vue": 4
+ },
  "d/schicksalsbuch-180": {
   "l": 1362,
   "h": 1800,
@@ -1151,6 +1607,38 @@
   "doc": "semler-rosenkreuzer",
   "vue": 4
  },
+ "d/sinistrari-demonialite-10": {
+  "l": 1152,
+  "h": 1900,
+  "ls": 461,
+  "hs": 760,
+  "doc": "sinistrari-demonialite",
+  "vue": 10
+ },
+ "d/skeat-malay-magic-6": {
+  "l": 1178,
+  "h": 1900,
+  "ls": 471,
+  "hs": 760,
+  "doc": "skeat-malay-magic",
+  "vue": 6
+ },
+ "d/spee-cautio-0": {
+  "l": 1120,
+  "h": 1900,
+  "ls": 448,
+  "hs": 760,
+  "doc": "spee-cautio",
+  "vue": 0
+ },
+ "d/spee-cautio-8": {
+  "l": 1122,
+  "h": 1900,
+  "ls": 449,
+  "hs": 760,
+  "doc": "spee-cautio",
+  "vue": 8
+ },
  "d/steganographia-1": {
   "l": 1343,
   "h": 1800,
@@ -1166,6 +1654,14 @@
   "hs": 760,
   "doc": "steganographia",
   "vue": 11
+ },
+ "d/talisman-chinois-0": {
+  "l": 1267,
+  "h": 1900,
+  "ls": 507,
+  "hs": 760,
+  "doc": "talisman-chinois",
+  "vue": 0
  },
  "d/tarot-des-bohemiens-10": {
   "l": 1177,
@@ -1214,6 +1710,30 @@
   "hs": 744,
   "doc": "the-magus",
   "vue": 272
+ },
+ "d/theatrum-chemicum-britannicum-123": {
+  "l": 1444,
+  "h": 1900,
+  "ls": 560,
+  "hs": 737,
+  "doc": "theatrum-chemicum-britannicum",
+  "vue": 123
+ },
+ "d/theatrum-chemicum-britannicum-33": {
+  "l": 1319,
+  "h": 1900,
+  "ls": 528,
+  "hs": 760,
+  "doc": "theatrum-chemicum-britannicum",
+  "vue": 33
+ },
+ "d/theatrum-chemicum-britannicum-6": {
+  "l": 1321,
+  "h": 1900,
+  "ls": 528,
+  "hs": 760,
+  "doc": "theatrum-chemicum-britannicum",
+  "vue": 6
  },
  "d/three-books-1651-264": {
   "l": 1462,

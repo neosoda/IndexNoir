@@ -38,7 +38,9 @@ Le point 2 vient d'une erreur réelle. Pendant la réalisation, une relecture im
 
 ## Droits
 
-Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest), elle est affichée depuis son serveur ou seulement liée.
+Une image n'est copiée dans le dépôt que si l'établissement la place dans le domaine public ou sous CC0. Dans les autres cas (Vaticane, ProQuest, CC BY), elle est affichée depuis son serveur ou seulement liée.
+
+Une exception de fait existe, à trancher : des numérisations d'ouvrages anciens déposées sur l'Internet Archive sans licence déclarée (microfilms, bibliothèques universitaires) ont des vues copiées dans le dépôt. Leur fiche le dit : « sans licence déclarée ».
 
 ## Se méfier du titre et de la date
 
@@ -56,6 +58,9 @@ Une image n'est copiée dans le dépôt que si l'établissement la place dans le
 | [Bibliothèque de Munich](https://www.digitale-sammlungen.de) | nécromancie médiévale | site ouvert, réutilisation des images à vérifier |
 | [Gallica](https://gallica.bnf.fr) | grimoires français, manuscrits | refuse la consultation automatique |
 | [Library of Congress](https://www.loc.gov) | démonologie | refuse la consultation automatique |
+| [HathiTrust](https://www.hathitrust.org) | éditions anciennes | refuse la consultation automatique |
+| [British Library](https://www.bl.uk) | manuscrits magiques | sans réponse lors de l'essai |
+| [Bodléienne](https://digital.bodleian.ox.ac.uk), [e-codices](https://www.e-codices.unifr.ch), [HAL](https://hal.science), [Persée](https://www.persee.fr) | manuscrits, recherche | site joignable, fonds à explorer |
 | [Bibliothèques virtuelles humanistes](https://www.bvh.univ-tours.fr) | traités de la Renaissance | sans réponse lors de l'essai |
 
 ## Écrire
@@ -66,7 +71,8 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 
 - Gallica, la British Library, le British Museum, la Library of Congress et la bibliothèque de Munich n'autorisent pas la consultation automatique : leurs documents sont cités ou liés, pas affichés.
 - Sans image à ce jour : le *Lemegeton* (British Library, Sloane), le *Tableau de l'inconstance* de Pierre de Lancre, et trois manuscrits de la Bibliothèque nationale de France (Italien 1524, Latin 17871, Français 24245), décrits d'après leurs notices et la recherche.
-- 42 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- Les biographies des vingt personnages ajoutés le 28/12/2026 reposent en partie sur des connaissances générales, non sur des ouvrages ouverts pendant la campagne. Les références modernes ajoutées à la bibliographie n'ont pas été lues : elles orientent, elles ne prouvent pas. Toutes n'ont pas pu être vérifiées dans un catalogue.
+- 51 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - La collection est surtout européenne, et penche vers les fonds de la Wellcome Collection.

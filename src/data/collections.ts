@@ -82,7 +82,7 @@ export const collections: Collection[] = [
   },
   {
     slug: 'dossiers-enquete', nom: 'Dossiers d’enquête', href: '/dossiers/', genre: 'dossiers',
-    resume: 'Quatre affaires suivies pièce à pièce, avec ce que l’on sait et ce que l’on ignore.',
+    resume: 'Cinq affaires suivies pièce à pièce, avec ce que l’on sait et ce que l’on ignore.',
     intro: 'Chaque dossier part d’une question, réunit les pièces numérisées et s’arrête où les sources s’arrêtent.',
     image: 'd/diables-de-loudun-5', legende: 'Frontispice de l’Histoire des diables de Loudun, Amsterdam, 1716',
   },

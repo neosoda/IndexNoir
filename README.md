@@ -10,8 +10,8 @@ On entre par un grimoire en trois dimensions, posé sur une table. Ses pages mè
 
 ## Contenu
 
-- 93 documents, 43 personnages, 34 entités, 29 sceaux et symboles, 58 entrées de glossaire
-- 4 dossiers d'enquête, 62 dates, 44 lieux
+- 125 documents, 63 personnages, 34 entités, 35 sceaux et symboles, 70 entrées de glossaire
+- 5 dossiers d'enquête, 72 dates, 58 lieux
 - lecteur IIIF avec transcription et traduction en regard, comparateur, atlas, graphe des relations, recherche intégrale
 - carnet de recherche conservé dans le navigateur, export BibTeX et RIS
 
@@ -37,6 +37,7 @@ docker compose up --build
 
 - [Technique](docs/technique.md) : architecture, scène, vérifications, déploiement sur Coolify
 - [Éditoriale](docs/editorial.md) : vérification des sources, statuts, limites connues
+- [Inventaire des pistes](docs/inventaire/README.md) : notices à examiner, accès bloqués
 - [Direction artistique](DESIGN.md)
 
 ## Honnêteté

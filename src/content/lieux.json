@@ -449,5 +449,148 @@
    "impression"
   ],
   "texte": "Offray aîné y imprime le Grand Grimoire, vendu sous le nom du pape Honorius."
+ },
+ "reutlingen": {
+  "nom": "Reutlingen",
+  "pays": "Allemagne",
+  "lat": 48.491,
+  "lon": 9.204,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Johann Otmar y aurait imprimé le traité de Molitor, peu après 1489."
+ },
+ "constance": {
+  "nom": "Constance",
+  "pays": "Allemagne",
+  "lat": 47.66,
+  "lon": 9.175,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Molitor y signe la dédicace de son dialogue sur les sorcières, le 10 janvier 1489."
+ },
+ "kaysersberg": {
+  "nom": "Kaysersberg",
+  "pays": "France",
+  "lat": 48.138,
+  "lon": 7.263,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "La ville qui donne son nom au prédicateur Geiler."
+ },
+ "rinteln": {
+  "nom": "Rinteln",
+  "pays": "Allemagne",
+  "lat": 52.186,
+  "lon": 9.079,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Peter Lucius y imprime en 1631 la Cautio criminalis, sans nom d’auteur."
+ },
+ "senones": {
+  "nom": "Senones",
+  "pays": "France",
+  "lat": 48.396,
+  "lon": 6.981,
+  "nature": [
+   "savoir"
+  ],
+  "texte": "Abbaye vosgienne de dom Calmet."
+ },
+ "bologne": {
+  "nom": "Bologne",
+  "pays": "Italie",
+  "lat": 44.494,
+  "lon": 11.343,
+  "nature": [
+   "impression",
+   "savoir"
+  ],
+  "texte": "Menghi y publie son Fouet des démons en 1577."
+ },
+ "berlin": {
+  "nom": "Berlin",
+  "pays": "Allemagne",
+  "lat": 52.52,
+  "lon": 13.405,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Première édition de la Pistis Sophia, 1851."
+ },
+ "oxford": {
+  "nom": "Oxford",
+  "pays": "Royaume-Uni",
+  "lat": 51.752,
+  "lon": -1.258,
+  "nature": [
+   "savoir",
+   "conservation"
+  ],
+  "texte": "La Bodléienne conserve le manuscrit d’Hénoch traduit par Laurence."
+ },
+ "geneve": {
+  "nom": "Genève",
+  "pays": "Suisse",
+  "lat": 46.204,
+  "lon": 6.143,
+  "nature": [
+   "impression"
+  ],
+  "texte": "Adresse du Mémoire de Mesmer, 1779."
+ },
+ "shanghai": {
+  "nom": "Shanghai",
+  "pays": "Chine",
+  "lat": 31.23,
+  "lon": 121.474,
+  "nature": [
+   "impression"
+  ],
+  "texte": "L’imprimerie de la mission, à Zi-ka-wei, publie les Recherches de Doré."
+ },
+ "tibet": {
+  "nom": "Tibet",
+  "pays": "Chine",
+  "lat": 29.652,
+  "lon": 91.172,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Amulette cosmologique peinte sur toile. Position indicative (Lhassa)."
+ },
+ "thailande": {
+  "nom": "Thaïlande",
+  "pays": "Thaïlande",
+  "lat": 13.756,
+  "lon": 100.501,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Manuscrit de divination. Position indicative (Bangkok)."
+ },
+ "srilanka": {
+  "nom": "Sri Lanka",
+  "pays": "Sri Lanka",
+  "lat": 7.291,
+  "lon": 80.637,
+  "nature": [
+   "objet"
+  ],
+  "texte": "Gouaches d’êtres liés aux rituels de guérison. Position indicative (Kandy)."
+ },
+ "malaisie": {
+  "nom": "Péninsule malaise",
+  "pays": "Malaisie",
+  "lat": 3.073,
+  "lon": 101.518,
+  "nature": [
+   "objet",
+   "savoir"
+  ],
+  "texte": "Charmes en jawi et enquête de Skeat au Selangor."
  }
 }

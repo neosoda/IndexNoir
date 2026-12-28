@@ -489,5 +489,85 @@
   "texte": "Un traducteur de Lombardie copie la Clavicula di Salomone.",
   "theme": "livres",
   "lien": "documents/clavicula-italien-1524"
+ },
+ "1489-53": {
+  "annee": 1489,
+  "date": "janvier 1489",
+  "titre": "Molitor débat des sorcières",
+  "texte": "La dédicace à Sigismond d’Autriche est datée de Constance.",
+  "theme": "livres",
+  "lien": "documents/molitor-lamiis"
+ },
+ "1517-54": {
+  "annee": 1517,
+  "date": "1517",
+  "titre": "La Fourmilière de Geiler",
+  "texte": "Grüninger imprime à Strasbourg les sermons sur les sorcières et l’armée furieuse.",
+  "theme": "livres",
+  "lien": "documents/geiler-emeis"
+ },
+ "1577-55": {
+  "annee": 1577,
+  "date": "1577",
+  "titre": "Le Fouet des démons",
+  "texte": "Menghi publie à Bologne son manuel d’exorcisme.",
+  "theme": "livres",
+  "lien": "documents/menghi-flagellum"
+ },
+ "1612-56": {
+  "annee": 1612,
+  "date": "1612",
+  "titre": "Flamel devient alchimiste en librairie",
+  "texte": "Les figures du cimetière des Innocents paraissent sous son nom.",
+  "theme": "savoirs",
+  "lien": "documents/flamel-figures"
+ },
+ "1615-57": {
+  "annee": 1615,
+  "date": "1615",
+  "titre": "Un médecin contre le loup-garou",
+  "texte": "Nynauld réfute Bodin sur la métamorphose.",
+  "theme": "savoirs",
+  "lien": "documents/nynauld-lycanthropie"
+ },
+ "1631-58": {
+  "annee": 1631,
+  "date": "1631",
+  "titre": "La Cautio criminalis",
+  "texte": "Un jésuite anonyme attaque la procédure des procès.",
+  "theme": "proces",
+  "lien": "documents/spee-cautio"
+ },
+ "1647-59": {
+  "annee": 1647,
+  "date": "1647",
+  "titre": "Hopkins se justifie",
+  "texte": "Le chasseur de sorcières répond aux questions posées aux juges du Norfolk.",
+  "theme": "proces",
+  "lien": "documents/hopkins-discovery"
+ },
+ "1652-60": {
+  "annee": 1652,
+  "date": "1652",
+  "titre": "Kircher et les hiéroglyphes",
+  "texte": "Premier tome de l’Oedipus Aegyptiacus, à Rome.",
+  "theme": "savoirs",
+  "lien": "documents/kircher-oedipus"
+ },
+ "1746-61": {
+  "annee": 1746,
+  "date": "1746",
+  "titre": "Calmet examine les vampires",
+  "texte": "Les Dissertations de l’abbé de Senones.",
+  "theme": "livres",
+  "lien": "documents/calmet-apparitions"
+ },
+ "1784-62": {
+  "annee": 1784,
+  "date": "1784",
+  "titre": "Le fluide introuvable",
+  "texte": "Des commissions royales rejettent le magnétisme animal de Mesmer.",
+  "theme": "savoirs",
+  "lien": "documents/mesmer-memoire"
  }
 }

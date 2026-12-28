@@ -230,5 +230,53 @@
   "vue": 62,
   "image": "d/dragon-rouge-62",
   "texte": "Un triangle entre deux chandeliers, les lettres JHS à sa base : le signe du Christ protège celui qui appelle le diable."
+ },
+ "rouleau-ethiopien-wellcome-3-2": {
+  "nom": "L’entrelacs aux yeux",
+  "famille": "Figures philosophiques",
+  "doc": "rouleau-ethiopien-wellcome-3",
+  "vue": 2,
+  "image": "d/rouleau-ethiopien-wellcome-3-2",
+  "texte": "Visage et réseau de bandes ponctuées d’yeux, sur un rouleau protecteur éthiopien."
+ },
+ "geomancie-arabe-664-33": {
+  "nom": "Les figures géomantiques arabes",
+  "famille": "Alphabets et chiffres",
+  "doc": "geomancie-arabe-664",
+  "vue": 33,
+  "image": "d/geomancie-arabe-664-33",
+  "texte": "Figures de points et de traits associées aux planètes et aux maisons, Wellcome MS Arabic 664."
+ },
+ "talisman-chinois-0": {
+  "nom": "Un caractère talismanique chinois",
+  "famille": "Pentacles et sceaux",
+  "doc": "talisman-chinois",
+  "vue": 0,
+  "image": "d/talisman-chinois-0",
+  "texte": "Grand signe tracé d’un seul mouvement apparent, dans un recueil de charmes."
+ },
+ "amulette-tibetaine-0": {
+  "nom": "Le carré des neuf cases sur la tortue",
+  "famille": "Cercles",
+  "doc": "amulette-tibetaine",
+  "vue": 0,
+  "image": "d/amulette-tibetaine-0",
+  "texte": "Carré magique, trigrammes et zodiaque en couronnes concentriques."
+ },
+ "mains-charmes-malais-25": {
+  "nom": "La figure écrite",
+  "famille": "Figures philosophiques",
+  "doc": "mains-charmes-malais",
+  "vue": 25,
+  "image": "d/mains-charmes-malais-25",
+  "texte": "Des lignes en écriture arabe dessinent un corps humain."
+ },
+ "theatrum-chemicum-britannicum-33": {
+  "nom": "La transmission du secret",
+  "famille": "Figures philosophiques",
+  "doc": "theatrum-chemicum-britannicum",
+  "vue": 33,
+  "image": "d/theatrum-chemicum-britannicum-33",
+  "texte": "Maître, disciple, banderoles et colombe : l’alchimie comme don sous serment."
  }
 }

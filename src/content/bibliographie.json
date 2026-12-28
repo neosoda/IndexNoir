@@ -453,5 +453,92 @@
   "annee": "2017",
   "editeur": "Université Lumière Lyon 2 et Enssib, mémoire de master",
   "lieu": "Lyon"
+ },
+ "behringer-2004": {
+  "type": "livre",
+  "auteur": "Behringer, Wolfgang",
+  "titre": "Witches and Witch-Hunts: A Global History",
+  "annee": "2004",
+  "editeur": "Polity",
+  "lieu": "Cambridge"
+ },
+ "lecouteux-1999": {
+  "type": "livre",
+  "auteur": "Lecouteux, Claude",
+  "titre": "Chasses fantastiques et cohortes de la nuit au Moyen Âge",
+  "annee": "1999",
+  "editeur": "Imago",
+  "lieu": "Paris"
+ },
+ "spee-hellyer-2003": {
+  "type": "edition",
+  "auteur": "Spee, Friedrich",
+  "titre": "Cautio Criminalis, or a Book on Witch Trials, trad. Marcus Hellyer",
+  "annee": "2003",
+  "editeur": "University of Virginia Press",
+  "lieu": "Charlottesville"
+ },
+ "gaskill-2005": {
+  "type": "livre",
+  "auteur": "Gaskill, Malcolm",
+  "titre": "Witchfinders: A Seventeenth-Century English Tragedy",
+  "annee": "2005",
+  "editeur": "John Murray",
+  "lieu": "Londres"
+ },
+ "grafton-1999": {
+  "type": "livre",
+  "auteur": "Grafton, Anthony",
+  "titre": "Cardano’s Cosmos: The Worlds and Works of a Renaissance Astrologer",
+  "annee": "1999",
+  "editeur": "Harvard University Press",
+  "lieu": "Cambridge (Mass.)"
+ },
+ "stolzenberg-2013": {
+  "type": "livre",
+  "auteur": "Stolzenberg, Daniel",
+  "titre": "Egyptian Oedipus: Athanasius Kircher and the Secrets of Antiquity",
+  "annee": "2013",
+  "editeur": "University of Chicago Press",
+  "lieu": "Chicago"
+ },
+ "darnton-1968": {
+  "type": "livre",
+  "auteur": "Darnton, Robert",
+  "titre": "Mesmerism and the End of the Enlightenment in France",
+  "annee": "1968",
+  "editeur": "Harvard University Press",
+  "lieu": "Cambridge (Mass.)"
+ },
+ "halleux-1983": {
+  "type": "article",
+  "auteur": "Halleux, Robert",
+  "titre": "Le mythe de Nicolas Flamel ou les mécanismes de la pseudépigraphie alchimique",
+  "annee": "1983",
+  "dans": "Archives internationales d’histoire des sciences, 33"
+ },
+ "kahn-2007": {
+  "type": "livre",
+  "auteur": "Kahn, Didier",
+  "titre": "Alchimie et paracelsisme en France (1567-1625)",
+  "annee": "2007",
+  "editeur": "Droz",
+  "lieu": "Genève"
+ },
+ "nickelsburg-2001": {
+  "type": "edition",
+  "auteur": "Nickelsburg, George W. E.",
+  "titre": "1 Enoch 1: A Commentary on the Book of 1 Enoch",
+  "annee": "2001",
+  "editeur": "Fortress Press",
+  "lieu": "Minneapolis"
+ },
+ "savage-smith-2004": {
+  "type": "livre",
+  "auteur": "Savage-Smith, Emilie (dir.)",
+  "titre": "Magic and Divination in Early Islam",
+  "annee": "2004",
+  "editeur": "Ashgate",
+  "lieu": "Aldershot"
  }
 }

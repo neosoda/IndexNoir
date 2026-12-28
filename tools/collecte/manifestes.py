@@ -62,8 +62,10 @@ def vues(m):
 
 def traiter(paire):
     ident, source = paire
-    url = url_manifeste(source)
     try:
+        if "img" in source:
+            return image_seule(ident, source)
+        url = url_manifeste(source)
         m = lire(url)
         # Une collection (ouvrage en plusieurs volumes) renvoie vers ses manifestes.
         if m.get("@type") == "sc:Collection":
@@ -92,6 +94,23 @@ def traiter(paire):
         }, None
     except Exception as e:  # noqa: BLE001 - l'échec est rapporté, pas masqué
         return ident, None, f"{type(e).__name__}: {e}"
+
+
+def image_seule(ident, source):
+    """Pièce Wellcome sans manifeste de présentation : une ou plusieurs images isolées."""
+    vues_ = []
+    for n, image in enumerate(source["img"], 1):
+        s = f"https://iiif.wellcomecollection.org/image/{image}"
+        info = lire(s + "/info.json")
+        vues_.append({"l": str(n), "s": s, "w": info["width"], "h": info["height"]})
+    url = f"{vues_[0]['s']}/info.json"
+    (RACINE / f"public/iiif/{ident}.json").write_text(
+        json.dumps({"id": ident, "manifeste": url, "titre": source["titre"], "vues": vues_}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    return ident, {
+        "manifeste": url, "etiquette": source["titre"], "vues": len(vues_), "licence": source["licence"],
+        "attribution": "Wellcome Collection", "metadonnees": {}, "page": source["page"],
+        "verifie_le": datetime.date.today().isoformat(),
+    }, None
 
 
 def main():

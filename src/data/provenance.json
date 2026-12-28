@@ -25,6 +25,26 @@
   "page": "https://archive.org/details/BIUSante_pharma_res005272",
   "pdf": "https://archive.org/download/BIUSante_pharma_res005272/BIUSante_pharma_res005272.pdf"
  },
+ "amulette-hebraique-peste": {
+  "manifeste": "https://iiif.wellcomecollection.org/image/L0043621/info.json",
+  "etiquette": "Hebrew manuscript amulet for protection from the plague",
+  "vues": 1,
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Wellcome Collection",
+  "metadonnees": {},
+  "page": "https://wellcomecollection.org/works/bbwjxdj5",
+  "verifie_le": "2026-12-28"
+ },
+ "amulette-tibetaine": {
+  "manifeste": "https://iiif.wellcomecollection.org/image/V0018642/info.json",
+  "etiquette": "Tibetan cosmological amulet for protection against diseases",
+  "vues": 1,
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "Wellcome Collection",
+  "metadonnees": {},
+  "page": "https://wellcomecollection.org/works/spbbawjf",
+  "verifie_le": "2026-12-28"
+ },
  "apologie-naude": {
   "manifeste": "https://iiif.archive.org/iiif/apologiepovrtovs00naud/manifest.json",
   "etiquette": "Apologie povr tovs les grands personnages qui ont esté faussement soupçonnez de magie",
@@ -124,6 +144,102 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/ut2w4vzd",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b1220674x"
+ },
+ "bandelette-justice": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b24738815",
+  "etiquette": "MS Ethiopian 25",
+  "vues": 30,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "18th century prayers of magical character",
+   "Publication/creation": "Ethiopia, 18 century",
+   "Physical description": "Vellum; Material: perg; Scroll composed of 3 strips The scroll would have been designed to be equal in length to the height of the person the scroll was composed for, in order that the entirety of the person was protected against demons and",
+   "Acquisition note": "(not before 1972): Acquired by the Wellcome Historical Medical Museum, or its predecessor Wellcome Library at some point after 1972.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/cjs9ht79",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b24738815"
+ },
+ "budge-egyptian-magic": {
+  "manifeste": "https://iiif.archive.org/iiif/egyptianmagic1899budg/manifest.json",
+  "etiquette": "Egyptian magic",
+  "vues": 264,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Egyptian magic",
+   "creator": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir, 1857-1934",
+   "subject": "Magic",
+   "date": "1899",
+   "language": "eng ; egy",
+   "page-progression": "lr",
+   "sponsor": "Brigham Young University",
+   "contributor": "Harold B. Lee Library",
+   "scanningcenter": "provo",
+   "mediatype": "texts",
+   "collection": "brigham_young_university ; americana",
+   "shiptracking": "a0017",
+   "call_number": "ACX1106",
+   "repub_state": "4"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/egyptianmagic1899budg",
+  "pdf": "https://archive.org/download/egyptianmagic1899budg/egyptianmagic1899budg.pdf"
+ },
+ "calmet-apparitions": {
+  "manifeste": "https://iiif.archive.org/iiif/dissertationssu00conggoog/manifest.json",
+  "etiquette": "Dissertations sur les apparitions des anges, des démons & des esprits et sur les revenans et vampires de Hongrie, de Boheme, de Moravie & de Silesie ..",
+  "vues": 555,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "google-id": "xdMNAAAAYAAJ",
+   "identifier": "dissertationssu00conggoog",
+   "scanner": "google",
+   "title": "Dissertations sur les apparitions des anges, des démons & des esprits et sur les revenans et vampires de Hongrie, de Boheme, de Moravie & de Silesie ..",
+   "source": "http://books.google.com/books?id=xdMNAAAAYAAJ&oe=UTF-8",
+   "notes": "\"Dissertation sur ce qu'on doit penser de l'apparition des esprits, a l'occasion de l'avanture [sic] arrivée a Saint Maur [par Poupart] ... Paris, 1707\" (p. [467]-500) has special t. p.\n\n",
+   "creator": "Calmet, Augustin, 1672-1757 ; Poupart, fl. 1707 ; Pre-1801 Imprint Collection (Library of Congress) DLC",
+   "mediatype": "texts",
+   "collection": "americana",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "identifier-access": "http://www.archive.org/details/dissertationssu00conggoog",
+   "year": "1746",
+   "date": "1746",
+   "contributor": "Harvard University"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/dissertationssu00conggoog",
+  "pdf": "https://archive.org/download/dissertationssu00conggoog/dissertationssu00conggoog.pdf"
+ },
+ "cardan-metoposcopie": {
+  "manifeste": "https://iiif.archive.org/iiif/BIUSante_00438/manifest.json",
+  "etiquette": "Metoposcopia liber tredecim, et octingentis faciei humanae eiconibus complexa : cui accessit melampodis de naevis corporis tractatus, graece et latine nunc primum editus",
+  "vues": 243,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "BIUSante_00438",
+   "collection": "bibliothequeinteruniversitairedesante ; medicalheritagelibrary ; medicallibrary ; patron-schools-colleges-university-libraries ; patron-library-collection",
+   "contributor": "<a href=\"https://archive.org/details/bibliothequeinteruniversitairedesante\" rel=\"ugc nofollow\">Bibliothèque interuniversitaire de santé (Paris)</a>",
+   "creator": "Cardano, Gerolamo",
+   "date": "1658",
+   "mediatype": "texts",
+   "medica-id": "00438",
+   "rights": "<a href=\"http://www.etalab.gouv.fr/licence-ouverte-open-licence\" rel=\"ugc nofollow\">Licence ouverte / Open licence Etalab</a>",
+   "scanner": "Internet Archive Python library 1.7.4",
+   "subject": "Divers",
+   "title": "Metoposcopia liber tredecim, et octingentis faciei humanae eiconibus complexa : cui accessit melampodis de naevis corporis tractatus, graece et latine nunc primum editus",
+   "year": "1658 (17e siècle / 17th century)",
+   "addeddate": "2018-03-03 00:31:25",
+   "language": "Latin"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/BIUSante_00438",
+  "pdf": "https://archive.org/download/BIUSante_00438/BIUSante_00438.pdf"
  },
  "christian-astrology": {
   "manifeste": "https://iiif.archive.org/iiif/b30338724/manifest.json",
@@ -483,6 +599,16 @@
   "page": "https://archive.org/details/bim_early-english-books-1641-1700_wier-johann_1583",
   "pdf": "https://archive.org/download/bim_early-english-books-1641-1700_wier-johann_1583/bim_early-english-books-1641-1700_wier-johann_1583.pdf"
  },
+ "demon-singhalais": {
+  "manifeste": "https://iiif.wellcomecollection.org/image/V0045858/info.json",
+  "etiquette": "A Sinhalese demon, Coomar",
+  "vues": 1,
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "Wellcome Collection",
+  "metadonnees": {},
+  "page": "https://wellcomecollection.org/works/ddgszwrs",
+  "verifie_le": "2026-12-28"
+ },
  "demonomanie-des-sorciers": {
   "manifeste": "https://iiif.archive.org/iiif/delademonomanied00bodi/manifest.json",
   "etiquette": "De la demonomanie des sorciers",
@@ -644,6 +770,32 @@
   "page": "https://wellcomecollection.org/works/jzyn5s5g",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b24884340_0001"
  },
+ "dore-superstitions": {
+  "manifeste": "https://iiif.archive.org/iiif/recherchessurles14dore/manifest.json",
+  "etiquette": "Recherches sur les superstitions en Chine",
+  "vues": 512,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "language": "fre",
+   "scanningcenter": "nj",
+   "sponsor": "Princeton Theological Seminary Library",
+   "contributor": "Princeton Theological Seminary Library",
+   "date": "1911",
+   "subject": "Magic, Chinese ; Amulets, Chinese ; Superstition ; Mythology, Chinese",
+   "title": "Recherches sur les superstitions en Chine",
+   "creator": "Doré, Henri",
+   "collection": "majorityworldcollection ; Princeton ; americana",
+   "shiptracking": "PTS274",
+   "call_number": "BL1801 .D695",
+   "volume": "14",
+   "mediatype": "texts",
+   "repub_state": "4"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/recherchessurles14dore",
+  "pdf": "https://archive.org/download/recherchessurles14dore/recherchessurles14dore.pdf"
+ },
  "douze-clefs": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b12981795",
   "etiquette": "Les douze clefs de philosophie ... Traictant de la vraye medecine metalique. Plus l'Azoth, ou le moyen de faire l'or caché des philosophes / [Basilius Valentinus].",
@@ -676,6 +828,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/qss4ugsf",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33030169"
+ },
+ "enoch-laurence": {
+  "manifeste": "https://iiif.archive.org/iiif/bookenochprophe00laurgoog/manifest.json",
+  "etiquette": "The book of Enoch, the prophet : an apocryphal production, supposed for ages to have been lost; but discovered at the close of the last century in Abyssinia; now first translated from an Ethiopic ms. in the Bodleian library",
+  "vues": 319,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bookenochprophe00laurgoog",
+   "scanner": "google",
+   "title": "The book of Enoch, the prophet : an apocryphal production, supposed for ages to have been lost; but discovered at the close of the last century in Abyssinia; now first translated from an Ethiopic ms. in the Bodleian library",
+   "creator": "Richard Laurence",
+   "mediatype": "texts",
+   "collection": "americana",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "identifier-access": "http://www.archive.org/details/bookenochprophe00laurgoog",
+   "year": "1838",
+   "date": "1838",
+   "oclc-id": "36407040",
+   "scandate": "20060505000000",
+   "copyright-region": "US",
+   "identifier-ark": "ark:/13960/t7np2834v"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bookenochprophe00laurgoog",
+  "pdf": "https://archive.org/download/bookenochprophe00laurgoog/bookenochprophe00laurgoog.pdf"
  },
  "etteilla-tablette": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19175334",
@@ -720,6 +898,32 @@
   "page": "https://wellcomecollection.org/works/kj5hdaaw",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b15848577"
  },
+ "evangiles-quenouilles": {
+  "manifeste": "https://iiif.archive.org/iiif/lesvangilesdes00fouq/manifest.json",
+  "etiquette": "Les évangiles des quenouilles",
+  "vues": 192,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Les évangiles des quenouilles",
+   "creator": "Fouquart, de Cambray ; Duval, Antoine, b 1520 ; Jean, d'Arras, 14e s",
+   "date": "1855",
+   "language": "fre",
+   "page-progression": "lr",
+   "sponsor": "University of Ottawa",
+   "contributor": "University of Ottawa",
+   "scanningcenter": "uoft",
+   "mediatype": "texts",
+   "call_number": "PQ 1103 .B5E93 1855",
+   "repub_state": "4",
+   "updatedate": "2010-10-25 22:57:59",
+   "updater": "AlexAitken",
+   "identifier": "lesvangilesdes00fouq"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/lesvangilesdes00fouq",
+  "pdf": "https://archive.org/download/lesvangilesdes00fouq/lesvangilesdes00fouq.pdf"
+ },
  "fama-fraternitatis": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b28759345",
   "etiquette": "Allgemeine und general Reformation der gantzen weiten Welt. : Beneben der Fama fraternitatis, dess löblichen Ordens des Rosencreutzes, an alle Gelehrte und häupter Europä geschrieben. Jetzo öffentlich in Druck verfertiget, und allen trewen Hertzen communiciret worden. Gedruckt zuerst zu Cassel, durc",
@@ -739,6 +943,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/p2tj427p",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b28759345"
+ },
+ "flamel-figures": {
+  "manifeste": "https://iiif.archive.org/iiif/troistraitezdela00arna/manifest.json",
+  "etiquette": "Trois traitez de la philosophie natvrelle, non encore imprimez : scavoir, Le secret livre dv tres-ancien philosophe Artephivs, traitant de l'art occulte & transmutation metallique, latin françois : plvs, Les figvres hierogliphiqves de Nicolas Flamel, ainsi qu'il les a mises en la quatriesme arche qu",
+  "vues": 108,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "troistraitezdela00arna",
+   "title": "Trois traitez de la philosophie natvrelle, non encore imprimez : scavoir, Le secret livre dv tres-ancien philosophe Artephivs, traitant de l'art occulte & transmutation metallique, latin françois : plvs, Les figvres hierogliphiqves de Nicol",
+   "creator": "Arnauld, Pierre, sieur de la Chevallerie ; Artephius. Liber secretus artis occultae. French ; Flamel, Nicolas, d. 1418. Figures hierogliphiques ; Synesius, alchemist. Vray livre de la pierre philosophale",
+   "mediatype": "texts",
+   "date": "1612",
+   "year": "1612",
+   "subject": "Alchemy",
+   "addeddate": "2010-08-24 15:35:51",
+   "updater": "melody-levin ; KellyCritch",
+   "updatedate": "2010-08-24 15:35:48 ; 2010-11-03 16:22:34",
+   "notes": "No table of contents. Foxing.",
+   "contributor": "Getty Research Institute",
+   "language": "fre ; lat",
+   "page-progression": "lr"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/troistraitezdela00arna",
+  "pdf": "https://archive.org/download/troistraitezdela00arna/troistraitezdela00arna.pdf"
  },
  "fourth-book-heptameron": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b20458563",
@@ -760,6 +990,32 @@
   "page": "https://wellcomecollection.org/works/zgvs7b2r",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b20458563"
  },
+ "geiler-emeis": {
+  "manifeste": "https://iiif.archive.org/iiif/per_witchcraft-in-europe-and-america_geiler-johannes-v_1517_371/manifest.json",
+  "etiquette": "Die emeis. Dis ist das büch von der omeissen, vnnd auch Herr der künnig ieh diente gern. Vnd sagt von eigentschafft der omeissen. Vn gibt vnderweisung von den vnholden oder hexen, vnd von gespenst der geist, vnd von dem wütenden heer wunderbarlich",
+  "vues": 175,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "per_witchcraft-in-europe-and-america_geiler-johannes-v_1517_371",
+   "adaptive_ocr": "true",
+   "auditor": "associate-jonathan-balignot@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40607929",
+   "canister": "IA40607929-69",
+   "collection": "pub_witchcraft-in-europe-and-america ; bim_microfilm ; sim_microfilm ; periodicals",
+   "collection-catalog-number": "NA",
+   "contrast_max": "237",
+   "contrast_min": "67",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Geiler, Johannes, von Kaisersberg",
+   "date": "1517"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/per_witchcraft-in-europe-and-america_geiler-johannes-v_1517_371",
+  "pdf": "https://archive.org/download/per_witchcraft-in-europe-and-america_geiler-johannes-v_1517_371/per_witchcraft-in-europe-and-america_geiler-johannes-v_1517_371.pdf"
+ },
  "gemma-sapientiae": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19294578",
   "etiquette": "Gemma Sapientiae et Prudentiae",
@@ -779,6 +1035,24 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/evb27udh",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19294578"
+ },
+ "geomancie-arabe-664": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b20298286",
+  "etiquette": "MS Arabic 664",
+  "vues": 62,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "Anonymous text on geomancy",
+   "Physical description": "Burnished paper; Material: chart; 52 ff.; leaf dimensions: width 97 mm, height 145 mm; written dimensions: width 67 mm, height 110 mm",
+   "Subjects": "Geomancy",
+   "Acquisition note": "Wellcome Library accession number: 68541",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/n4nu56sw",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b20298286"
  },
  "geomancie-knodius": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b19371299",
@@ -800,6 +1074,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/ejt5ebtj",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b19371299"
+ },
+ "glanvill-saducismus": {
+  "manifeste": "https://iiif.archive.org/iiif/2354009R.nlm.nih.gov/manifest.json",
+  "etiquette": "Saducismus triumphatus, or, Full and plain evidence concerning witches and apparitions : in two parts : the first treating of their possibility, the second of their real existence",
+  "vues": 648,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "2354009R.nlm.nih.gov",
+   "contributor": "U.S. National Library of Medicine",
+   "mediatype": "texts",
+   "ppi": "400",
+   "sponsor": "Open Knowledge Commons, U.S. National Library of Medicine",
+   "collection": "usnationallibraryofmedicine ; medicalheritagelibrary ; americana ; medicallibrary",
+   "title": "Saducismus triumphatus, or, Full and plain evidence concerning witches and apparitions : in two parts : the first treating of their possibility, the second of their real existence",
+   "addeddate": "2014-07-07 21:10:49",
+   "creator": "Glanvill, Joseph, 1636-1680, author ; More, Henry, 1614-1687, author ; Horneck, Anthony, 1641-1697, translator ; More, Henry, 1614-1687. Enchiridium metaphysicum. Selections. English ; Collins, James, active 1664-1683, publisher ; Lowndes, ",
+   "date": "1681",
+   "subject": "Witchcraft ; Occultism",
+   "language": "eng",
+   "identifier-access": "http://archive.org/details/2354009R.nlm.nih.gov",
+   "identifier-ark": "ark:/13960/t3b01zn3n"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/2354009R.nlm.nih.gov",
+  "pdf": "https://archive.org/download/2354009R.nlm.nih.gov/2354009R.pdf"
  },
  "goetia-1916": {
   "manifeste": "https://iiif.archive.org/iiif/lesserkeyofsolom00dela/manifest.json",
@@ -879,6 +1179,32 @@
   "page": "https://wellcomecollection.org/works/f7ugtf4g",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b33000074"
  },
+ "hopkins-discovery": {
+  "manifeste": "https://iiif.archive.org/iiif/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/manifest.json",
+  "etiquette": "The Discovery of Witches in Answer to Severall Queries  1647: Iss 488",
+  "vues": 12,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+   "adaptive_ocr": "true",
+   "auditor": "associate-jonathan-balignot@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40607927",
+   "canister": "IA40607927-34",
+   "collection": "pub_witchcraft-in-europe-and-america ; bim_microfilm ; sim_microfilm ; periodicals",
+   "collection-catalog-number": "NA",
+   "contrast_max": "229",
+   "contrast_min": "50",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Hopkins Matthew",
+   "date": "1647"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+  "pdf": "https://archive.org/download/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488/per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488.pdf"
+ },
  "horoscope-iskandar": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b14804384",
   "etiquette": "[Wellcome MS Persian 474].",
@@ -898,6 +1224,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/ua87equq",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b14804384"
+ },
+ "indagine-chiromancie": {
+  "manifeste": "https://iiif.archive.org/iiif/hin-wel-all-00001272-001/manifest.json",
+  "etiquette": "Introductiones apotelesmaticae elegantes, in chyromantiam, physiognomiam, astrologiam naturalem, complexiones hominum, naturas planetartum, cum periaxiomatibus de faciebus signorum, et canonibus de aegritudinibus, nusquam fere simili tractata compendio / [Johannes ab Indagine]",
+  "vues": 284,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "hin-wel-all-00001272-001",
+   "contributor": "The Wellcome Library, London",
+   "coverage": "Germany\nFrankfurt am Main",
+   "creator": "Indagine, Johannes ab",
+   "date": "1522",
+   "external-identifier": "proquest:hin-wel-all-00001272-001",
+   "imprint": "Frankfort: D. Zephelius, [1522]",
+   "language": "lat",
+   "mediatype": "texts",
+   "notes": "Illuminated lettering\nIllustration\nManuscript (i.e. handwritten) marginalia and other annotation\nPrinted marginalia\nPrinters Mark - Title Page\nFrankfurt am Main",
+   "scanner": "Internet Archive Python library 0.7.2",
+   "shelfmark": "3399/A",
+   "title": "Introductiones apotelesmaticae elegantes, in chyromantiam, physiognomiam, astrologiam naturalem, complexiones hominum, naturas planetartum, cum periaxiomatibus de faciebus signorum, et canonibus de aegritudinibus, nusquam fere simili tracta",
+   "addeddate": "2014-10-29 16:31:14"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/hin-wel-all-00001272-001",
+  "pdf": "https://archive.org/download/hin-wel-all-00001272-001/hin-wel-all-00001272-001.pdf"
  },
  "index-1564": {
   "manifeste": "https://iiif.archive.org/iiif/ita-bnc-ald-00000310-001/manifest.json",
@@ -986,6 +1338,76 @@
   "page": "https://wellcomecollection.org/works/xhh2qvud",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b24884431"
  },
+ "kircher-oedipus": {
+  "manifeste": "https://iiif.archive.org/iiif/A027084/manifest.json",
+  "etiquette": "Athanasii Kircheri e Soc. Iesu, Oedipus Aegyptiacus : hoc est Vniuersalis hieroglyphicae veterum doctrinae temporum iniuria abolitae instauratio : opus ex omni orientalium doctrina & sapientia conditum, nec non viginti diuersarium linguarum, authoritate stabilitum, felicibus auspiciis Ferdinandi III",
+  "vues": 568,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "A027084",
+   "mediatype": "texts",
+   "collection": "bibliotecauniversitariadesevilla ; patron-library-collection",
+   "contributor": "Biblioteca de la Universidad de Sevilla",
+   "creator": "Kircher, Athanasius, (S.I.), 1602-1680 ; Mascardi, Vitale",
+   "date": "1652",
+   "language": "lat",
+   "recache": "1",
+   "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+   "subject": "Fondo Antiguo ; Libros del Siglo XVII ; Antigüedad ; Historia Universal",
+   "title": "Athanasii Kircheri e Soc. Iesu, Oedipus Aegyptiacus : hoc est Vniuersalis hieroglyphicae veterum doctrinae temporum iniuria abolitae instauratio : opus ex omni orientalium doctrina & sapientia conditum, nec non viginti diuersarium linguarum",
+   "addeddate": "2017-05-03 18:04:25",
+   "identifier-access": "http://archive.org/details/A027084",
+   "identifier-ark": "ark:/13960/t56f1717m"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/A027084",
+  "pdf": "https://archive.org/download/A027084/A027084.pdf"
+ },
+ "lancre-incredulite": {
+  "manifeste": "https://iiif.archive.org/iiif/bub_gb__hdsU7lWjXoC/manifest.json",
+  "etiquette": "L'incredulite' et mescreance du sortilege plainement conuaincue. Ou il est amplement et curieusement traicté, de la verité ou illusion du sortilege, de la fascination, de l'attouchement ... Par P. De L'Ancre ..",
+  "vues": 805,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bub_gb__hdsU7lWjXoC",
+   "creator": "Lancre, Pierre de, 1553-1631",
+   "date": "1622",
+   "google-id": "_hdsU7lWjXoC",
+   "language": "fre",
+   "mediatype": "texts",
+   "scanner": "google",
+   "source": "http://books.google.com/books?id=_hdsU7lWjXoC&hl=&source=gbs_api",
+   "sponsor": "Google",
+   "subject": "bub_upload",
+   "title": "L'incredulite' et mescreance du sortilege plainement conuaincue. Ou il est amplement et curieusement traicté, de la verité ou illusion du sortilege, de la fascination, de l'attouchement ... Par P. De L'Ancre ..",
+   "year": "1622",
+   "collection": "europeanlibraries",
+   "addeddate": "2014-11-29 13:45:53"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bub_gb__hdsU7lWjXoC",
+  "pdf": "https://archive.org/download/bub_gb__hdsU7lWjXoC/bub_gb__hdsU7lWjXoC.pdf"
+ },
+ "mains-charmes-malais": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b14850047",
+  "etiquette": "[Charms and magic]",
+  "vues": 95,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Notes": "MS Malay 2G comprises: G1: Pawang mĕnyĕmah bijeh. 2 pp. 34 x 21 cm. -- G2: Pawang mĕlombong. Includes a discussion of the origins of ilmu pawang. Signed by Pawang Haji Hasan, S[ĕ]langor, 6 August 1892. 10 pp., 34 X 21 cm. Both G1 and G2 are",
+   "Type/technique": "Manuscripts, Malay",
+   "Subjects": "Charms; Incantations; Magic; Malaya",
+   "Publications note": "For full details, see 'The Hervey Malay collections in the Wellcome Institute' / by R.F. Ellen, M.B. Hooker and A.C. Milner. Journal of the Malaysian Branch of the Royal Asiatic Society, vol. 54, no. 1 (1981), p. 82-92. Also included in 'In",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/dqax4wt3",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b14850047"
+ },
  "malleus-maleficarum": {
   "manifeste": "https://iiif.archive.org/iiif/9413083.nlm.nih.gov/manifest.json",
   "etiquette": "Malleus maleficarum",
@@ -1012,6 +1434,16 @@
   "page": "https://archive.org/details/9413083.nlm.nih.gov",
   "pdf": "https://archive.org/download/9413083.nlm.nih.gov/9413083.pdf"
  },
+ "manuscrit-thai-divination": {
+  "manifeste": "https://iiif.wellcomecollection.org/image/L0023329/info.json",
+  "etiquette": "Thai manuscript 7, Divination",
+  "vues": 1,
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Wellcome Collection",
+  "metadonnees": {},
+  "page": "https://wellcomecollection.org/works/p4v7h7je",
+  "verifie_le": "2026-12-28"
+ },
  "memoires-jacobinisme": {
   "manifeste": "https://iiif.archive.org/iiif/mmoirespours01barr/manifest.json",
   "etiquette": "Mémoires pour servir à l'histoire du jacobinisme \\",
@@ -1037,6 +1469,84 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/mmoirespours01barr",
   "pdf": "https://archive.org/download/mmoirespours01barr/mmoirespours01barr.pdf"
+ },
+ "menghi-flagellum": {
+  "manifeste": "https://iiif.archive.org/iiif/hin-wel-all-00002388-001/manifest.json",
+  "etiquette": "Flagellum daemonum. Seu exorcismi terribiles ... remediaque probatissima in malignos spiritus expellendos; facturasque, et maleficia effuganda de obsessis corporibus; cum suis benedictionibus / [Girolamo Menghi]",
+  "vues": 328,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "hin-wel-all-00002388-001",
+   "contributor": "The Wellcome Library, London",
+   "coverage": "Italy\nBologna",
+   "creator": "Menghi, Girolamo",
+   "date": "1577",
+   "external-identifier": "proquest:hin-wel-all-00002388-001",
+   "imprint": "Bologna: J. Rossius, 1577",
+   "language": "lat",
+   "mediatype": "texts",
+   "notes": "Illuminated lettering\nIllustration\nManuscript (i.e. handwritten) marginalia and other annotation\nPrinters Mark - Title Page\nBologna",
+   "scanner": "Internet Archive Python library 0.7.2",
+   "shelfmark": "4201/A",
+   "title": "Flagellum daemonum. Seu exorcismi terribiles ... remediaque probatissima in malignos spiritus expellendos; facturasque, et maleficia effuganda de obsessis corporibus; cum suis benedictionibus / [Girolamo Menghi]",
+   "addeddate": "2014-10-26 04:17:18"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/hin-wel-all-00002388-001",
+  "pdf": "https://archive.org/download/hin-wel-all-00002388-001/hin-wel-all-00002388-001.pdf"
+ },
+ "mesmer-memoire": {
+  "manifeste": "https://iiif.archive.org/iiif/mmoiresurlad00mesm/manifest.json",
+  "etiquette": "Mémoire sur la découverte du magnétisme animal",
+  "vues": 104,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Mémoire sur la découverte du magnétisme animal",
+   "creator": "Mesmer, Franz Anton, 1734-1815",
+   "subject": "Animal magnetism ; Mesmerism",
+   "date": "1779",
+   "language": "fre",
+   "page-progression": "lr",
+   "sponsor": "University of Ottawa",
+   "contributor": "Fisher - University of Toronto",
+   "scanningcenter": "uoft",
+   "mediatype": "texts",
+   "call_number": "sci 06526",
+   "updatedate": "2010-02-12 15:16:17",
+   "updater": "KatieLawson",
+   "identifier": "mmoiresurlad00mesm"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/mmoiresurlad00mesm",
+  "pdf": "https://archive.org/download/mmoiresurlad00mesm/mmoiresurlad00mesm.pdf"
+ },
+ "molitor-lamiis": {
+  "manifeste": "https://iiif.archive.org/iiif/delamiisetphiton00moli/manifest.json",
+  "etiquette": "De lamiis et phitonicis mulieribus",
+  "vues": 70,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "language": "lat",
+   "scanningcenter": "boston",
+   "sponsor": "Associates of the Boston Public Library",
+   "contributor": "Boston Public Library",
+   "date": "1489",
+   "title": "De lamiis et phitonicis mulieribus",
+   "creator": "Molitoris, Ulricus",
+   "shiptracking": "ST009692",
+   "references": "Goff, F.R. Incunabula in American libraries, M795; Incunabula short title catalogue, im00795000",
+   "mediatype": "texts",
+   "repub_state": "19",
+   "page-progression": "lr",
+   "updatedate": "2018-07-30 20:24:39",
+   "updater": "associate-rozelda-lacoss@archive.org"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/delamiisetphiton00moli",
+  "pdf": "https://archive.org/download/delamiisetphiton00moli/delamiisetphiton00moli.pdf"
  },
  "monas-hieroglyphica": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33350838",
@@ -1133,6 +1643,32 @@
   "page": "https://archive.org/details/b14557551_0002",
   "pdf": "https://archive.org/download/b14557551_0002/b14557551_0002.pdf"
  },
+ "nynauld-lycanthropie": {
+  "manifeste": "https://iiif.archive.org/iiif/BIUSante_31380/manifest.json",
+  "etiquette": "De la lycanthropie, transformation et extase des sorciers....",
+  "vues": 112,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "BIUSante_31380",
+   "biusante-callnumber": "31380",
+   "collection": "bibliothequeinteruniversitairedesante ; medicalheritagelibrary ; medicallibrary ; patron-schools-colleges-university-libraries ; patron-library-collection",
+   "contributor": "<a href=\"https://archive.org/details/bibliothequeinteruniversitairedesante\" rel=\"ugc nofollow\">Bibliothèque interuniversitaire de santé (Paris)</a>",
+   "creator": "Nynauld, J. de",
+   "date": "1615",
+   "mediatype": "texts",
+   "medica-id": "31380",
+   "rights": "<a href=\"http://www.etalab.gouv.fr/licence-ouverte-open-licence\" rel=\"ugc nofollow\">Licence ouverte / Open licence Etalab</a>",
+   "scanner": "Internet Archive Python library 1.7.4",
+   "subject": "Littérature médicale en français au XVIIe",
+   "title": "De la lycanthropie, transformation et extase des sorciers....",
+   "year": "1615 (17e siècle / 17th century)",
+   "addeddate": "2018-03-03 09:42:25"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/BIUSante_31380",
+  "pdf": "https://archive.org/download/BIUSante_31380/BIUSante_31380.pdf"
+ },
  "originalschriften-illuminaten": {
   "manifeste": "https://iiif.archive.org/iiif/einigeoriginalsc01duke_0/manifest.json",
   "etiquette": "Einige Originalschriften des Illuminatenordens, welche bey dem gewesenen Regierungsrath Zwack durch vorgenommene Hausvisitation zu Landshut den 11. und 12. Oktob. &C. 1786 vorgefunden worden : auf höchsten Befehl Seiner Churfürstlichen Durchleucht zum druck befördert",
@@ -1158,6 +1694,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/einigeoriginalsc01duke_0",
   "pdf": "https://archive.org/download/einigeoriginalsc01duke_0/einigeoriginalsc01duke_0.pdf"
+ },
+ "pandaemonium-bovet": {
+  "manifeste": "https://iiif.archive.org/iiif/bim_early-english-books-1641-1700_pandmonium-or-the-devi_bovet-richard_1684/manifest.json",
+  "etiquette": "Pandæmonium, or the devil's cloyster...  1684",
+  "vues": 252,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "bim_early-english-books-1641-1700_pandmonium-or-the-devi_bovet-richard_1684",
+   "adaptive_ocr": "true",
+   "auditor": "associate-jonathan-balignot@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40310618",
+   "canister": "IA40310618-73",
+   "collection": "pub_early-english-books-1641-1700 ; bim_microfilm ; microfilm",
+   "collection-catalog-number": "B3864A",
+   "contrast_max": "192",
+   "contrast_min": "33",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "Bovet, Richard",
+   "date": "1684"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/bim_early-english-books-1641-1700_pandmonium-or-the-devi_bovet-richard_1684",
+  "pdf": "https://archive.org/download/bim_early-english-books-1641-1700_pandmonium-or-the-devi_bovet-richard_1684/bim_early-english-books-1641-1700_pandmonium-or-the-devi_bovet-richard_1684.pdf"
  },
  "petit-albert": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33016306",
@@ -1213,6 +1775,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/ce6w5cj8",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b11533742"
+ },
+ "pistis-sophia": {
+  "manifeste": "https://iiif.archive.org/iiif/pistissophiaopu00petegoog/manifest.json",
+  "etiquette": "Pistis Sophia : opus gnosticum",
+  "vues": 695,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "pistissophiaopu00petegoog",
+   "scanner": "google",
+   "title": "Pistis Sophia : opus gnosticum",
+   "creator": "Möritz Gotthilf Schwartze,  Julius Heinrich Petermann",
+   "mediatype": "texts",
+   "collection": "americana",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "identifier-access": "http://www.archive.org/details/pistissophiaopu00petegoog",
+   "year": "1851",
+   "date": "1851",
+   "oclc-id": "6460126",
+   "scandate": "20060504",
+   "copyright-region": "US",
+   "identifier-ark": "ark:/13960/t14m9bk15"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/pistissophiaopu00petegoog",
+  "pdf": "https://archive.org/download/pistissophiaopu00petegoog/pistissophiaopu00petegoog.pdf"
  },
  "polygraphia": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b33552137",
@@ -1297,6 +1885,25 @@
   "page": "https://wellcomecollection.org/works/c6zug9t9",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b18968831"
  },
+ "rouleau-ethiopien-wellcome-3": {
+  "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b23978090",
+  "etiquette": "MS Ethiopian 3",
+  "vues": 23,
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "",
+  "metadonnees": {
+   "Description": "Prayers of magical character, with 3 coloured magical pictures.",
+   "Publication/creation": "Ethiopia, 18th-19th century>",
+   "Physical description": "vellum; Material: vellum; 2 strips The scroll would have been designed to be equal in length to the height of the person the scroll was composed for, in order that the entirety of the person was protected against demons and the return of ev",
+   "Subjects": "Incantations, Ethiopic",
+   "Acquisition note": "(1931-09-22): Purchased at auction by the Wellcome Historical Medical Museum at Stevens, 22 September 1931, lot 411.",
+   "Attribution": "Wellcome Collection",
+   "Full conditions of use": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://wellcomecollection.org/works/pxpebuwk",
+  "pdf": "https://iiif.wellcomecollection.org/pdf/b23978090"
+ },
  "schicksalsbuch": {
   "manifeste": "https://digi.ub.uni-heidelberg.de/diglit/iiif/cpg832/manifest.json",
   "etiquette": "Heidelberger Schicksalsbuch",
@@ -1353,6 +1960,84 @@
   "page": "https://wellcomecollection.org/works/jwp9qecn",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b28774541"
  },
+ "sinistrari-demonialite": {
+  "manifeste": "https://iiif.archive.org/iiif/deladmonialite00sini/manifest.json",
+  "etiquette": "De la démonialite et des animaux incubes et succabes, où l'on prouve qu'il existe sur terre des créatures raisonnables autres que l'homme, ayant comme lui un corps et une âme, naissant et mourant comme lui rachetées par N. S. Jésus-Christ et capables de salut ou de damnation",
+  "vues": 256,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "De la démonialite et des animaux incubes et succabes, où l'on prouve qu'il existe sur terre des créatures raisonnables autres que l'homme, ayant comme lui un corps et une âme, naissant et mourant comme lui rachetées par N. S. Jésus-Christ e",
+   "creator": "Sinistrari, Ludovico Maria, 1622-1701 ; Liseux, Isidore, 1835-1894",
+   "subject": "Demonology",
+   "date": "1875",
+   "language": "fre ; lat",
+   "page-progression": "lr",
+   "sponsor": "Lyrasis Members and Sloan Foundation",
+   "contributor": "University of Connecticut Libraries",
+   "scanningcenter": "boston",
+   "mediatype": "texts",
+   "call_number": "180825",
+   "repub_state": "4",
+   "updatedate": "2011-03-30 15:01:41",
+   "updater": "LisaEgge"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/deladmonialite00sini",
+  "pdf": "https://archive.org/download/deladmonialite00sini/deladmonialite00sini.pdf"
+ },
+ "skeat-malay-magic": {
+  "manifeste": "https://iiif.archive.org/iiif/malaymagicbeingi00skeauoft/manifest.json",
+  "etiquette": "Malay magic : being an introduction to the folklore and popular religion of the Malay Peninsula",
+  "vues": 776,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Malay magic : being an introduction to the folklore and popular religion of the Malay Peninsula",
+   "creator": "Skeat, Walter W. (Walter William), 1835-1912",
+   "subject": "Folklore -- Malay ; Magic, Malay",
+   "date": "1900",
+   "language": "eng",
+   "copyright-evidence-operator": "scanner-liz-ridolfo",
+   "possible-copyright-status": "NOT_IN_COPYRIGHT",
+   "copyright-region": "US",
+   "copyright-evidence": "Evidence reported by scanner-liz-ridolfo for item malaymagicbeingi00skeauoft on July 24, 2007: no visible notice of copyright; stated date is 1900.",
+   "copyright-evidence-date": "20070724141302",
+   "sponsor": "MSN",
+   "contributor": "Robarts - University of Toronto",
+   "scanningcenter": "uoft",
+   "mediatype": "texts"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/malaymagicbeingi00skeauoft",
+  "pdf": "https://archive.org/download/malaymagicbeingi00skeauoft/malaymagicbeingi00skeauoft.pdf"
+ },
+ "spee-cautio": {
+  "manifeste": "https://iiif.archive.org/iiif/per_witchcraft-in-europe-and-america_spee-friedrich-von_1631/manifest.json",
+  "etiquette": "Cautio Criminalis, Seu De Processibus Contra Sagas Liber.  1631",
+  "vues": 409,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "identifier": "per_witchcraft-in-europe-and-america_spee-friedrich-von_1631",
+   "adaptive_ocr": "true",
+   "auditor": "associate-russelpamela-maglasang@archive.org",
+   "betterpdf": "true",
+   "boxid": "IA40329914",
+   "canister": "IA40329914-15",
+   "collection": "pub_witchcraft-in-europe-and-america ; bim_microfilm ; sim_microfilm ; periodicals",
+   "collection-catalog-number": "NA",
+   "contrast_max": "244",
+   "contrast_min": "76",
+   "contributor": "Internet Archive",
+   "copies": "2",
+   "creator": "SPEE, Friedrich von",
+   "date": "1631"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/per_witchcraft-in-europe-and-america_spee-friedrich-von_1631",
+  "pdf": "https://archive.org/download/per_witchcraft-in-europe-and-america_spee-friedrich-von_1631/per_witchcraft-in-europe-and-america_spee-friedrich-von_1631.pdf"
+ },
  "steganographia": {
   "manifeste": "https://iiif.archive.org/iiif/bub_gb_8A75sRz4b3gC/manifest.json",
   "etiquette": "Steganographia hoc est ars per occultam scripturam animi sui voluntatem absentibus aperiendi certa. Authore ... Joanne Trithemio, abbate Spanhaimensi ... Praefixa est huic operi sua clavis, seu vera introductio ab ipso authore concinnata .. 1",
@@ -1378,6 +2063,16 @@
   "verifie_le": "2026-12-28",
   "page": "https://archive.org/details/bub_gb_8A75sRz4b3gC",
   "pdf": "https://archive.org/download/bub_gb_8A75sRz4b3gC/bub_gb_8A75sRz4b3gC.pdf"
+ },
+ "talisman-chinois": {
+  "manifeste": "https://iiif.wellcomecollection.org/image/L0039753/info.json",
+  "etiquette": "Medical talisman for gestation and puerperium (Chinese MS)",
+  "vues": 1,
+  "licence": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "Wellcome Collection",
+  "metadonnees": {},
+  "page": "https://wellcomecollection.org/works/eptge8s5",
+  "verifie_le": "2026-12-28"
  },
  "tarot-des-bohemiens": {
   "manifeste": "https://iiif.archive.org/iiif/clefabsoluedelas00papuuoft/manifest.json",
@@ -1423,6 +2118,32 @@
   "verifie_le": "2026-12-28",
   "page": "https://wellcomecollection.org/works/m54n2gqn",
   "pdf": "https://iiif.wellcomecollection.org/pdf/b22006795"
+ },
+ "theatrum-chemicum-britannicum": {
+  "manifeste": "https://iiif.archive.org/iiif/theatrumchemicum00ashm/manifest.json",
+  "etiquette": "Theatrum chemicum britannicum : containing severall poeticall pieces of our famous English philosophers, who have written the hermetique mysteries in their owne ancient language",
+  "vues": 524,
+  "licence": "",
+  "attribution": "",
+  "metadonnees": {
+   "title": "Theatrum chemicum britannicum : containing severall poeticall pieces of our famous English philosophers, who have written the hermetique mysteries in their owne ancient language",
+   "creator": "Ashmole, Elias, 1617-1692",
+   "subject": "Alchemy",
+   "date": "1652",
+   "language": "eng",
+   "page-progression": "lr",
+   "sponsor": "Open Knowledge Commons and Harvard Medical School",
+   "contributor": "Francis A. Countway Library of Medicine",
+   "scanningcenter": "boston",
+   "mediatype": "texts",
+   "collection": "medicalheritagelibrary ; francisacountwaylibrary ; americana ; medicallibrary",
+   "call_number": "004125938",
+   "repub_state": "4",
+   "updatedate": "2011-11-07 13:20:39"
+  },
+  "verifie_le": "2026-12-28",
+  "page": "https://archive.org/details/theatrumchemicum00ashm",
+  "pdf": "https://archive.org/download/theatrumchemicum00ashm/theatrumchemicum00ashm.pdf"
  },
  "three-books-1651": {
   "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b30335231",
