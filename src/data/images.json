@@ -2527,6 +2527,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 23
  },
+ "e/aim": {
+  "l": 512,
+  "h": 513,
+  "ls": 512,
+  "hs": 513,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
  "e/alastor": {
   "l": 723,
   "h": 840,
@@ -2559,6 +2567,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 41
  },
+ "e/amy": {
+  "l": 488,
+  "h": 520,
+  "ls": 488,
+  "hs": 520,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
  "e/andras": {
   "l": 736,
   "h": 837,
@@ -2567,6 +2583,22 @@
   "doc": "dictionnaire-infernal",
   "vue": 45
  },
+ "e/andrealphus": {
+  "l": 513,
+  "h": 516,
+  "ls": 513,
+  "hs": 516,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "e/andromalius": {
+  "l": 498,
+  "h": 501,
+  "ls": 498,
+  "hs": 501,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
  "e/anges": {
   "l": 722,
   "h": 840,
@@ -2574,6 +2606,14 @@
   "hs": 652,
   "doc": "dictionnaire-infernal",
   "vue": 47
+ },
+ "e/aratron": {
+  "l": 593,
+  "h": 146,
+  "ls": 560,
+  "hs": 138,
+  "doc": "arbatel-1575",
+  "vue": 29
  },
  "e/asmodee": {
   "l": 747,
@@ -2615,6 +2655,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 84
  },
+ "e/balam": {
+  "l": 488,
+  "h": 519,
+  "ls": 488,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
  "e/banshee": {
   "l": 687,
   "h": 840,
@@ -2630,6 +2678,14 @@
   "hs": 546,
   "doc": "dictionnaire-infernal",
   "vue": 92
+ },
+ "e/bathin": {
+  "l": 517,
+  "h": 519,
+  "ls": 517,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 7
  },
  "e/behemoth": {
   "l": 693,
@@ -2647,6 +2703,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 138
  },
+ "e/belial": {
+  "l": 498,
+  "h": 499,
+  "ls": 498,
+  "hs": 499,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
  "e/belphegor": {
   "l": 760,
   "h": 834,
@@ -2663,6 +2727,22 @@
   "doc": "dictionnaire-infernal",
   "vue": 102
  },
+ "e/berith": {
+  "l": 513,
+  "h": 522,
+  "ls": 513,
+  "hs": 522,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "e/bethor": {
+  "l": 585,
+  "h": 169,
+  "ls": 560,
+  "hs": 162,
+  "doc": "arbatel-1575",
+  "vue": 30
+ },
  "e/beyrevra": {
   "l": 760,
   "h": 836,
@@ -2671,6 +2751,22 @@
   "doc": "dictionnaire-infernal",
   "vue": 110
  },
+ "e/bifrons": {
+  "l": 518,
+  "h": 518,
+  "ls": 518,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "e/botis": {
+  "l": 505,
+  "h": 520,
+  "ls": 505,
+  "hs": 520,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
  "e/buer": {
   "l": 756,
   "h": 840,
@@ -2678,6 +2774,14 @@
   "hs": 533,
   "doc": "dictionnaire-infernal",
   "vue": 136
+ },
+ "e/bune": {
+  "l": 514,
+  "h": 515,
+  "ls": 514,
+  "hs": 515,
+  "doc": "goetia-1916",
+  "vue": 9
  },
  "e/caacrinolaas": {
   "l": 760,
@@ -2711,6 +2815,38 @@
   "doc": "dictionnaire-infernal",
   "vue": 160
  },
+ "e/cimejes": {
+  "l": 504,
+  "h": 501,
+  "ls": 504,
+  "hs": 501,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
+ "e/crocell": {
+  "l": 513,
+  "h": 522,
+  "ls": 513,
+  "hs": 522,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "e/dantalion": {
+  "l": 498,
+  "h": 501,
+  "ls": 498,
+  "hs": 501,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
+ "e/decarabia": {
+  "l": 498,
+  "h": 500,
+  "ls": 498,
+  "hs": 500,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
  "e/deumus": {
   "l": 760,
   "h": 817,
@@ -2743,6 +2879,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 291
  },
+ "e/focalor": {
+  "l": 519,
+  "h": 523,
+  "ls": 519,
+  "hs": 523,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
  "e/foras": {
   "l": 760,
   "h": 812,
@@ -2750,6 +2894,22 @@
   "hs": 598,
   "doc": "dictionnaire-infernal",
   "vue": 293
+ },
+ "e/forneus": {
+  "l": 514,
+  "h": 523,
+  "ls": 514,
+  "hs": 523,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "e/furcas": {
+  "l": 470,
+  "h": 519,
+  "ls": 470,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
  },
  "e/furfur": {
   "l": 733,
@@ -2759,6 +2919,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 303
  },
+ "e/gaap": {
+  "l": 519,
+  "h": 518,
+  "ls": 519,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
  "e/gremory": {
   "l": 698,
   "h": 840,
@@ -2766,6 +2934,38 @@
   "hs": 674,
   "doc": "dictionnaire-infernal",
   "vue": 320
+ },
+ "e/gusion": {
+  "l": 506,
+  "h": 521,
+  "ls": 506,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "e/haagenti": {
+  "l": 521,
+  "h": 522,
+  "ls": 521,
+  "hs": 522,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "e/hagith": {
+  "l": 601,
+  "h": 123,
+  "ls": 560,
+  "hs": 115,
+  "doc": "arbatel-1575",
+  "vue": 33
+ },
+ "e/halphas": {
+  "l": 514,
+  "h": 518,
+  "ls": 514,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 8
  },
  "e/ipes": {
   "l": 692,
@@ -2815,6 +3015,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 417
  },
+ "e/leraje": {
+  "l": 506,
+  "h": 518,
+  "ls": 506,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
  "e/lucifer": {
   "l": 716,
   "h": 840,
@@ -2847,6 +3055,30 @@
   "doc": "dictionnaire-infernal",
   "vue": 452
  },
+ "e/marax": {
+  "l": 513,
+  "h": 512,
+  "ls": 513,
+  "hs": 512,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "e/marbas": {
+  "l": 515,
+  "h": 516,
+  "ls": 515,
+  "hs": 516,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "e/marchosias": {
+  "l": 513,
+  "h": 516,
+  "ls": 513,
+  "hs": 516,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
  "e/moloch": {
   "l": 757,
   "h": 840,
@@ -2854,6 +3086,22 @@
   "hs": 533,
   "doc": "dictionnaire-infernal",
   "vue": 483
+ },
+ "e/murmur": {
+  "l": 515,
+  "h": 518,
+  "ls": 515,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "e/naberius": {
+  "l": 515,
+  "h": 513,
+  "ls": 515,
+  "hs": 513,
+  "doc": "goetia-1916",
+  "vue": 8
  },
  "e/nybbas": {
   "l": 760,
@@ -2863,6 +3111,30 @@
   "doc": "dictionnaire-infernal",
   "vue": 509
  },
+ "e/och": {
+  "l": 303,
+  "h": 155,
+  "ls": 303,
+  "hs": 155,
+  "doc": "arbatel-1575",
+  "vue": 32
+ },
+ "e/ophiel": {
+  "l": 404,
+  "h": 307,
+  "ls": 404,
+  "hs": 307,
+  "doc": "arbatel-1575",
+  "vue": 33
+ },
+ "e/oriax": {
+  "l": 486,
+  "h": 520,
+  "ls": 486,
+  "hs": 520,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
  "e/orobas": {
   "l": 735,
   "h": 836,
@@ -2870,6 +3142,46 @@
   "hs": 546,
   "doc": "dictionnaire-infernal",
   "vue": 523
+ },
+ "e/ose": {
+  "l": 513,
+  "h": 518,
+  "ls": 513,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "e/paimon": {
+  "l": 508,
+  "h": 521,
+  "ls": 508,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "e/phaleg": {
+  "l": 513,
+  "h": 181,
+  "ls": 513,
+  "hs": 181,
+  "doc": "arbatel-1575",
+  "vue": 31
+ },
+ "e/phenex": {
+  "l": 515,
+  "h": 518,
+  "ls": 515,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "e/phul": {
+  "l": 327,
+  "h": 236,
+  "ls": 327,
+  "hs": 236,
+  "doc": "arbatel-1575",
+  "vue": 34
  },
  "e/picollus": {
   "l": 729,
@@ -2887,6 +3199,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 575
  },
+ "e/purson": {
+  "l": 495,
+  "h": 519,
+  "ls": 495,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
  "e/rahouart": {
   "l": 711,
   "h": 840,
@@ -2894,6 +3214,14 @@
   "hs": 662,
   "doc": "dictionnaire-infernal",
   "vue": 582
+ },
+ "e/raum": {
+  "l": 515,
+  "h": 518,
+  "ls": 515,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
  },
  "e/ribesal": {
   "l": 729,
@@ -2911,6 +3239,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 597
  },
+ "e/sabnock": {
+  "l": 513,
+  "h": 519,
+  "ls": 513,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
  "e/sakimouni": {
   "l": 746,
   "h": 840,
@@ -2918,6 +3254,14 @@
   "hs": 631,
   "doc": "dictionnaire-infernal",
   "vue": 605
+ },
+ "e/samigina": {
+  "l": 507,
+  "h": 503,
+  "ls": 507,
+  "hs": 503,
+  "doc": "goetia-1916",
+  "vue": 7
  },
  "e/scox": {
   "l": 760,
@@ -2927,6 +3271,14 @@
   "doc": "dictionnaire-infernal",
   "vue": 614
  },
+ "e/seere": {
+  "l": 504,
+  "h": 501,
+  "ls": 504,
+  "hs": 501,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
  "e/servants": {
   "l": 760,
   "h": 392,
@@ -2934,6 +3286,14 @@
   "hs": 289,
   "doc": "dictionnaire-infernal",
   "vue": 622
+ },
+ "e/sitri": {
+  "l": 517,
+  "h": 517,
+  "ls": 517,
+  "hs": 517,
+  "doc": "goetia-1916",
+  "vue": 7
  },
  "e/stolas": {
   "l": 719,
@@ -2958,6 +3318,46 @@
   "hs": 481,
   "doc": "dictionnaire-infernal",
   "vue": 685
+ },
+ "e/valefor": {
+  "l": 515,
+  "h": 515,
+  "ls": 515,
+  "hs": 515,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "e/vapula": {
+  "l": 494,
+  "h": 519,
+  "ls": 494,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "e/vassago": {
+  "l": 508,
+  "h": 503,
+  "ls": 508,
+  "hs": 503,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "e/vepar": {
+  "l": 522,
+  "h": 523,
+  "ls": 522,
+  "hs": 523,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "e/vine": {
+  "l": 514,
+  "h": 519,
+  "ls": 514,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
  },
  "e/volac": {
   "l": 760,
@@ -2990,6 +3390,22 @@
   "hs": 513,
   "doc": "dictionnaire-infernal",
   "vue": 724
+ },
+ "e/zagan": {
+  "l": 495,
+  "h": 521,
+  "ls": 495,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "e/zepar": {
+  "l": 517,
+  "h": 520,
+  "ls": 517,
+  "hs": 520,
+  "doc": "goetia-1916",
+  "vue": 7
  },
  "o/alchimiste-bruegel": {
   "l": 1400,
@@ -3246,5 +3662,649 @@
   "hs": 361,
   "source": "https://iiif.wellcomecollection.org/image/V0025816/info.json",
   "credit": "Wellcome Collection, domaine public"
+ },
+ "s/abigor": {
+  "l": 524,
+  "h": 520,
+  "ls": 524,
+  "hs": 520,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/agares": {
+  "l": 511,
+  "h": 503,
+  "ls": 511,
+  "hs": 503,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/alocer": {
+  "l": 501,
+  "h": 519,
+  "ls": 501,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/amduscias": {
+  "l": 501,
+  "h": 500,
+  "ls": 501,
+  "hs": 500,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
+ "s/amon": {
+  "l": 510,
+  "h": 513,
+  "ls": 510,
+  "hs": 513,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/andras": {
+  "l": 517,
+  "h": 519,
+  "ls": 517,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/asmodee": {
+  "l": 514,
+  "h": 517,
+  "ls": 514,
+  "hs": 517,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/astaroth": {
+  "l": 515,
+  "h": 521,
+  "ls": 515,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/bael": {
+  "l": 513,
+  "h": 503,
+  "ls": 513,
+  "hs": 503,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/barbatos": {
+  "l": 506,
+  "h": 516,
+  "ls": 506,
+  "hs": 516,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/bathin-2": {
+  "l": 518,
+  "h": 518,
+  "ls": 518,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/beleth": {
+  "l": 520,
+  "h": 518,
+  "ls": 520,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/beleth-2": {
+  "l": 517,
+  "h": 518,
+  "ls": 517,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/buer": {
+  "l": 517,
+  "h": 521,
+  "ls": 517,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/bune-2": {
+  "l": 523,
+  "h": 515,
+  "ls": 523,
+  "hs": 515,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/caacrinolaas": {
+  "l": 511,
+  "h": 515,
+  "ls": 511,
+  "hs": 515,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/caym": {
+  "l": 518,
+  "h": 519,
+  "ls": 518,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/flauros": {
+  "l": 520,
+  "h": 513,
+  "ls": 520,
+  "hs": 513,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/foras": {
+  "l": 523,
+  "h": 523,
+  "ls": 523,
+  "hs": 523,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/furfur": {
+  "l": 520,
+  "h": 518,
+  "ls": 520,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/gremory": {
+  "l": 520,
+  "h": 517,
+  "ls": 520,
+  "hs": 517,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/ipes": {
+  "l": 509,
+  "h": 511,
+  "ls": 509,
+  "hs": 511,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/malphas": {
+  "l": 522,
+  "h": 518,
+  "ls": 522,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/orobas": {
+  "l": 518,
+  "h": 518,
+  "ls": 518,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/paimon-2": {
+  "l": 521,
+  "h": 521,
+  "ls": 521,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/ronwe": {
+  "l": 510,
+  "h": 509,
+  "ls": 510,
+  "hs": 509,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/scox": {
+  "l": 515,
+  "h": 519,
+  "ls": 515,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/seere-2": {
+  "l": 501,
+  "h": 501,
+  "ls": 501,
+  "hs": 501,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
+ "s/stolas": {
+  "l": 513,
+  "h": 518,
+  "ls": 513,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/vepar-2": {
+  "l": 513,
+  "h": 524,
+  "ls": 513,
+  "hs": 524,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/volac": {
+  "l": 515,
+  "h": 519,
+  "ls": 515,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/wall": {
+  "l": 515,
+  "h": 521,
+  "ls": 515,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/wall-2": {
+  "l": 519,
+  "h": 523,
+  "ls": 519,
+  "hs": 523,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/zaebos": {
+  "l": 517,
+  "h": 517,
+  "ls": 517,
+  "hs": 517,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "x/henoch-ananiel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 259,
+  "hs": 80,
+  "mot": [
+   0.4642,
+   0.2994,
+   0.1609,
+   0.373
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-annaros": {
+  "l": 1500,
+  "h": 196,
+  "ls": 277,
+  "hs": 81,
+  "mot": [
+   0.136,
+   0.3041,
+   0.1721,
+   0.3777
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-arakib": {
+  "l": 1500,
+  "h": 135,
+  "ls": 227,
+  "hs": 80,
+  "mot": [
+   0.6871,
+   0.4635,
+   0.1422,
+   0.5571
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 169
+ },
+ "x/henoch-aramiel": {
+  "l": 1500,
+  "h": 135,
+  "ls": 225,
+  "hs": 81,
+  "mot": [
+   0.8277,
+   0.4498,
+   0.141,
+   0.5639
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 169
+ },
+ "x/henoch-arazeyal": {
+  "l": 1500,
+  "h": 196,
+  "ls": 272,
+  "hs": 85,
+  "mot": [
+   0.5765,
+   0.6379,
+   0.169,
+   0.3966
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-asael": {
+  "l": 1500,
+  "h": 196,
+  "ls": 193,
+  "hs": 82,
+  "mot": [
+   0.018,
+   0.3135,
+   0.1197,
+   0.3824
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-azazel": {
+  "l": 1500,
+  "h": 256,
+  "ls": 218,
+  "hs": 70,
+  "mot": [
+   0.1625,
+   0.4566,
+   0.135,
+   0.2506
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 172
+ },
+ "x/henoch-baraqiel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 251,
+  "hs": 85,
+  "mot": [
+   0.8,
+   -0.0251,
+   0.1558,
+   0.4013
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-batariel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 257,
+  "hs": 81,
+  "mot": [
+   0.3076,
+   0.2994,
+   0.1596,
+   0.3777
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-daniel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 190,
+  "hs": 69,
+  "mot": [
+   0.5116,
+   -0.0345,
+   0.1179,
+   0.3213
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-ezeqiel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 207,
+  "hs": 86,
+  "mot": [
+   0.6482,
+   -0.0392,
+   0.1284,
+   0.406
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-gabriel": {
+  "l": 1500,
+  "h": 195,
+  "ls": 244,
+  "hs": 81,
+  "mot": [
+   0.3786,
+   0.3008,
+   0.1514,
+   0.3795
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 212
+ },
+ "x/henoch-kokabiel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 263,
+  "hs": 72,
+  "mot": [
+   0.018,
+   -0.0298,
+   0.1633,
+   0.3354
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-michael": {
+  "l": 1500,
+  "h": 130,
+  "ls": 220,
+  "hs": 70,
+  "mot": [
+   0.752,
+   0.4518,
+   0.1375,
+   0.5012
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 211
+ },
+ "x/henoch-raguel": {
+  "l": 1500,
+  "h": 197,
+  "ls": 219,
+  "hs": 83,
+  "mot": [
+   0.3086,
+   0.3054,
+   0.1369,
+   0.3922
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 211
+ },
+ "x/henoch-ramiel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 206,
+  "hs": 71,
+  "mot": [
+   0.3644,
+   -0.0392,
+   0.1278,
+   0.3307
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-raphael": {
+  "l": 1500,
+  "h": 198,
+  "ls": 253,
+  "hs": 83,
+  "mot": [
+   0.1867,
+   0.3054,
+   0.1582,
+   0.3922
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 211
+ },
+ "x/henoch-remeiel": {
+  "l": 1500,
+  "h": 131,
+  "ls": 560,
+  "hs": 49,
+  "doc": "livre-henoch-martin",
+  "vue": 212
+ },
+ "x/henoch-samsapeel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 317,
+  "hs": 87,
+  "mot": [
+   0.7693,
+   0.3041,
+   0.1971,
+   0.4107
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-saraqiel": {
+  "l": 1500,
+  "h": 197,
+  "ls": 245,
+  "hs": 86,
+  "mot": [
+   0.4327,
+   0.3027,
+   0.1522,
+   0.3994
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 212
+ },
+ "x/henoch-satariel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 236,
+  "hs": 71,
+  "mot": [
+   0.0187,
+   0.6473,
+   0.1464,
+   0.3307
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-semyaza": {
+  "l": 1500,
+  "h": 135,
+  "ls": 271,
+  "hs": 85,
+  "mot": [
+   0.286,
+   0.4498,
+   0.17,
+   0.5913
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 169
+ },
+ "x/henoch-tamiel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 199,
+  "hs": 71,
+  "mot": [
+   0.217,
+   -0.0345,
+   0.1234,
+   0.3307
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-touriel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 258,
+  "hs": 81,
+  "mot": [
+   0.194,
+   0.6332,
+   0.1602,
+   0.3777
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-uriel": {
+  "l": 1500,
+  "h": 196,
+  "ls": 183,
+  "hs": 78,
+  "mot": [
+   0.0704,
+   0.3073,
+   0.1144,
+   0.3713
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 211
+ },
+ "x/henoch-yomeyal": {
+  "l": 1500,
+  "h": 196,
+  "ls": 274,
+  "hs": 87,
+  "mot": [
+   0.3725,
+   0.6332,
+   0.1703,
+   0.406
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
+ },
+ "x/henoch-zaqile": {
+  "l": 1500,
+  "h": 196,
+  "ls": 210,
+  "hs": 85,
+  "mot": [
+   0.6234,
+   0.2994,
+   0.1302,
+   0.4013
+  ],
+  "doc": "livre-henoch-martin",
+  "vue": 170
  }
 }

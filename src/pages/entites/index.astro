@@ -9,8 +9,8 @@ const compte = (f: (x: (typeof e)[number]) => string[]) => { const m = new Map<s
 const cats = compte((x) => [x.data.categorie]), trads = compte((x) => x.data.traditions), srcs = compte(sourcesDe), aspects = compte((x) => x.data.aspects);
 const lettres = [...new Set(e.map((x) => initiale(x.data.nom)))];
 const gravures = e.filter((x) => x.data.gravure).length;
-const visuels = new Map(e.map((x) => [x.id, [...new Set(illustrationsEntite(x).map((i) => i.type))]]));
-const individuels = e.filter((x) => visuels.get(x.id)!.some((t) => t !== 'contexte')).length;
+const icono = new Map(e.map((x) => [x.id, [...new Set([...(x.data.gravure ? ['representation'] : []), ...illustrationsEntite(x).map((i) => i.type)])]]));
+const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', aucune: 'Sans image' };
 const attestations = e.reduce((n, x) => n + x.data.attestations.length, 0);
 /** Époque du plus ancien texte relevé ici, pas de la croyance elle-même. */
 const epoque = (a: number) => (a < 500 ? 'antique' : a < 1500 ? 'medieval' : a < 1800 ? 'moderne' : 'contemporain');
@@ -22,7 +22,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
       <header>
         <h1>Encyclopédie des entités</h1>
         <div>
-          <p>{e.length} noms, {attestations} attestations tirées de {sources.length} ouvrages, {gravures} gravures, {individuels} noms avec une représentation ou un sceau. Aucun de ces êtres n’est présenté comme réel. Ce qui l’est, c’est l’histoire de leurs noms.</p>
+          <p>{e.length} noms, {attestations} attestations tirées de {sources.length} ouvrages, {gravures} gravures. Aucun de ces êtres n’est présenté comme réel. Ce qui l’est, c’est l’histoire de leurs noms.</p>
           <p class="outil"><a href="/entites/corpus/">Parcourir par ouvrage</a> · <a href="/entites/galerie/">Voir les gravures</a> · <a href="/dossiers/le-visage-de-bael/">Comment ces visages ont été inventés</a></p>
         </div>
       </header>
@@ -34,7 +34,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
         <label class="outil"><span>Plus ancien texte relevé</span><select class="champ" name="epoque"><option value="">Toutes époques</option><option value="antique">Antiquité</option><option value="medieval">Moyen Âge</option><option value="moderne">XVIe au XVIIIe siècle</option><option value="contemporain">XIXe et XXe siècles</option></select></label>
         <label class="outil"><span>Fiche</span><select class="champ" name="doc"><option value="">Toutes</option>{Object.entries(DOCUMENTATION).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
         <label class="outil"><span>Aspect</span><select class="champ" name="aspect"><option value="">Tous</option>{[...aspects.keys()].filter((a) => aspects.get(a)! > 1).sort(alphabetique).map((a) => <option>{a}</option>)}</select></label>
-        <label class="outil"><span>Iconographie</span><select class="champ" name="image"><option value="">Toutes</option><option value="representation">Représentation</option><option value="sceau">Sceau</option><option value="contexte">Document de contexte</option><option value="aucune">Sans image</option></select></label>
+        <label class="outil"><span>Illustration</span><select class="champ" name="image"><option value="">Toutes</option>{Object.entries(NATURES).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
         <button class="bouton" type="reset">Effacer</button>
         <p class="outil" role="status">{e.length} entités</p>
       </form>
@@ -44,7 +44,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
           <h2>{l}</h2>
           <ul>
             {e.filter((x) => initiale(x.data.nom) === l).map((x) => (
-              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={visuels.get(x.id)!.join(' ') || 'aucune'}>
+              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={icono.get(x.id)!.join(' ') || 'aucune'}>
                 <a href={`/entites/${x.id}/`}>{x.data.nom}</a> <span class="outil">{x.data.nature}</span>
               </li>
             ))}

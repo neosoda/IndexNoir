@@ -222,7 +222,8 @@ MEME = {'michael', 'gabriel', 'raphael', 'uriel'}  # figures que les textes nomm
 for i, nom, var, cat, trad, nat, src, rep, terme, desc in tsv('autres.tsv'):
     if nu(terme) not in textes[src]:
         manques.append(f'{src} : « {terme} » introuvable ({i})')
-    publiee = PUBLIE.get(('henoch-martin' if src == 'henoch' else src, nu(nom)))
+    # La fiche « armaros » reste à part de « henoch-annaros », renommée Armaros d'après l'édition de 1906.
+    publiee = None if i == 'armaros' else PUBLIE.get(('henoch-martin' if src == 'henoch' else src, nu(nom)))
     ident = publiee or (i if i not in E else f'{i}-{src}')
     RANGS.setdefault(i, ident)
     fiche(ident, nom, variantes=[v for v in var.split(';') if v], categorie=cat, traditions=[trad], nature=nat)
@@ -247,7 +248,7 @@ for chef, l in SOUS.items():
 # ---------- 8. Homonymes : signalés, jamais fusionnés ----------
 par_nom = {}
 for i, e in E.items():
-    for v in {nu(e['nom'].split(' (')[0]), *map(nu, e['variantes'])}:
+    for v in dict.fromkeys([nu(e['nom'].split(' (')[0]), *map(nu, e['variantes'])]):  # ordre stable
         par_nom.setdefault(v, []).append(i)
 for l in par_nom.values():
     l = list(dict.fromkeys(l))

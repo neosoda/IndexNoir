@@ -25,12 +25,12 @@ const sceaux = toutes.flatMap((x) => illustrationsEntite(x).filter((i) => i.type
         ); })}
       </ul>
       <header>
-        <h2>Les sceaux de la <i>Goetia</i></h2>
-        <p>Reproductions de l’édition de 1904, affichées depuis Wikimedia Commons. Chaque notice du fichier donne ses droits.</p>
+        <h2>Sceaux et caractères</h2>
+        <p>Découpés dans les fac-similés de la <i>Goetia</i> et de l’<i>Arbatel</i>. Chaque fiche donne la page d’origine.</p>
       </header>
       <ul class="sceaux">
         {sceaux.map(({ x, i }) => (
-          <li><a href={`/entites/${x.id}/`}><img src={i.petite} alt={i.legende} loading="lazy" decoding="async" referrerpolicy="no-referrer" /><span class="outil">{x.data.nom}</span></a></li>
+          <li><a href={`/entites/${x.id}/`}><img src={i.petite} alt={i.legende} width={i.largeurPetite} height={i.hauteurPetite} loading="lazy" decoding="async" referrerpolicy={i.distante ? 'no-referrer' : undefined} /><span class="outil">{x.data.nom}</span></a></li>
         ))}
       </ul>
     </div>
