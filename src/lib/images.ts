@@ -9,4 +9,4 @@ export function image(cle: string) {
 }
 export const imageExiste = (cle: string) => cle in images;
 /** Une gravure détourée est de l'encre sur fond transparent : elle se pose sur du papier, jamais sur du noir. */
-export const estGravure = (cle: string) => cle.startsWith('e/');
+export const estGravure = (cle: string) => cle.startsWith('e/') || cle.startsWith('s/');

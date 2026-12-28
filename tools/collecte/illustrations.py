@@ -6,7 +6,8 @@ Produit : public/img/{d,e,o,p}/*.webp (grande) et *-s.webp (vignette),
           src/data/objets-met.json (métadonnées du Met, CC0).
 
 Pour les entités sans gravure : sceaux de la Goetia et caractères de l'Arbatel (e/),
-extraits du Livre d'Hénoch de 1906 (x/, la vignette montre le nom seul).
+extraits du Livre d'Hénoch de 1906 (x/, la vignette montre le nom seul). Les sceaux des
+esprits qui ont déjà une gravure et les seconds sceaux sont sous s/.
 
 Les gravures du Dictionnaire infernal sont détourées en encre sur fond transparent :
 le papier du site remplace celui du scan, le trait n'est pas redessiné.
@@ -121,7 +122,8 @@ def sceau(t):
     im = Image.fromarray(rgba, "RGBA")
     im = im.crop(im.getbbox())
     im.thumbnail((760, 760), Image.LANCZOS)
-    ecrire(f"e/{nom}", im, doc="goetia-1916", vue=g["vue"])
+    # un nom avec « / » est déjà une clé : second sceau, ou sceau d'un esprit qui a sa gravure
+    ecrire(nom if "/" in nom else f"e/{nom}", im, doc="goetia-1916", vue=g["vue"])
 
 
 def caractere(t):
@@ -183,13 +185,13 @@ def portrait(t):
 
 taches = [(document, (d, i)) for d, l in CHOIX["documents"].items() for i in l]
 taches += [(gravure, t) for t in CHOIX["gravures_dictionnaire_infernal"].items()]
-for f, section in ((sceau, "sceaux"), (caractere, "caracteres"), (extrait, "extraits")):
+for f, section in ((sceau, "sceaux"), (caractere, "caracteres"), (extrait, "extraits"), (sceau, "sceaux_complements")):
     taches += [(f, t) for t in CHOIX[section].items()]
 taches += [(detail, t) for t in CHOIX["met_details"].items()]
 taches += [(objet, t) for t in CHOIX["met"].items()] + [(portrait, t) for t in CHOIX["wellcome"].items()]
 if FILTRE == "manquantes":
     pre = {document: lambda t: f"d/{t[0]}-{t[1]}", gravure: lambda t: f"e/{t[0]}", objet: lambda t: f"o/{t[0]}", detail: lambda t: f"o/{t[0]}", portrait: lambda t: f"p/{t[0]}",
-           sceau: lambda t: f"e/{t[0]}", caractere: lambda t: f"e/{t[0]}", extrait: lambda t: f"x/{t[0]}"}
+           sceau: lambda t: t[0] if "/" in t[0] else f"e/{t[0]}", caractere: lambda t: f"e/{t[0]}", extrait: lambda t: f"x/{t[0]}"}
     taches = [(f, t) for f, t in taches if pre[f](t) not in images]
 elif FILTRE:
     taches = [(f, t) for f, t in taches if FILTRE in str(t)]

@@ -29,12 +29,13 @@ export function illustrationsEntite(e: CollectionEntry<'entites'>): Illustration
     r.push({ type: 'representation', legende: `${e.data.nom}, gravure du Dictionnaire infernal (1863).`, credit: 'Louis Le Breton ; Collin de Plancy', droits: 'Droits précisés sur la fiche du document', grande: i.grande, petite: i.petite, href: lienLecteur('dictionnaire-infernal', e.data.vue), distante: false, largeur: i.l, hauteur: i.h, largeurPetite: i.ls, hauteurPetite: i.hs });
   }
   // Découpes locales (tools/collecte/illustrations.py) : la nature se déduit de l'ouvrage d'origine.
-  for (const cle of [`e/${e.id}`, `x/${e.id}`]) {
+  for (const cle of [`e/${e.id}`, `s/${e.id}`, `s/${e.id}-2`, `x/${e.id}`]) {
+    // e/ sert aussi aux gravures du Dictionnaire infernal, déjà ajoutées : leur ouvrage n'est pas dans DECOUPES.
     if (!imageExiste(cle)) continue;
     const i = image(cle);
     const source = DECOUPES[i.doc!];
     if (!source) continue;
-    r.push({ type: source.type, legende: source.legende(e.data.nom, i.vue! + 1), credit: source.credit, droits: 'Droits précisés sur la fiche du document', grande: i.grande, petite: i.petite, href: lienLecteur(i.doc!, i.vue!), distante: false, largeur: i.l, hauteur: i.h, largeurPetite: i.ls, hauteurPetite: i.hs, mot: i.mot });
+    r.push({ type: source.type, legende: cle.endsWith('-2') ? source.legende(e.data.nom, i.vue! + 1).replace(/^Sceau/, 'Second sceau') : source.legende(e.data.nom, i.vue! + 1), credit: source.credit, droits: 'Droits précisés sur la fiche du document', grande: i.grande, petite: i.petite, href: lienLecteur(i.doc!, i.vue!), distante: false, largeur: i.l, hauteur: i.h, largeurPetite: i.ls, hauteurPetite: i.hs, mot: i.mot });
   }
   for (const p of donnees[e.id] ?? []) {
     if (p.cle && p.doc && p.vue !== undefined) {

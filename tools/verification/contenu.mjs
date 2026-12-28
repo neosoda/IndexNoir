@@ -71,7 +71,7 @@ for (const [id, pieces] of Object.entries(iconographie)) {
     if (p.fichier && !/\.(png|jpe?g)$/i.test(p.fichier)) err.push(`iconographie : titre Commons invalide ${id}`);
   }
 }
-for (const [id,e] of Object.entries(entites)) if (e.goetia && imagesEntites[`e/${id}`]?.doc !== 'goetia-1916' && !(iconographie[id] ?? []).some(p => p.type === 'sceau')) err.push(`Goetia : sceau absent ${id}`);
+for (const [id,e] of Object.entries(entites)) if (e.goetia && ![`e/${id}`, `s/${id}`].some(k => imagesEntites[k]?.doc === 'goetia-1916')) err.push(`Goetia : sceau absent ${id}`);
 numeros.sort((a,b) => a-b);
 if (numeros.length !== 72 || numeros.some((n,i) => n !== i+1)) err.push('Goetia : numéros manquants ou en double');
 // Tout manuscrit ou imprimé sans passage transcrit a un résumé de son contenu, et aucun document n'a les deux.
@@ -92,6 +92,10 @@ const choix = lire('tools/collecte/illustrations.json');
 for (const [section, prefixe] of [['sceaux', 'e'], ['caracteres', 'e'], ['extraits', 'x']]) for (const id of Object.keys(choix[section])) {
   if (!entites[id]) err.push(`découpe ${section} : entité inconnue ${id}`);
   if (!im[`${prefixe}/${id}`]) err.push(`entité ${id} : découpe absente`);
+}
+for (const cle of Object.keys(choix.sceaux_complements)) {
+  if (!entites[cle.slice(2).replace(/-2$/, '')]) err.push(`sceau ${cle} : entité inconnue`);
+  if (!im[cle]) err.push(`sceau ${cle} : découpe absente`);
 }
 for (const k of Object.keys(im)) for (const s of ['', '-s']) if (!existsSync(`public/img/${k}${s}.webp`)) err.push(`image absente ${k}${s}`);
 

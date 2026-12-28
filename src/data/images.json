@@ -3471,6 +3471,246 @@
   "source": "https://iiif.wellcomecollection.org/image/V0025816/info.json",
   "credit": "Wellcome Collection, domaine public"
  },
+ "s/abigor": {
+  "l": 524,
+  "h": 520,
+  "ls": 524,
+  "hs": 520,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/alocer": {
+  "l": 501,
+  "h": 519,
+  "ls": 501,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/amduscias": {
+  "l": 501,
+  "h": 500,
+  "ls": 501,
+  "hs": 500,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
+ "s/amon": {
+  "l": 510,
+  "h": 513,
+  "ls": 510,
+  "hs": 513,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/andras": {
+  "l": 517,
+  "h": 519,
+  "ls": 517,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/asmodee": {
+  "l": 514,
+  "h": 517,
+  "ls": 514,
+  "hs": 517,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/astaroth": {
+  "l": 515,
+  "h": 521,
+  "ls": 515,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/bael": {
+  "l": 513,
+  "h": 503,
+  "ls": 513,
+  "hs": 503,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/barbatos": {
+  "l": 506,
+  "h": 516,
+  "ls": 506,
+  "hs": 516,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/bathin-2": {
+  "l": 518,
+  "h": 518,
+  "ls": 518,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/beleth-2": {
+  "l": 517,
+  "h": 518,
+  "ls": 517,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/buer": {
+  "l": 517,
+  "h": 521,
+  "ls": 517,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/bune-2": {
+  "l": 523,
+  "h": 515,
+  "ls": 523,
+  "hs": 515,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/caacrinolaas": {
+  "l": 511,
+  "h": 515,
+  "ls": 511,
+  "hs": 515,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/caym": {
+  "l": 518,
+  "h": 519,
+  "ls": 518,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/flauros": {
+  "l": 520,
+  "h": 513,
+  "ls": 520,
+  "hs": 513,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/furfur": {
+  "l": 520,
+  "h": 518,
+  "ls": 520,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/ipes": {
+  "l": 509,
+  "h": 511,
+  "ls": 509,
+  "hs": 511,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/malphas": {
+  "l": 522,
+  "h": 518,
+  "ls": 522,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/orobas": {
+  "l": 518,
+  "h": 518,
+  "ls": 518,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/paimon-2": {
+  "l": 521,
+  "h": 521,
+  "ls": 521,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
+ "s/ronwe": {
+  "l": 510,
+  "h": 509,
+  "ls": 510,
+  "hs": 509,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/scox": {
+  "l": 515,
+  "h": 519,
+  "ls": 515,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/seere-2": {
+  "l": 501,
+  "h": 501,
+  "ls": 501,
+  "hs": 501,
+  "doc": "goetia-1916",
+  "vue": 10
+ },
+ "s/stolas": {
+  "l": 513,
+  "h": 518,
+  "ls": 513,
+  "hs": 518,
+  "doc": "goetia-1916",
+  "vue": 8
+ },
+ "s/vepar-2": {
+  "l": 513,
+  "h": 524,
+  "ls": 513,
+  "hs": 524,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/volac": {
+  "l": 515,
+  "h": 519,
+  "ls": 515,
+  "hs": 519,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/wall": {
+  "l": 515,
+  "h": 521,
+  "ls": 515,
+  "hs": 521,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/wall-2": {
+  "l": 519,
+  "h": 523,
+  "ls": 519,
+  "hs": 523,
+  "doc": "goetia-1916",
+  "vue": 9
+ },
+ "s/zaebos": {
+  "l": 517,
+  "h": 517,
+  "ls": 517,
+  "hs": 517,
+  "doc": "goetia-1916",
+  "vue": 7
+ },
  "x/henoch-ananiel": {
   "l": 1500,
   "h": 196,
