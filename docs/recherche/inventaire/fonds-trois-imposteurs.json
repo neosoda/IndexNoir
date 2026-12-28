@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/traitdestroisim00arpegoog/manifest.json",
+ "pdf": "https://archive.org/download/traitdestroisim00arpegoog/traitdestroisim00arpegoog.pdf",
+ "notice": "https://archive.org/details/traitdestroisim00arpegoog",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/traitdestroisim00arpegoog/traitdestroisim00arpegoog.pdf",
+   "octets": 4196979,
+   "sha256": "e67e06bd8c958a5008c8cecf880977741e88902f0f88eb86952114a67a931aba",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/traitdestroisim00arpegoog/manifest.json",
+   "octets": 187467,
+   "sha256": "e0b88dd9804572d55bca5fc6e53d4cdd75c236f2fe280011dad5e0de7e36b644",
+   "collecte_le": "2026-12-28"
+  },
+  "traitdestroisim00arpegoog_djvu.txt": {
+   "url": "https://archive.org/download/traitdestroisim00arpegoog/traitdestroisim00arpegoog_djvu.txt",
+   "octets": 161193,
+   "sha256": "12a7a5ee8e96c885221d3cfb1fc0bb1343b3d8ab07dd17b43c0d7d1bc142cd6d",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

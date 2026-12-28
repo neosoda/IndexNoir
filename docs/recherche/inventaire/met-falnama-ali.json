@@ -1,0 +1,51 @@
+{
+ "type": "met",
+ "piste": "Falnama",
+ "objet": 451017,
+ "cote": "50.23.2",
+ "titre": "\"Coffin of Imam 'Ali\", Folio from a Falnama (The Book of Omens) of Ja'far al-Sadiq",
+ "date": "mid-1550s–early 1560s",
+ "institution": "Metropolitan Museum of Art, New York",
+ "licence_declaree": "CC0 (Open Access)",
+ "notice": "https://www.metmuseum.org/art/collection/search/451017",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "objet.json": {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/451017",
+   "octets": 2679,
+   "sha256": "77a335cceb9ad61dd90e13bad3be0ed460ef3e8a94cac3f8ddf64d942b7e84ff",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/01.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/DP148341.jpg",
+   "octets": 3039662,
+   "sha256": "e4278fa0c38e1cb9f8b62142d05f1a2fb40b979b6fa92536c23881abccf7740d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/02.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/DP148342.jpg",
+   "octets": 3167228,
+   "sha256": "9473643a791ae7053fe4538fb00ffa293476be3e618bc59e1605806bc13441c0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/03.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/147004.jpg",
+   "octets": 3587967,
+   "sha256": "1cd8dc5d6a36280b42124e6c4113948446074f698e1dadc7610b93ea2ee4e7a7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/04.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/150860.jpg",
+   "octets": 3289929,
+   "sha256": "8fc95706ec93133f65240e1f9aad25f3a8a43de6af4e9b005839306ed8a94346",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/05.jpg": {
+   "url": "https://images.metmuseum.org/CRDImages/is/original/sf50-23-2.jpg",
+   "octets": 672925,
+   "sha256": "c4071fe72822d0e31e38b2ab2170c9716bb29eefee4bed648b36bac29aa2ea26",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

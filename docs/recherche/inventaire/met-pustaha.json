@@ -1,0 +1,21 @@
+{
+ "type": "met",
+ "piste": "Pustaha Toba Batak",
+ "objet": 315441,
+ "cote": "1988.143.133",
+ "titre": "Pustaha (book of ritual knowledge)",
+ "date": "19th–early 20th century",
+ "institution": "Metropolitan Museum of Art, New York",
+ "licence_declaree": "droits réservés, images non collectées",
+ "notice": "https://www.metmuseum.org/art/collection/search/315441",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "objet.json": {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/315441",
+   "octets": 1685,
+   "sha256": "9f8a421a49903d6706e4aac7e8a21ee689bab42438ec115b46f0b1a6f97a3f63",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

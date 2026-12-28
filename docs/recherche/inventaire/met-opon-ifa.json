@@ -1,0 +1,21 @@
+{
+ "type": "met",
+ "piste": "Divination Ifa",
+ "objet": 316337,
+ "cote": "1991.452.3",
+ "titre": "Ifa Divination Tray (Opon Ifa)",
+ "date": "19th–20th century",
+ "institution": "Metropolitan Museum of Art, New York",
+ "licence_declaree": "droits réservés, images non collectées",
+ "notice": "https://www.metmuseum.org/art/collection/search/316337",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "objet.json": {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/316337",
+   "octets": 1805,
+   "sha256": "760e04f489c7d3682e77bd37f689fd9cb7b76df1d7e825d38f17260b5e57f08a",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

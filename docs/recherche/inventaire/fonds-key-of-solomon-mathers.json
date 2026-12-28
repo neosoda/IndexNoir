@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b24884431",
+ "pdf": "https://iiif.wellcomecollection.org/pdf/b24884431",
+ "notice": "https://wellcomecollection.org/works/xhh2qvud",
+ "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://iiif.wellcomecollection.org/pdf/b24884431",
+   "octets": 37407707,
+   "sha256": "cebcedc3236795f602d91e36b2f23c16098f86d5e862507e2a5fa0689e7bb4cd",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.wellcomecollection.org/presentation/v2/b24884431",
+   "octets": 437335,
+   "sha256": "7d7f6555d7c0978e957d839da8394abaf49001243765538f19e971da4a3be60e",
+   "collecte_le": "2026-12-28"
+  },
+  "texte.txt": {
+   "url": "https://iiif.wellcomecollection.org/text/v1/b24884431",
+   "octets": 272975,
+   "sha256": "84b73f8ffa8a002db5d6f20e7179bd640f4a276e7f9afc35683c2ce7add0e9fc",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

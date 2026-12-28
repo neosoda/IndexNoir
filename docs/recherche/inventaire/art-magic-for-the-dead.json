@@ -1,0 +1,23 @@
+{
+ "type": "url",
+ "piste": "Publications sur la magie médiévale",
+ "url": "https://centaur.reading.ac.uk/3556/1/MED52_05.pdf",
+ "nom": "art-magic-for-the-dead.pdf",
+ "titre": "Magic for the Dead? Archaeology of magic in later medieval burials",
+ "date": "2008",
+ "institution": "University of Reading",
+ "cote": "Magic for the Dead? Archaeology of magic in later medieval burials",
+ "licence": "Archive ouverte Reading ; pas de licence de réutilisation déclarée",
+ "notice": "https://centaur.reading.ac.uk/3556/1/MED52_05.pdf",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "art-magic-for-the-dead.pdf": {
+   "url": "https://centaur.reading.ac.uk/3556/1/MED52_05.pdf",
+   "octets": 552453,
+   "sha256": "f3bc5a10cc536491a27e811922cfb87f86a4fa2adbd360cfe8d650573bd8f3e6",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

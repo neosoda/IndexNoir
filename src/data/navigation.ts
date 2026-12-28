@@ -15,6 +15,7 @@ export const instruments = [
   { href: '/symboles/', texte: 'Sceaux et symboles', detail: 'Pentacles, caractères et alphabets relevés sur les originaux' },
   { href: '/chronologie/', texte: 'Chronologie', detail: 'De Mésopotamie au XXe siècle' },
   { href: '/atlas/', texte: 'Atlas', detail: 'Lieux d’impression, de procès et de conservation' },
+  { href: '/ecosse/', texte: 'Accusés d’Écosse', detail: '3 219 personnes, 1563-1736, par date et par comté' },
   { href: '/relations/', texte: 'Graphe des relations', detail: 'Qui a lu, traduit ou combattu qui' },
   { href: '/personnages/', texte: 'Personnages', detail: 'Mages, juges, médecins et éditeurs' },
   { href: '/glossaire/', texte: 'Glossaire', detail: 'Les mots du métier' },

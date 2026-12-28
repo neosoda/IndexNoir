@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/bim_early-english-books-1641-1700_wier-johann_1583/manifest.json",
+ "pdf": "https://archive.org/download/bim_early-english-books-1641-1700_wier-johann_1583/bim_early-english-books-1641-1700_wier-johann_1583.pdf",
+ "notice": "https://archive.org/details/bim_early-english-books-1641-1700_wier-johann_1583",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "bim_early-english-books-1641-1700_wier-johann_1583_djvu.txt": {
+   "url": "https://archive.org/download/bim_early-english-books-1641-1700_wier-johann_1583/bim_early-english-books-1641-1700_wier-johann_1583_djvu.txt",
+   "octets": 1873245,
+   "sha256": "d0a01300c67636e86bbb11be4d73e8ab75eed5ea3d79cb3dd385b5068728bac3",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/bim_early-english-books-1641-1700_wier-johann_1583/bim_early-english-books-1641-1700_wier-johann_1583.pdf",
+   "octets": 426593774,
+   "sha256": "256d19eba257b4a188e3f4e75195839b3fe03b19a55d5d0fef8dd003d2e35f06",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/bim_early-english-books-1641-1700_wier-johann_1583/manifest.json",
+   "octets": 755703,
+   "sha256": "3521ca59988eb9454776c1c48799a46af859069c4219b12897cd9747f1b3a56e",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

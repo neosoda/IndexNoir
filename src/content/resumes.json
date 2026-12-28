@@ -956,30 +956,6 @@
    }
   ]
  },
- "hopkins-discovery-witches": {
-  "appui": "ouvrage",
-  "texte": [
-   "Hopkins répond en quelques pages à une série d’objections numérotées. On lui reproche de tenir son savoir du diable, de prendre pour preuves des marques naturelles, de priver les accusées de sommeil et de les jeter à l’eau. Il se justifie point par point. Il raconte aussi comment il aurait commencé, en mars 1644, à Manningtree dans l’Essex, et affirme que vingt-neuf personnes furent condamnées ensemble. Le texte est le plaidoyer d’un homme contesté."
-  ],
-  "parties": [
-   {
-    "vue": 2,
-    "titre": "Les premières questions"
-   },
-   {
-    "vue": 3,
-    "titre": "Le récit des débuts à Manningtree"
-   },
-   {
-    "vue": 6,
-    "titre": "La privation de sommeil"
-   },
-   {
-    "vue": 7,
-    "titre": "L’épreuve de l’eau"
-   }
-  ]
- },
  "horoscope-iskandar": {
   "appui": "notice",
   "texte": [
@@ -1917,6 +1893,68 @@
    {
     "vue": 182,
     "titre": "Les paragraphes à étoiles"
+   }
+  ]
+ },
+ "newes-from-scotland": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le pamphlet raconte l’affaire de North Berwick. Geillis Duncan, une servante, est soupçonnée par son maître et torturée ; des noms sont arrachés et d’autres arrestations suivent, dont celles d’Agnes Sampson et de John Fian. Les accusés finissent par décrire une assemblée dans l’église de North Berwick et des maléfices contre le navire du roi. Ces aveux, obtenus sous la contrainte, sont rapportés comme vrais par l’auteur anonyme, qui ne réprouve pas les supplices qu’il décrit."
+  ],
+  "parties": [
+   {
+    "vue": 1,
+    "titre": "Le bois gravé",
+    "texte": "Une même planche rassemble un navire dans la tempête, des femmes près d’un chaudron et des hommes sous une voûte."
+   }
+  ]
+ },
+ "hutchinson-essay": {
+  "appui": "ouvrage",
+  "texte": [
+   "Francis Hutchinson, aumônier du roi, reprend les grandes affaires de sorcellerie et demande sur quoi reposaient les condamnations. Son essai vise à éclaircir les textes de l’Écriture et à réfuter ce qu’il appelle les erreurs communes. Il ne rejette pas pour autant tout surnaturel : le volume comprend deux sermons, dont l’un sur les bons et les mauvais anges."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "La page de titre",
+    "texte": "Elle annonce le but du livre et les sermons qui l’accompagnent."
+   }
+  ]
+ },
+ "records-salem": {
+  "appui": "ouvrage",
+  "texte": [
+   "Woodward publie en 1864 des copies des pièces des procès de 1692, classées affaire par affaire. On y lit des voisins et des jeunes femmes jurant avoir vu le « spectre » d’un accusé les tourmenter. Ces dépositions établissent ce qui a été déclaré sous serment, non la réalité de ce qu’elles racontent. Une copie imprimée reste à contrôler sur les manuscrits."
+  ],
+  "parties": [
+   {
+    "vue": 24,
+    "titre": "Le volume 2",
+    "texte": "Page de titre du volume, qui s’ouvre sur les pièces visant John Willard."
+   }
+  ]
+ },
+ "gyosai-hyakki-gadan": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le livre en accordéon commence par une veillée autour d’un brasero, puis une lumière s’éteint et les créatures arrivent en groupes, sur un fond qui s’assombrit. La suite s’achève face au disque rouge du soleil, comme une nuit qui prend fin à l’aube. Des notes anglaises au crayon, ajoutées par un lecteur, résument certaines scènes."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Les squelettes",
+    "texte": "Une troupe de squelettes en armes."
+   },
+   {
+    "vue": 9,
+    "titre": "Les objets vivants",
+    "texte": "Des instruments de musique devenus créatures."
+   },
+   {
+    "vue": 27,
+    "titre": "L’aube",
+    "texte": "Les êtres de la nuit devant le grand disque rouge."
    }
   ]
  }

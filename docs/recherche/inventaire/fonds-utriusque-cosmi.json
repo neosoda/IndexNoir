@@ -1,0 +1,27 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b12645163_0001",
+ "pdf": "https://iiif.wellcomecollection.org/pdf/b12645163_0001",
+ "notice": "https://wellcomecollection.org/works/tymqmuxa",
+ "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "licence_declaree": "",
+ "statut": "partiel",
+ "echecs": {
+  "texte.txt": "HTTPError: HTTP Error 404: Not Found"
+ },
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://iiif.wellcomecollection.org/pdf/b12645163_0001",
+   "octets": 268769633,
+   "sha256": "4c1a9c50b5793511111b8b7760c55ce34e23415322f833d7350c95a5e23aee23",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.wellcomecollection.org/presentation/v2/b12645163_0001",
+   "octets": 2507586,
+   "sha256": "b5ec0482ddcfe61b94a8304121b2584467475ef53952d760cfa02547ab0af820",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -41,6 +41,22 @@ Pour la Wellcome, prendre l'adresse `page` écrite par `liens.py` dans `provenan
 
 Attention aux numéros : `vue` compte à partir de 0 dans les données, à partir de 1 dans l'adresse et dans les textes.
 
+## Corpus et inventaire
+
+Les originaux vivent dans `corpus/`, ignoré par Git. Seuls leurs inventaires (URL, taille, SHA-256) sont versionnés, dans `docs/recherche/inventaire/`.
+
+```
+python tools/collecte/acquerir.py              # lots de acquisitions.json
+python tools/collecte/acquerir.py --fonds      # documents déjà au catalogue : manifeste, OCR, PDF
+python tools/collecte/acquerir.py --verifier   # recalcule les empreintes, sans réseau
+python tools/collecte/traiter.py [--ocr]       # texte, langue, noms repérés ; --ocr demande Tesseract
+python tools/collecte/ecosse.py                # données de la page /ecosse/
+python tools/collecte/manifestes_locaux.py     # manifestes Newberry et Library of Congress
+python tools/collecte/inventaire.py            # tableau de bord docs/recherche/inventaire/README.md
+```
+
+Dépendances : Python 3.11, `pillow`, `pymupdf`, et pour `--ocr` `tesseract` avec les langues `eng`, `lat`, `fra`. Compter environ 6 Go.
+
 ## La scène
 
 `tools/blender/grimoire.py` construit la reliure, les fermoirs, la table et les objets avec le module `bpy`, sans interface. Le livre s'ouvre par une cinématique : chaque feuillet suit un arc centré sur la charnière, puis une droite, à longueur constante. La formule est la même dans Blender et dans `src/scripts/scene/feuillets.ts`, ce qui permet d'animer l'ouverture en direct.

@@ -1,0 +1,52 @@
+{
+ "type": "dspace",
+ "piste": "Survey of Scottish Witchcraft",
+ "item": "45db1a55-fc61-4929-882e-b31e521f46e0",
+ "notice": "https://doi.org/10.7488/ds/100",
+ "institution": "University of Edinburgh",
+ "cote": "DOI 10.7488/ds/100",
+ "date": "2003",
+ "licence": "CC BY 4.0",
+ "titre": "Survey of Scottish Witchcraft",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "Witchcraftsurvey_download.pdf": {
+   "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/b8d2cc51-43fd-4656-a693-24261064656c/content",
+   "octets": 657678,
+   "sha256": "f88673bf357adf34a560a909dba1a7df3c414216e164d6dc40995f2ae4064e41",
+   "collecte_le": "2026-12-28"
+  },
+  "license.txt": {
+   "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/ae8ad0e6-2aad-4fdc-9dde-d342e94b7ab4/content",
+   "octets": 4540,
+   "sha256": "033dc7e86160c22b0b6aeede5d6dc8ae76560981bfa2e99d3422992cc5c634e8",
+   "collecte_le": "2026-12-28"
+  },
+  "license_text.txt": {
+   "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/dfa59100-5b71-4640-887f-116a7c46bf66/content",
+   "octets": 17416,
+   "sha256": "b34e17103bfb246f2549fc82a279e6ba28834e0cb42f76a92efc14b72e3a3723",
+   "collecte_le": "2026-12-28"
+  },
+  "witchcraft_survey__2003v.mdb": {
+   "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/3a083a06-208b-41cc-967d-92eb57229adb/content",
+   "octets": 11108352,
+   "sha256": "a35f6916e07791656d67b325f04065610f6a68fe560addefbcb0467d5092a8d8",
+   "collecte_le": "2026-12-28"
+  },
+  "witches_schema.sql": {
+   "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/d146f9e3-465b-4730-8377-04de7728d73c/content",
+   "octets": 38288,
+   "sha256": "3898f2db048e920475b04d950ca79f9cb752f0c0395ccea72be97d99d0e021c0",
+   "collecte_le": "2026-12-28"
+  },
+  "witches_tables.zip": {
+   "url": "https://datashare.ed.ac.uk/server/api/core/bitstreams/411fbe35-85c6-4f88-8a3a-4bdd4b8e8842/content",
+   "octets": 1385005,
+   "sha256": "cc56c499e9544dca8ac1b720ab2784769bb497717f5790db4a32b5b2b3c4cc7c",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "type": "ia",
+ "piste": "Éditions historiques de Potts",
+ "ia": "pottsdiscoveryof00manc",
+ "institution": "Internet Archive",
+ "cote": "Chetham Society, réimpression de Potts",
+ "date": "1845",
+ "licence": "Domaine public",
+ "titre": "Pott's Discovery of witches in the county of Lancaster,",
+ "auteur": [
+  "[Manchester]Printed for the Chetham society,",
+  "Potts, Thomas, fl. 1612-1618",
+  "Bromley, Edward, Sir, fl. 1612",
+  "Crossley, James, 1800-1883, ed",
+  "Bromley, Edward, Sir"
+ ],
+ "notice": "https://archive.org/details/pottsdiscoveryof00manc",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "metadata.json": {
+   "url": "https://archive.org/metadata/pottsdiscoveryof00manc",
+   "octets": 68341,
+   "sha256": "6e0e507bd145bd63da8671a8681985a39bfbe7dbf7e9757f0859dca8429d842b",
+   "collecte_le": "2026-12-28"
+  },
+  "pottsdiscoveryof00manc.pdf": {
+   "url": "https://archive.org/download/pottsdiscoveryof00manc/pottsdiscoveryof00manc.pdf",
+   "octets": 23536564,
+   "sha256": "bb4885014cfa5345dc87d775ed801b2172b60413553e3c1f1adee74071ba32c8",
+   "collecte_le": "2026-12-28"
+  },
+  "pottsdiscoveryof00manc_dc.xml": {
+   "url": "https://archive.org/download/pottsdiscoveryof00manc/pottsdiscoveryof00manc_dc.xml",
+   "octets": 902,
+   "sha256": "e66dc6ccd5ccd021bd7df4034e0dc6f08295d7c19eccbf11faba2bc1373b5483",
+   "collecte_le": "2026-12-28"
+  },
+  "pottsdiscoveryof00manc_djvu.txt": {
+   "url": "https://archive.org/download/pottsdiscoveryof00manc/pottsdiscoveryof00manc_djvu.txt",
+   "octets": 597301,
+   "sha256": "4c3725197876e326c65868222bc80a8646a9cf8e88bd3fa7db37bd8b94cb4ffc",
+   "collecte_le": "2026-12-28"
+  },
+  "pottsdiscoveryof00manc_marc.xml": {
+   "url": "https://archive.org/download/pottsdiscoveryof00manc/pottsdiscoveryof00manc_marc.xml",
+   "octets": 5183,
+   "sha256": "62187a2beab0165fc29fc4869738aa88691ce82f4953eaf62fdbbafb800050bf",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

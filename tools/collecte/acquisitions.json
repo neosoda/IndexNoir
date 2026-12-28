@@ -1,0 +1,264 @@
+{
+ "clm849": {
+  "type": "iiif",
+  "piste": "Manuel de nigromancie de Munich",
+  "manifeste": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037155/manifest",
+  "notice": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00037155-2",
+  "institution": "Bayerische Staatsbibliothek, Munich",
+  "cote": "Clm 849",
+  "date": "XVe siècle",
+  "licence": "Public Domain Mark 1.0 (déclarée dans le manifeste)"
+ },
+ "ashley-ms5017": {
+  "type": "contentdm",
+  "piste": "Manuscrit de Robert Ashley",
+  "base": "https://cdm17214.contentdm.oclc.org/iiif",
+  "collection": "nby_dig",
+  "premier": 2695,
+  "prefixe": "case_ms_5017_",
+  "notice": "https://collections.newberry.org/archive/-2KXJ8ZQ5AZP9.html",
+  "institution": "Newberry Library, Chicago",
+  "cote": "Case MS 5017",
+  "date": "vers 1612",
+  "licence": "No Copyright - United States (notice Newberry)"
+ },
+ "survey-scottish-witchcraft": {
+  "type": "dspace",
+  "piste": "Survey of Scottish Witchcraft",
+  "base": "https://datashare.ed.ac.uk/server/api",
+  "item": "45db1a55-fc61-4929-882e-b31e521f46e0",
+  "notice": "https://doi.org/10.7488/ds/100",
+  "institution": "University of Edinburgh",
+  "cote": "DOI 10.7488/ds/100",
+  "date": "2003",
+  "licence": "CC BY 4.0"
+ },
+ "gazu-hyakki-1": {
+  "type": "ia",
+  "piste": "Gazu Hyakki Yagyō",
+  "ia": "GazuHyakkiyagyo1Tori",
+  "images": true,
+  "institution": "Smithsonian Libraries",
+  "cote": "DOI 10.5479/sil.892809.39088017933912",
+  "date": "1805",
+  "licence": "Domaine public (déclaré par Smithsonian Libraries)"
+ },
+ "gazu-hyakki-3": {
+  "type": "ia",
+  "piste": "Gazu Hyakki Yagyō",
+  "ia": "GazuHyakkiyagyo3Tori",
+  "images": true,
+  "institution": "Smithsonian Libraries",
+  "cote": "Tome 3",
+  "date": "1805",
+  "licence": "Domaine public (déclaré par Smithsonian Libraries)"
+ },
+ "gyosai-hyakki-gadan": {
+  "type": "loc",
+  "piste": "Folklore japonais",
+  "notice": "https://www.loc.gov/item/2002536031/",
+  "institution": "Library of Congress",
+  "cote": "ND1059.K3 A4 1890",
+  "date": "1890",
+  "licence": "Domaine public ou sans restriction connue (Japanese Rare Book Collection)"
+ },
+ "salem-records-woodward-1": {
+  "type": "ia",
+  "piste": "Archives judiciaires de Salem",
+  "ia": "recordssalemwit00woodgoog",
+  "institution": "Internet Archive (numérisation Google)",
+  "cote": "W. E. Woodward, Records of Salem Witchcraft",
+  "date": "1864",
+  "licence": "Domaine public (édition de 1864)"
+ },
+ "salem-records-woodward-2": {
+  "type": "ia",
+  "piste": "Archives judiciaires de Salem",
+  "ia": "salemwitchcraft02woodrich",
+  "institution": "Internet Archive (University of California)",
+  "cote": "W. E. Woodward, Records of Salem Witchcraft",
+  "date": "1864",
+  "licence": "Domaine public (édition de 1864)"
+ },
+ "salem-upham-1867": {
+  "type": "ia",
+  "piste": "Archives judiciaires de Salem",
+  "ia": "salemwitchcraftw0000upha_d7p8",
+  "facultatif": true,
+  "institution": "Internet Archive",
+  "cote": "C. W. Upham, Salem Witchcraft",
+  "date": "1867",
+  "licence": "Domaine public (édition de 1867)"
+ },
+ "potts-1845": {
+  "type": "ia",
+  "piste": "Éditions historiques de Potts",
+  "ia": "pottsdiscoveryof00manc",
+  "institution": "Internet Archive",
+  "cote": "Chetham Society, réimpression de Potts",
+  "date": "1845",
+  "licence": "Domaine public"
+ },
+ "mather-1693": {
+  "type": "ia",
+  "piste": "Éditions historiques de Mather",
+  "ia": "bim_early-english-books-1641-1700_the-wonders-of-the-invis_mather-cotton_1693_4",
+  "institution": "Internet Archive (Early English Books)",
+  "cote": "Londres, 1693",
+  "date": "1693",
+  "licence": "Texte de 1693 dans le domaine public ; numérisation issue d'un microfilm, réutilisation des images à vérifier"
+ },
+ "hopkins-1647": {
+  "type": "ia",
+  "piste": "Éditions historiques de Hopkins",
+  "ia": "per_witchcraft-in-europe-and-america_hopkins-matthew_1647_488",
+  "institution": "Internet Archive (microfilm Witchcraft in Europe and America)",
+  "cote": "Londres, 1647",
+  "date": "1647",
+  "licence": "Texte de 1647 dans le domaine public ; droits du microfilm à vérifier"
+ },
+ "newes-from-scotland": {
+  "type": "ia",
+  "piste": "Bibliographie associée : procès écossais",
+  "ia": "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591",
+  "institution": "Internet Archive (Early English Books)",
+  "cote": "Londres, vers 1591",
+  "date": "1591",
+  "licence": "Texte dans le domaine public ; droits du microfilm à vérifier"
+ },
+ "spee-cautio-1631": {
+  "type": "ia",
+  "piste": "Bibliographie associée : critique des procès",
+  "ia": "bub_gb_DeLxDHqPtmAC",
+  "institution": "Internet Archive (numérisation Google)",
+  "cote": "Spee, Cautio criminalis",
+  "date": "1632",
+  "licence": "Domaine public"
+ },
+ "glanvill-saducismus": {
+  "type": "ia",
+  "piste": "Bibliographie associée : controverse anglaise",
+  "ia": "saducismustriump00glan_0",
+  "institution": "Internet Archive",
+  "cote": "Glanvill, Saducismus triumphatus",
+  "date": "1705 (notice)",
+  "licence": "Domaine public"
+ },
+ "hutchinson-essay-1718": {
+  "type": "ia",
+  "piste": "Bibliographie associée : critique des procès",
+  "ia": "b30500370_0001",
+  "institution": "Wellcome Collection (Internet Archive)",
+  "cote": "b30500370",
+  "date": "1718",
+  "licence": "Domaine public"
+ },
+ "met-falnama-muhammad": {
+  "type": "met",
+  "piste": "Falnama",
+  "objet": 451016,
+  "cote": "50.23.1"
+ },
+ "met-falnama-ali": {
+  "type": "met",
+  "piste": "Falnama",
+  "objet": 451017,
+  "cote": "50.23.2"
+ },
+ "met-coran-poche": {
+  "type": "met",
+  "piste": "Divination islamique",
+  "objet": 458905,
+  "cote": "2013.987"
+ },
+ "met-nesiamun": {
+  "type": "met",
+  "piste": "Manuscrits funéraires égyptiens",
+  "objet": 550820,
+  "cote": "26.2.51"
+ },
+ "met-opon-ifa": {
+  "type": "met",
+  "piste": "Divination Ifa",
+  "objet": 316337,
+  "cote": "1991.452.3"
+ },
+ "met-pustaha": {
+  "type": "met",
+  "piste": "Pustaha Toba Batak",
+  "objet": 315441,
+  "cote": "1988.143.133"
+ },
+ "art-grevin-veronese-2004": {
+  "type": "url",
+  "piste": "Publications sur la magie médiévale",
+  "url": "https://www.persee.fr/docAsPDF/bec_0373-6237_2004_num_162_2_463454.pdf",
+  "nom": "art-grevin-veronese-2004.pdf",
+  "titre": "Grévin et Véronèse, Les « caractères » magiques au Moyen Âge",
+  "date": "2004",
+  "institution": "Persée",
+  "cote": "Grévin et Véronèse, Les « caractères » magiques au Moyen Âge",
+  "licence": "Accès libre sur Persée ; conservation privée, pas de redistribution",
+  "notice": "https://www.persee.fr/doc/bec_0373-6237_2004_num_162_2_463454"
+ },
+ "art-necromancing-theurgic": {
+  "type": "url",
+  "piste": "Publications sur la magie médiévale",
+  "url": "https://repository.ubn.ru.nl//bitstream/handle/2066/151128/151128.pdf",
+  "nom": "art-necromancing-theurgic.pdf",
+  "titre": "Necromancing Theurgic Magic (Liber iuratus)",
+  "date": "2015",
+  "institution": "Radboud University",
+  "cote": "Necromancing Theurgic Magic (Liber iuratus)",
+  "licence": "Archive ouverte Radboud ; pas de licence de réutilisation déclarée",
+  "notice": "https://repository.ubn.ru.nl//bitstream/handle/2066/151128/151128.pdf"
+ },
+ "art-magic-for-the-dead": {
+  "type": "url",
+  "piste": "Publications sur la magie médiévale",
+  "url": "https://centaur.reading.ac.uk/3556/1/MED52_05.pdf",
+  "nom": "art-magic-for-the-dead.pdf",
+  "titre": "Magic for the Dead? Archaeology of magic in later medieval burials",
+  "date": "2008",
+  "institution": "University of Reading",
+  "cote": "Magic for the Dead? Archaeology of magic in later medieval burials",
+  "licence": "Archive ouverte Reading ; pas de licence de réutilisation déclarée",
+  "notice": "https://centaur.reading.ac.uk/3556/1/MED52_05.pdf"
+ },
+ "art-characters-picatrix": {
+  "type": "url",
+  "piste": "Publications sur la magie médiévale",
+  "url": "https://ojs.lib.unideb.hu/classica/article/download/8017/7296",
+  "nom": "art-characters-picatrix.pdf",
+  "titre": "Characters and magic signs in the Picatrix",
+  "date": "2011",
+  "institution": "University of Debrecen",
+  "cote": "Characters and magic signs in the Picatrix",
+  "licence": "Accès libre (other-oa)",
+  "notice": "https://ojs.lib.unideb.hu/classica/article/download/8017/7296"
+ },
+ "art-entangled-magic": {
+  "type": "url",
+  "piste": "Publications sur la magie médiévale",
+  "url": "https://er.ceres.rub.de/index.php/ER/article/download/10246/9899",
+  "nom": "art-entangled-magic.pdf",
+  "titre": "Entangled Magic in the Medieval Latin West",
+  "date": "2023",
+  "institution": "Entangled Religions, Ruhr-Universität Bochum",
+  "cote": "Entangled Magic in the Medieval Latin West",
+  "licence": "CC BY",
+  "notice": "https://er.ceres.rub.de/index.php/ER/article/download/10246/9899"
+ },
+ "art-memory-magic": {
+  "type": "url",
+  "piste": "Publications sur la magie médiévale",
+  "url": "https://journal.fi/mirator/article/download/119801/75523",
+  "nom": "art-memory-magic.pdf",
+  "titre": "Memory and magic: magical images in medieval image magic",
+  "date": "2022",
+  "institution": "Mirator",
+  "cote": "Memory and magic: magical images in medieval image magic",
+  "licence": "Accès libre ; licence non déclarée par OpenAlex",
+  "notice": "https://journal.fi/mirator/article/download/119801/75523"
+ }
+}

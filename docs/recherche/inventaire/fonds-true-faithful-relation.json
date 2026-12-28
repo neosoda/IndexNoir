@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/truefaithfulrela00deej/manifest.json",
+ "pdf": "https://archive.org/download/truefaithfulrela00deej/truefaithfulrela00deej.pdf",
+ "notice": "https://archive.org/details/truefaithfulrela00deej",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/truefaithfulrela00deej/truefaithfulrela00deej.pdf",
+   "octets": 43160634,
+   "sha256": "be86019452c8e9761d694ecb19e6a00359af5405ae17debf8d3b952bac56fb03",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/truefaithfulrela00deej/manifest.json",
+   "octets": 543541,
+   "sha256": "ef04bba0ceb34e05fdb134f7b3a6b487b908935202d1ebe245c0e6ec97d60765",
+   "collecte_le": "2026-12-28"
+  },
+  "truefaithfulrela00deej_djvu.txt": {
+   "url": "https://archive.org/download/truefaithfulrela00deej/truefaithfulrela00deej_djvu.txt",
+   "octets": 2074888,
+   "sha256": "538133084afd66c0fa2d3f7ac20587a74a7c6b08976f536b2208085165f5f438",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

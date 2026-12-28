@@ -1,0 +1,1924 @@
+{
+ "type": "iiif",
+ "piste": "Manuel de nigromancie de Munich",
+ "manifeste": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037155/manifest",
+ "notice": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00037155-2",
+ "institution": "Bayerische Staatsbibliothek, Munich",
+ "cote": "Clm 849",
+ "date": "XVe siècle",
+ "licence": "Public Domain Mark 1.0 (déclarée dans le manifeste)",
+ "titre": "Liber incantationum, exorcismorum et fascinationum variarum - BSB Clm 849",
+ "licence_declaree": "https://creativecommons.org/publicdomain/mark/1.0/",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "manifest.json": {
+   "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00037155/manifest",
+   "octets": 303493,
+   "sha256": "e26b276269501d0013dd990a06d3842b7043d44678c0c9fa02c384ce7818cb3a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0001.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00001/full/full/0/default.jpg",
+   "octets": 668077,
+   "sha256": "590c6267b4e867947dfc8471b3bb9cb092b279e2851043d274ff1eccd454b46a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0002.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00002/full/full/0/default.jpg",
+   "octets": 71474,
+   "sha256": "21d5e47aa4e095c8b87f95ab341dd106404e626431d229d26ff90fa35cc617f2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0003.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00003/full/full/0/default.jpg",
+   "octets": 84237,
+   "sha256": "5c149b33dbf29599d78f0e38dae69595802369c0959471a09d4a868592a5fc13",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0004.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00004/full/full/0/default.jpg",
+   "octets": 59654,
+   "sha256": "f74b863cf37be4438aafdbe7f0e82549917ac0c6b6039cf5e77c29dd643fcfba",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0005.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00005/full/full/0/default.jpg",
+   "octets": 712068,
+   "sha256": "be8de4c07bbbe9b37ce4d9e523d6c23ff7c0c2ddd8ee27756428828efc6fac92",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0006.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00006/full/full/0/default.jpg",
+   "octets": 753106,
+   "sha256": "89240de430325332d383a7ad0c8d32258c3d177d9544350402544308df5e0f5d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0007.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00007/full/full/0/default.jpg",
+   "octets": 790274,
+   "sha256": "f07dcfcefae14469c54dac1201c5e52e0ee74296962dc474d4e129058b401615",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0008.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00008/full/full/0/default.jpg",
+   "octets": 688833,
+   "sha256": "f034ebfeacb73a2c665f8cf9b2281563a0e912bc677c839d5cb34fd7e6948dca",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0009.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00009/full/full/0/default.jpg",
+   "octets": 770156,
+   "sha256": "cd854f840467e88f01d85275957364f9b007079f18cad9b075abf7d8bc23dd4e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0010.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00010/full/full/0/default.jpg",
+   "octets": 683894,
+   "sha256": "76f6bd5004dc49d4fb9a1848eae74ecbec436523eadbd7039c7cd63f9719f8c4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0011.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00011/full/full/0/default.jpg",
+   "octets": 754869,
+   "sha256": "928c581b6c441df7a93b7891e143f746ff1f7e22c8c0fba427081853a01bd1f7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0012.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00012/full/full/0/default.jpg",
+   "octets": 602148,
+   "sha256": "3373bb4d7208a6864bb11881e5f63083dfaba7b77797bce0a36fc9fb4ba75635",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0013.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00013/full/full/0/default.jpg",
+   "octets": 760178,
+   "sha256": "ea0c3b226ed7e9453f22531208ffb3028da3574be3c0b25e9974f721a216824d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0014.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00014/full/full/0/default.jpg",
+   "octets": 752706,
+   "sha256": "8b85ce6b74b4fa326c019144d4431381519260080aaff79f524f09c2a901a4b5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0015.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00015/full/full/0/default.jpg",
+   "octets": 756144,
+   "sha256": "b7a27c7c5f47e0395daeb5d9816803cb565ca88f002c029200b028ba243ac636",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0016.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00016/full/full/0/default.jpg",
+   "octets": 715046,
+   "sha256": "70521fbe912761103fce511d92792d4c71dc602f08b08de5dc43a173dbd10324",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0017.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00017/full/full/0/default.jpg",
+   "octets": 701529,
+   "sha256": "a9c96e97f23344fc16a82fac001970910fbaa7f35a17814353d2f5ae9be0437a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0018.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00018/full/full/0/default.jpg",
+   "octets": 681086,
+   "sha256": "447c6e490cd02cb45471e26c0843e0d8429d2e89db9909c183781f023f09919b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0019.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00019/full/full/0/default.jpg",
+   "octets": 646874,
+   "sha256": "f9759fc1668040a250672bfa9f66f92becae210885c92e237617893656be18ee",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0020.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00020/full/full/0/default.jpg",
+   "octets": 577790,
+   "sha256": "3521651cd7ccf908f86bbc4436b688a4419b6e359c3fb4f6b16334542a3157f0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0021.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00021/full/full/0/default.jpg",
+   "octets": 744545,
+   "sha256": "6984e9c98fd4e757f1d2557848443197c62fd060ee2e6045a7fe4f3aec30a8b0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0022.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00022/full/full/0/default.jpg",
+   "octets": 697581,
+   "sha256": "da061ec17a24cdb650ca9f62461f3cec410b8f9730d1f9c15e6b4b2ee16079b4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0023.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00023/full/full/0/default.jpg",
+   "octets": 776935,
+   "sha256": "41a1b076cfb73dc865d83edd9bba021c3c1224901400c61b1cef3450a5fe55e2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0024.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00024/full/full/0/default.jpg",
+   "octets": 803988,
+   "sha256": "faaf733d20d45ff1de8799cd7eaadf5126692b216e3e6934a8e1ea677e3f737c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0025.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00025/full/full/0/default.jpg",
+   "octets": 713628,
+   "sha256": "5e8e33f84273bf8118d776227491b00e0116f39b9ef205045981a7dd305ebe46",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0026.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00026/full/full/0/default.jpg",
+   "octets": 739023,
+   "sha256": "52a21936d12bb1855e11d3b02dea9e41881a26c07ea85262d9c2195d632194fc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0027.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00027/full/full/0/default.jpg",
+   "octets": 741226,
+   "sha256": "d10dac678ea898b47237eae198c65d749aaa22323e30c343315c56dbcab56aad",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0028.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00028/full/full/0/default.jpg",
+   "octets": 701662,
+   "sha256": "f0a1bad828325df788e4522a060bcdad8cbd063f9ab3da5c66f8c133bd665250",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0029.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00029/full/full/0/default.jpg",
+   "octets": 728215,
+   "sha256": "ea80cb07c6e9a14ad77b0b87370742d9cbddd405c9c7605f26b08d6e0eb37061",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0030.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00030/full/full/0/default.jpg",
+   "octets": 618681,
+   "sha256": "f43ba81021a3bb705c11709cea46b64622db72ba0466f382a8ea9e5a35bd07b7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0031.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00031/full/full/0/default.jpg",
+   "octets": 710634,
+   "sha256": "e8008e972652c84668d1f541159d6a260be2159cd18a74315ba812c3f3f926c3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0032.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00032/full/full/0/default.jpg",
+   "octets": 722688,
+   "sha256": "f14002242edd74719039d6878cf2cfabeaeaf3cb182ade039413639e2671a7e6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0033.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00033/full/full/0/default.jpg",
+   "octets": 738677,
+   "sha256": "5a3def40a233051f524c75809b8e8420719e23e0274205598aa460ce9a726c68",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0034.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00034/full/full/0/default.jpg",
+   "octets": 697960,
+   "sha256": "320c28b18845513815c60c4d8f4ebbfd11ef35613ab57ae0f3ae1eaa555c104e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0035.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00035/full/full/0/default.jpg",
+   "octets": 754310,
+   "sha256": "823d29e79030db1607e95df019cfa89f20aa08d391b3b475ef88a2ff7cc78921",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0036.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00036/full/full/0/default.jpg",
+   "octets": 776593,
+   "sha256": "b1ca28b0fc88b32a0b125d8a09ac52516755b92784563b2f8483ae0677c484e1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0037.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00037/full/full/0/default.jpg",
+   "octets": 761290,
+   "sha256": "9aa7b9f245012cc499f061c10000cf4b2d16cb525f0a240c883605176625a97a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0038.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00038/full/full/0/default.jpg",
+   "octets": 766798,
+   "sha256": "bd2003d2428ea5b604b6ca58c80739efe528c392d43683b2220f506ca496d54d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0039.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00039/full/full/0/default.jpg",
+   "octets": 646583,
+   "sha256": "9776f6a80499a1fec79e18eb77b617e3b1328f9d70f05f7bf2701a57495343be",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0040.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00040/full/full/0/default.jpg",
+   "octets": 759975,
+   "sha256": "c921aad047c68ba58d566ea9de53a42dd2564c03aa4f0b17a13d871fbc0b049b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0041.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00041/full/full/0/default.jpg",
+   "octets": 718110,
+   "sha256": "5a751f04259f42cc0a053081446fb804697e22425cfbd237ca0f73063e9d4be5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0042.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00042/full/full/0/default.jpg",
+   "octets": 559227,
+   "sha256": "007af6b0ada64c5f9e100c25b84e6c52ebad8a9c012ac4769b359e59df286ae0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0043.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00043/full/full/0/default.jpg",
+   "octets": 717136,
+   "sha256": "9c7f0896052b38d2cd07192605b76ad307e6ed2d25bd239d42542cae075f788d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0044.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00044/full/full/0/default.jpg",
+   "octets": 732985,
+   "sha256": "4dfde166a80c7495d75a9934d4b62be7ac4ac3489ec25c5bedefbcf3d2517f2e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0045.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00045/full/full/0/default.jpg",
+   "octets": 778545,
+   "sha256": "7a601d0bb68f4b9d359e96004a274f46d77ad3341d6782e13dd39fdc7912e357",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0046.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00046/full/full/0/default.jpg",
+   "octets": 621325,
+   "sha256": "1abe964341a3d3af7bc234c39855e31e2811953a77fab661bc70afec6125f79d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0047.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00047/full/full/0/default.jpg",
+   "octets": 788243,
+   "sha256": "2aab91bf285c4304cb76891aa894f25171506a97c50f2ef2821ef2b4e6851247",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0048.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00048/full/full/0/default.jpg",
+   "octets": 803764,
+   "sha256": "3cbe9df6cf2182089e23b0c3b24f9f44677434f2fe0a3c5a6952709613109970",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0049.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00049/full/full/0/default.jpg",
+   "octets": 804642,
+   "sha256": "4396396b1b8e8137047629f358985b6703bcf888329206450d1c0ed5671b74e5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0050.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00050/full/full/0/default.jpg",
+   "octets": 766406,
+   "sha256": "2c11623b9f5b9b880be311c13907e5c15c1c75a1b05cce853d1dcce859f237b1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0051.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00051/full/full/0/default.jpg",
+   "octets": 636771,
+   "sha256": "baac488e75e09c781656cee589ee92743305664b67ed523078d1659365841a98",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0052.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00052/full/full/0/default.jpg",
+   "octets": 736616,
+   "sha256": "c2a8fb94a060170cbbbd5cd6fcb4a81e7a07c0e0e2b73597fb0f2cdfe0a4ff26",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0053.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00053/full/full/0/default.jpg",
+   "octets": 749558,
+   "sha256": "d6a496b055a58d0469d835df3f6fdccd2bbade8ec3e9458da4d16299ca3495c5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0054.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00054/full/full/0/default.jpg",
+   "octets": 728284,
+   "sha256": "3c2ade39a4dd67dbeb7ac2dbf508a91fec820c5ce4b7bcdb0ecab67ec78b019f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0055.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00055/full/full/0/default.jpg",
+   "octets": 644068,
+   "sha256": "2103bfa4ba45175b60b8fed91a280cdf278c4e91d9b969ae84515d846c391da2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0056.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00056/full/full/0/default.jpg",
+   "octets": 751460,
+   "sha256": "284b13c7877a45a8c221de2cdd3fe8675133808a6634019fe1033dbbedcc0b04",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0057.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00057/full/full/0/default.jpg",
+   "octets": 750942,
+   "sha256": "8c9113dfc4e9b6d7cac1e72756f8e9e91a5f2e95da7bf37fc93e9680a82ae811",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0058.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00058/full/full/0/default.jpg",
+   "octets": 743162,
+   "sha256": "268792d8072fdc20fa7a612dc68fbb4b1253be5e0d03e53715393c8d0ff2dacd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0059.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00059/full/full/0/default.jpg",
+   "octets": 610683,
+   "sha256": "a0055d95ef15233be6a0ec5c476dbace2a191cf6a30b7e60619be91220da2bca",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0060.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00060/full/full/0/default.jpg",
+   "octets": 708638,
+   "sha256": "0341affe82ad953907b837579fde31cc03a7afaa5335651bab2dff1cae04e3b9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0061.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00061/full/full/0/default.jpg",
+   "octets": 713399,
+   "sha256": "98812de31a5b04c8bb50fee0e06367317d22b3ced98da43d55973bfd3f32b00b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0062.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00062/full/full/0/default.jpg",
+   "octets": 694515,
+   "sha256": "d722913ffc7bfe358b3eb793d7172324188cd9a90a2d1646c3c2cf084b4df5f2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0063.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00063/full/full/0/default.jpg",
+   "octets": 711413,
+   "sha256": "c5eb3dca5b0491472ec2164355e77f25ecffdc1a979d8f1fb3879bb9502da84a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0064.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00064/full/full/0/default.jpg",
+   "octets": 729626,
+   "sha256": "e99a435a8db8f1f03435500e65142baac64b9a5366dc3bcd7634639ec110f7dc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0065.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00065/full/full/0/default.jpg",
+   "octets": 693123,
+   "sha256": "1a6468e6394689c2a0a6e57fc633ff15136705f5bd6b66f5afd37b3f62181c97",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0066.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00066/full/full/0/default.jpg",
+   "octets": 649131,
+   "sha256": "d847b1ca2ea7864cefd3dd15c8b41aa2ea49dabefd67effaa264aa7f79092b01",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0067.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00067/full/full/0/default.jpg",
+   "octets": 668229,
+   "sha256": "ccad2927d6a627dc6299ad0db1a7be7756d18b28409ee41be5620f2bb0db1307",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0068.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00068/full/full/0/default.jpg",
+   "octets": 714588,
+   "sha256": "f255c473b97903b2aebc063eeaee81fc547a0d1383cd319f122654d39736e10c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0069.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00069/full/full/0/default.jpg",
+   "octets": 736033,
+   "sha256": "84f0ae551d6fa900d4984971e1831519458b838fc7fd8fbeeb3275995161179b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0070.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00070/full/full/0/default.jpg",
+   "octets": 744589,
+   "sha256": "231ee82e25a553da95c34d78b96eb5747cfeec04b4ffe10ac4300c59c64ccee5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0071.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00071/full/full/0/default.jpg",
+   "octets": 652280,
+   "sha256": "0efd9781b1ba01fc93e2ce4022172508b9c9d78f4e7f5db0ff78b8adaa9b5ad3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0072.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00072/full/full/0/default.jpg",
+   "octets": 726165,
+   "sha256": "86e452ddc8d3cdce6e9bca71c9a4e2596157d1c8d27dea90e5430ffa75d1bf64",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0073.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00073/full/full/0/default.jpg",
+   "octets": 723805,
+   "sha256": "f9d2c4fa412af7de30b034913ed22d494092df9c7ef8251532c5c3f2ff187dcb",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0074.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00074/full/full/0/default.jpg",
+   "octets": 699987,
+   "sha256": "67a1553bddd38289c13fd48725a6a1e869f374b30126a035ea1778cae65c496d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0075.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00075/full/full/0/default.jpg",
+   "octets": 721555,
+   "sha256": "fccd40416a68059efd89a6c45635a5841f04acc97391e6b3d8938ec84f5452ca",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0076.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00076/full/full/0/default.jpg",
+   "octets": 681389,
+   "sha256": "d6a1eca8d37dcf11ba3b9f992a0e23acbe3758b5e891c3f249470f6dd7defeb5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0077.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00077/full/full/0/default.jpg",
+   "octets": 708541,
+   "sha256": "d4dd8d9f9f8c713484d4fefd5b1c776e50cc2ad9a308f85dc78c88cb9ee4b726",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0078.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00078/full/full/0/default.jpg",
+   "octets": 725672,
+   "sha256": "d82d2018c0a5b9fb9817f4823c501a82606994e40cd085fac0edb992410974ad",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0079.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00079/full/full/0/default.jpg",
+   "octets": 705112,
+   "sha256": "830082d07bf292f720dcd537edd33274408d05baced715bf41f5ea4a2ba46895",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0080.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00080/full/full/0/default.jpg",
+   "octets": 733684,
+   "sha256": "fa7096f17f9c60a9095797e667fc2b5d27907c6021c39217ea0391c4971b535d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0081.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00081/full/full/0/default.jpg",
+   "octets": 717292,
+   "sha256": "080dbf3f9b2741dac6aeadde5dd25b644d239f800d403033dc7a494af006790d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0082.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00082/full/full/0/default.jpg",
+   "octets": 738586,
+   "sha256": "78f6085002dbe6a87737b1b1b2f48d1653603ab2860d7ecb05202a359edc1996",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0083.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00083/full/full/0/default.jpg",
+   "octets": 635475,
+   "sha256": "8188e2af08463c0664fe1696a8e9f5f30a208275327d9e7b6ec5beb75a103f75",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0084.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00084/full/full/0/default.jpg",
+   "octets": 691139,
+   "sha256": "f4ffe09bdff85b16b31d7286d8daf3526bc982dcc55e9d4222f3ffd08b87890d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0085.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00085/full/full/0/default.jpg",
+   "octets": 714120,
+   "sha256": "228c883ba847d17e3d516f68de21c83f4aa16baa6173d79a75f8f4f950fdd26a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0086.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00086/full/full/0/default.jpg",
+   "octets": 716251,
+   "sha256": "265648c446bdc77847dc37cf6669d037f39dadcb9afa9a72645f49e6f350a24b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0087.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00087/full/full/0/default.jpg",
+   "octets": 734391,
+   "sha256": "e6bdc7a69886420e246f4515b6bd10254d8382daa71926b18bad47a3ab944e16",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0088.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00088/full/full/0/default.jpg",
+   "octets": 771352,
+   "sha256": "1b7ca75db33df9f82f524853447a8bfbc4fc2aacab70fc0e91c8777a00e9c303",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0089.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00089/full/full/0/default.jpg",
+   "octets": 766024,
+   "sha256": "1ef0e1f65eef908787b4c320dd6c80554ad773cc02b946be5257e44250a47d23",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0090.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00090/full/full/0/default.jpg",
+   "octets": 712745,
+   "sha256": "090749dfe190606202e604e74316d110307b5b02b8dd18691ae05e5ac80e7872",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0091.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00091/full/full/0/default.jpg",
+   "octets": 252417,
+   "sha256": "42572f7de16b34d4aa95a0425407bb4ab6884c99b9d459c4e6a6012701774817",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0092.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00092/full/full/0/default.jpg",
+   "octets": 693040,
+   "sha256": "035f6d937c2bcd787b920d59bd952b0aae3f48ddbbe57885e8329951e28c1e49",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0093.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00093/full/full/0/default.jpg",
+   "octets": 711637,
+   "sha256": "174bc97aeb88d29bade4a4124636af8266234aeb6d743eb7f8ca33e7b9bd27b4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0094.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00094/full/full/0/default.jpg",
+   "octets": 734975,
+   "sha256": "f610b40aeff964bd34fa6c091d13fdc6b6cc25323bede52cba0eb8e15f9dfc8d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0095.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00095/full/full/0/default.jpg",
+   "octets": 766599,
+   "sha256": "15b72aed4e39b03526ef6e0ff21c351652391053ec64df10d061a86f61ac9e50",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0096.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00096/full/full/0/default.jpg",
+   "octets": 764211,
+   "sha256": "e1a34bbda5598ffd27508422d2134f7921e6dde864d53cecdc73d2021ef91ac8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0097.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00097/full/full/0/default.jpg",
+   "octets": 610003,
+   "sha256": "80e77cbc00031e522be2f28a7e9d96000045e004c004ec03b66f2a4af980b346",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0098.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00098/full/full/0/default.jpg",
+   "octets": 645355,
+   "sha256": "f6b125e57a0e30e02eb61837c30087cb30754efcfaf8b5bcdb3b6fd50116bf88",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0099.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00099/full/full/0/default.jpg",
+   "octets": 612601,
+   "sha256": "551d15e0c22343ca70c8a4506ea718600022ded9bc8ab7d2dbcb842d99b9b802",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0100.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00100/full/full/0/default.jpg",
+   "octets": 433543,
+   "sha256": "c0bfb89274ce6af88a8df559362300281d39e22589412e635472abcd677651e0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0101.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00101/full/full/0/default.jpg",
+   "octets": 539028,
+   "sha256": "ad25cffca60c426b7fa0493b3de26aae628f0e36c285f53f64fd5668b8dd646f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0102.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00102/full/full/0/default.jpg",
+   "octets": 430672,
+   "sha256": "6b89951052e93fc8917414379ec963d1bdfeed985879585617313678e0a218f3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0103.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00103/full/full/0/default.jpg",
+   "octets": 642957,
+   "sha256": "b37658dc917486ce8eda14f101383f89bd1747b511a9fc68ec8f41de8f5b4c99",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0104.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00104/full/full/0/default.jpg",
+   "octets": 588501,
+   "sha256": "7d54c6f3a644e75cba579e11902c1fa33cedbe9aa7c14cddf4799d12f6c1c36e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0105.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00105/full/full/0/default.jpg",
+   "octets": 589049,
+   "sha256": "ced4db13718df4b52debb5300fb445b54c29d4a48c371c5a9bfc718bbb7625c5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0106.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00106/full/full/0/default.jpg",
+   "octets": 615346,
+   "sha256": "de9620c7e57a87112246bb3af05487a5888a76319245840f8f91c92b2661c472",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0107.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00107/full/full/0/default.jpg",
+   "octets": 595009,
+   "sha256": "1f57c96df19a87305c3a309b22961b0cdd5e57458e0ce1cc8d1a88030131c18c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0108.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00108/full/full/0/default.jpg",
+   "octets": 761575,
+   "sha256": "5f5ad0bcc920fe62b0d3550a57cc378c4a79f9b723b677bb6658849111a0f4cb",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0109.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00109/full/full/0/default.jpg",
+   "octets": 793246,
+   "sha256": "e997d28a0064d779a8bb633d6de0a7aa16a8105f819eb67d6b41aa85f4d70b00",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0110.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00110/full/full/0/default.jpg",
+   "octets": 752126,
+   "sha256": "d4c0bf913f3fe6316961f823ccffeb04f08ea01b076318c09bc7e207328bb6b7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0111.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00111/full/full/0/default.jpg",
+   "octets": 771780,
+   "sha256": "e49ed65607a10e238d58472c1234075645c643e66ec090e8134f842e79ad9185",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0112.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00112/full/full/0/default.jpg",
+   "octets": 778218,
+   "sha256": "d40111cebb9315ec412be8377dbda20eecb011bc4b33a4c528a7e88fd49f184f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0113.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00113/full/full/0/default.jpg",
+   "octets": 835413,
+   "sha256": "4022220066c1fe1d3e12fd45d8493627dcdc71e1c783dbb85186dc2d4c50704b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0114.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00114/full/full/0/default.jpg",
+   "octets": 725720,
+   "sha256": "2e1626dc526d810f18d441ec7c37e59a2a754ba921e7cc7722cd5905ba95a77c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0115.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00115/full/full/0/default.jpg",
+   "octets": 746702,
+   "sha256": "af32f6f07def199b146716ad337a43d3b1cfaf1ef9e5bcb681dc4d10d0efc3dd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0116.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00116/full/full/0/default.jpg",
+   "octets": 761034,
+   "sha256": "cbad13a4be16e00f7086743a6c8b1646688b0df4ac851b661a45a18a29c28edd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0117.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00117/full/full/0/default.jpg",
+   "octets": 795680,
+   "sha256": "b2e53edcb31e74f2470c8aeb713587101c594cf2b893eda46e5bcfd6a34f26ef",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0118.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00118/full/full/0/default.jpg",
+   "octets": 760220,
+   "sha256": "6634b12c5b47445ef0c12533122cfb46bbaec421609dfa437ab4db6fca02eaf4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0119.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00119/full/full/0/default.jpg",
+   "octets": 756812,
+   "sha256": "dfdd4708c26beee868549ea05ebf5e5529bdfc5b1e7c93572dd6b4c24f11d8aa",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0120.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00120/full/full/0/default.jpg",
+   "octets": 666404,
+   "sha256": "bcde32604470b5a16892c99c372207a4a8b652721c393651811b1bac679c9410",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0121.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00121/full/full/0/default.jpg",
+   "octets": 739004,
+   "sha256": "6969b094000b46705928d42f4b94554a8bf6f50f66b12afc5923feca30e649db",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0122.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00122/full/full/0/default.jpg",
+   "octets": 692603,
+   "sha256": "8b03993d0cc7d1db1b172afe92a9237b1ae8d80c655e33a20740560c5b3f1735",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0123.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00123/full/full/0/default.jpg",
+   "octets": 729036,
+   "sha256": "b7bcef4ea8ef101267c749977f326d57ddfaecf5381853270c7881321720d43a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0124.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00124/full/full/0/default.jpg",
+   "octets": 693844,
+   "sha256": "44f4ad7a00fefbe518cd42ca8a2a3dc0e062c691e4b07f31d53fc1ce1a3f3abd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0125.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00125/full/full/0/default.jpg",
+   "octets": 720667,
+   "sha256": "a7e022cb3b86555d49fe3f4d321a09b3dc637334778b390efd0dc238f3aa7abd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0126.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00126/full/full/0/default.jpg",
+   "octets": 682267,
+   "sha256": "e571ba568ff92a1f8e0a8c57a285c1e9c09e5ae453b349a799ad6b24b6f65e92",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0127.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00127/full/full/0/default.jpg",
+   "octets": 698890,
+   "sha256": "bca60feb05d7f83c1b55303720b5635e0c00c5425e4ad5366ef84e031d2773fb",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0128.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00128/full/full/0/default.jpg",
+   "octets": 676490,
+   "sha256": "b7a1a9fb953f5213a9fab9f3b16961bd71c460c12e973df181339de0d6f03253",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0129.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00129/full/full/0/default.jpg",
+   "octets": 645575,
+   "sha256": "d9f71dafd98170662ee03b67003e77831e711635ff8c7a66300ae115c73c3cb9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0130.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00130/full/full/0/default.jpg",
+   "octets": 644692,
+   "sha256": "24a9f51b502629da4306f14be287c46772fec7573ff082db494e6c1ef1899bbb",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0131.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00131/full/full/0/default.jpg",
+   "octets": 690138,
+   "sha256": "413f92c7e4d49c820358f7fe0ab53a9ad6a3c7986f0f32ab42919f5029476081",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0132.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00132/full/full/0/default.jpg",
+   "octets": 697002,
+   "sha256": "60d525bf94e61c4c85f45b0b81d76c4d80148fec7d172c7eececb31fccd2d668",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0133.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00133/full/full/0/default.jpg",
+   "octets": 707112,
+   "sha256": "5c185bfdf2c9fcbb0ab70f2ae9a098b51392d0af6cbeb6d9b489085514a88391",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0134.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00134/full/full/0/default.jpg",
+   "octets": 645819,
+   "sha256": "8c28805fe0ed4c0664a2a69c4fc3b999e7b49e0700313b6b7e67d7bfb1b5108e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0135.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00135/full/full/0/default.jpg",
+   "octets": 686372,
+   "sha256": "1e0ae5b07cc9f665519eeec2ba7ef2bf88db004b96c9e86673897764b64f7d05",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0136.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00136/full/full/0/default.jpg",
+   "octets": 699803,
+   "sha256": "d0dfa7e73448ec84937e21417a5b74b6332d61c266f257bd30e7fccc40ce71d8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0137.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00137/full/full/0/default.jpg",
+   "octets": 613262,
+   "sha256": "d246f99656359792ddd32eb17e0ff0866ac80a6a00a40d8d4771bc7baa889010",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0138.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00138/full/full/0/default.jpg",
+   "octets": 515466,
+   "sha256": "2fbf79c38c325b93defe4cc2581cf87f5ca48567157387ae7e01aac0ae86155e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0139.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00139/full/full/0/default.jpg",
+   "octets": 726484,
+   "sha256": "56f865b9f2999e8503ce2f591bb983db68b669e5ac4aab1271938d8818e9fbed",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0140.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00140/full/full/0/default.jpg",
+   "octets": 815041,
+   "sha256": "bc563ca294ce6f77d2785aa0c438bb71d4fcabab783483b3f84fff0c97336863",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0141.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00141/full/full/0/default.jpg",
+   "octets": 762768,
+   "sha256": "78994e5869cc4a276fc83090733ab97c0a6e70ef82339cec2c09562929e2c6c8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0142.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00142/full/full/0/default.jpg",
+   "octets": 706667,
+   "sha256": "d31e0a1933ef3eed637ddbea8d9a8d666dd3b74bcf48b29556b1783725788df4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0143.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00143/full/full/0/default.jpg",
+   "octets": 747848,
+   "sha256": "f13c868f4ca473793d0413a950c994588f3bb0cde9f684d78391ca7db79b1075",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0144.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00144/full/full/0/default.jpg",
+   "octets": 718213,
+   "sha256": "f8d1c0691ee9dd3aa3d914dc0e44eac15da91cc8803b64d24742a0ea08133578",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0145.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00145/full/full/0/default.jpg",
+   "octets": 716095,
+   "sha256": "3a4256a1e5783a8de7f5db5c4b3901d59065de8505a5ffd58de0aa21d9d0c08b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0146.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00146/full/full/0/default.jpg",
+   "octets": 614431,
+   "sha256": "11b728e589d33e26122cc2e0b1c9f93f4dfef09044dec4f524f05b0ebedecdf5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0147.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00147/full/full/0/default.jpg",
+   "octets": 677605,
+   "sha256": "0a867da2de6a7274b74c0b9e449c7f7f98204b650e455e34300a0bc7d532972e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0148.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00148/full/full/0/default.jpg",
+   "octets": 737821,
+   "sha256": "0cacced54e198370e7388e01fc275f4ba3fb2c04d0d81210298c1220bd0c63dd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0149.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00149/full/full/0/default.jpg",
+   "octets": 709216,
+   "sha256": "4bf0419b9d601481ec4a0a73c2c6c6acbf0a1ff897cce034a039cf42fbcf23a3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0150.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00150/full/full/0/default.jpg",
+   "octets": 660844,
+   "sha256": "ac0dbf141de3ddf7345824010bce8b61e5a9923d319b11f39c6e40bff2dea609",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0151.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00151/full/full/0/default.jpg",
+   "octets": 787558,
+   "sha256": "85a5666c25304688a6e2e558c08f78429dd7ad872f3f99e5ff6e63505714f5b9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0152.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00152/full/full/0/default.jpg",
+   "octets": 772316,
+   "sha256": "649ff4c211d293ee06feb4073c1bced03679f7b2d18dd5b81a00f0f71134218e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0153.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00153/full/full/0/default.jpg",
+   "octets": 785940,
+   "sha256": "8c37061a4211ac1930e42ef9df02d45a4fd7b73d1835e783bde38d05dc601775",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0154.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00154/full/full/0/default.jpg",
+   "octets": 784513,
+   "sha256": "3375726000bf1ebfc2c8926ca9dae6d334740bdf46d41da3d8c5bcabb54b42de",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0155.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00155/full/full/0/default.jpg",
+   "octets": 788395,
+   "sha256": "6b2f25cb81f476782af3b9a15fc032e46ce0d7934de67bce204677364920784c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0156.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00156/full/full/0/default.jpg",
+   "octets": 776196,
+   "sha256": "94ecaea1e8d3d6407ffbb3b1ca38e6ca4391a822113554f38d13427a9418d766",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0157.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00157/full/full/0/default.jpg",
+   "octets": 836222,
+   "sha256": "d571721bffac66a4c312d06967847aaf8b6e01db230e028f0ef2c763f3caded3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0158.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00158/full/full/0/default.jpg",
+   "octets": 847679,
+   "sha256": "6bec26e3ac1cb7b0cda8ec4495d3d9653283ff6e4c048bfc41ab0cf0694fb04f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0159.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00159/full/full/0/default.jpg",
+   "octets": 850673,
+   "sha256": "fd70a4a1f7cb3c997b839940178400381127fd0dd6de97ec8aa8657bb33eb3c1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0160.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00160/full/full/0/default.jpg",
+   "octets": 876900,
+   "sha256": "1cd728ef0710526d913f12a16807057b02ea0b3663ae05c954098769324d2529",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0161.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00161/full/full/0/default.jpg",
+   "octets": 758862,
+   "sha256": "0c385abd95442ba5b3e700cc0127a7e653132016aa2fb52797c195fd909b6d4b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0162.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00162/full/full/0/default.jpg",
+   "octets": 764953,
+   "sha256": "6d3304c35042619ededd020d4d7f596b30e8c6bd7bc44b66ea5ecd7c957e7030",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0163.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00163/full/full/0/default.jpg",
+   "octets": 768790,
+   "sha256": "759b7cb3c7fc82dc3e709cab38360f66e6cc361de4c0d5133709a5da908cccac",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0164.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00164/full/full/0/default.jpg",
+   "octets": 805282,
+   "sha256": "208b483eb98f833f985eec8268db444317badb249f53fc468b507ee275ca8c09",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0165.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00165/full/full/0/default.jpg",
+   "octets": 909954,
+   "sha256": "c171632eae801c47c8868f37532aebedcc68f3c00c62ceefa891e7198056e7ab",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0166.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00166/full/full/0/default.jpg",
+   "octets": 769573,
+   "sha256": "94ade19ac8d455efd9d0637f1a88f51a6085d9d554e30e3a98642da19545ee61",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0167.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00167/full/full/0/default.jpg",
+   "octets": 835447,
+   "sha256": "51a0305d1562a1c10906a14a486854d2ecb3029dd8a52f50f5501fe07fd869f6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0168.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00168/full/full/0/default.jpg",
+   "octets": 876004,
+   "sha256": "73bca9c173c186f5622c6f133e3259be61f52fd37fae0ed1faebbd155edc06fd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0169.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00169/full/full/0/default.jpg",
+   "octets": 780866,
+   "sha256": "2da37e090c1b36c7d3c43bec2ee3a0eb3e14e61cb8475bd17b86bd3cefbedca4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0170.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00170/full/full/0/default.jpg",
+   "octets": 813391,
+   "sha256": "dcda33e1324867df0bdcd7a4a29454988a846d0b288d97d77b04368715a48e46",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0171.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00171/full/full/0/default.jpg",
+   "octets": 829164,
+   "sha256": "daf8880711dcb7e150de010e1928f8db480d9b7b290ec8ef58027f1d56435df1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0172.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00172/full/full/0/default.jpg",
+   "octets": 800150,
+   "sha256": "b1846fcb609fc3497d6c4ff87ff50f9ab6dc29a45fee7d14de61a55e048ef6ca",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0173.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00173/full/full/0/default.jpg",
+   "octets": 828901,
+   "sha256": "732777144ca126def6e9c3efaaa3a535a2ac2126f5aeb2eb916347acd426842d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0174.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00174/full/full/0/default.jpg",
+   "octets": 827061,
+   "sha256": "6ba6d106afc20ed8857fac1d01db9f74f49aa9af1f97113305a6c606d27b366c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0175.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00175/full/full/0/default.jpg",
+   "octets": 806597,
+   "sha256": "3b1cfe6ae585e048138147b9b1d5f34958ddfa48c602d40440222e802a92ae3a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0176.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00176/full/full/0/default.jpg",
+   "octets": 851277,
+   "sha256": "f6121c7e7c2b206f24b23198c2a5c2b47a473d2f05773481dd4334499d089d69",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0177.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00177/full/full/0/default.jpg",
+   "octets": 828231,
+   "sha256": "e116d0d675e86ae9294bbdf7cf5e3bf07769978019250b9a04d6d48c3edb9b7b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0178.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00178/full/full/0/default.jpg",
+   "octets": 813746,
+   "sha256": "725b7646dd9e7538a9fc105f5eee75a2053e4bb9fe6853d126f6e33db0fd849d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0179.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00179/full/full/0/default.jpg",
+   "octets": 848872,
+   "sha256": "07156e3a392e3497cdea393bba5635e0d395a529d6d03cfe620935707bf1dd02",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0180.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00180/full/full/0/default.jpg",
+   "octets": 857644,
+   "sha256": "dae9a1284e1d03d72c5a15f16ebd55ad9553c907d36f1c68705cc57279df5c93",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0181.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00181/full/full/0/default.jpg",
+   "octets": 804760,
+   "sha256": "a9ba0db99cedf072ede7954763bc15fa2f2370dde515bcf2b387362a2bdd2e47",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0182.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00182/full/full/0/default.jpg",
+   "octets": 836042,
+   "sha256": "20774d2f6de934196b1f83b4aef7265d73d52cfb1c6c7bb720594a6dbc50ff0f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0183.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00183/full/full/0/default.jpg",
+   "octets": 806284,
+   "sha256": "268b44984d30b027f932c5beef987a6961adc590546a9563c494b157d5633e0f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0184.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00184/full/full/0/default.jpg",
+   "octets": 820760,
+   "sha256": "72e385f11f67d219315d340b1e51ffff507ded3eb922221b0f70184d45667ae8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0185.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00185/full/full/0/default.jpg",
+   "octets": 819273,
+   "sha256": "4e89364eb951df0675c430b6e043dd29002a4e646885fc53115c901d28c132f4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0186.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00186/full/full/0/default.jpg",
+   "octets": 829564,
+   "sha256": "9edced7a135119b3dbabe90d758d8ea69b23f56db34421994f44f6652bd145c5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0187.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00187/full/full/0/default.jpg",
+   "octets": 810555,
+   "sha256": "f7776bbf0a00d520b3af0bda83c1df9e976671023bc0d786a5407cceaf2a0154",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0188.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00188/full/full/0/default.jpg",
+   "octets": 854431,
+   "sha256": "0a5e47a5644cb0f5012e363d1050762552c4d331d922d53edfeb43b5281d3c1e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0189.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00189/full/full/0/default.jpg",
+   "octets": 860741,
+   "sha256": "aaa400b97790b8a4df797bfe0285726684244df1af01f33ead9e8ed1f9a4cf5f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0190.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00190/full/full/0/default.jpg",
+   "octets": 833553,
+   "sha256": "c4bcd447d48db1519db3f3e9c44fb7e670b0f9490cd7450c28bf846686c97cb2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0191.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00191/full/full/0/default.jpg",
+   "octets": 850352,
+   "sha256": "c78f209f69719e04b94a27beabccf476b90effc13c1b7b5cfffd5dcee478fa1c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0192.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00192/full/full/0/default.jpg",
+   "octets": 751496,
+   "sha256": "c51bc9aad9a816b1670e0e2dd45e00e9ab059f50387298a7a60dbd60d15f58f4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0193.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00193/full/full/0/default.jpg",
+   "octets": 854090,
+   "sha256": "0b2922874a23d5922362638d79764801020b50da3b10e37a32a1a01b267abadc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0194.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00194/full/full/0/default.jpg",
+   "octets": 798087,
+   "sha256": "491175167422f97365379c22683810ce4a1407f2f8f04fad75b22272753476f7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0195.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00195/full/full/0/default.jpg",
+   "octets": 819134,
+   "sha256": "85b74dc8806db5c65b4c878f69427f29d4f2e3e6b6b56166f19407250e5ad594",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0196.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00196/full/full/0/default.jpg",
+   "octets": 822527,
+   "sha256": "493a905f85e30e9af6ec442aa752067e3a8122d4229db45c86ae58d95b5b6b64",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0197.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00197/full/full/0/default.jpg",
+   "octets": 831822,
+   "sha256": "e5db08df0d6863a980b3dc0b67f99f8e69137497949ede601d142365abaca58d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0198.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00198/full/full/0/default.jpg",
+   "octets": 805256,
+   "sha256": "c58a1beb0ffe218b5a8c45e067f0af9d6b8ced5730dd782b638c12fcd1b78f7d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0199.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00199/full/full/0/default.jpg",
+   "octets": 803285,
+   "sha256": "c1ed5c034f2ea03906097bb08b6ce930f45bead15c2735e5db20fdc19275442f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0200.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00200/full/full/0/default.jpg",
+   "octets": 676289,
+   "sha256": "0606171e645916fe0c48b6f64e565f3422c970aa0cb90b94287321b60dd6e820",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0201.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00201/full/full/0/default.jpg",
+   "octets": 822008,
+   "sha256": "c89522d884a8fcaa8270b164819d59ecb95436a64d4fe790005cf29d8e3f9262",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0202.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00202/full/full/0/default.jpg",
+   "octets": 816703,
+   "sha256": "24181b95c77a16d7a5b7b1730a5e8e325ea3bef15e3bdcdfb3f366c6ff6daee6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0203.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00203/full/full/0/default.jpg",
+   "octets": 829254,
+   "sha256": "9e94e8ba12d843c086894a72679a0708982f9c027f10f91a159834ab4a69560c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0204.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00204/full/full/0/default.jpg",
+   "octets": 832901,
+   "sha256": "1531ad7f1223905acdf80736be0c3bcb3616de2061e59dac65cbb2a8d3b8f7c3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0205.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00205/full/full/0/default.jpg",
+   "octets": 836566,
+   "sha256": "d610d5c41db900aef96e0c27b3befb481460eb524cb165927a0fa5696c3a9867",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0206.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00206/full/full/0/default.jpg",
+   "octets": 828229,
+   "sha256": "b660074b9a4f9e7c7f97cc5dab0364344e940eda5d635c9a54fa3d78574a734f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0207.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00207/full/full/0/default.jpg",
+   "octets": 637972,
+   "sha256": "45cc3ac86f02cd7b02912f923b94cd8cc62a3a598a3b79541284aedbe51e400f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0208.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00208/full/full/0/default.jpg",
+   "octets": 755344,
+   "sha256": "ac8076901cf7d3558c576995d21a5029c712dd0b64114276d4573b55a218d264",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0209.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00209/full/full/0/default.jpg",
+   "octets": 795395,
+   "sha256": "f35ef5134ed72a6db6d590498a47de6a4d93ed72f6a039a774bde90dae81548b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0210.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00210/full/full/0/default.jpg",
+   "octets": 666867,
+   "sha256": "02ab06bf98988f443315aada36dc4588c1e3f3c95e21112dfcb9fc3d357029af",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0211.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00211/full/full/0/default.jpg",
+   "octets": 712533,
+   "sha256": "6a1a48bce4fb41952e9cb571e486e499377c92d312b051171f86e51ab337ebdc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0212.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00212/full/full/0/default.jpg",
+   "octets": 836278,
+   "sha256": "b943c6592e5068b977730501b2af8d02f833baa6a9d5e21a35b8bef887ccabcb",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0213.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00213/full/full/0/default.jpg",
+   "octets": 842946,
+   "sha256": "e2ec283e6e0c4d56b566d678755d7e50dfae9fa663e7ab6b6829df671c3f137b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0214.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00214/full/full/0/default.jpg",
+   "octets": 816759,
+   "sha256": "1d51c49aabce4c3f96f3e829cde509cc536ef872e86c8b6a418e14c8694bf2f9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0215.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00215/full/full/0/default.jpg",
+   "octets": 799205,
+   "sha256": "9ec63a2f2b8520dd4a5dda44682f3b524da916586828173f720cff731715cd14",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0216.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00216/full/full/0/default.jpg",
+   "octets": 797013,
+   "sha256": "1c919e7b8421455c45727dbd44dc42d1610bfcb6a1525f0e60ac611e03b0f044",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0217.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00217/full/full/0/default.jpg",
+   "octets": 757989,
+   "sha256": "f19e84b5a7785d3ff8bde6a9dc173e648e64c05b204d65fee3ea9f9ae69c9b7b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0218.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00218/full/full/0/default.jpg",
+   "octets": 741479,
+   "sha256": "a25b4c8784d331a53accd42f9f85d84766d6c5f74e1438a1a9accf72b902291d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0219.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00219/full/full/0/default.jpg",
+   "octets": 667082,
+   "sha256": "62c2b5722adc43833afe1248d7e22f2f00134ee7a083425b0cf1bd236169fc57",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0220.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00220/full/full/0/default.jpg",
+   "octets": 409172,
+   "sha256": "ef7d4ef3f7c8ca55c21745202f7aaf0f97b3fcf1a76e00a46b87f8ff7aaa47be",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0221.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00221/full/full/0/default.jpg",
+   "octets": 442634,
+   "sha256": "6bd39cf07978b0c30f5492799df9cb5a9bb329c8037e9f653768aae258599215",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0222.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00222/full/full/0/default.jpg",
+   "octets": 501803,
+   "sha256": "3d0442ccb14b5415861f755662add379b32e89aaf21aca27bfbf38745d5189b5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0223.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00223/full/full/0/default.jpg",
+   "octets": 476086,
+   "sha256": "e689b397a89b8a6b0a7a5bea7e211a6ce440f74e2ae0fe17ebd915c87c0a4586",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0224.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00224/full/full/0/default.jpg",
+   "octets": 383278,
+   "sha256": "63047d9450f5e12a47a98372d21adfb0b1f4bc16c17f66aa39e6c2de64ae91e8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0225.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00225/full/full/0/default.jpg",
+   "octets": 386269,
+   "sha256": "0c1eea93fcb000a0c9431cf9ccbb56af53d6bcbb7d8d5372da39ae5fed83e3cf",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0226.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00226/full/full/0/default.jpg",
+   "octets": 486856,
+   "sha256": "5c1cd1940cb1817266abf603550c02f2874206eabbbde03ee7ea0baffe3379cc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0227.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00227/full/full/0/default.jpg",
+   "octets": 487135,
+   "sha256": "de1707c378af8a4c48405828a8aa8c601bfc4bc6369c19522b0608b99e838fae",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0228.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00228/full/full/0/default.jpg",
+   "octets": 480227,
+   "sha256": "86e37dd382350bd96aed7398bc2260e0d526bca4301c8922ccc6fe78aca3f680",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0229.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00229/full/full/0/default.jpg",
+   "octets": 469362,
+   "sha256": "eca99f291fb282cbe473ac2bb3a02d46a0d61f1fa7ca54fe45623d860d9ed03c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0230.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00230/full/full/0/default.jpg",
+   "octets": 469717,
+   "sha256": "1f792dd885984692474fbf1b58724a4358e2071093330b00a24a1243b98c4c48",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0231.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00231/full/full/0/default.jpg",
+   "octets": 521028,
+   "sha256": "1537f0b5a41031b84d5e731d350906c4bbdb583cf135a8f8938e6a833b93afdf",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0232.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00232/full/full/0/default.jpg",
+   "octets": 565538,
+   "sha256": "a2c88bd8dff3a6bdbdcba6c34909493ee8ed92a8028052a6ac7f29531390a7ca",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0233.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00233/full/full/0/default.jpg",
+   "octets": 527203,
+   "sha256": "c3dd96ea02a80d815ae3f8c91dd0bf39af8ee0b5f4b6cb4d1b654f41069dd3c2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0234.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00234/full/full/0/default.jpg",
+   "octets": 480537,
+   "sha256": "50bbff032a029bb60a6d88d227219aa03f50a20e116b62b84e6cdb05a42bc182",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0235.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00235/full/full/0/default.jpg",
+   "octets": 470663,
+   "sha256": "9029bb17d43568c25ca625f0e62d89b5f43bdc5be59dd9a412bcd38fd6e169b9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0236.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00236/full/full/0/default.jpg",
+   "octets": 463066,
+   "sha256": "3dcb7a8d6483254a3e2d1621c5379419502fab8c79d8877d9e63b2fc66a034e7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0237.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00237/full/full/0/default.jpg",
+   "octets": 424315,
+   "sha256": "751282fbabd6f336c2a83f9e86f38e3e6427a420cb2ccf3b47a9aee623d49613",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0238.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00238/full/full/0/default.jpg",
+   "octets": 346654,
+   "sha256": "16773d99b56cf56536b4d75cb2619e45a6ed71bc85bee23366660ff4e0dc0450",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0239.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00239/full/full/0/default.jpg",
+   "octets": 723863,
+   "sha256": "168b8da5d2e192a154d6066f815dec39f44b3526745880971a27a5a51668b3df",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0240.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00240/full/full/0/default.jpg",
+   "octets": 471178,
+   "sha256": "9e7a5404bc40066875aa75933051cc477a8a099954166c9ed9de2fb8b74d4552",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0241.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00241/full/full/0/default.jpg",
+   "octets": 355309,
+   "sha256": "df38e86e80729e66cd967342b4d04b489571752f9d80075585b26ca6bb78714e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0242.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00242/full/full/0/default.jpg",
+   "octets": 514487,
+   "sha256": "57c395bdc128eec6e429ddd15914ff53365c5e54f791fad3b0acc0a9f2dd8f7e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0243.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00243/full/full/0/default.jpg",
+   "octets": 394647,
+   "sha256": "601a84c895f1948dd16ab3b87f860f0e90e3818dae5a3c81fd4901390f116852",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0244.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00244/full/full/0/default.jpg",
+   "octets": 490773,
+   "sha256": "a140c76420341e332988ae327b45851f27c83abcbebd6c352efca5bc26163182",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0245.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00245/full/full/0/default.jpg",
+   "octets": 536480,
+   "sha256": "73130c32c0dd73f902b3151456163520f098cda9428325bc492f3d3483c8cddc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0246.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00246/full/full/0/default.jpg",
+   "octets": 473838,
+   "sha256": "fba8026023de76b1f60f65183161e6c7227922aa94799c507239063ec7be6845",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0247.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00247/full/full/0/default.jpg",
+   "octets": 542114,
+   "sha256": "e358b125a405a6798cdbf91ee472e676e2e9f3f5c71b0228ab702660007dec4e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0248.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00248/full/full/0/default.jpg",
+   "octets": 524357,
+   "sha256": "5995485d393086e333e69407226dabcdb7614bd8f7cd83e1159963ab5d95e8d5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0249.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00249/full/full/0/default.jpg",
+   "octets": 523728,
+   "sha256": "71e321569da2601abccbba84793321da7304e91af85205bc163fe70b3b4eed55",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0250.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00250/full/full/0/default.jpg",
+   "octets": 475202,
+   "sha256": "e2a30d1496df9948d61bab41a4719859acaffc8a054b80da9ccb0d472dd67779",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0251.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00251/full/full/0/default.jpg",
+   "octets": 490698,
+   "sha256": "1833c98d18eeafd62fb33ebd5413d2f98df2584cef0babc8dfbbfc74252727cd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0252.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00252/full/full/0/default.jpg",
+   "octets": 500613,
+   "sha256": "884e89f1007a2d61c44a67d394de90ae81c9eb6eefd3d30818f81362eed809a3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0253.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00253/full/full/0/default.jpg",
+   "octets": 539985,
+   "sha256": "1112b90af19576fc05a708ff3ab3d1f1be2e7bcb20a4356cc5d214b3b5b6d6b0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0254.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00254/full/full/0/default.jpg",
+   "octets": 447983,
+   "sha256": "84f8c1c27ad57bb827517d559b5c2562ce51c7972a3cf6b3ae2944d5c76fd58c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0255.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00255/full/full/0/default.jpg",
+   "octets": 502875,
+   "sha256": "d405a3f88c524fd04483e62caa883d58de3a52227e83ce69a9cf0bf71c9d7ee6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0256.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00256/full/full/0/default.jpg",
+   "octets": 411156,
+   "sha256": "779132d5a969ab14d335f482f58bcee32be0eb4e88f3d9eab45f99689b32e981",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0257.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00257/full/full/0/default.jpg",
+   "octets": 442556,
+   "sha256": "115ccb103dfd16a7d55dbccb4de52aa49578390210b7a0c9ed67aea07e5c3cda",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0258.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00258/full/full/0/default.jpg",
+   "octets": 360308,
+   "sha256": "2ada665ff069ed5473b940363689a7bb59c8d27c9d0ef0e03cbdc2cd9dbe82d3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0259.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00259/full/full/0/default.jpg",
+   "octets": 436754,
+   "sha256": "159093e6205f790b066ba623ba7c5519e36863cee1b2742d71c42c5b3d8c6a6e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0260.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00260/full/full/0/default.jpg",
+   "octets": 423708,
+   "sha256": "6a578e4a98dfe7d510189567f611379c458c3e8ae3c3deb5c04719c0e38cc1fc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0261.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00261/full/full/0/default.jpg",
+   "octets": 479169,
+   "sha256": "87faca7ec10d7216809f51e20b0fffb2632e3d019deb84930edec829ec5feb03",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0262.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00262/full/full/0/default.jpg",
+   "octets": 326201,
+   "sha256": "b834f644c511c2cac402adbdc97d54bae310cf8b6ed231d4992e6859fd286265",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0263.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00263/full/full/0/default.jpg",
+   "octets": 479928,
+   "sha256": "1d6862da873b0e7aea4f8a9073c2f35525f4e7eb8146c18484d81c08f2aa254a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0264.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00264/full/full/0/default.jpg",
+   "octets": 514664,
+   "sha256": "7617d8c868396b0ae062827f4af8d51c1192f35c2d7abdb4c06d4d4c3c1281c1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0265.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00265/full/full/0/default.jpg",
+   "octets": 589315,
+   "sha256": "4eb5ff0c20ff161ae31f7a90e1596bdf2a4be4c4e15386100aa42234dcf24452",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0266.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00266/full/full/0/default.jpg",
+   "octets": 532224,
+   "sha256": "299c056fd065ddc8fbd3c828b2f492aef1e9878c5ff64f2a74d61c2dbe07480c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0267.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00267/full/full/0/default.jpg",
+   "octets": 597720,
+   "sha256": "4f3e9e957ceff12893c25ced8677fce6add03d5fd47aa9aa5fd2821218544630",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0268.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00268/full/full/0/default.jpg",
+   "octets": 625343,
+   "sha256": "0c01078e9263a07d88cdd7f498a04ea4cc44ac0d9f0576b16805c4b573d5da43",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0269.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00269/full/full/0/default.jpg",
+   "octets": 598202,
+   "sha256": "8d8cee7756dddb1a3227fdc73be1c4fe24852c7c14b46e2e9590532daec93d7e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0270.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00270/full/full/0/default.jpg",
+   "octets": 506417,
+   "sha256": "e1896bf7ed76ec549c3147fd366f5735b97c6876af7b34e5a3f6ea676c3014d0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0271.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00271/full/full/0/default.jpg",
+   "octets": 590136,
+   "sha256": "27bf6378a26d3a6c1cdd8a0bc194a2035ee0d9c1bed29b48c22b915be12c1505",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0272.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00272/full/full/0/default.jpg",
+   "octets": 571654,
+   "sha256": "704aad8ea814ffe9a66db6bd464bf69ca4294aa06648a17cf8bc205b7dce77b9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0273.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00273/full/full/0/default.jpg",
+   "octets": 591488,
+   "sha256": "e9c458ed88f6db250f8d574749c6f7d384c574bde23574bfa403e609e58831db",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0274.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00274/full/full/0/default.jpg",
+   "octets": 557725,
+   "sha256": "6a88a57db5d0fa610340944bc3c3c33835fc732385a38dd0dc75bceabfa88273",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0275.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00275/full/full/0/default.jpg",
+   "octets": 610141,
+   "sha256": "c6f401546e01fa5896401e64a585bd9a5c563140acab9bb8272837e3df8413e7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0276.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00276/full/full/0/default.jpg",
+   "octets": 552946,
+   "sha256": "338c947804964597b185512f1bceb69dd396b0af057087563ff483bf45d421aa",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0277.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00277/full/full/0/default.jpg",
+   "octets": 545049,
+   "sha256": "40399be3fdeb8729026e00c072339a1eb150506b14c3920303a355db2562d914",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0278.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00278/full/full/0/default.jpg",
+   "octets": 541948,
+   "sha256": "3a752e04b5d29f246ce1bdab118b25e3ae336c0231d2e93c34e7ec04122f4d75",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0279.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00279/full/full/0/default.jpg",
+   "octets": 509806,
+   "sha256": "b339b5e0e3a77e9df55f0e94d0f123afc42687c95f09478f9f23939ebbc2f4e4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0280.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00280/full/full/0/default.jpg",
+   "octets": 539886,
+   "sha256": "db0dda41ff7691827c500bf19fafbb1b5bf66c5979ad032368f2eadb47282d4b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0281.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00281/full/full/0/default.jpg",
+   "octets": 588388,
+   "sha256": "074d78f5e6ef85771b312c52ef25552d6d0d1cc4e8700a54fd16e3972a2d0d0b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0282.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00282/full/full/0/default.jpg",
+   "octets": 541234,
+   "sha256": "dc1d1282ed70c0ea7b2fdbfe99063b13991ce6cd7448f21941324b10486be719",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0283.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00283/full/full/0/default.jpg",
+   "octets": 589629,
+   "sha256": "ef315b17a368523c5dc017706c706d0d7dc26d5fcef349bee1480362dce822bd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0284.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00284/full/full/0/default.jpg",
+   "octets": 580070,
+   "sha256": "023ed9e7d0d612dac9dc14ca17a21b9ca936a0a6bc9745ac13d023da8fbf1420",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0285.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00285/full/full/0/default.jpg",
+   "octets": 588923,
+   "sha256": "44ed0fd55209ad3f23bc4cfdffdd40669e5dd862b1d78ef9405a77bfddc6ca87",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0286.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00286/full/full/0/default.jpg",
+   "octets": 558359,
+   "sha256": "e88afdbd191aee9f0fd697dc5118c737e57c4becf12359faabc4ded188600c70",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0287.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00287/full/full/0/default.jpg",
+   "octets": 504081,
+   "sha256": "894c65064e3dc1b7ff97ba998aa4417fd14b528d318ad794d12f81a1129d9009",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0288.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00288/full/full/0/default.jpg",
+   "octets": 558321,
+   "sha256": "e480c9c00719aa27c8793c988d8168f2815d311da74f2eeda39ffc8e00f76802",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0289.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00289/full/full/0/default.jpg",
+   "octets": 568322,
+   "sha256": "43f321898931bd3365d4c34ba60468cd7dbb159ca04e2785a70aa36c1982cf81",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0290.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00290/full/full/0/default.jpg",
+   "octets": 591133,
+   "sha256": "6676c04942ab765c5ff5a49ca377129f9d57dd8e7745ee4b08a608b15227a8f7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0291.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00291/full/full/0/default.jpg",
+   "octets": 636840,
+   "sha256": "8c16fbd76381161590832a659e23a21119970ee9ea37be7c9041785caf1e7cfa",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0292.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00292/full/full/0/default.jpg",
+   "octets": 623830,
+   "sha256": "fd403596fb3c0097746573834a2a05b15c030048b5002e7803317b365f0ed45b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0293.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00293/full/full/0/default.jpg",
+   "octets": 751027,
+   "sha256": "ff895c9e6c58960ce468dc6c29b1053a93058747de1d5af1d0765257ab0f13ab",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0294.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00294/full/full/0/default.jpg",
+   "octets": 544134,
+   "sha256": "83959caa48b8a982ab000c3f0202dd11e44faf4f9ed72d29d9d95d1180a5cfb9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0295.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00295/full/full/0/default.jpg",
+   "octets": 687827,
+   "sha256": "e75bdf17bdc08a537b9552aafc460c0580988c2c142e39ed465cb9907e061e0a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0296.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00296/full/full/0/default.jpg",
+   "octets": 510059,
+   "sha256": "9f16c863ac10466b8162690af0db7b42b8ec8e6906def535435838afc9db5ae8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0297.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00297/full/full/0/default.jpg",
+   "octets": 439914,
+   "sha256": "c27721b75b9b06ac5072119d1d4b5b6f8ac0097b94a0d9afeb85226df60ca9aa",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0298.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00298/full/full/0/default.jpg",
+   "octets": 565941,
+   "sha256": "f6901200cf60c43e839b8f82f6e58c2220079f34e47183be65221782852e265f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0299.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00299/full/full/0/default.jpg",
+   "octets": 605303,
+   "sha256": "455d3143e9244e81e5d41e9bd0e19d660264816a702d2dadd5b1e0801401f8fa",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0300.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00300/full/full/0/default.jpg",
+   "octets": 530372,
+   "sha256": "75151593a3dc7040ad0b1bbe02031c105ef83a6b2234d91900829a1dafe3e442",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0301.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00301/full/full/0/default.jpg",
+   "octets": 583134,
+   "sha256": "7dbbbd5fc28bed38bf9a4be1100e2dd4d53241fffd9d7684cdacc442845336b2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0302.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00302/full/full/0/default.jpg",
+   "octets": 495899,
+   "sha256": "a8f932232eac59d38094dd206655ea70a8e88efbbbbe7dc411a30f0ba1882457",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0303.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00303/full/full/0/default.jpg",
+   "octets": 568583,
+   "sha256": "725024b845f0628b7abceafe42bc781b0676f07002a901555d7d3aa2ad6e2691",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0304.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00304/full/full/0/default.jpg",
+   "octets": 524523,
+   "sha256": "c14f6e386f0ce12aa3c15f327de516d382c9265702e1a1fda738d3197b225a79",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0305.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00305/full/full/0/default.jpg",
+   "octets": 647656,
+   "sha256": "db3f45d1b2d595dfe204b137b849f081484b96ae6bb80a2726452b38bc012377",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0306.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00306/full/full/0/default.jpg",
+   "octets": 514917,
+   "sha256": "930b466af0b650fde4a2d8e5c34f75a9931c744b71d52c2335ce64e6bec4bdc0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0307.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00307/full/full/0/default.jpg",
+   "octets": 606511,
+   "sha256": "3f963b44b04e4c81bef2f9b64288a76beaf9be77f89682fb0906ee5a987bb9cd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0308.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00308/full/full/0/default.jpg",
+   "octets": 584765,
+   "sha256": "7bdfcc5fcf701da74f4c3e3887fc7fbac8de9124c6b3a7b71c22c3299f2cc36a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0309.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00309/full/full/0/default.jpg",
+   "octets": 622541,
+   "sha256": "59239c5e8fcc1c761f20a271e2c0d2e4f1356fddae9b5751a5ce82195aa1bf13",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0310.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00310/full/full/0/default.jpg",
+   "octets": 437611,
+   "sha256": "e3af9671003213ab0974c60c9c18d7b5040bb57787ed6f2333eda5f211a7591d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0311.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00311/full/full/0/default.jpg",
+   "octets": 687077,
+   "sha256": "f665866819cf8a3e6daf84ca5436d563d3bf68a312951600cc2c494184f461a3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0312.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00312/full/full/0/default.jpg",
+   "octets": 483545,
+   "sha256": "d7fddeaf84424d6a2b7e7ea0505ff961e28f1fe7ad13031fe1fdd29ed909abc0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0313.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00313/full/full/0/default.jpg",
+   "octets": 508797,
+   "sha256": "be22f7adbb54974e8a18048c15420b8999aa1c42e9ebbb9adefbe28bbb3490b8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0314.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00314/full/full/0/default.jpg",
+   "octets": 599852,
+   "sha256": "6785abae0af0d433ff49b9c9f4b5461ae6b865305f8390b224f912dadf5e0276",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0315.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00315/full/full/0/default.jpg",
+   "octets": 599178,
+   "sha256": "e2e66aa00c422ef8d30cc9030281986d7ed340a5f47ec14c6807d5aa2f08a5c7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0316.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00316/full/full/0/default.jpg",
+   "octets": 606723,
+   "sha256": "d5cf57a9f7aeeff2c2dcbf0c54c9be88b0aa9729dcb0814fd849d21094da1c0e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/0317.jpg": {
+   "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00037155_00317/full/full/0/default.jpg",
+   "octets": 139797,
+   "sha256": "ff4243c4ccfe2b50ffd22519de01cb3193ccb1665381fd239855d49ea22f8438",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

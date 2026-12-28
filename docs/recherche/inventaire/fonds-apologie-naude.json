@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/apologiepovrtovs00naud/manifest.json",
+ "pdf": "https://archive.org/download/apologiepovrtovs00naud/apologiepovrtovs00naud.pdf",
+ "notice": "https://archive.org/details/apologiepovrtovs00naud",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "apologiepovrtovs00naud_djvu.txt": {
+   "url": "https://archive.org/download/apologiepovrtovs00naud/apologiepovrtovs00naud_djvu.txt",
+   "octets": 711793,
+   "sha256": "12173cb7bd20b1e573f825228455f9494c4cc867e83e26cb3fdbfb8119209900",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/apologiepovrtovs00naud/apologiepovrtovs00naud.pdf",
+   "octets": 30278654,
+   "sha256": "1ce7187f2f2552a59d537e98a96629f5adbf83b0cff592958593feb9a2404ebd",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/apologiepovrtovs00naud/manifest.json",
+   "octets": 768928,
+   "sha256": "4719a7f09a7f00bd4e5e38ae837085eb8c63fc48e5c7ede98745650142af1a74",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

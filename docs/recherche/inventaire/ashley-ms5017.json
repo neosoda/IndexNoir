@@ -1,0 +1,1852 @@
+{
+ "type": "contentdm",
+ "piste": "Manuscrit de Robert Ashley",
+ "collection": "nby_dig",
+ "notice": "https://collections.newberry.org/archive/-2KXJ8ZQ5AZP9.html",
+ "institution": "Newberry Library, Chicago",
+ "cote": "Case MS 5017",
+ "date": "vers 1612",
+ "licence": "No Copyright - United States (notice Newberry)",
+ "titre": "Book of magical charms",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "manifestes/case_ms_5017_001_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2695/manifest.json",
+   "octets": 2088,
+   "sha256": "0cbb8d6b76bd3481b07d5f4c69e242313c3f99212723fc83280dbd7e51570f65",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_002_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2696/manifest.json",
+   "octets": 2088,
+   "sha256": "1dff713847e5c3eca259df850a4eecd7575d59fe36a1b1a0e9bb537d016d2b76",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_003_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2697/manifest.json",
+   "octets": 2088,
+   "sha256": "3743d1afc9d126e04f4040d71b60dbdd2dafe4f33471c12ed2bb4b412f0b1e0a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_004_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2698/manifest.json",
+   "octets": 2088,
+   "sha256": "e23aba1620ebd2440af74b7e2c7785af6949f7f90786fb814cd4c7052aaff8c1",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_005_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2699/manifest.json",
+   "octets": 5603,
+   "sha256": "a47eb7d169312052a21775e0abac61873d9582cff92ac377ab6856e572b5cc37",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_006_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2700/manifest.json",
+   "octets": 5188,
+   "sha256": "12c8fddbaf0210fc0a26fb8a92451945329c41731c13969856ebbc64cacbd335",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_007_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2701/manifest.json",
+   "octets": 4157,
+   "sha256": "dbe8697036f52c3f7a31f48b0acdc73483bbabccb3d2d54efe65139cf2e9988f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_008_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2702/manifest.json",
+   "octets": 3111,
+   "sha256": "674e8c13c2e16a0f1e092eb2208ada64bae7225eb1cc414935e3870e1fae285e",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_009_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2703/manifest.json",
+   "octets": 4162,
+   "sha256": "08ca8c9ac9f7c179c2105a76a4146924d8ea673a25307d3a10afcc9aa0b8a58a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_010_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2704/manifest.json",
+   "octets": 2865,
+   "sha256": "93ae465a5fc72c849866e7563e876938e01123e6cf72d07c3ead4f9ade62a4d8",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_011_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2705/manifest.json",
+   "octets": 2770,
+   "sha256": "dd1caddf3998dc01bbc8724aa05bdf6d0dc844f739038b46c93b94948918d948",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_012_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2706/manifest.json",
+   "octets": 2171,
+   "sha256": "5edb497bd7cef6c7f6c0334b83e3ba899596dd4ba2675f5a04b4a3130dc7b48b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_013_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2707/manifest.json",
+   "octets": 4544,
+   "sha256": "73db067b082d5cffe5254ebadb5872520e4c34ef9b6d5774fbab2feb8e28c33e",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_014_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2708/manifest.json",
+   "octets": 2088,
+   "sha256": "2c24491b65850b1f07d34f7ac9445c3d3102394366a65708e14afbafa9d54523",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_015_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2709/manifest.json",
+   "octets": 2088,
+   "sha256": "21340f979bd637dd180abcef262a56aee5719ca2b7f96be24a5d550f532a9385",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_016_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2710/manifest.json",
+   "octets": 3170,
+   "sha256": "452952a1c9a9c9170122d6b364619e443913514a0936b32953cba522f5ed16c1",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_017_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2711/manifest.json",
+   "octets": 3109,
+   "sha256": "ebef37008bf1a1b9a4f416daf67a9a8655f7dfc4a45150dbca15530b8f211dad",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_018_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2712/manifest.json",
+   "octets": 3231,
+   "sha256": "cd1528958c063a1f7101fd9ca598dd5dbbcbabdd504f424b6ab9ffa8e8debea3",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_019_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2713/manifest.json",
+   "octets": 3295,
+   "sha256": "5c79e40f850157b2169e96948edb0d1ef9106db364a454c05f3b4f16021646a7",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_020_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2714/manifest.json",
+   "octets": 2430,
+   "sha256": "155d1a8552e7ab6d527a0baa6a5907a24b3e2b78b057c1204c02f1a9cb7a2025",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_021_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2715/manifest.json",
+   "octets": 2718,
+   "sha256": "9d52159ad2ca77dbe076935cfac6b7ee93484387e406ea85ed81ccdfac90dad6",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_022_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2716/manifest.json",
+   "octets": 2764,
+   "sha256": "2e1f5f9ec0b608decab4201064fa6fe3bad03b7e11179f591ae7fd37301b9b16",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_023_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2717/manifest.json",
+   "octets": 2752,
+   "sha256": "eee944b30618ba582a28598845af8c61488f594ffc86aba55f919ee57c2870e2",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_024_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2718/manifest.json",
+   "octets": 2998,
+   "sha256": "5595582d96040b3d3edfcf16295575e44ca9a7ac211b36ef2fe3b43bd4eb498b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_025_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2719/manifest.json",
+   "octets": 2819,
+   "sha256": "5f2e34fab3175e468449275c93c50ca2f92425e667ffe338177613a48c73d234",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_026_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2720/manifest.json",
+   "octets": 2864,
+   "sha256": "415b77e5af2d891d2be0e5d7be4a83bc00a1a91a904ff735384511b81a12eb43",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_027_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2721/manifest.json",
+   "octets": 3139,
+   "sha256": "109660e5c3432dc9a6ffd76c9c3dd555855c48a2597c5d48b5c54d56421fff64",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_028_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2722/manifest.json",
+   "octets": 2896,
+   "sha256": "9af0328f89e7a37aa9ea0f49fa8f02bdad8ddc6768c0bfefb3cb97ed8f4ad0ce",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_029_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2723/manifest.json",
+   "octets": 3210,
+   "sha256": "3bb90446d8489cc3e044d6d9f17e42daf3bd1643b174615ef16fdef1d81cd774",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_030_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2724/manifest.json",
+   "octets": 3060,
+   "sha256": "cc2d8281ca51be997e16d2fd42b076d488afba715f77d45763f49ea74667e7b0",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_031_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2725/manifest.json",
+   "octets": 2766,
+   "sha256": "3f83ea8b489692668a2977e33fe025c3c80b7b9f74b6994bc3b3c2a9175f054e",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_032_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2726/manifest.json",
+   "octets": 2769,
+   "sha256": "cd6f2040223b7c77f9e520dcf82c5ce101d9028e4ee68489b7181d9931e7f6af",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_033_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2727/manifest.json",
+   "octets": 2863,
+   "sha256": "32055a231a80c6ca9ff63a6e7818be5864cc7662028ecc40564323e85de5c199",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_034_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2728/manifest.json",
+   "octets": 3111,
+   "sha256": "3a01053374eb568977ebc767a82c85197e01598dfa15da76037012b8a0df4d27",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_035_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2729/manifest.json",
+   "octets": 2767,
+   "sha256": "c452c225cc5eed4325bdec9f1bce00f8508e709cbc954c2b9b16b31d1cd447f0",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_036_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2730/manifest.json",
+   "octets": 3049,
+   "sha256": "eb60a79ff89bf8e45aebabbbca42274f908f20bbc5e0573d52ce42588c7f35ae",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_037_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2731/manifest.json",
+   "octets": 3246,
+   "sha256": "b3d2d1120a6763091bebcb55ae80e255d74aead5699124263f9355a0e9c95449",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_038_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2732/manifest.json",
+   "octets": 3222,
+   "sha256": "0f60955fe2162fd381dc6a031621d753d605dde4fdbcc7b5a43ef083cec6c90c",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_039_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2733/manifest.json",
+   "octets": 3239,
+   "sha256": "ed6d347641f58a44bea68a0d671972aeb6b0beae6f37b5731758ad7e3a593401",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_040_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2734/manifest.json",
+   "octets": 3009,
+   "sha256": "a64e9fb264231b18c19a22c3760dccbd39049d80f0b7ec7e6f7f1599ec89a99b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_041_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2735/manifest.json",
+   "octets": 3278,
+   "sha256": "03b9529e90fffeb832f634779479f1f76de6dba4d63022db8298e4af32f3400a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_042_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2736/manifest.json",
+   "octets": 3252,
+   "sha256": "3275f2e29490c2a9e474cc6377351b1b68bdf6fb60018b0ca7f8a19ff73cdece",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_043_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2737/manifest.json",
+   "octets": 2088,
+   "sha256": "6b8f0860f3b05968631cade46f282d5a045ac3784571e0387c3e1ef0c506332e",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_044_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2738/manifest.json",
+   "octets": 3196,
+   "sha256": "d4bfb021e9d2b31dcc4b726912d9d56743a2bd45c45d0db2dfa4e8fd7ab69de6",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_045_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2739/manifest.json",
+   "octets": 3177,
+   "sha256": "d6cbff4ea8407e9674ce9207f87fc3de089716fa8b7cd000d2c13d74fb409444",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_046_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2740/manifest.json",
+   "octets": 3109,
+   "sha256": "c3eb953ebf9c33f37beb7f45fd20f09526a17918a1bb459eef0c876c7e4e1808",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_047_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2741/manifest.json",
+   "octets": 2940,
+   "sha256": "6e75d9288c9f8c76942b23d067419debf8e89712d847148796f06b52c2ce465a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_048_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2742/manifest.json",
+   "octets": 2972,
+   "sha256": "1456306ba8784a4b1463d94f1f02063c20dcfa593b42db61a5645760372abbdb",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_049_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2743/manifest.json",
+   "octets": 2088,
+   "sha256": "041c224e78673551ca3b55eeac04a3c4a002c04034969620260e8756df64b513",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_050_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2744/manifest.json",
+   "octets": 3191,
+   "sha256": "70881cd9c04c47209f7cd9af1d54f707ce2761051a0ad80dde841592d1538ca1",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_051_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2745/manifest.json",
+   "octets": 3172,
+   "sha256": "15f649e79b60f8c762abe81546f371da783db3ef3e2a7202a412d4dc274ec245",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_052_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2746/manifest.json",
+   "octets": 3080,
+   "sha256": "3622523e65a0cbd1fec10a5bf6e2581a4634c892105509fa2fee70cf4f19aa92",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_053_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2747/manifest.json",
+   "octets": 2884,
+   "sha256": "e9a78905d9c3c570b46957dc6507f54a94956ff6e670b2fb8d2ea4536d6da80d",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_054_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2748/manifest.json",
+   "octets": 3021,
+   "sha256": "3a8d74419d87a4319c89b3e16fb35292c27993570ad28234056dfbeba2a1f1b6",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_055_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2749/manifest.json",
+   "octets": 3070,
+   "sha256": "480b33cdc03fe3e0daa3b7f7a54f1f2a418892a7d55ea3d20ecf1d469e7eb36c",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_056_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2750/manifest.json",
+   "octets": 2947,
+   "sha256": "37fa33bfcf4e111f2d0c73c71b8338538314e3044fb06c6bb94d65593a667c32",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_057_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2751/manifest.json",
+   "octets": 3060,
+   "sha256": "18a742a653b07a9522b4de9da0997ebc4d73adcf54f055546c40f2b46e599f61",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_058_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2752/manifest.json",
+   "octets": 3078,
+   "sha256": "52fe694876372c912beaa319ed997a431483bd4e38117a756532d7ca3f8645d3",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_059_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2753/manifest.json",
+   "octets": 3162,
+   "sha256": "60bf2e993747721b6cad1d57b229abcd2bef3e08bac415a416bf4f4aec153fb1",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_060_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2754/manifest.json",
+   "octets": 2643,
+   "sha256": "4c6cd93d957f7462f3c4522ccde8257eebf9904a06f977fe5217507fb3a6b24b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_061_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2755/manifest.json",
+   "octets": 3319,
+   "sha256": "ebb096f7ddec12f0368ff996dbc4c8905cf9ba39100cefc47b28e7b7fde128dc",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_062_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2756/manifest.json",
+   "octets": 2973,
+   "sha256": "133724ca55b8de5053c334ae6ceef4ba106a13eac4d9b7d6fd4d45e53dc768fe",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_063_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2757/manifest.json",
+   "octets": 2908,
+   "sha256": "4d9bb57b9f861bd5dbc416bca933797deb93ada3b41be1393d0446e827694fef",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_064_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2758/manifest.json",
+   "octets": 3384,
+   "sha256": "12d54356a509266f42d08728beacd9c01c7cc2e2aa0e4b710153a8ff82234933",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_065_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2759/manifest.json",
+   "octets": 2936,
+   "sha256": "f45cff90e14a2775430fa008d62352f23ca6e645ef8216813dcfd3ef898f0e97",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_066_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2760/manifest.json",
+   "octets": 2970,
+   "sha256": "ec57e8a6975cc37a52c24ccf3bf9bd5235ace8fc54a7093a00819fdc069cee40",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_067_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2761/manifest.json",
+   "octets": 3190,
+   "sha256": "b20f0a404100929e943015fb3233874902765b891c9999d21eed341068ed6308",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_068_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2762/manifest.json",
+   "octets": 3533,
+   "sha256": "7bb5f61ec1d17029ab04e76bc3ea35693fc4a1aa64fce6566b27adba0e53fd5f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_069_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2763/manifest.json",
+   "octets": 3208,
+   "sha256": "41efc44e3949c36fc7b1f5b37b08293057064d3c0734f0d0d992ab9ca5eed23b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_070_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2764/manifest.json",
+   "octets": 3414,
+   "sha256": "37aadb7e7b4b42c72c5ba057584b51561df90621177df6fe83bcecc1f380b316",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_071_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2765/manifest.json",
+   "octets": 3467,
+   "sha256": "417c033e9cbf6e63198d5ad829f361d4ae3db72f8186e709ba96e2f46969dfca",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_072_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2766/manifest.json",
+   "octets": 2909,
+   "sha256": "87e9431ae54888cd72040a038cb5d9d6582e3b27ede0739c011fa50cea1ff000",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_073_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2767/manifest.json",
+   "octets": 2088,
+   "sha256": "3879e2505fe886ca140cf1d4f68ff4ad56a4fa06a5284b609d00e5ba3d64ab3f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_074_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2768/manifest.json",
+   "octets": 2088,
+   "sha256": "986f9a38c1e3860822a15bbc2143e45eb82132835697ebd8421c306313a0db7e",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_075_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2769/manifest.json",
+   "octets": 2088,
+   "sha256": "874ce7285a5119dea6176625e45f232609484c79a78c935ab6d785d79e17c54b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_076_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2770/manifest.json",
+   "octets": 2088,
+   "sha256": "f50959c0f977b50ced583fe7cd528575b4db9b84bece5e280d93c88edfe59055",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_077_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2771/manifest.json",
+   "octets": 2088,
+   "sha256": "e988810b86e9204dd3e3dc3a69c115029f65dbda3e62f8b1402f2720d69c9128",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_078_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2772/manifest.json",
+   "octets": 2088,
+   "sha256": "ed244cd3981557933e448e20e08b92645e96067a0737bc6f27d8376553452be9",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_079_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2773/manifest.json",
+   "octets": 2088,
+   "sha256": "03c73bc1099412ecde7dd6b010c09226fde34b179fab49581a5f25bd30b4a317",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_080_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2774/manifest.json",
+   "octets": 2088,
+   "sha256": "52e58af72ae3d61ed35911edb3d58835a580e9ebc990d3b48a132cd4eba4c87f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_081_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2775/manifest.json",
+   "octets": 2088,
+   "sha256": "da05ebc6b6491517bbef404897f3d4b5d43531ffcf687d2ea2264300d8d787d9",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_082_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2776/manifest.json",
+   "octets": 2088,
+   "sha256": "1f93f727463d0d43b637d20796300043763ddf84d2970bd4d66a401bc76ccfbe",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_083_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2777/manifest.json",
+   "octets": 2088,
+   "sha256": "af904914d85bff711507c8bf0ecc0d543f0aa7b165e07ab7724c9afe4c96f774",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_084_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2778/manifest.json",
+   "octets": 2088,
+   "sha256": "03bb1f675f5aedc4b28a6396dc19a93e166c7784a124046c3c88826b7fecc797",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_085_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2779/manifest.json",
+   "octets": 2088,
+   "sha256": "23643e33e3c5bc6e2fc736db3debc183523c94eb2880396896d551a58dbe61f1",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_086_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2780/manifest.json",
+   "octets": 2298,
+   "sha256": "1d3d6e8e2d1242eb16fcfe39d9ed57f7cc3d596697abfefbfea4935a61fbec5c",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_087_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2781/manifest.json",
+   "octets": 2500,
+   "sha256": "53465ae462618d5f7c0e5f5044a63ce12c9e994bc0f001c72fd74beb60dbdaf3",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_088_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2782/manifest.json",
+   "octets": 2935,
+   "sha256": "216f32ba1d39829506d5ab39568d1c49827b572f9982ba38b7d5e41446c05a76",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_089_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2783/manifest.json",
+   "octets": 2088,
+   "sha256": "be1d814d9cfb763a30ae4039eb86e84ebc20e1f98f7663fbd1ba157e7cf3a6d2",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_090_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2784/manifest.json",
+   "octets": 2474,
+   "sha256": "a32f50d914552e7c2e9bbfa513e7b2e96a94d887d28d8885e802de0127a10414",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_091_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2785/manifest.json",
+   "octets": 2485,
+   "sha256": "399943f45b2460f5ca03aa054e41e60ebfe17faf1e263886a8ab5f62bde68ab9",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_092_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2786/manifest.json",
+   "octets": 2088,
+   "sha256": "9ae6c312372155524ff89437ee5080143c3271f0485ba391de586d5c7e91211f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_093_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2787/manifest.json",
+   "octets": 2088,
+   "sha256": "06a17ca4bdfd5c3caede8dccb3060d62f9310cb157dffda71b69a259ea1c605a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_094_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2788/manifest.json",
+   "octets": 2088,
+   "sha256": "91a954e1733e1b638e00407b2b9dbd9f3e79f4f641fbd86b2c55b4ee9ffe3993",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_095_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2789/manifest.json",
+   "octets": 2088,
+   "sha256": "d60bb518af7250f0415997bf13fcda060a181b8bf7e2ed115c810b19024428ea",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_096_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2790/manifest.json",
+   "octets": 2992,
+   "sha256": "e328a9afbe9e73da2efa030a00c7763967eca8d55e530c8f16ed6d19900def58",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_097_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2791/manifest.json",
+   "octets": 2336,
+   "sha256": "3ca15ce7c4d4a034b1b7eb6b4b9319f6464c63c989c48e7f898692b847011d69",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_098_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2792/manifest.json",
+   "octets": 2917,
+   "sha256": "d3918780c1895c23563499b0b8cdea0cef7b0cd69f1f618ccb87e0f7087c76d1",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_099_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2793/manifest.json",
+   "octets": 2088,
+   "sha256": "b7d325ec985a923983222f90e0895a0c2a9dac7b721a759faf63f46deec8ae83",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_100_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2794/manifest.json",
+   "octets": 2088,
+   "sha256": "84474e022a891a3db37fd10fdaff75f594093eecffc8f7257d9fd7590ccb40e6",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_101_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2795/manifest.json",
+   "octets": 2088,
+   "sha256": "7887418f3931b69ffd06acbf2100236d3a14e5504c86437b4d56790fbe205938",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_102_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2796/manifest.json",
+   "octets": 2088,
+   "sha256": "42be2bb9f2db203a901d0f20c1e26f1e76cba1c7e0033692427b53feb4f7ba2a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_103_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2797/manifest.json",
+   "octets": 2088,
+   "sha256": "9e2f323415c234ed981da7444c19f37f798ec79c751b3b7158a284dcf746eaad",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_104_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2798/manifest.json",
+   "octets": 2088,
+   "sha256": "f9c2e5c91fc06b97ba99e3580e34de4aff040c36db4d8da164ef8ef48e971050",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_105_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2799/manifest.json",
+   "octets": 3507,
+   "sha256": "a2582c645da567fa502f0331c8ef48abd6e59fe392d3f1c3f3d5f33af462e8b3",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_106_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2800/manifest.json",
+   "octets": 2088,
+   "sha256": "ef8647e68d4d36a663eeb2c0cbaa82d80bc83c516f7c18f777ee120236f9af22",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_107_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2801/manifest.json",
+   "octets": 2607,
+   "sha256": "ac40893ec7d65a8136a13d2ee98d91ff3145d2a79ef767d965b98a9340dc4c60",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_108_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2802/manifest.json",
+   "octets": 3191,
+   "sha256": "c00a18f3832340ae2726378d08cbcf9b25696e4463169025a32a18b8f971dcd5",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_109_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2803/manifest.json",
+   "octets": 2898,
+   "sha256": "8819be66b7a7be3b160135e2de2f3d5d746d700931b681d3db3c9a52093816ac",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_110_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2804/manifest.json",
+   "octets": 2088,
+   "sha256": "93c58ab5c92458eec2638e08e0b1c267855325e8c97054ddb6811940653993fd",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_111_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2805/manifest.json",
+   "octets": 2931,
+   "sha256": "429af00c4a379212421a466b78c9e068b6252c8bb912701ae6cc752cf3f7aacc",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_112_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2806/manifest.json",
+   "octets": 2915,
+   "sha256": "b9689fb21d649f2d8d7578bc53b1319873713df19e9b55e0db4087980d2adedf",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_113_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2807/manifest.json",
+   "octets": 3240,
+   "sha256": "fb32bd14279f6840de9d8c9590143d01f74b9c3de5fa2bf195841af0745f25f8",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_114_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2808/manifest.json",
+   "octets": 3282,
+   "sha256": "05c181daae783a21fd33fd1392e6c28754fe946f0cf122ce9725e44414a4084b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_115_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2809/manifest.json",
+   "octets": 2836,
+   "sha256": "ab7f6ca3b77744f8b3b7b5f8650fa922bb6595ed97bc7103f6202452868338e3",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_116_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2810/manifest.json",
+   "octets": 3172,
+   "sha256": "e320edfa0fc93100330b28cb5e150597ceb75a76c1e1b6872932760d37b66ba2",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_117_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2811/manifest.json",
+   "octets": 3263,
+   "sha256": "c23c8ba8d321a7c1357f07ac6f578ecff8b5f16845a606b645a65b4c4496e3d0",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_118_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2812/manifest.json",
+   "octets": 3244,
+   "sha256": "97069ee3a8d972576cbf3fecdb722a36333f153b8e908c0eca599d40aff7c6ac",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_119_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2813/manifest.json",
+   "octets": 2868,
+   "sha256": "361e4d35948abc80468e82ededffb6d6499779346be33cc97caf6a1f9c18f24b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_120_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2814/manifest.json",
+   "octets": 3174,
+   "sha256": "22f54273ef9c3a077966d22e187ec9947cd3571d509fbabe8636bde1e9e35521",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_121_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2815/manifest.json",
+   "octets": 3316,
+   "sha256": "96ab471290a09367bf4f4c7c4dd9aff4fcc1efa621b7d05d704783e84ef6941e",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_122_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2816/manifest.json",
+   "octets": 3378,
+   "sha256": "0c8d19579a77995d121e82502583c6a0a0c103312c1b7a456788ab4d2867cf31",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_123_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2817/manifest.json",
+   "octets": 3161,
+   "sha256": "7e040df9d6286e8653b36c0ef9ef5db83569a9bd185bd2e4a6207bd314c393cf",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_124_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2818/manifest.json",
+   "octets": 3212,
+   "sha256": "c085be75dcc19b244ddd349fc5e2119f57c0bb86a68ace7f98e20e25f4ab09df",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_125_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2819/manifest.json",
+   "octets": 2088,
+   "sha256": "d155880d2943e2d931e2a2190ce642780b9f7c36f0bc397355e87fa095efdbdf",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_126_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2820/manifest.json",
+   "octets": 3300,
+   "sha256": "47f151b2cc40645ca3e430b3059e3d8bd90d3f50a00e2cb199a7c5e304e89a14",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_127_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2821/manifest.json",
+   "octets": 2945,
+   "sha256": "8befe990781a055de27838c504ecc94af0bff1f014d1c273d5ad94d22446efa9",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_128_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2822/manifest.json",
+   "octets": 3119,
+   "sha256": "3786e38b2987cac14a19eca98a25c04c94507917ab200e9bdb7d0fc1c3c59d25",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_129_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2823/manifest.json",
+   "octets": 3009,
+   "sha256": "6bee526adb2f544c40c16200cf4e4c63f18e48afaca18cc65cb89609a07384bb",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_130_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2824/manifest.json",
+   "octets": 3017,
+   "sha256": "f117991baa2625c86592cd61a654c6b091d28224294a29e3655a4215751fcb9b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_131_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2825/manifest.json",
+   "octets": 2088,
+   "sha256": "052a638ca55b6b8de54b31ddfa37ef50e1b2ce1a4e286501c9343a528c48c56d",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_132_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2826/manifest.json",
+   "octets": 2665,
+   "sha256": "43096250fe8ec5d1ce408fb62aa735c5e9889fcdc4c5c011d2d5ad2bc4119ccc",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_133_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2827/manifest.json",
+   "octets": 3317,
+   "sha256": "a80746566ab4c331d3025a6490b72afab9e5ede026b42279fdbda6bac61f36b1",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_134_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2828/manifest.json",
+   "octets": 3493,
+   "sha256": "1dc56fc99317552fc2b58f9264db342ddc622f23341fcc230766435e249430cc",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_135_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2829/manifest.json",
+   "octets": 2212,
+   "sha256": "026a168b68626281cbbeba3433a5af55603e9f8dc4bfcd4d76991f611eb68b3b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_136_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2830/manifest.json",
+   "octets": 2088,
+   "sha256": "007cebfc0b7508535ca9e76460ca7279d6908510778c75cd406f3d16ec32f5f3",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_137_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2831/manifest.json",
+   "octets": 2088,
+   "sha256": "5a94657b675be4b4f7975e7b185dc153523541e12668d1bf243b9312c3d6aff0",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_138_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2832/manifest.json",
+   "octets": 3061,
+   "sha256": "5d2ddffdf793a5a9f7f6d751a0b9f6e3cc042392a48c5179d798694dd0e05d17",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_139_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2833/manifest.json",
+   "octets": 3521,
+   "sha256": "929dc16f2283c339860accce4796e88adc0fafd25bccfa87949c9389ba1a8f0b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_140_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2834/manifest.json",
+   "octets": 2088,
+   "sha256": "e64652b8cfa229730166042321ce59aa629d35bff1d6a4956a3630ed46c2fc6d",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_141_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2835/manifest.json",
+   "octets": 3179,
+   "sha256": "ebf6a143975a3c09f83b0ec848b380679999c700e4ce4e4f625ec7a48ce38058",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_142_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2836/manifest.json",
+   "octets": 3229,
+   "sha256": "2b2187d4cbf80afa0b0cf36ef5c95b0e9347bb2fcc4a960882bad07c860a390f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_143_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2837/manifest.json",
+   "octets": 3319,
+   "sha256": "70e17f1d5ef3db7e0d37ab5f0990d43e38deb4eef8247e55ca7fe046d14b1acf",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_144_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2838/manifest.json",
+   "octets": 3202,
+   "sha256": "3c5db74935de1d7714bc4d63670f902b8fa582b72b5837e9f0fde4b36a15abaf",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_145_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2839/manifest.json",
+   "octets": 2620,
+   "sha256": "3076635e48b0d97047b8f76d349c1dcfa19c26c462812b84915070a96da8d011",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_146_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2840/manifest.json",
+   "octets": 2088,
+   "sha256": "2015e4b19b16c2f31f77a6b3e1b0f0bdfd8683929c665c2866b91f7fe2539a38",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_147_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2841/manifest.json",
+   "octets": 2088,
+   "sha256": "7285f8fd419e7324ff1ccdebb8787eb3068d0494791aa3defac27877ab4e728b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_148_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2842/manifest.json",
+   "octets": 2088,
+   "sha256": "671300f9558800166059436e8591e1aa8e481e6fd8ad6a846041682ea4e7b69d",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_149_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2843/manifest.json",
+   "octets": 2088,
+   "sha256": "1b9a04bea8a2c142ad66b9a2839ea7ffa0513ab2c0e13215425c8933dd7be62f",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_150_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2844/manifest.json",
+   "octets": 2088,
+   "sha256": "67c038a674efbe0b75db6e73ab240ca866b17dee2a989b73efaf38b4768eaa3a",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_151_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2845/manifest.json",
+   "octets": 2088,
+   "sha256": "ac227c553d88dd47d3775cdff957b8ed930684e2c7c409840f79b363006c2ce5",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_152_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2846/manifest.json",
+   "octets": 2088,
+   "sha256": "cd3ac47ab940a32b49596eee3f5699d09208f3f6935052845ff22088fae3e673",
+   "collecte_le": "2026-12-28"
+  },
+  "manifestes/case_ms_5017_153_o2.json": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2847/manifest.json",
+   "octets": 2088,
+   "sha256": "b34e8aa7d7a982ba5f78940e07b003388aff5e8315d4b2a9da6af2a8d2975787",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_001_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2695/full/full/0/default.jpg",
+   "octets": 1032890,
+   "sha256": "881f465b6afef3ca8f087e2b74420ef0469669157446a88a6f2b783a30e7b68e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_002_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2696/full/full/0/default.jpg",
+   "octets": 817000,
+   "sha256": "40665c9f6436387101853c03be36796a854b64c223a3b835017ed1bc209a095c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_003_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2697/full/full/0/default.jpg",
+   "octets": 864966,
+   "sha256": "9e86f4a20382b7ea74baafa76efe8dffb579b012a6c44d283d243574cd10106a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_004_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2698/full/full/0/default.jpg",
+   "octets": 802131,
+   "sha256": "67cdeef475c80f0140d3f9d6b40b84a54b4cafbf8bf4dabba1b27a39689ec485",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_005_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2699/full/full/0/default.jpg",
+   "octets": 1316731,
+   "sha256": "8ea6fabc174c00094597de53fc9a33d7c90f8137ba80458669bbb72611971194",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_006_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2700/full/full/0/default.jpg",
+   "octets": 1195335,
+   "sha256": "427034fd8056b3fd6a3072fa695dbde57e176187125a17fb627e8b123e021ea8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_007_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2701/full/full/0/default.jpg",
+   "octets": 1186998,
+   "sha256": "0048c2783e68398908c397f655d0fc8cd2deecdbe1825e1e950ce9b14d741831",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_008_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2702/full/full/0/default.jpg",
+   "octets": 1143569,
+   "sha256": "e5b91adbf5f7d7c3a3f7b9d77b6f4bc7fd3a04d4e058b0767a2be8bb0bc32914",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_009_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2703/full/full/0/default.jpg",
+   "octets": 1266759,
+   "sha256": "f8089bf063419cf6e7423a847bdb52465235dcb98d90093cc97efab8289e2552",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_010_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2704/full/full/0/default.jpg",
+   "octets": 1000512,
+   "sha256": "3da1bd0b0a6e0c824b39893063a0f3aa9364777b870279cac90aa38b88f50edd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_011_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2705/full/full/0/default.jpg",
+   "octets": 966816,
+   "sha256": "a775542aef65b2e61d7e9bae406d8bd52b80cf89ef6478b5f0b272924092f7a0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_012_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2706/full/full/0/default.jpg",
+   "octets": 869816,
+   "sha256": "408144dc174b59528444880b335edae449c2bf54fcfe74c7a0ee35b5edaac4b1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_013_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2707/full/full/0/default.jpg",
+   "octets": 1201267,
+   "sha256": "37dec3759b5b91af6d1903d99b31446a39167b03eb2cbd64613c8b6b6a5e7cd5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_014_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2708/full/full/0/default.jpg",
+   "octets": 1211538,
+   "sha256": "f50b8bf54ec6c713e34992aacd26a78b1058a79ca175f72f3f0afcd1d25448d5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_015_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2709/full/full/0/default.jpg",
+   "octets": 1217497,
+   "sha256": "60692d6bb472c8d1862d01e09ac0d7f470c4154fa805ecf452dc6b4c46bbf53a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_016_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2710/full/full/0/default.jpg",
+   "octets": 1113993,
+   "sha256": "8deb4f8e6d6ebcb7de6eabd60e29945e8ead667c49a63822e75a66f0816b2df1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_017_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2711/full/full/0/default.jpg",
+   "octets": 1201671,
+   "sha256": "b639c9cd253134ff4bb26c233d8e8aa39864e38282e76d085e3538ac873c77bf",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_018_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2712/full/full/0/default.jpg",
+   "octets": 1192433,
+   "sha256": "5f2eb5c34ce2f27621ed83246b3f28c6a73ca9e8d6f85276c8f20a132e355171",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_019_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2713/full/full/0/default.jpg",
+   "octets": 1138093,
+   "sha256": "11f11f62343a0d1dae9bfa64702e7dfdb80a31fcf9939ae94958b9995d5fed07",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_020_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2714/full/full/0/default.jpg",
+   "octets": 971486,
+   "sha256": "b9f03cf529b3e1809b9c1710c1a77c9d0b15d88064cafbe78becdf9e97b86a04",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_021_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2715/full/full/0/default.jpg",
+   "octets": 1128308,
+   "sha256": "efa670bb7597577a3a9a3d1c2978df3527241c45fbb7cd4a6f7e8315083178d6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_022_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2716/full/full/0/default.jpg",
+   "octets": 1176250,
+   "sha256": "5d00c9d6e6f434f3d4cc0017f3a2ecd28813af30ec8648602705167bef11317d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_023_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2717/full/full/0/default.jpg",
+   "octets": 1126761,
+   "sha256": "f9e2559d9b899dfa8683fa5cd409bbf3544941358c3b94072befa853d73cef2f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_024_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2718/full/full/0/default.jpg",
+   "octets": 1138227,
+   "sha256": "30a1d9b91c739a04a4ef333a0b1cbb12ecc443b9b07339189fe7f5208d385a32",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_025_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2719/full/full/0/default.jpg",
+   "octets": 1096777,
+   "sha256": "3b6ea58017c5005819f560337dbf1a7aa82f7bf436d67de22ff3446d19924e6d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_026_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2720/full/full/0/default.jpg",
+   "octets": 1163775,
+   "sha256": "ce7e509a1d0038e79da85849db99aa33df6cb1e34fbd236f64e33575ae912545",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_027_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2721/full/full/0/default.jpg",
+   "octets": 1186180,
+   "sha256": "506b01bfc79e994c88f9670439f5d4e894d172ee1d9fb7ba94b7a76a1e45e16b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_028_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2722/full/full/0/default.jpg",
+   "octets": 1156476,
+   "sha256": "73414c778aa035c2efdfc452c5ca61a79ad84629ee4ffbcf0fc6ed1017b3f711",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_029_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2723/full/full/0/default.jpg",
+   "octets": 1270302,
+   "sha256": "0f2235fa864c2eb01d361b4c899dffc044619f750c9b2facf61997a03713ba3f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_030_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2724/full/full/0/default.jpg",
+   "octets": 1224011,
+   "sha256": "56e621c7c4f24b80133fe40a920963535d399c2d8bae77ce528f0c4c74404a05",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_031_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2725/full/full/0/default.jpg",
+   "octets": 1046324,
+   "sha256": "1efee3ab25fdc3cba30cfa3717ada57b0900fdf8ad6ae7d6a8d367f2b27d3cdb",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_032_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2726/full/full/0/default.jpg",
+   "octets": 1111028,
+   "sha256": "ca331d9add0c63f9388676087fdbc1710cff731d077782aab1c07137d64cd7d5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_033_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2727/full/full/0/default.jpg",
+   "octets": 1071435,
+   "sha256": "bab49082bde6772ad4e6216cc0a8a7cb483aa9ec9f3df25bdce2a006e899411d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_034_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2728/full/full/0/default.jpg",
+   "octets": 1218504,
+   "sha256": "e01ff8657c7eaed24776f6e7b64996edd6e2d2e6d3a1c644d07ee3e9442f1b53",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_035_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2729/full/full/0/default.jpg",
+   "octets": 1088692,
+   "sha256": "32aecdc7d3c632dfe4651d18bd6dbb68c6c6fd6eebb12e837d149f34bd62af3b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_036_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2730/full/full/0/default.jpg",
+   "octets": 1145451,
+   "sha256": "67936001d73b6675a1e435e10fbd7a08fc6909ac453e7054128503ec66cd9f8f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_037_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2731/full/full/0/default.jpg",
+   "octets": 1105781,
+   "sha256": "64ee756a056f8a1c4d04ea59d2177021da6a536a65faeeb154ed587f2b08d664",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_038_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2732/full/full/0/default.jpg",
+   "octets": 1183045,
+   "sha256": "963cd469e2c2ac00557c9722c3f67ea35525f6a7818b47929afaf4710a453f10",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_039_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2733/full/full/0/default.jpg",
+   "octets": 1229561,
+   "sha256": "333901be5c40a8378fddecb5d1b719d9155476000fe80446a605c42229a914ea",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_040_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2734/full/full/0/default.jpg",
+   "octets": 1163252,
+   "sha256": "b2ca767f1a2f6648b1852d68151ae96a0bbde70c6cfa3596861c7b5c7232f52a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_041_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2735/full/full/0/default.jpg",
+   "octets": 1118366,
+   "sha256": "5ae9554da183f8af0569ce5986ca71cb9171f6e77dcb24065efda05c5fc259ba",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_042_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2736/full/full/0/default.jpg",
+   "octets": 1183006,
+   "sha256": "cd5794a862a12f50c2292b4231aee163b84d3493e253563cb35db1fb0485ca62",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_043_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2737/full/full/0/default.jpg",
+   "octets": 1165548,
+   "sha256": "78ef6f0c69073398c4a38b7a02715c120828960667ae8868e2f6d87b3d9b4a30",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_044_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2738/full/full/0/default.jpg",
+   "octets": 1140246,
+   "sha256": "ad33665e452c3ca9ca07efb845c4e3bf57b954f6c1dc34a2abc113095bc6bb5f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_045_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2739/full/full/0/default.jpg",
+   "octets": 1159521,
+   "sha256": "528fa59b98b1eea5bb105586990fc9662b246f763701738dfd0cde4bb3b675b2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_046_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2740/full/full/0/default.jpg",
+   "octets": 1175572,
+   "sha256": "f3393108d69bc1e648af6a8d66e86dcd36bd15689b3047337823a4bc80946e69",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_047_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2741/full/full/0/default.jpg",
+   "octets": 1086607,
+   "sha256": "c442719a1cede0d47952927d1d38619a5524f6fba8250f1b4d3d3f73594f2fa9",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_048_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2742/full/full/0/default.jpg",
+   "octets": 1178577,
+   "sha256": "c6830819fcceb8cd70770421834f39b1c00750301c61b9f9ef381c1d4cedba57",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_049_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2743/full/full/0/default.jpg",
+   "octets": 1085503,
+   "sha256": "4b53b4c55408130150fc2d9ee9fdfff4c0167f8fc8062af31c645f4f22411d46",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_050_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2744/full/full/0/default.jpg",
+   "octets": 1122781,
+   "sha256": "e3348f7973b82cf98049edac129d2bd262592ae9c4ebceed0440e27cbac96d12",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_051_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2745/full/full/0/default.jpg",
+   "octets": 1179578,
+   "sha256": "570424e134b35088b4d9d47a38b3b24f9668543b482da237cb52536b7ccba3d2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_052_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2746/full/full/0/default.jpg",
+   "octets": 1111859,
+   "sha256": "79d108e25ff4dbb9d90f21801f05ea25e6f89d9288c33152aed9588aa015d57c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_053_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2747/full/full/0/default.jpg",
+   "octets": 1066494,
+   "sha256": "60b1ede4fc8b6105500621e463927547d2c3ce5de7810bfe9ab74ce76fc943ee",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_054_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2748/full/full/0/default.jpg",
+   "octets": 1202600,
+   "sha256": "77a3fac8c5057d9f1aebd6d3cd088bde102810f4ecaf38f48a7750d55b8e03d0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_055_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2749/full/full/0/default.jpg",
+   "octets": 1155337,
+   "sha256": "d62ae2dc122eed2f045d98fe61d88089073e067ad537d7077a0c0789d7b7c157",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_056_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2750/full/full/0/default.jpg",
+   "octets": 1186318,
+   "sha256": "5a367ad1f8efb042e5c204db6e137ee7c3f042afcb6bd67c88d2552696a2cef2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_057_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2751/full/full/0/default.jpg",
+   "octets": 1130121,
+   "sha256": "fe175e2c6ebdbe46d03c733b8e75d8ceaf434ea1c71189ab75a8dcbee6e9647b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_058_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2752/full/full/0/default.jpg",
+   "octets": 1195680,
+   "sha256": "44a06263f8d3f4feba25e869723cb39d55ad643dc8aaa9c21b08cc59c3957b84",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_059_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2753/full/full/0/default.jpg",
+   "octets": 924069,
+   "sha256": "bbd3c4e5c7072d8662cba17a802664d7b0cb832dd067bd1031247d9f4d13ab28",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_060_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2754/full/full/0/default.jpg",
+   "octets": 1153808,
+   "sha256": "8fedb828cd3fe155d685b24d6cd3b70b4f281d84bf2b636d207c9c340f713f55",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_061_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2755/full/full/0/default.jpg",
+   "octets": 1183908,
+   "sha256": "ea555829e0c5165d75624d727b00100b03cae7eff16d8e64dbc85a9c7282f077",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_062_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2756/full/full/0/default.jpg",
+   "octets": 1125833,
+   "sha256": "9e7028f936f22cd7e6001fe12efd02e7324af5b7e0bc719856142f28062f0663",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_063_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2757/full/full/0/default.jpg",
+   "octets": 1047341,
+   "sha256": "2bdcbdefe3e567f43e8b43cf50d815b439945de5e4ac7fed7d369bc16e4b56dc",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_064_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2758/full/full/0/default.jpg",
+   "octets": 1205273,
+   "sha256": "981a8d7c6263bba84e179efb6077ab18ce6baee6542aa3af56d19afafc00120d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_065_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2759/full/full/0/default.jpg",
+   "octets": 1151761,
+   "sha256": "319f2f4901bf6e69f325dc84d1ded2f549ecf742a7498d6fda79e707f0008fdd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_066_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2760/full/full/0/default.jpg",
+   "octets": 1132138,
+   "sha256": "929647cc79a0f3fb7c7fd080060f55b16b5e72446f4fd0011e99e0c4bbed7f93",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_067_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2761/full/full/0/default.jpg",
+   "octets": 1128580,
+   "sha256": "17deaeb6b7d6446175406ef94b62b457d1abdb8a6b35e808e59b364dd15c85ac",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_068_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2762/full/full/0/default.jpg",
+   "octets": 1210948,
+   "sha256": "8678bf0a230e9f78a312bdfac6b29f42b2416567a3802dc789503bbef2015102",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_069_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2763/full/full/0/default.jpg",
+   "octets": 1082673,
+   "sha256": "d1ac5405a8832662a175ee47d1b428e69182a6d80bb9045f25fc1fb59abaeb24",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_070_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2764/full/full/0/default.jpg",
+   "octets": 1264908,
+   "sha256": "40799518b4a35f6305e77ce2056f3e7b7dda1cb7fa4fee21d7852f0e358eb798",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_071_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2765/full/full/0/default.jpg",
+   "octets": 1134277,
+   "sha256": "eba2c5ba327ebddc4cce77a5a417cd6e80865be7d0597a32c67132b234d9c0ea",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_072_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2766/full/full/0/default.jpg",
+   "octets": 1100551,
+   "sha256": "8924652041e21a8a5f5494f17ab6e51690078e8dfaeb9b69617a916998123cc0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_073_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2767/full/full/0/default.jpg",
+   "octets": 695396,
+   "sha256": "1b7365897fee99eb83e54e6a82b28ca11b333d006343bc18a7148748020e48d5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_074_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2768/full/full/0/default.jpg",
+   "octets": 702815,
+   "sha256": "f502bfe18ed507d30b3b69b188abdd5c067c2fdb85d2093c0d47c385210c91ea",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_075_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2769/full/full/0/default.jpg",
+   "octets": 639698,
+   "sha256": "af142e3a33b7f75b766534ea1037bb9f31a64ddfc1c95fe26dc35c8ec1f0d3fd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_076_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2770/full/full/0/default.jpg",
+   "octets": 719737,
+   "sha256": "76a454b2f230bbbb8bbfa64fbb69cc6b5a5c83dd0ce3c71fd382699e32ec9fa3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_077_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2771/full/full/0/default.jpg",
+   "octets": 689523,
+   "sha256": "50a9871e531c252f3fe94cde5d758178a75fec4503f0d958e997ad0862044f2c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_078_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2772/full/full/0/default.jpg",
+   "octets": 691086,
+   "sha256": "f41034a966aee126c2c92033bc4b31235cd4cc351e19d45d85eef77c58395da1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_079_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2773/full/full/0/default.jpg",
+   "octets": 680718,
+   "sha256": "5d359ebd59212ff1d57f7e9b5826a40dbafa11c74668cee0ad67f467fecd5cc0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_080_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2774/full/full/0/default.jpg",
+   "octets": 755722,
+   "sha256": "986d5c972d70f8f416796665dfcc4a9f820b5595cf0e2fac28b0389cb5ca0cb6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_081_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2775/full/full/0/default.jpg",
+   "octets": 704621,
+   "sha256": "556785852a4baa1a51426bde7e048622898ca13edd6164379f9f6762fff66018",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_082_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2776/full/full/0/default.jpg",
+   "octets": 718507,
+   "sha256": "69e99d74becad6d9f546c9670caa1ed6cfd042bf529b9e8ba799b140ec117ce2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_083_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2777/full/full/0/default.jpg",
+   "octets": 1013364,
+   "sha256": "29b70cb1a2acd07907430e4e495f6b243ffbed0fbdae7c618515143cc821755e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_084_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2778/full/full/0/default.jpg",
+   "octets": 794785,
+   "sha256": "01b58e96014bb4f467f656acfae1e42b44c712296ee6cc703a13227535926b53",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_085_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2779/full/full/0/default.jpg",
+   "octets": 1097984,
+   "sha256": "50c932dcfb87cd7fc7a4007a6edd4c8bc65c0fe16f6c1624364bafe0a18c2ff2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_086_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2780/full/full/0/default.jpg",
+   "octets": 878605,
+   "sha256": "d2afd42e2a97f25cd24e0a8b9b8fd397e132d53930db6eb85e205a1ce596d708",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_087_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2781/full/full/0/default.jpg",
+   "octets": 1001898,
+   "sha256": "511feb9c7a8c221bcd36f361517ad3d9a6115bc30becf2dea3a7eae910c31f70",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_088_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2782/full/full/0/default.jpg",
+   "octets": 1082613,
+   "sha256": "69d759e3ad00d715d49e440b26d103dc0e9ce1c8c0887241f62bb2fdb70ad1a0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_089_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2783/full/full/0/default.jpg",
+   "octets": 1187770,
+   "sha256": "523f0390bc8ac6d34fbb37a0f63c14fab65b9cd0ef7eaf1bc7d627c4fcae16d3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_090_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2784/full/full/0/default.jpg",
+   "octets": 986786,
+   "sha256": "b17fea6a6f4ed60ddb45b00ead391273589bb8c8631590d781a83a9e29ca3cc3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_091_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2785/full/full/0/default.jpg",
+   "octets": 1023258,
+   "sha256": "4b6bf4afff1144eed26b1ab28630510e686ddcb8ffc6fc8e68306548a86f4c00",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_092_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2786/full/full/0/default.jpg",
+   "octets": 1161885,
+   "sha256": "b4c272d041f457f5961cb780b829e6bb6c1a85d51434fcf3f1e41c1877d831a0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_093_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2787/full/full/0/default.jpg",
+   "octets": 1057411,
+   "sha256": "35e0f99e523c51b31a9aff871ed576470786bc56a7ddd57a0001027bc53fd42a",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_094_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2788/full/full/0/default.jpg",
+   "octets": 885410,
+   "sha256": "03702f30f9ea58204a3ac3ae3360a1cac482d57fa8b40ced3b8d2ab54323b2b2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_095_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2789/full/full/0/default.jpg",
+   "octets": 1128117,
+   "sha256": "5871e09f2bd325b9c57be40de61b6a3209d6886f65217a4c5dbba52d38ce4f27",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_096_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2790/full/full/0/default.jpg",
+   "octets": 1148848,
+   "sha256": "ab1359886553bd5f0087c196211b4edcd2803cfc175344160e4b2aed73c38c93",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_097_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2791/full/full/0/default.jpg",
+   "octets": 961991,
+   "sha256": "c6d6076a96244395ebe92d36a28576c82cb37c88efefb9884b6f5b90ee885061",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_098_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2792/full/full/0/default.jpg",
+   "octets": 1032990,
+   "sha256": "134c7082e45fc39b276d3e08e25b2a316efbbfb4864746b201d8838bbd17451c",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_099_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2793/full/full/0/default.jpg",
+   "octets": 846169,
+   "sha256": "b190efec1eb442da26599048062709f03cda696167af0d3d574fe400d90b6d2b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_100_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2794/full/full/0/default.jpg",
+   "octets": 813842,
+   "sha256": "e5939374accb1303d679140567191e8726009761960106c08f74111f06a1325f",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_101_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2795/full/full/0/default.jpg",
+   "octets": 803916,
+   "sha256": "6b9a70cf5adc50bf9552c16778390026820fc1b6a764f323776952a2d5c0cc79",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_102_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2796/full/full/0/default.jpg",
+   "octets": 850820,
+   "sha256": "b2ee96297400955b3bb6cbbfde97f35aefbf5aed789e41f1985816a965c8aed2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_103_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2797/full/full/0/default.jpg",
+   "octets": 777858,
+   "sha256": "a3d61758ca482cc40c2694b7ca739807089ecb321ee87dbb966ed5bf68e8a088",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_104_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2798/full/full/0/default.jpg",
+   "octets": 926669,
+   "sha256": "bc499f1be6718165f31eff69d384b3b7678b95be5fa2137a5ac44446ece48fd1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_105_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2799/full/full/0/default.jpg",
+   "octets": 1208135,
+   "sha256": "7087e7af2872a0569778cf77c9af21cf494c0d1a58f88f3a25aef612e1f32675",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_106_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2800/full/full/0/default.jpg",
+   "octets": 856699,
+   "sha256": "2a1b8246f8be60c122f20eff538c2993b680169f81203729a5ca97a6866fd2fd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_107_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2801/full/full/0/default.jpg",
+   "octets": 1052722,
+   "sha256": "a996affb8822698886aa3cc22d4b3f6080f1f4778a3d3ef833bc80dbe4662e87",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_108_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2802/full/full/0/default.jpg",
+   "octets": 943210,
+   "sha256": "65c59c7ded7b8a5fa3bac02eb2d3f3b1b9cccac53aba49ebb9a99d69e80b3fd4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_109_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2803/full/full/0/default.jpg",
+   "octets": 1042277,
+   "sha256": "235d64770a4bad32025acfc60ccedec7ee0c66a518664ca7d3edb6a3ddea071e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_110_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2804/full/full/0/default.jpg",
+   "octets": 1004012,
+   "sha256": "a09f4516f5ba7f4d6b54e2d82245b05ab975c8fa7013ef4853104bf57d8c25d5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_111_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2805/full/full/0/default.jpg",
+   "octets": 1028756,
+   "sha256": "0c91ed1bb2b0b35b0a746482c589ecc3fc87975c48ff23cf7011f9880ab52c77",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_112_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2806/full/full/0/default.jpg",
+   "octets": 1030263,
+   "sha256": "f56c3ca0702a86b07c65b7621024a90218f2155dc72e78d46d75cd98c958fb27",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_113_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2807/full/full/0/default.jpg",
+   "octets": 1093093,
+   "sha256": "4c3e1e0b133080356812717ec82bd3c38467835fb7c0589af5c5f810b1010259",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_114_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2808/full/full/0/default.jpg",
+   "octets": 866920,
+   "sha256": "cc9823744521c6085bbf441967ef8982604de628e3b3157db1abab8952c50741",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_115_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2809/full/full/0/default.jpg",
+   "octets": 1055169,
+   "sha256": "b29617d046af1e29a170f1fb332d784db489bc60b72738a315f68f5d0b829593",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_116_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2810/full/full/0/default.jpg",
+   "octets": 856648,
+   "sha256": "afaf6b535787ab8974f51805dfe5c2929b84912a44f6318190eab658fee5702b",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_117_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2811/full/full/0/default.jpg",
+   "octets": 989615,
+   "sha256": "1a9558fb2ee2adb66247eb87df2698a3e6f7785ccaaa6a627008e450a78041aa",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_118_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2812/full/full/0/default.jpg",
+   "octets": 898285,
+   "sha256": "7b06db239454a4135959de85971b8cd757bbb83984c402d846a556efd796221e",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_119_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2813/full/full/0/default.jpg",
+   "octets": 1020211,
+   "sha256": "5b2f21b55e4d5b7390ced34abe0d9634e41804b9ecb88b7cc4480fda57875a45",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_120_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2814/full/full/0/default.jpg",
+   "octets": 869580,
+   "sha256": "a0e10a4eaeffd14ab2295ea8d4afe887f2fce3950b485dd338db5bd8f1481b48",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_121_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2815/full/full/0/default.jpg",
+   "octets": 1083102,
+   "sha256": "27129dfde6f07c55494174622ca4d0a4f9d0f93a2bec01e263a8ec45aaac6516",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_122_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2816/full/full/0/default.jpg",
+   "octets": 972141,
+   "sha256": "28bd5907990f9b697a22c07f69946ba8c9fc5958997a928e0088dbe7cc9b4198",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_123_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2817/full/full/0/default.jpg",
+   "octets": 1028408,
+   "sha256": "6b10b3ac60d7230af885993cf94bdd32cd5018c96d75580042a1104430394be0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_124_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2818/full/full/0/default.jpg",
+   "octets": 939475,
+   "sha256": "d9a3d6374abe85453613ad9526290cbd380634aa4125701bf4b28920d9ff02fd",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_125_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2819/full/full/0/default.jpg",
+   "octets": 992268,
+   "sha256": "062e51b1c04d7297ef57bb5eca1c34f5d2a641b85356de1301c7e498db995aa5",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_126_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2820/full/full/0/default.jpg",
+   "octets": 1036854,
+   "sha256": "a7223bc6428fca7094f6f3b591d8faf93eaa4da1ac6ae0ec66850e45112ca16d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_127_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2821/full/full/0/default.jpg",
+   "octets": 1049874,
+   "sha256": "5ef0b2436c2b712c5eb6bb1cdd6bcbd40a1076fb3034148dedb1b09e2f958386",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_128_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2822/full/full/0/default.jpg",
+   "octets": 1058661,
+   "sha256": "509344bce91ee0a74eba6330f3a1373f3bd2379753949970aae86034b057fc69",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_129_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2823/full/full/0/default.jpg",
+   "octets": 971907,
+   "sha256": "5d9cb63a690a0856c09168c8f89a86689a301faf5f66b3b5a1ba3a886c6fcb5d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_130_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2824/full/full/0/default.jpg",
+   "octets": 1012295,
+   "sha256": "018f9e8e515b3d814d947a82c8743079798f64beb8d7a5ce3e6e8500e4c913f2",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_131_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2825/full/full/0/default.jpg",
+   "octets": 1013834,
+   "sha256": "efc68d18d2f3c04d6fa9d75aee7180a39018b4d9b512c7089ee06be3441f07d3",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_132_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2826/full/full/0/default.jpg",
+   "octets": 857674,
+   "sha256": "237cd9d4b56670d1afd2face19f1ea6afaac005a1d9a4ed4fa3e0a2a9e544cee",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_133_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2827/full/full/0/default.jpg",
+   "octets": 991764,
+   "sha256": "a50289de1ecd9d9096d25d64c0902147d296ef84dc6b3801ea7f906d840a039d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_134_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2828/full/full/0/default.jpg",
+   "octets": 1004328,
+   "sha256": "f89617ce7c825f1f15b39a0405b5637a55a867adb3238c2e253fec27b075f2bf",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_135_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2829/full/full/0/default.jpg",
+   "octets": 777429,
+   "sha256": "f76cefae76cf5e9d66d2a60ba7ecb31a83c595050cdfe0d73c5eafd6fa34cfc7",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_136_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2830/full/full/0/default.jpg",
+   "octets": 936880,
+   "sha256": "7cf3865071d1539a13b74300a08912c90ec6f48aad26bda2e7928c5738f03726",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_137_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2831/full/full/0/default.jpg",
+   "octets": 880791,
+   "sha256": "946355109cb01b49186403b1e825d22967928c0f5cfea9132daccf545cfc2425",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_138_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2832/full/full/0/default.jpg",
+   "octets": 964736,
+   "sha256": "916c86ee4c5ac3105e7289ecce2672fcee586e1a40777025e5265c7c537a129d",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_139_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2833/full/full/0/default.jpg",
+   "octets": 1174743,
+   "sha256": "efc7da2d08e61013468b9a321967a1a0fd1571e3f29dd5cfa85a8a121b75a478",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_140_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2834/full/full/0/default.jpg",
+   "octets": 1147566,
+   "sha256": "f966bcaba957b9821a8aeb9892608dfb7c21c7b4761005a6b1b48d1a013006d0",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_141_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2835/full/full/0/default.jpg",
+   "octets": 1114184,
+   "sha256": "98f8202cbe3a5fcf7778763d0eba740d1ad6853ce1f7779afc6b6ab6fd739daa",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_142_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2836/full/full/0/default.jpg",
+   "octets": 1003772,
+   "sha256": "5765f931ddeb85467e6381f16a5d6ed6a8ffe23371ea73c12932a0b47eb2c325",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_143_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2837/full/full/0/default.jpg",
+   "octets": 1116743,
+   "sha256": "61924d6e924da7bb6375b213f84e672941fec09d5babf1b23576e11ae7832e87",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_144_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2838/full/full/0/default.jpg",
+   "octets": 1093585,
+   "sha256": "1c75df0999240da0a5f9419a0ddba3e3700449e7d2ea5a6ab7acf172d21f6a43",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_145_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2839/full/full/0/default.jpg",
+   "octets": 1057715,
+   "sha256": "06e3651a549834af3e00675ecf0d91cf936f98a1c2d774f0f9743701820c7aa8",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_146_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2840/full/full/0/default.jpg",
+   "octets": 917525,
+   "sha256": "e8c7bff3714831e2e88e0bd7cb89d6a6808cac8f240c6e30cc24fbac5ec76ac6",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_147_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2841/full/full/0/default.jpg",
+   "octets": 869036,
+   "sha256": "efebb5116593c80b5c159860668dcba11562b7b94253c4ca5a2bf8badfb5d862",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_148_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2842/full/full/0/default.jpg",
+   "octets": 898260,
+   "sha256": "b5da5ddf6698ecfc0ead9f196632000b5d00094ce05a3b1ef8cf7ec089471ab1",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_149_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2843/full/full/0/default.jpg",
+   "octets": 867158,
+   "sha256": "680a45c6e29b187de1c53f60972351c0bf4268006375e64ada14d3c84ad0f8bb",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_150_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2844/full/full/0/default.jpg",
+   "octets": 957963,
+   "sha256": "91d82d6ba725ee24d47bf2d843226a03850ca4935f3fb98daae20134b88234d4",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_151_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2845/full/full/0/default.jpg",
+   "octets": 662507,
+   "sha256": "0f654c01049b9c2e49530f9b5fc62ec0e65817f87ba001576e9bb97c4443f439",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_152_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2846/full/full/0/default.jpg",
+   "octets": 791428,
+   "sha256": "7a2d2962c61ab8df46f2e342b56c0d3379f18aa4c36d4fa7f98c8fa02ff896be",
+   "collecte_le": "2026-12-28"
+  },
+  "vues/case_ms_5017_153_o2.jpg": {
+   "url": "https://cdm17214.contentdm.oclc.org/iiif/2/nby_dig:2847/full/full/0/default.jpg",
+   "octets": 976315,
+   "sha256": "3b5a5410ce120ad6e8890876c1dc07e1ffe5b83168bb11ea660e3b536ddaccd3",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

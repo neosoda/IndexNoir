@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.wellcomecollection.org/presentation/v2/b30335231",
+ "pdf": "https://iiif.wellcomecollection.org/pdf/b30335231",
+ "notice": "https://wellcomecollection.org/works/ftahuupv",
+ "licence": "http://creativecommons.org/publicdomain/mark/1.0/",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://iiif.wellcomecollection.org/pdf/b30335231",
+   "octets": 138737163,
+   "sha256": "42a74121828e958ead58b4707b57f346d5beeb18c1c8ad113a4b97c71a920b56",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.wellcomecollection.org/presentation/v2/b30335231",
+   "octets": 1751818,
+   "sha256": "bf5d8e5dcd85f018e48e3cdc44747c49308ef947e7e07073c662389b59ea2131",
+   "collecte_le": "2026-12-28"
+  },
+  "texte.txt": {
+   "url": "https://iiif.wellcomecollection.org/text/v1/b30335231",
+   "octets": 1030839,
+   "sha256": "004714b032d10a5706dd6ceadc14d38d5409dfd82140d510c0f9eb5888904943",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

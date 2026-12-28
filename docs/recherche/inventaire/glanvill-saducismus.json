@@ -1,0 +1,50 @@
+{
+ "type": "ia",
+ "piste": "Bibliographie associée : controverse anglaise",
+ "ia": "saducismustriump00glan_0",
+ "institution": "Internet Archive",
+ "cote": "Glanvill, Saducismus triumphatus",
+ "date": "1705 (notice)",
+ "licence": "Domaine public",
+ "titre": "Saducismus triumphatus, or, Full and plain evidence concerning witches and apparitions",
+ "auteur": [
+  "Glanvill, Joseph",
+  "Glanvill, Joseph, 1636-1680 author"
+ ],
+ "notice": "https://archive.org/details/saducismustriump00glan_0",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "metadata.json": {
+   "url": "https://archive.org/metadata/saducismustriump00glan_0",
+   "octets": 71955,
+   "sha256": "2879940c68c8727c7fce32f6ae1c3e5f72628e78a1ead0af708b39157f7faa75",
+   "collecte_le": "2026-12-28"
+  },
+  "saducismustriump00glan_0.pdf": {
+   "url": "https://archive.org/download/saducismustriump00glan_0/saducismustriump00glan_0.pdf",
+   "octets": 18152915,
+   "sha256": "7c5983b9f7bd2a3a19f6c3dd0be46083e7b35b7ff509ad1e2342c1006938a889",
+   "collecte_le": "2026-12-28"
+  },
+  "saducismustriump00glan_0_dc.xml": {
+   "url": "https://archive.org/download/saducismustriump00glan_0/saducismustriump00glan_0_dc.xml",
+   "octets": 4079,
+   "sha256": "4af203645d8285dcdb1a17f457d70f19c225f31750089f02e9362446e3e4777f",
+   "collecte_le": "2026-12-28"
+  },
+  "saducismustriump00glan_0_djvu.txt": {
+   "url": "https://archive.org/download/saducismustriump00glan_0/saducismustriump00glan_0_djvu.txt",
+   "octets": 465948,
+   "sha256": "7610e7b9a03cc475a031b8c98d0a833ed766a57e27fd2b366a64008eb46d9440",
+   "collecte_le": "2026-12-28"
+  },
+  "saducismustriump00glan_0_marc.xml": {
+   "url": "https://archive.org/download/saducismustriump00glan_0/saducismustriump00glan_0_marc.xml",
+   "octets": 9306,
+   "sha256": "376597079f92711603df5e7b12bf35484eedfad779edb6a68c8159eeab75fde6",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

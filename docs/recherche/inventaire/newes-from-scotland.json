@@ -1,0 +1,41 @@
+{
+ "type": "ia",
+ "piste": "Bibliographie associée : procès écossais",
+ "ia": "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591",
+ "institution": "Internet Archive (Early English Books)",
+ "cote": "Londres, vers 1591",
+ "date": "1591",
+ "licence": "Texte dans le domaine public ; droits du microfilm à vérifier",
+ "titre": "Newes from Scotland, declaring the damnable life...  1591",
+ "auteur": "Fian, Dr.",
+ "notice": "https://archive.org/details/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591.epub": {
+   "url": "https://archive.org/download/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591.epub",
+   "octets": 15535764,
+   "sha256": "e5e9ce710cf5d3bfdaeaa1f8947bdee1a93c1476a4e8b2149a6f394db6f41dfc",
+   "collecte_le": "2026-12-28"
+  },
+  "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591.pdf": {
+   "url": "https://archive.org/download/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591.pdf",
+   "octets": 18108066,
+   "sha256": "d6d42b39cbf1e16e8c13362cb1b8bd3e60bf927b2a6796ff4e994c233323e226",
+   "collecte_le": "2026-12-28"
+  },
+  "bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591_djvu.txt": {
+   "url": "https://archive.org/download/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591_djvu.txt",
+   "octets": 27119,
+   "sha256": "b1fb5330691f33fee22d79c9c28bc0586d1e0485f484480c2fffbb0d303a94b1",
+   "collecte_le": "2026-12-28"
+  },
+  "metadata.json": {
+   "url": "https://archive.org/metadata/bim_early-english-books-1475-1640_newes-from-scotland-dec_fian-dr_1591",
+   "octets": 19853,
+   "sha256": "6fa02b65edd563be90d352f87e856cbbe3d719b80c58d0d4ddafe39528aaf21b",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

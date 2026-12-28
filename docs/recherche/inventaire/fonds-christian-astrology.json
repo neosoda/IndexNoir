@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/b30338724/manifest.json",
+ "pdf": "https://archive.org/download/b30338724/b30338724.pdf",
+ "notice": "https://archive.org/details/b30338724",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "b30338724_djvu.txt": {
+   "url": "https://archive.org/download/b30338724/b30338724_djvu.txt",
+   "octets": 2005702,
+   "sha256": "7c08b55359c41049c5d43901b8da869a326f8eb852e4a30603a4b698533626aa",
+   "collecte_le": "2026-12-28"
+  },
+  "document.pdf": {
+   "url": "https://archive.org/download/b30338724/b30338724.pdf",
+   "octets": 141842963,
+   "sha256": "2cb53e20e122ffc6e47917ba10241f6c49687cd7a4696f3b5db655a2a1aab28b",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/b30338724/manifest.json",
+   "octets": 803331,
+   "sha256": "690019aa3bf66e7d82d2dac625911c7adad51b7ead1da57938a2d8f4ff2c8436",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}

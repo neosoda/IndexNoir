@@ -1,0 +1,31 @@
+{
+ "type": "fonds",
+ "piste": "Fonds du site",
+ "manifeste": "https://iiif.archive.org/iiif/lesserkeyofsolom00dela/manifest.json",
+ "pdf": "https://archive.org/download/lesserkeyofsolom00dela/lesserkeyofsolom00dela.pdf",
+ "notice": "https://archive.org/details/lesserkeyofsolom00dela",
+ "licence": "voir la fiche du document",
+ "licence_declaree": "",
+ "statut": "téléchargé",
+ "echecs": {},
+ "fichiers": {
+  "document.pdf": {
+   "url": "https://archive.org/download/lesserkeyofsolom00dela/lesserkeyofsolom00dela.pdf",
+   "octets": 4863768,
+   "sha256": "511dd4799d0fcf97198d3f801d35203461abab42d1d1d7251b62bd53ae33873f",
+   "collecte_le": "2026-12-28"
+  },
+  "lesserkeyofsolom00dela_djvu.txt": {
+   "url": "https://archive.org/download/lesserkeyofsolom00dela/lesserkeyofsolom00dela_djvu.txt",
+   "octets": 143805,
+   "sha256": "d9780c4387e650b39603555ab120e51d01843b1796c965ec3f490873568ec68c",
+   "collecte_le": "2026-12-28"
+  },
+  "manifest.json": {
+   "url": "https://iiif.archive.org/iiif/lesserkeyofsolom00dela/manifest.json",
+   "octets": 110637,
+   "sha256": "942bf08b0e1c62b3bbdf741f68bbb84689997df8f87a6f330bd39a2fd23ae7ec",
+   "collecte_le": "2026-12-28"
+  }
+ }
+}
