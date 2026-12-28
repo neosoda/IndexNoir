@@ -74,6 +74,11 @@ docker compose up --build
 
 Sur Coolify : ressource de type Dockerfile, port 8080, contrôle de santé sur `/sante`. Déclarer `SITE_URL` comme **variable de build**, avec l'adresse publique complète : elle entre dans les URL canoniques, le plan du site et `robots.txt`. Aucun secret, aucun volume.
 
+En ligne : <https://indexnoir.techsentinel.fr>, application `indexnoir` du projet `MonGithub`, réseau `proxy`. Chaque push sur `main` redéploie le site. Deux particularités de ce serveur :
+
+- Le proxy nomme ses entrées `web` et `websecure`. Coolify écrit `http` et `https` par défaut : le site répond alors 404 alors que son conteneur est sain. Les étiquettes de l'application ont été corrigées et ne sont plus régénérées. Si le domaine change, les corriger à la main.
+- Cloudflare garde quelques minutes en cache les 404 des fichiers `.js` et complète `robots.txt` pour écarter les robots d'IA.
+
 L'image tourne sans privilèges et supporte un système de fichiers en lecture seule. La politique de sécurité n'admet aucun script extérieur. Les images restent ouvertes à `https:`, car elles viennent des établissements.
 
 ## Dépendances extérieures
