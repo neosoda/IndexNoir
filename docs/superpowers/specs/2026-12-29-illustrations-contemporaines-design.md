@@ -33,12 +33,12 @@ But : que chacune des 926 fiches montre une image qui n'appartient qu'à elle.
 - Nouvelle nature `creation` à côté de `representation`, `sceau`, `mention` et `contexte`, avec son filtre.
 - Galerie séparée de celle de 1863.
 - Page Méthode, guide éditorial et README mis à jour : la règle « aucune gravure n'est inventée » devient « aucune image ancienne n'est générée ni retouchée ; les créations sont signalées ».
-- Un registre versionné garde pour chaque planche le modèle, la date et la consigne envoyée.
+- Un registre versionné garde pour chaque planche l'outil, la date et la consigne envoyée.
 - Poids : les images actuelles d'entités pèsent environ 130 Ko par fiche, soit près de 115 Mo pour 858 fiches. La taille et la compression sont fixées pendant l'essai.
 
 ## Production
 
-Serveur MCP `@jimothy-snicket/gemini-image-mcp`, version figée 0.7.1, code relu le 29/12/2026 : il n'appelle que l'API de Google. Modèle proposé : `gemini-nano-banana-3`, environ 0,04 $ par image selon la table du serveur, soit environ 35 $ pour 858 images sans les reprises. Tarif à confirmer sur la facture de l'essai. Plafond horaire de dépense activé.
+Les images sont produites dans Antigravity, avec son propre générateur, d'après `docs/illustrations-antigravity.md`. Aucun serveur MCP ni aucune clé n'est ajouté au dépôt. Un premier projet de serveur MCP a été étudié le 29/12/2026, puis abandonné.
 
 ## Essai : 12 planches
 
@@ -55,6 +55,6 @@ Serveur MCP `@jimothy-snicket/gemini-image-mcp`, version figée 0.7.1, code relu
 | bahaman | génie bienveillant, gardien du bétail |
 | lamashtu | iconographie ancienne connue, à ne pas contrefaire |
 | nefthada | simple mention, aucune description |
-| un duc de la Theurgia Goetia | série de 79 noms semblables : prouver qu'ils restent distincts |
+| theurgia-almesiel | série de 79 noms semblables : prouver qu'ils restent distincts |
 
 La série complète ne part qu'après validation de ces 12 planches.
