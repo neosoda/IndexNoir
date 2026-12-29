@@ -1,7 +1,7 @@
 ---
 import Base from '@/layouts/Base.astro';
 import { alphabetique } from '@/lib/donnees';
-import { illustrationsEntite } from '@/lib/iconographie';
+import { illustrationGeneree, illustrationsEntite } from '@/lib/iconographie';
 import { lesEntites, lesSources, initiale, sourcesDe, motsCles, CATEGORIES, TRADITIONS, DOCUMENTATION } from '@/lib/entites';
 const e = await lesEntites();
 const sources = [...(await lesSources()).values()].sort((a, b) => a.data.annee - b.data.annee);
@@ -9,8 +9,13 @@ const compte = (f: (x: (typeof e)[number]) => string[]) => { const m = new Map<s
 const cats = compte((x) => [x.data.categorie]), trads = compte((x) => x.data.traditions), srcs = compte(sourcesDe), aspects = compte((x) => x.data.aspects);
 const lettres = [...new Set(e.map((x) => initiale(x.data.nom)))];
 const gravures = e.filter((x) => x.data.gravure).length;
-const icono = new Map(e.map((x) => [x.id, [...new Set([...(x.data.gravure ? ['representation'] : []), ...illustrationsEntite(x).map((i) => i.type)])]]));
-const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', aucune: 'Sans image' };
+const icono = new Map(e.map((x) => {
+  const types = illustrationsEntite(x).map((i) => i.type);
+  if (x.data.gravure) return [x.id, [...new Set(['representation', ...types])]] as const;
+  if (types.length) return [x.id, [...new Set(types)]] as const;
+  return [x.id, illustrationGeneree(x) ? ['generee'] : ['aucune']] as const;
+}));
+const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', generee: 'Illustration générée', aucune: 'Sans image' };
 const attestations = e.reduce((n, x) => n + x.data.attestations.length, 0);
 /** Époque du plus ancien texte relevé ici, pas de la croyance elle-même. */
 const epoque = (a: number) => (a < 500 ? 'antique' : a < 1500 ? 'medieval' : a < 1800 ? 'moderne' : 'contemporain');
@@ -44,7 +49,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
           <h2>{l}</h2>
           <ul>
             {e.filter((x) => initiale(x.data.nom) === l).map((x) => (
-              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={icono.get(x.id)!.join(' ') || 'aucune'}>
+              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={icono.get(x.id)!.join(' ')}>
                 <a href={`/entites/${x.id}/`}>{x.data.nom}</a> <span class="outil">{x.data.nature}</span>
               </li>
             ))}

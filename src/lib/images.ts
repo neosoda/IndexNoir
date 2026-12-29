@@ -1,6 +1,7 @@
 import brut from '@/data/images.json';
+import generees from '@/data/entites-illustrations-generees.json';
 export interface Image { l: number; h: number; ls: number; hs: number; doc?: string; vue?: number; source?: string; credit?: string; mot?: number[] }
-const images = brut as Record<string, Image>;
+const images: Record<string, Image> = { ...brut, ...generees };
 
 export function image(cle: string) {
   const i = images[cle];
