@@ -62,6 +62,13 @@ for (const k of Object.keys(im)) for (const s of ['', '-s']) if (!existsSync(`pu
 // Entités : relations et sources existantes, gravures présentes, aucune graphie attribuée deux fois sans lien déclaré.
 const entites = lire('src/content/entites.json');
 const sources = lire('src/content/sources.json');
+const generees = lire('src/data/entites-illustrations-generees.json');
+for (const [cle, dimensions] of Object.entries(generees)) {
+  const id = cle.slice(2);
+  if (!cle.startsWith('g/') || !entites[id]) err.push(`illustration générée : clé inconnue ${cle}`);
+  if (![dimensions.l, dimensions.h, dimensions.ls, dimensions.hs].every((n) => Number.isInteger(n) && n > 0)) err.push(`illustration générée : dimensions invalides ${cle}`);
+  for (const suffixe of ['', '-s']) if (!existsSync(`public/img/${cle}${suffixe}.webp`)) err.push(`illustration générée absente ${cle}${suffixe}`);
+}
 const noms = new Map();
 for (const [id, e] of Object.entries(entites)) {
   for (const a of e.attestations) if (!sources[a.source]) err.push(`entité ${id} : source inconnue ${a.source}`);
@@ -99,6 +106,6 @@ const couvre = (l, n, quoi) => { l.sort((a, b) => a - b); if (l.length !== n || 
 couvre(attestations.filter((a) => a.source === 'goetia').map((a) => a.numero), 72, 'Goetia');
 couvre(attestations.filter((a) => a.source === 'weyer').flatMap((a) => (a.repere?.match(/§ (\d+)$/) ? [Number(a.repere.split('§ ')[1])] : [])), 69, 'Weyer');
 console.log(`${Object.keys(entites).length} entités contrôlées.`);
-console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length} images contrôlés.`);
+console.log(`${pages.length} pages, ${liens} liens internes, ${docs.size} documents, ${Object.keys(im).length + Object.keys(generees).length} images contrôlés.`);
 if (err.length) { console.error(`${err.length} défauts :\n${[...new Set(err)].slice(0, 60).join('\n')}`); process.exit(1); }
 console.log('Aucune référence cassée.');

@@ -15,6 +15,11 @@ const DECOUPES: Record<string, { type: Nature; credit: string; legende: (nom: st
 const donnees = brut as Record<string, Piece[]>;
 export const typeIllustration = (t: Nature) => ({ representation: 'Représentation historique', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte' })[t];
 
+export function illustrationGeneree(e: Entite) {
+  const cle = `g/${e.id}`;
+  return imageExiste(cle) ? image(cle) : undefined;
+}
+
 // Les noms de fichiers sont des titres relevés dans le catalogue Commons, non des URL devinées.
 // Wikimedia calcule son chemin public à partir du MD5 du nom canonique.
 export function urlCommons(fichier: string) {
