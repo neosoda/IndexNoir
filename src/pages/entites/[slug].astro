@@ -50,7 +50,7 @@ const coupe = (t: string) => t.replace(/ \[…\] /g, ' […] ');
         {tete && <div class="image"><IllustrationEntite illustration={tete} prioritaire /></div>}
         {generee && <figure class="image generee">
           <img src={generee.grande} width={generee.l} height={generee.h} alt={`${x.nom}, interprétation dans le style d’une gravure ancienne`} fetchpriority="high" />
-          <figcaption class="outil">Illustration contemporaine générée par IA</figcaption>
+          <figcaption class="outil">Illustration contemporaine</figcaption>
         </figure>}
         <div class="mots">
           <p class="outil"><a href="/entites/">Encyclopédie des entités</a></p>
