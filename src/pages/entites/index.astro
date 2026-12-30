@@ -69,7 +69,7 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
                 <a class="entite" href={`/entites/${x.id}/`}>
                   <span class="miniature">
                     {visuel && <img src={visuel.src} width={visuel.largeur} height={visuel.hauteur} alt="" loading="lazy" decoding="async" referrerpolicy={visuel.distante ? 'no-referrer' : undefined} />}
-                    <span class="sans-visuel outil" hidden={!!visuel} aria-hidden="true">—</span>
+                    <span class="sans-visuel outil" hidden={!!visuel} aria-hidden="true">·</span>
                   </span>
                   <span class="notice">
                     <span class="nom">{x.data.nom}</span>
