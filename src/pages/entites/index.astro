@@ -1,7 +1,8 @@
 ---
 import Base from '@/layouts/Base.astro';
 import { alphabetique } from '@/lib/donnees';
-import { illustrationGeneree, illustrationsEntite } from '@/lib/iconographie';
+import { illustrationGeneree, illustrationsEntite, typeIllustration } from '@/lib/iconographie';
+import { image } from '@/lib/images';
 import { lesEntites, lesSources, initiale, sourcesDe, motsCles, CATEGORIES, TRADITIONS, DOCUMENTATION } from '@/lib/entites';
 const e = await lesEntites();
 const sources = [...(await lesSources()).values()].sort((a, b) => a.data.annee - b.data.annee);
@@ -10,10 +11,23 @@ const cats = compte((x) => [x.data.categorie]), trads = compte((x) => x.data.tra
 const lettres = [...new Set(e.map((x) => initiale(x.data.nom)))];
 const gravures = e.filter((x) => x.data.gravure).length;
 const icono = new Map(e.map((x) => {
-  const types = illustrationsEntite(x).map((i) => i.type);
-  if (x.data.gravure) return [x.id, [...new Set(['representation', ...types])]] as const;
-  if (types.length) return [x.id, [...new Set(types)]] as const;
-  return [x.id, illustrationGeneree(x) ? ['generee'] : ['aucune']] as const;
+  const pieces = illustrationsEntite(x);
+  const gravure = x.data.gravure ? image(`e/${x.id}`) : undefined;
+  const generee = illustrationGeneree(x);
+  const types: string[] = pieces.map((i) => i.type);
+  if (gravure) types.push('representation');
+  if (generee) types.push('generee');
+  // Une représentation ou un sceau est préférable à une image de contexte.
+  const historique = pieces.find((i) => i.type === 'representation') ?? pieces.find((i) => i.type === 'sceau');
+  const piece = historique ?? (!generee ? pieces[0] : undefined);
+  const visuel = gravure
+    ? { src: gravure.petite, largeur: gravure.ls, hauteur: gravure.hs, nature: 'Gravure historique', distante: false }
+    : piece
+      ? { src: piece.petite, largeur: piece.largeurPetite, hauteur: piece.hauteurPetite, nature: typeIllustration(piece.type), distante: piece.distante }
+      : generee
+        ? { src: generee.petite, largeur: generee.ls, hauteur: generee.hs, nature: 'Illustration IA', distante: false }
+        : undefined;
+  return [x.id, { types: types.length ? [...new Set(types)] : ['aucune'], visuel }] as const;
 }));
 const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', generee: 'Illustration générée', aucune: 'Sans image' };
 const attestations = e.reduce((n, x) => n + x.data.attestations.length, 0);
@@ -48,11 +62,23 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
         <section class="lettre" id={`l-${l}`}>
           <h2>{l}</h2>
           <ul>
-            {e.filter((x) => initiale(x.data.nom) === l).map((x) => (
-              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={icono.get(x.id)!.join(' ')}>
-                <a href={`/entites/${x.id}/`}>{x.data.nom}</a> <span class="outil">{x.data.nature}</span>
+            {e.filter((x) => initiale(x.data.nom) === l).map((x) => {
+              const { visuel, types } = icono.get(x.id)!;
+              return (
+              <li data-mots={motsCles(x)} data-cat={x.data.categorie} data-trad={x.data.traditions.join(' ')} data-source={sourcesDe(x).join(' ')} data-epoque={epoque(Math.min(...x.data.attestations.map((a) => annee.get(a.source.id)!)))} data-doc={x.data.documentation} data-aspect={x.data.aspects.join('|')} data-image={types.join(' ')}>
+                <a class="entite" href={`/entites/${x.id}/`}>
+                  <span class="miniature">
+                    {visuel && <img src={visuel.src} width={visuel.largeur} height={visuel.hauteur} alt="" loading="lazy" decoding="async" referrerpolicy={visuel.distante ? 'no-referrer' : undefined} />}
+                    <span class="sans-visuel outil" hidden={!!visuel} aria-hidden="true">—</span>
+                  </span>
+                  <span class="notice">
+                    <span class="nom">{x.data.nom}</span>
+                    <span class="outil nature">{x.data.nature}</span>
+                    {visuel && <span class="outil origine">{visuel.nature}</span>}
+                  </span>
+                </a>
               </li>
-            ))}
+            ); })}
           </ul>
         </section>
       ))}
@@ -61,6 +87,15 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
   </div>
 </Base>
 <script>
+  for (const img of document.querySelectorAll<HTMLImageElement>('.miniature img')) {
+    const erreur = () => {
+      img.hidden = true;
+      const remplacement = img.nextElementSibling;
+      if (remplacement instanceof HTMLElement) remplacement.hidden = false;
+    };
+    img.addEventListener('error', erreur);
+    if (img.complete && !img.naturalWidth) erreur();
+  }
   const f = document.querySelector<HTMLFormElement>('.filtres')!;
   const li = [...document.querySelectorAll<HTMLElement>('.lettre li')];
   const lettres = [...document.querySelectorAll<HTMLElement>('.lettre')];
@@ -108,11 +143,19 @@ const annee = new Map(sources.map((s) => [s.id, s.data.annee]));
   .lettres a[hidden], .lettre[hidden] { display: none; }
   .lettre { scroll-margin-top: calc(var(--h-entete) + 1rem); padding-top: 2rem; }
   .lettre h2 { font-size: 2.6rem; border-bottom: 1px solid var(--color-filet); }
-  .lettre ul { list-style: none; padding: 0; columns: 18rem; column-gap: 2.5rem; margin-top: 0.8rem; }
-  .lettre li { break-inside: avoid; padding-block: 0.3rem; }
+  .lettre ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.65rem 1.5rem; margin-top: 0.8rem; }
+  .lettre li { min-width: 0; }
   .lettre li[hidden] { display: none; }
-  .lettre li a { font-family: var(--font-titre); font-size: 1.3rem; display: inline-block; padding-block: 0.15rem; }
-  .lettre li span { color: var(--color-brun); display: block; }
+  .entite { display: grid; grid-template-columns: 4.75rem minmax(0, 1fr); align-items: center; gap: 0.8rem; min-height: 6rem; padding: 0.35rem 0.45rem; border-bottom: 1px solid var(--color-filet); text-decoration: none; }
+  .entite:hover .nom, .entite:focus-visible .nom { color: var(--color-bordeaux); text-decoration: underline; }
+  .miniature { display: grid; place-items: center; width: 4.75rem; height: 5.25rem; background: #efe6d2; border: 1px solid var(--color-filet); overflow: hidden; }
+  .miniature img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .miniature img[hidden], .sans-visuel[hidden] { display: none; }
+  .sans-visuel { color: var(--color-brun); }
+  .notice { display: grid; gap: 0.2rem; min-width: 0; overflow-wrap: anywhere; }
+  .nom { font-family: var(--font-titre); font-size: 1.3rem; line-height: 1.2; }
+  .nature, .origine { color: var(--color-brun); }
+  .origine { font-size: 0.75rem; }
   .rien { padding-block: 3rem; font-size: 1.25rem; }
   @media (max-width: 56rem) { header { grid-template-columns: 1fr; } }
   @media (max-width: 34rem) { .filtres label { flex: 1 1 44%; } }
