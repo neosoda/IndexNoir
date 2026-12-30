@@ -956,37 +956,6 @@
    }
   ]
  },
- "gyosai-hyakki-gadan": {
-  "appui": "ouvrage",
-  "texte": [
-   "Le livre en accordéon commence par une veillée autour d’un brasero, puis une lumière s’éteint et les créatures arrivent en groupes, sur un fond qui s’assombrit. La suite s’achève face au disque rouge du soleil, comme une nuit qui prend fin à l’aube. Des notes anglaises au crayon, ajoutées par un lecteur, résument certaines scènes."
-  ],
-  "parties": [
-   {
-    "vue": 6,
-    "titre": "Les squelettes",
-    "texte": "Une troupe de squelettes en armes."
-   },
-   {
-    "vue": 9,
-    "titre": "Les objets vivants",
-    "texte": "Des instruments de musique devenus créatures."
-   },
-   {
-    "vue": 27,
-    "titre": "L’aube",
-    "texte": "Les êtres de la nuit devant le grand disque rouge."
-   }
-  ]
- },
- "histoire-nancy-pfister-1909": {
-  "appui": "notice",
-  "note": "Sommaire de la notice Limédia consulté le 30/12/2026. Les pages originales du chapitre n’ont pas été relues ; les références sont des pages imprimées, non des indices de vues IIIF.",
-  "texte": [
-   "Le deuxième tome de l’histoire de Nancy contient une étude de Nicolas Rémy et de la sorcellerie à Nancy à la fin du XVIe siècle (chapitre XI, p. 555), suivie d’un appendice consacré aux personnes poursuivies ou exécutées (p. 589). Ces deux sections constituent des pistes vers les dossiers judiciaires, à confronter aux archives originales."
-  ],
-  "parties": []
- },
  "horoscope-iskandar": {
   "appui": "notice",
   "texte": [
@@ -1000,19 +969,6 @@
    {
     "vue": 189,
     "titre": "L’horoscope peint"
-   }
-  ]
- },
- "hutchinson-essay": {
-  "appui": "ouvrage",
-  "texte": [
-   "Francis Hutchinson, aumônier du roi, reprend les grandes affaires de sorcellerie et demande sur quoi reposaient les condamnations. Son essai vise à éclaircir les textes de l’Écriture et à réfuter ce qu’il appelle les erreurs communes. Il ne rejette pas pour autant tout surnaturel : le volume comprend deux sermons, dont l’un sur les bons et les mauvais anges."
-  ],
-  "parties": [
-   {
-    "vue": 10,
-    "titre": "La page de titre",
-    "texte": "Elle annonce le but du livre et les sermons qui l’accompagnent."
    }
   ]
  },
@@ -1376,19 +1332,6 @@
   ],
   "parties": []
  },
- "newes-from-scotland": {
-  "appui": "ouvrage",
-  "texte": [
-   "Le pamphlet raconte l’affaire de North Berwick. Geillis Duncan, une servante, est soupçonnée par son maître et torturée ; des noms sont arrachés et d’autres arrestations suivent, dont celles d’Agnes Sampson et de John Fian. Les accusés finissent par décrire une assemblée dans l’église de North Berwick et des maléfices contre le navire du roi. Ces aveux, obtenus sous la contrainte, sont rapportés comme vrais par l’auteur anonyme, qui ne réprouve pas les supplices qu’il décrit."
-  ],
-  "parties": [
-   {
-    "vue": 1,
-    "titre": "Le bois gravé",
-    "texte": "Une même planche rassemble un navire dans la tempête, des femmes près d’un chaudron et des hommes sous une voûte."
-   }
-  ]
- },
  "oedipus-aegyptiacus-kircher": {
   "appui": "ouvrage",
   "texte": [
@@ -1609,19 +1552,6 @@
    "Le musée décrit un type de livre plutôt que ce texte précis. Les spécialistes batak y notaient des récits, des calendriers, des soins et des procédés de divination pour les transmettre à leurs élèves. Le contenu de cet exemplaire n’a pas été traduit par la notice."
   ],
   "parties": []
- },
- "records-salem": {
-  "appui": "ouvrage",
-  "texte": [
-   "Woodward publie en 1864 des copies des pièces des procès de 1692, classées affaire par affaire. On y lit des voisins et des jeunes femmes jurant avoir vu le « spectre » d’un accusé les tourmenter. Ces dépositions établissent ce qui a été déclaré sous serment, non la réalité de ce qu’elles racontent. Une copie imprimée reste à contrôler sur les manuscrits."
-  ],
-  "parties": [
-   {
-    "vue": 24,
-    "titre": "Le volume 2",
-    "texte": "Page de titre du volume, qui s’ouvre sur les pièces visant John Willard."
-   }
-  ]
  },
  "recueil-hermetique-24245": {
   "appui": "notice",
@@ -1965,5 +1895,75 @@
     "titre": "Les paragraphes à étoiles"
    }
   ]
+ },
+ "newes-from-scotland": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le pamphlet raconte l’affaire de North Berwick. Geillis Duncan, une servante, est soupçonnée par son maître et torturée ; des noms sont arrachés et d’autres arrestations suivent, dont celles d’Agnes Sampson et de John Fian. Les accusés finissent par décrire une assemblée dans l’église de North Berwick et des maléfices contre le navire du roi. Ces aveux, obtenus sous la contrainte, sont rapportés comme vrais par l’auteur anonyme, qui ne réprouve pas les supplices qu’il décrit."
+  ],
+  "parties": [
+   {
+    "vue": 1,
+    "titre": "Le bois gravé",
+    "texte": "Une même planche rassemble un navire dans la tempête, des femmes près d’un chaudron et des hommes sous une voûte."
+   }
+  ]
+ },
+ "hutchinson-essay": {
+  "appui": "ouvrage",
+  "texte": [
+   "Francis Hutchinson, aumônier du roi, reprend les grandes affaires de sorcellerie et demande sur quoi reposaient les condamnations. Son essai vise à éclaircir les textes de l’Écriture et à réfuter ce qu’il appelle les erreurs communes. Il ne rejette pas pour autant tout surnaturel : le volume comprend deux sermons, dont l’un sur les bons et les mauvais anges."
+  ],
+  "parties": [
+   {
+    "vue": 10,
+    "titre": "La page de titre",
+    "texte": "Elle annonce le but du livre et les sermons qui l’accompagnent."
+   }
+  ]
+ },
+ "records-salem": {
+  "appui": "ouvrage",
+  "texte": [
+   "Woodward publie en 1864 des copies des pièces des procès de 1692, classées affaire par affaire. On y lit des voisins et des jeunes femmes jurant avoir vu le « spectre » d’un accusé les tourmenter. Ces dépositions établissent ce qui a été déclaré sous serment, non la réalité de ce qu’elles racontent. Une copie imprimée reste à contrôler sur les manuscrits."
+  ],
+  "parties": [
+   {
+    "vue": 24,
+    "titre": "Le volume 2",
+    "texte": "Page de titre du volume, qui s’ouvre sur les pièces visant John Willard."
+   }
+  ]
+ },
+ "gyosai-hyakki-gadan": {
+  "appui": "ouvrage",
+  "texte": [
+   "Le livre en accordéon commence par une veillée autour d’un brasero, puis une lumière s’éteint et les créatures arrivent en groupes, sur un fond qui s’assombrit. La suite s’achève face au disque rouge du soleil, comme une nuit qui prend fin à l’aube. Des notes anglaises au crayon, ajoutées par un lecteur, résument certaines scènes."
+  ],
+  "parties": [
+   {
+    "vue": 6,
+    "titre": "Les squelettes",
+    "texte": "Une troupe de squelettes en armes."
+   },
+   {
+    "vue": 9,
+    "titre": "Les objets vivants",
+    "texte": "Des instruments de musique devenus créatures."
+   },
+   {
+    "vue": 27,
+    "titre": "L’aube",
+    "texte": "Les êtres de la nuit devant le grand disque rouge."
+   }
+  ]
+ },
+ "histoire-nancy-pfister-1909": {
+  "appui": "notice",
+  "note": "Sommaire de la notice Limédia consulté le 30/12/2026. Les pages originales du chapitre n’ont pas été relues ; les références sont des pages imprimées, non des indices de vues IIIF.",
+  "texte": [
+   "Le deuxième tome de l’histoire de Nancy contient une étude de Nicolas Rémy et de la sorcellerie à Nancy à la fin du XVIe siècle (chapitre XI, p. 555), suivie d’un appendice consacré aux personnes poursuivies ou exécutées (p. 589). Ces deux sections constituent des pistes vers les dossiers judiciaires, à confronter aux archives originales."
+  ],
+  "parties": []
  }
 }
