@@ -25,11 +25,11 @@ const icono = new Map(e.map((x) => {
     : piece
       ? { src: piece.petite, largeur: piece.largeurPetite, hauteur: piece.hauteurPetite, nature: typeIllustration(piece.type), distante: piece.distante }
       : generee
-        ? { src: generee.petite, largeur: generee.ls, hauteur: generee.hs, nature: 'Illustration IA', distante: false }
+        ? { src: generee.petite, largeur: generee.ls, hauteur: generee.hs, nature: 'Illustration contemporaine', distante: false }
         : undefined;
   return [x.id, { types: types.length ? [...new Set(types)] : ['aucune'], visuel }] as const;
 }));
-const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', generee: 'Illustration générée', aucune: 'Sans image' };
+const NATURES = { representation: 'Gravure ou représentation', sceau: 'Sceau ou caractère', mention: 'Mention du nom', contexte: 'Document de contexte', generee: 'Illustration contemporaine', aucune: 'Sans image' };
 const attestations = e.reduce((n, x) => n + x.data.attestations.length, 0);
 /** Époque du plus ancien texte relevé ici, pas de la croyance elle-même. */
 const epoque = (a: number) => (a < 500 ? 'antique' : a < 1500 ? 'medieval' : a < 1800 ? 'moderne' : 'contemporain');
