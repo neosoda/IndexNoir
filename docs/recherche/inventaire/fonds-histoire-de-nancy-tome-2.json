@@ -1,0 +1,16 @@
+{
+ "type": "fonds",
+ "piste": "Campagne II : Lorraine",
+ "notice": "https://galeries.limedia.fr/ark:/31124/dm8smb8k13jlg9dd/",
+ "institution": "Bibliothèques de Nancy / Limédia Galeries",
+ "cote": "50 085 (2) Quater",
+ "licence": "Domaine public ; Licence ouverte Etalab",
+ "statut": "archivé localement (corpus/, hors Git)",
+ "fichiers": {
+  "histoire-de-nancy-tome-2.pdf": {
+   "octets": 779484808,
+   "sha256": "7efa90f841524c9f783bba9690528423a81839f05c1096bc2440ed3897ee1e72",
+   "collecte_le": "2026-12-30"
+  }
+ }
+}

@@ -96,8 +96,8 @@ Phrases courtes, pas de sensationnel, pas de tiret cadratin. On nomme les person
 - Le texte extrait par `traiter.py` (OCR des établissements, transcriptions participatives) n'est ni relu ni publié.
 - Les légendes du kodama et la traduction du japonais sont à faire relire par un japonisant.
 - Les biographies des vingt personnages ajoutés le 28/12/2026 reposent en partie sur des connaissances générales, non sur des ouvrages ouverts pendant la campagne. Les références modernes ajoutées à la bibliographie n'ont pas été lues : elles orientent, elles ne prouvent pas. Toutes n'ont pas pu être vérifiées dans un catalogue.
-- 54 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
-- 119 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
+- 58 passages sont transcrits. Le reste des volumes ne l'est pas, et la recherche ne porte que sur ces passages et sur les textes du site.
+- 120 documents sans transcription ont un résumé de leur contenu. Aucun de ces volumes n'a été lu en entier. Les résumés marqués `oeuvre` reposent sur des connaissances générales et non sur une lecture de l'exemplaire. Un spécialiste devrait les relire.
 - Les passages de la *Gemma Sapientiae* sont lus sur une écriture gothique cursive. Un paléographe devrait les relire.
 - Les notices des objets du Met s'appuient sur les données ouvertes du musée et sur l'image. Ses pages web, qui refusent les accès automatisés, n'ont pas été consultées.
 - Entités : les résumés en français (apparence, pouvoirs, descriptions tirées de sources anglaises ou latines) ont été rédigés par une IA et n'ont pas été relus. La présence de chaque nom dans son texte a été contrôlée par programme, parfois sur un radical court ; le contenu des résumés ne l'a pas été.

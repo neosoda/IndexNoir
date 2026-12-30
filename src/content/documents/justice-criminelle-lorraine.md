@@ -30,3 +30,16 @@ Substitut à Épinal, Dumont dépouille les archives judiciaires des anciens duc
 ## Lire le document
 
 L’ouvrage est utile pour accéder à des documents d’archives sans déplacement, à condition de vérifier ses lectures dans les originaux. Il porte en épigraphe une phrase de Lamartine : « Ce livre plein de sang et de larmes est aussi plein d’enseignements pour les peuples. »
+
+## Retrouver les pièces originales
+
+Le projet universitaire [The Witches of Lorraine](https://witchcraft.history.ox.ac.uk/), dirigé par Robin Briggs, donne accès à des résumés de dossiers lorrains. Sa [présentation méthodologique](https://witchcraft.history.ox.ac.uk/about_site.html) situe le corpus conservé autour de 400 procès pour la période approximative 1570-1632. Ce corpus ne constitue pas un recensement exhaustif des poursuites.
+
+Deux références à explorer dans l’[index des procès](https://witchcraft.history.ox.ac.uk/search_trials.html), sous l’orthographe de lieu Champegnoult :
+
+- W009, Catherine, épouse de Claudon Malgrais, 1618, cote B 2203 no 1.
+- W010, Jean Parmentier, 1618, cote B 2203 no 2.
+
+Ces mentions sont relevées dans l’index universitaire, non dans les manuscrits. L’identification du lieu moderne et l’issue de chaque procédure restent à établir. Il s’agit de personnes mises en cause, et non de faits surnaturels attestés. Les résumés de Briggs restent protégés selon les conditions du site : aucun n’est reproduit ici.
+
+Index et conditions consultés le 30 décembre 2026. Les [documents originaux présentés par le projet](https://witchcraft.history.ox.ac.uk/original_document.html) et les [inventaires complémentaires](https://witchcraft.history.ox.ac.uk/index_lists.html) sont des pistes à dépouiller.

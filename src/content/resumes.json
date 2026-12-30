@@ -1957,5 +1957,13 @@
     "texte": "Les êtres de la nuit devant le grand disque rouge."
    }
   ]
+ },
+ "histoire-de-nancy-tome-2": {
+  "appui": "ouvrage",
+  "texte": [
+   "Deuxième tome de l’histoire de la ville ducale par Christian Pfister, couvrant les XVIe et XVIIe siècles d’après les archives lorraines. Le chapitre XI (p. 555-588) est entièrement consacré à Nicolas Rémy et aux procès de sorcellerie à Nancy : carrière du procureur général, rôle du tribunal des échevins, procédure d’instruction, degrés de torture, exécutions au Paquis et procès d’André des Bordes.",
+   "Un appendice dressé par Charles Sadoul (p. 589-593) recense nominativement les accusés poursuivis ou exécutés à Nancy d’après la série B des Archives départementales de Meurthe-et-Moselle. Plus loin, le chapitre XXI (§ IV, p. 946-969) retrace la possession d’Élisabeth de Ranfaing et le procès du médecin Charles Poirot."
+  ],
+  "parties": []
  }
 }

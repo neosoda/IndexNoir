@@ -35,15 +35,15 @@ Le projet ne prétend ni établir la réalité du surnaturel ni enseigner des pr
 
 <div align="center">
 
-| **174** | **926** | **82** | **42** |
+| **175** | **926** | **82** | **42** |
 | :---: | :---: | :---: | :---: |
 | Documents | Fiches d'entités | Personnages | Sceaux et symboles |
 | **13** | **91** | **74** | **82** |
 | Salles | Repères chronologiques | Lieux | Termes du glossaire |
 
-**5 dossiers d'enquête** · **1 075 attestations d'entités** · **61 gravures locales d'entités** · **3 219 personnes accusées de sorcellerie en Écosse**
+**5 dossiers d'enquête** · **58 passages transcrits** · **1 075 attestations d'entités** · **61 gravures locales d'entités** · **3 219 personnes accusées de sorcellerie en Écosse**
 
-<sub>État documentaire du 28 décembre 2026. Chiffres non cumulables : une entité peut être attestée dans plusieurs ouvrages.</sub>
+<sub>État documentaire du 30 décembre 2026. Chiffres non cumulables : une entité peut être attestée dans plusieurs ouvrages.</sub>
 
 </div>
 
@@ -217,6 +217,7 @@ Pour proposer une correction, fournir si possible l'institution, la cote, l'édi
 | --- | --- |
 | [Guide éditorial](docs/editorial.md) | Règles de vérification, statuts et limites connues |
 | [Documentation technique](docs/technique.md) | Architecture, collecte, scène 3D, tests et déploiement |
+| [Campagne II : Lorraine](docs/recherche/2026-12-30-lorraine.md) | Fonds nancéiens (Limédia), pistes d’Oxford, passages relus et prévol GPU |
 | [Inventaire documentaire](docs/inventaire/README.md) | Pistes de recherche et accès bloqués |
 | [Inventaire des entités](docs/inventaire/entites.md) | Corpus dépouillés, couverture et travaux restants |
 | [Direction artistique](DESIGN.md) | Couleurs, typographie, composition et mouvement |

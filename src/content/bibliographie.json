@@ -547,5 +547,13 @@
   "titre": "The Survey of Scottish Witchcraft, 1563-1736",
   "annee": "2003",
   "editeur": "University of Edinburgh, DOI 10.7488/ds/100"
+ },
+ "pfister-1909": {
+  "type": "livre",
+  "auteur": "Pfister, Christian",
+  "titre": "Histoire de Nancy, tome II",
+  "annee": "1909",
+  "editeur": "Berger-Levrault et Cie",
+  "lieu": "Paris et Nancy"
  }
 }

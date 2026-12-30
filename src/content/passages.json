@@ -245,6 +245,72 @@
    "À Lyon, dans l’officine de Vincent, 1595."
   ]
  },
+ "remy-dedicace": {
+  "doc": "daemonolatreia",
+  "vue": 5,
+  "titre": "Épître dédicatoire au cardinal Charles de Lorraine (ouverture)",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "ILLUSTRISSIMO PRINCIPI AMPLISSIMOQUE CARDINALI CAROLO A LOTHARINGIA, DOMINO suo colendissimo, NICOLAUS REMIGIUS foelicitatem exoptat perpetuam.",
+   "Accessit ad eam temporum, in quae nostra aetas incidit miseriam ac calamitatem hic longe maximus malorum cumulus (Princeps illustrissime) ut iam nihil sit adeo in proclivi, quodque aeque pro nihilo ducant homines, quam non dicam maiorum spretis institutis insolentes cultus ac religiones sibi ad libidinem fingere ac comminisci, sed etiam ipsam de Deo, cui caeterae omnes naturae parent, persuasionem ac opinionem penitus exuere atque a se abdicare."
+  ],
+  "note": "Transcription relue sur l’image de l’exemplaire de Nancy (Limédia Galeries, cote 20, vue 5) et vérifiée sur la vue 6 (cahier a2) de l’exemplaire romain ouvert dans le lecteur. Abréviations résolues, u/v et i/j rétablis selon l’usage moderne. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "Au très illustre prince et très éminent cardinal Charles de Lorraine, son seigneur très vénéré, Nicolas Rémy souhaite une félicité perpétuelle.",
+   "Aux misères et aux calamités des temps où notre âge est tombé s’est ajouté ce comble de tous les maux, Prince très illustre : il n’est plus rien aujourd’hui de si aisé, ni que les hommes tiennent autant pour rien, que non seulement de mépriser les institutions des ancêtres pour s’inventer à leur gré des cultes et des religions étranges, mais encore de dépouiller entièrement et de rejeter la croyance même en Dieu, à qui toutes les autres natures obéissent."
+  ]
+ },
+ "remy-dedicace-suite": {
+  "doc": "daemonolatreia",
+  "vue": 7,
+  "titre": "Épître dédicatoire : contre l’indulgence envers les accusés",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "Quod forte multos impulit, ut rem miseratione potius, quam supplicio dignam existimarent. Tantum scilicet ad eiusmodi homines devenisse mali, non ex affectato, sed quasi necessario debilitatis imbecillitatisque suae infortunio : Hocque quicquid est intra solam insaniam mentisque errorem consistere non etiam ad alienam iniuriam pertinere ac progredi.",
+   "Certe mihi cui a tot annis contigit de iis quae in Lotharingia capitaliter admissa sunt, iudicia exercere : iam nihil reliqui esse putavi, quin pleraque omnia, quae de istiusmodi maleficiis vel ad prodigium narrantur vera ducerem."
+  ],
+  "note": "Transcription relue sur l’image de l’exemplaire de Nancy (Limédia Galeries, cote 20, vue 6) et vérifiée sur la vue 8 (cahier a3) de l’exemplaire romain ouvert dans le lecteur. Abréviations résolues, u/v et i/j rétablis selon l’usage moderne. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "C’est peut-être ce qui a poussé beaucoup de gens à estimer que l’affaire méritait plutôt la pitié que le supplice : tant de mal, pensaient-ils, serait arrivé à de telles gens non par dessein, mais par le malheur presque nécessaire de leur faiblesse et de leur débilité, et tout cela tiendrait à la seule folie ou à l’erreur de l’esprit sans aller jusqu’à nuire à autrui.",
+   "Pour moi du moins, à qui il est échu depuis tant d’années d’exercer la justice sur les crimes capitaux commis en Lorraine, j’ai estimé qu’il ne restait plus de place au doute, et que je devais tenir pour vraie presque la totalité de ce que l’on rapporte de prodigieux au sujet de ces maléfices."
+  ]
+ },
+ "remy-livre-1": {
+  "doc": "daemonolatreia",
+  "vue": 59,
+  "titre": "Livre I, chapitre I : ouverture (p. 33)",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "DAEMONOLATREIAE EX IUDICIIS CAPITALIBUS NONGENTORUM PLUS MINUS HOMINUM quae sortilegii crimen intra annos sedecim in Lotharingia capite luerunt. LIBER PRIMUS.",
+   "Quibus illecebris homines a Daemonibus primum trahantur, labeque sortilegii inficiantur. CAPUT PRIMUM.",
+   "Inescandi, perdendique hominis tot occasiones arripere Satanam, quot illi natura ingeneravit affectus, ipsa nostro magno malo fidem facit experientia : fere enim aut libidinibus, et amori deditos potiundi ostentata spe lactat : aut pertaesos egestatis diutinae larga, atque ampla opum aliqua pollicitatione pellicit : aut ad ultionem, ob acceptam forte iniuriam inflammatos, oblata explendi odii facultate percellit."
+  ],
+  "note": "Transcription relue sur l’image de l’exemplaire de Nancy (Limédia Galeries, cote 20, vue 32, p. 33) et vérifiée sur la vue 60 de l’exemplaire romain ouvert dans le lecteur. Le titre interne mentionne seize ans (intra annos sedecim), contre quinze ans sur la page de titre. Abréviations résolues, u/v et i/j rétablis selon l’usage moderne. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "De la Démonolâtrie, d’après les procès capitaux d’environ neuf cents personnes qui payèrent de leur tête en Lorraine le crime de sortilège en l’espace de seize ans. Livre premier.",
+   "Par quels appâts les hommes sont d’abord attirés par les démons et souillés par la tache du sortilège. Chapitre premier.",
+   "Que Satan saisisse autant d’occasions d’appâter et de perdre l’homme que la nature a mis de passions en lui, l’expérience elle-même nous en convainc à notre grand malheur : presque toujours, en effet, il flatte ceux qui sont livrés à la luxure et à l’amour en leur faisant miroiter l’espoir de jouir ; ou il séduit ceux que lasse une longue pauvreté par quelque large et magnifique promesse de richesses ; ou il frappe ceux qu’enflamme le désir de vengeance après quelque injure reçue, en leur offrant le moyen d’assouvir leur haine."
+  ]
+ },
+ "remy-enfants": {
+  "doc": "daemonolatreia",
+  "vue": 241,
+  "titre": "Livre II : la sévérité contre les enfants menés au sabbat (p. 201)",
+  "langue": "latin",
+  "code": "la",
+  "original": [
+   "Sed ne hac quidem ratione unquam putavi plene legibus esse satisfactum : maxime si, uti post dicetur, aetas iam doli capax reperiatur, et constet illos venenum malum fecisse : verum oportuisse praeterea, quo publicae securitati consuleretur, e naturae humanae finibus illos eiici, atque extrudi.",
+   "Experientia enim deprehensum est eos, qui sic in potestatem Daemonis transierunt, raro nisi morte illi adimi : adeo tenax, et sui iuris dominus, sicque aegre quicquam de suo remittit."
+  ],
+  "note": "Transcription relue sur l’image de l’exemplaire de Nancy (Limédia Galeries, cote 20, vue 116, p. 201) et vérifiée sur la vue 242 de l’exemplaire romain ouvert dans le lecteur. Passage cité par Christian Pfister dans son Histoire de Nancy, tome II, p. 579-580. Abréviations résolues, u/v et i/j rétablis selon l’usage moderne. Traduction de L’Index Noir, rédigée avec l’assistance d’une IA et relue sur l’image.",
+  "traduction": [
+   "Mais je n’ai jamais pensé que de cette manière même il fût pleinement satisfait aux lois, surtout si, comme on le dira plus loin, leur âge se trouve déjà capable de dol et s’il est établi qu’ils ont préparé quelque maléfice : il aurait fallu au contraire, pour veiller à la sûreté publique, les retrancher et les chasser hors des bornes de la nature humaine.",
+   "L’expérience a en effet montré que ceux qui sont passés ainsi au pouvoir du démon ne lui sont guère arrachés que par la mort, tant ce maître est tenace, jaloux de ses droits et peu disposé à rien céder de ce qu’il tient."
+  ]
+ },
  "boguet-titre": {
   "doc": "discours-execrable-des-sorciers",
   "vue": 4,

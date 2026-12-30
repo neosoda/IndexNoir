@@ -1,0 +1,23 @@
+{
+ "type": "fonds",
+ "piste": "Campagne II : Lorraine (exemplaire nancéien)",
+ "notice": "https://galeries.limedia.fr/ark:/31124/d3720d572b1lc4sq/",
+ "institution": "Bibliothèques de Nancy / Limédia Galeries",
+ "cote": "20",
+ "licence": "Domaine public ; Licence ouverte Etalab",
+ "statut": "archivé localement (corpus/, hors Git)",
+ "fichiers": {
+  "daemonolatreia-nancy.pdf": {
+   "octets": 388062988,
+   "sha256": "054fd83d84b9d1a2d21a0fda9ed74517ed0bc1a6a410f40d573c9e37cf2658da",
+   "collecte_le": "2026-12-30"
+  },
+  "transcription-latin.txt": {
+   "octets": 683645,
+   "sha256": "72a3bb22cecc508ff3baee7d4bd24e8060548eda689fe11c6d1dcc07e5108c89",
+   "modele": "CATMuS-Print Large (Kraken 7.3)",
+   "relu_humain": false,
+   "collecte_le": "2026-12-30"
+  }
+ }
+}
